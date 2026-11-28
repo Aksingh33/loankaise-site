@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/premier-league-matchweek-12-schedule-live-9203/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:20:37.763Z</news:publication_date>
+      <news:title>Premier League Matchweek 12: मैनचेस्टर यूनाइटेड से आर्सेनल-सिटी तक का पूरा शेड्यूल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/debt-trap-loan-settlement-request-pm-modi-0331/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:20:18.581Z</news:publication_date>
+      <news:title>कर्ज के दलदल में फंसे निवेशक की पीएम मोदी से गुहार, क्या है लोन सेटलमेंट का सच?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-nidhi-aapke-nikat-outreach-program-2035/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T07:30:18.336Z</news:publication_date>
       <news:title>सोने की चाल ने निवेशकों को चौंकाया: डॉलर और बॉन्ड यील्ड की तेजी के बीच क्यों चमक रहा पीला धातु?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-share-market-nifty-sensex-update-8878/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:20:34.873Z</news:publication_date>
-      <news:title>शेयर बाजार में आज की हलचल: निफ्टी और सेंसेक्स की चाल से निवेशकों को क्या संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/automation-threat-jobs-india-world-bank-3167/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:16:27.720Z</news:publication_date>
-      <news:title>क्या ऑटोमेशन छीन लेगा भारत में नौकरियां? वर्ल्ड बैंक की रिपोर्ट ने बढ़ाई चिंता</news:title>
     </news:news>
   </url>
 </urlset>
