@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-rare-buy-signal-fed-hike-5140/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:55:43.336Z</news:publication_date>
+      <news:title>शेयर बाजार में दुर्लभ &apos;बाय सिग्नल&apos; की दस्तक, क्या फेड रिजर्व के फैसले से बदलेगी चाल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-forecast-2030-analysis-6312/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:55:26.490Z</news:publication_date>
+      <news:title>Gold Price Forecast: क्या सोने में आ गया है बड़ा बदलाव? 2030 तक $10,000 का लक्ष्य</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/carl-icahn-wealth-loss-investment-lessons-6433/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:05:35.042Z</news:publication_date>
       <news:title>महंगाई का तड़का: प्याज 116% और लहसुन 61% महंगे, क्या आपकी रसोई का बजट बिगड़ेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/layoff-home-loan-crisis-financial-advice-6945/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:05:22.500Z</news:publication_date>
-      <news:title>नौकरी गई, सिर पर होम लोन का बोझ: क्या 24 साल के इस युवा को अपनी जमा पूंजी देनी चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-funds-net-selling-november-market-update-7169/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:00:31.160Z</news:publication_date>
-      <news:title>शेयर बाजार में नवंबर का उलटफेर: म्यूचुअल फंड्स की बिकवाली से क्या घबरा गए हैं निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
