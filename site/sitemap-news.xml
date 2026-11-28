@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-loan-lenders-collateral-pressure-5054/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:30:50.276Z</news:publication_date>
+      <news:title>गोल्ड लोन देने वाले बैंकों और NBFC पर क्यों बढ़ा दबाव? जानिए बड़ी वजह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-upi-sms-alert-rule-change-4652/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T07:45:16.387Z</news:publication_date>
       <news:title>शेयर बाजार में आज की हलचल: निवेश से पहले जानें मार्केट के लेटेस्ट अपडेट्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lic-top-holding-stocks-q2-portfolio-5717/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:36:01.218Z</news:publication_date>
-      <news:title>LIC पोर्टफोलियो के टॉप 10 शेयर: सितंबर तिमाही में इन कंपनियों में लगाई सबसे बड़ी हिस्सेदारी</news:title>
     </news:news>
   </url>
 </urlset>
