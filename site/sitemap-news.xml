@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-pre-ipo-trading-platform-gmp-ban-3497/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:11:10.051Z</news:publication_date>
+      <news:title>SEBI का बड़ा कदम: प्री-IPO शेयरों के लिए आ सकता है डेडिकेटेड ट्रेडिंग प्लेटफॉर्म, GMP पर सख्त पाबंदी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-household-savings-debt-crisis-analysis-1851/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T07:16:12.914Z</news:publication_date>
       <news:title>Endurance Technologies IPO खुला: निवेश से पहले जान लें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-monetary-policy-market-outlook-2650/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:10:27.259Z</news:publication_date>
-      <news:title>शेयर बाजार में उतार-चढ़ाव के बीच RBI का बड़ा संकेत: क्या फरवरी में फिर सस्ता होगा लोन?</news:title>
     </news:news>
   </url>
 </urlset>
