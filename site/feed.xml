@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:15:40 GMT</lastBuildDate>
+    <item>
+      <title>गोल्ड बनाम निफ्टी: 30% की भारी गिरावट के बाद भी सोने ने शेयर बाजार को कैसे पछाड़ा?</title>
+      <link>https://loankaise.in/news/gold-vs-nifty-returns-five-year-analysis-3646/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/gold-vs-nifty-returns-five-year-analysis-3646/</guid>
+      <pubDate>Sat, 28 Nov 2026 13:15:39 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>पिछले पांच सालों के आंकड़ों को देखें तो सोने का रिटर्न निफ्टी के मुकाबले दोगुने से भी ज्यादा रहा है, जानिए पूरा गणित।</description>
+    </item>
     <item>
       <title>क्या सिर्फ भारतीय शेयरों में निवेश काफी है? डेविना मेहरा ने बताया पोर्टफोलियो का सही फॉर्मूला</title>
       <link>https://loankaise.in/news/international-investing-portfolio-diversification-strategy-7304/</link>
@@ -239,14 +247,6 @@
       <pubDate>Sat, 28 Nov 2026 10:35:24 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>अमेरिकी टैरिफ को लेकर बाजार की शुरुआती आशंकाएं गलत साबित हुईं, एशियाई शेयरों में दिखी जबरदस्त तेजी।</description>
-    </item>
-    <item>
-      <title>Black Friday पर चिप शेयरों की जबरदस्त दौड़, लेकिन Nvidia के निवेशकों को क्यों लगा झटका?</title>
-      <link>https://loankaise.in/news/chip-stocks-rally-nvidia-market-analysis-9924/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/chip-stocks-rally-nvidia-market-analysis-9924/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:35:13 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>ग्लोबल मार्केट में चिप कंपनियों के शेयरों में आई तेजी के बीच Nvidia की सुस्ती ने निवेशकों को असमंजस में डाल दिया है।</description>
     </item>
   </channel>
 </rss>
