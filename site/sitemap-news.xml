@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/carl-icahn-wealth-loss-investment-lessons-6433/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:45:54.060Z</news:publication_date>
+      <news:title>वॉरन बफेट के समकालीन दिग्गज कार्ल आइकैन को 23 अरब डॉलर का नुकसान, निवेशकों के लिए क्या है सबक?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/thiruparankundram-karthigai-deepam-supreme-court-supervision-1584/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:45:41.101Z</news:publication_date>
+      <news:title>तिरुपरनकुंद्रम कार्तिकई दीपम: सुप्रीम कोर्ट की निगरानी में संपन्न हुआ अनुष्ठान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-systematic-withdrawal-plan-retirement-planning-6233/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:00:31.160Z</news:publication_date>
       <news:title>शेयर बाजार में नवंबर का उलटफेर: म्यूचुअल फंड्स की बिकवाली से क्या घबरा गए हैं निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-investment-ornaments-vs-coins-guide-2904/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:00:19.217Z</news:publication_date>
-      <news:title>सोना खरीदने का बना रहे हैं मन? गहने और सिक्कों में निवेश का ये गणित समझ लीजिए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-etf-vs-nifty-50-etf-returns-comparison-1487/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T09:55:24.919Z</news:publication_date>
-      <news:title>Gold ETF या Nifty 50 ETF: बीते 5 सालों में किसमें मिला सबसे दमदार रिटर्न?</news:title>
     </news:news>
   </url>
 </urlset>
