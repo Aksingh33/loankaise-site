@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-drop-impact-on-existing-loans-3916/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:08:55.711Z</news:publication_date>
+      <news:title>सोने की कीमतें गिरने से आपके मौजूदा गोल्ड लोन पर क्या संकट आ सकता है? समझें पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/contra-mutual-funds-investment-strategy-guide-0736/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T15:00:17.094Z</news:publication_date>
+      <news:title>क्या कॉन्ट्रा म्यूचुअल फंड्स में निवेश का यही है सही समय? समझें रिस्क और रिवॉर्ड</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cz-slams-netflix-ftx-series-the-altruists-6992/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:25:37.137Z</news:publication_date>
       <news:title>मानसून की बेरुखी से सरकारी बैंकों की चिंता बढ़ी, गोल्ड लोन बना नया सहारा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-ltv-risk-price-fall-2901/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:25:18.389Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या आपका गोल्ड लोन जोखिम में है? जानें बैंक के एक्शन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-correction-warnings-crude-oil-7833/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:20:31.756Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी गिरावट के लिए रहें तैयार: फंड मैनेजर्स ने निवेशकों को दी चेतावनी</news:title>
     </news:news>
   </url>
 </urlset>
