@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/inheritance-dispute-us-court-valuation-ruling-9026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:51:33.367Z</news:publication_date>
+      <news:title>विरासत विवाद: 2.89 मिलियन डॉलर की संपत्ति पर पत्नी को हिस्सा न मिलने पर कोर्ट का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/senior-citizen-fd-rates-comparison-suryoday-sbi-6587/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:51:04.184Z</news:publication_date>
+      <news:title>सीनियर सिटीजन एफडी पर बंपर रिटर्न: सूर्योदय बैंक दे रहा है 8.5% तक ब्याज, एसबीआई और एचडीएफसी का हाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-loan-lenders-collateral-pressure-5054/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T07:55:17.450Z</news:publication_date>
       <news:title>सोने-चांदी में जोरदार वापसी: क्या अब तेजी बनी रहेगी या फिर आएगा नया क्रैश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/trading-debt-trap-case-study-0533/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:45:25.358Z</news:publication_date>
-      <news:title>शेयर बाजार में ट्रेडिंग का जुनून: 23 साल के युवा पर 68 लाख का कर्ज और 1.8 लाख की EMI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/share-market-live-updates-today-8339/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:45:16.387Z</news:publication_date>
-      <news:title>शेयर बाजार में आज की हलचल: निवेश से पहले जानें मार्केट के लेटेस्ट अपडेट्स</news:title>
     </news:news>
   </url>
 </urlset>
