@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-investors-nvidia-shares-buying-spree-0517/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:05:25.203Z</news:publication_date>
+      <news:title>Nvidia का जलवा: अमेरिकी बाजार में गिरावट के बीच भारतीय निवेशकों ने जमकर की खरीदारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-ipo-groww-global-investing-plans-9129/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:05:14.541Z</news:publication_date>
+      <news:title>Anthropic के IPO ने तोड़े रिकॉर्ड: अब भारतीय निवेशकों के लिए ग्लोबल मार्केट में प्री-ऑर्डर की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ai-stock-market-investor-strategy-analysis-8805/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:50:15.916Z</news:publication_date>
       <news:title>धनतेरस पर चांदी में किया निवेश? 1 महीने में ही डूब गए आपके 17 हजार रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pensioners-life-certificate-status-check-guide-2346/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:45:17.294Z</news:publication_date>
-      <news:title>पेंशनभोगियों के लिए जरूरी अलर्ट: 30 नवंबर से पहले लाइफ सर्टिफिकेट का स्टेटस ऐसे करें चेक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/arm-holdings-stock-analysis-investor-guide-9105/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:40:42.723Z</news:publication_date>
-      <news:title>Arm Holdings के शेयरों में क्यों मची है हलचल? जानिए निवेशकों के लिए क्या हैं संकेत</news:title>
     </news:news>
   </url>
 </urlset>
