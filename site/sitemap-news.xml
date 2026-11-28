@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/international-investing-portfolio-diversification-strategy-7304/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:00:22.513Z</news:publication_date>
+      <news:title>क्या सिर्फ भारतीय शेयरों में निवेश काफी है? डेविना मेहरा ने बताया पोर्टफोलियो का सही फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tesla-stock-price-analysis-investor-guide-3300/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T09:48:22.385Z</news:publication_date>
       <news:title>सोने की कीमतों में रिकवरी: क्या $3650 का स्तर पार कर पाएगा पीली धातु का भाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-nifty-sensex-analysis-7053/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T09:07:40.874Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी गिरावट: निफ्टी और सेंसेक्स में भारी बिकवाली, अब क्या करें निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
