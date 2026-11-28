@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/direxion-soxl-etf-semiconductor-stock-analysis-2235/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:00:41.570Z</news:publication_date>
+      <news:title>Direxion SOXL ETF: सेमीकंडक्टर शेयरों में दांव लगाने वाले निवेशकों के लिए क्या है खास?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vijay-kedia-investment-rules-for-gen-z-6853/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:00:27.281Z</news:publication_date>
+      <news:title>शेयर बाजार में निवेश के 10 गोल्डन रूल्स: दिग्गज निवेशक विजय केडिया ने Gen Z को दिए खास टिप्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-rare-buy-signal-fed-hike-5140/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:10:26.312Z</news:publication_date>
       <news:title>शेयर गिरे पर म्यूचुअल फंड्स ने क्यों खरीदा? इन 8 स्मॉलकैप स्टॉक्स पर बड़ा दांव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-silver-investment-strategy-5-years-1202/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:10:15.742Z</news:publication_date>
-      <news:title>गोल्ड या सिल्वर: 5 साल के निवेश के लिए क्या है बेहतर विकल्प? जानें एक्सपर्ट राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/food-inflation-onion-garlic-price-hike-1413/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:05:35.042Z</news:publication_date>
-      <news:title>महंगाई का तड़का: प्याज 116% और लहसुन 61% महंगे, क्या आपकी रसोई का बजट बिगड़ेगा?</news:title>
     </news:news>
   </url>
 </urlset>
