@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tesla-stock-price-analysis-investor-guide-3300/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:55:27.127Z</news:publication_date>
+      <news:title>Tesla Stock Update: एलन मस्क की टेस्ला में निवेश करने से पहले जान लें ये जरूरी बातें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-terms-tougher-due-to-price-drop-1935/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T12:55:18.974Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों की बढ़ी मुश्किलें: सोने की गिरती कीमतों से बैंक और NBFCs सख्त</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/inheritance-dispute-us-court-valuation-ruling-9026/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T09:07:40.874Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी गिरावट: निफ्टी और सेंसेक्स में भारी बिकवाली, अब क्या करें निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pfrda-nps-retirement-planning-updates-6439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T09:07:32.466Z</news:publication_date>
-      <news:title>रिटायरमेंट प्लानिंग के लिए PFRDA का नया प्लान: NPS को और आसान बनाने की तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-recovery-analysis-india-1922/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T07:55:17.450Z</news:publication_date>
-      <news:title>सोने-चांदी में जोरदार वापसी: क्या अब तेजी बनी रहेगी या फिर आएगा नया क्रैश?</news:title>
     </news:news>
   </url>
 </urlset>
