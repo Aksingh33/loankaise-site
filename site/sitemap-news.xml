@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/salary-hike-vs-inflation-india-savings-strategy-0566/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T16:15:17.600Z</news:publication_date>
+      <news:title>नौकरीपेशा हैं तो सैलरी हाइक का गणित समझें: 9-10% की बढ़ोतरी के बिना नहीं बढ़ेगी बचत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-investors-nvidia-shares-buying-spree-0517/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:55:13.515Z</news:publication_date>
       <news:title>Kalyan Jewellers Share: 878% रिटर्न के बाद क्या अभी भी है पैसा कमाने का मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/silver-price-fall-post-dhanteras-investment-loss-1203/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:50:15.916Z</news:publication_date>
-      <news:title>धनतेरस पर चांदी में किया निवेश? 1 महीने में ही डूब गए आपके 17 हजार रुपये</news:title>
     </news:news>
   </url>
 </urlset>
