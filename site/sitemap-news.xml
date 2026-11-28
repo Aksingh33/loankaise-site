@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/health-insurance-claim-rejection-consumer-court-ruling-0593/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:30:14.940Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्ट होने पर घबराएं नहीं, गुरुग्राम कोर्ट का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/how-to-manage-stock-portfolio-effectively-2393/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:15:32.617Z</news:publication_date>
       <news:title>सोने-चांदी में लौटी रौनक: क्या अमेरिकी फेड रिजर्व के फैसले से फिर थमेगी रफ्तार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nse-ceo-ashish-chauhan-market-trust-4605/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:15:19.734Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार की असली ताकत क्या है? NSE CEO आशीष चौहान ने खोले राज</news:title>
     </news:news>
   </url>
 </urlset>
