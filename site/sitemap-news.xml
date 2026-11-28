@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cz-slams-netflix-ftx-series-the-altruists-6992/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:55:54.846Z</news:publication_date>
+      <news:title>Netflix की &apos;The Altruists&apos; सीरीज़ पर भड़के CZ, मानहानि का केस करने की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-forecast-outlook-india-1195/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T14:55:21.283Z</news:publication_date>
+      <news:title>सोने की कीमतों में भारी गिरावट के बाद क्या ₹1 लाख से नीचे आएगा भाव? जानें एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/health-insurance-claim-rejection-consumer-court-ruling-0593/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T10:20:31.756Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी गिरावट के लिए रहें तैयार: फंड मैनेजर्स ने निवेशकों को दी चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-stock-market-rally-impact-analysis-2280/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:20:17.054Z</news:publication_date>
-      <news:title>चीन के शेयर बाजार में ऐतिहासिक उछाल: क्या ड्रैगन की &apos;नेशनल टीम&apos; ने बदल दी बाजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-fed-rate-hike-8774/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:15:32.617Z</news:publication_date>
-      <news:title>सोने-चांदी में लौटी रौनक: क्या अमेरिकी फेड रिजर्व के फैसले से फिर थमेगी रफ्तार?</news:title>
     </news:news>
   </url>
 </urlset>
