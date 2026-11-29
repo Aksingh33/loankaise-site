@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/south-korea-stock-market-rescue-fund-2909/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:50:27.094Z</news:publication_date>
+      <news:title>दक्षिण कोरियाई शेयर बाजार में मची हलचल: क्या 20 ट्रिलियन वॉन का फंड बचा पाएगा निवेशकों को?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-bank-collapse-black-friday-impact-2629/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:50:17.832Z</news:publication_date>
+      <news:title>अमेरिका में बैंकिंग संकट: ब्लैक फ्राइडे की रात कैसे डूबा 5.9 अरब डॉलर का बैंक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-fed-meeting-impact-0668/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T02:55:47.894Z</news:publication_date>
       <news:title>दिसंबर 2026 में शेयर बाजार की लंबी छुट्टियां: ट्रेडिंग कैलेंडर चेक करें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-december-2026-complete-list-8065/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T02:55:24.577Z</news:publication_date>
-      <news:title>दिसंबर 2026 में बैंक रहेंगे 17 दिन बंद: जानिए आपके शहर में कब-कब रहेगी छुट्टी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/salary-hike-vs-inflation-india-savings-strategy-0566/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:15:17.600Z</news:publication_date>
-      <news:title>नौकरीपेशा हैं तो सैलरी हाइक का गणित समझें: 9-10% की बढ़ोतरी के बिना नहीं बढ़ेगी बचत</news:title>
     </news:news>
   </url>
 </urlset>
