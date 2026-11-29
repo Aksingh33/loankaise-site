@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/louis-vuitton-china-ceo-change-lvmh-sales-2696/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:56:06.647Z</news:publication_date>
+      <news:title>चीन में सुस्त पड़ी लग्जरी डिमांड: लुई वितों के CEO डैनियल डीसिको की विदाई की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-india-mclr-hike-december-2026-1940/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:55:36.325Z</news:publication_date>
+      <news:title>Bank of India का बड़ा फैसला: दिसंबर से बढ़ गई लोन की दरें, क्या आपकी EMI पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-1-lakh-mark-6928/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T03:35:26.731Z</news:publication_date>
       <news:title>पुश्तैनी सोना बेचकर घर खरीदना पड़ा महंगा, 60 लाख के टैक्स नोटिस पर ITAT का बड़ा फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-jobs-data-fed-impact-1392/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T03:35:15.981Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ार में हलचल: जॉब डेटा और फेड के फैसले से तय होगी ग्लोबल मार्केट की दिशा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rajasthan-hc-verdict-cpf-to-ops-pension-5896/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T03:30:30.101Z</news:publication_date>
-      <news:title>राजस्थान हाईकोर्ट का बड़ा फैसला: सरकारी चूक का खामियाजा अब विधवा पत्नी को नहीं भुगतना होगा</news:title>
     </news:news>
   </url>
 </urlset>
