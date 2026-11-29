@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/archer-hospitality-expansion-investment-plan-7614/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:45:22.689Z</news:publication_date>
+      <news:title>Archer Hospitality का बड़ा दांव: 200 करोड़ के निवेश से होटल सेक्टर में होगी हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holidays-december-2026-list-1743/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T13:55:26.490Z</news:publication_date>
       <news:title>Gold Price Forecast: क्या सोने में आ गया है बड़ा बदलाव? 2030 तक $10,000 का लक्ष्य</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/carl-icahn-wealth-loss-investment-lessons-6433/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T13:45:54.060Z</news:publication_date>
-      <news:title>वॉरन बफेट के समकालीन दिग्गज कार्ल आइकैन को 23 अरब डॉलर का नुकसान, निवेशकों के लिए क्या है सबक?</news:title>
     </news:news>
   </url>
 </urlset>
