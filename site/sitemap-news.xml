@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-volatility-jewellery-stocks-outlook-1577/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:20:45.830Z</news:publication_date>
+      <news:title>गोल्ड की कीमतों में उतार-चढ़ाव: टाइटन और कल्याण ज्वैलर्स जैसे शेयरों पर क्या है एक्सपर्ट्स की राय?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-crash-investment-strategy-9590/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:20:35.798Z</news:publication_date>
+      <news:title>सोना-चांदी में भारी गिरावट: क्या अब खरीदारी का सही मौका है या और गिरेगा भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/six-new-ipos-opening-december-first-week-4024/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T15:00:17.094Z</news:publication_date>
       <news:title>क्या कॉन्ट्रा म्यूचुअल फंड्स में निवेश का यही है सही समय? समझें रिस्क और रिवॉर्ड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cz-slams-netflix-ftx-series-the-altruists-6992/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:55:54.846Z</news:publication_date>
-      <news:title>Netflix की &apos;The Altruists&apos; सीरीज़ पर भड़के CZ, मानहानि का केस करने की तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-forecast-outlook-india-1195/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:55:21.283Z</news:publication_date>
-      <news:title>सोने की कीमतों में भारी गिरावट के बाद क्या ₹1 लाख से नीचे आएगा भाव? जानें एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
