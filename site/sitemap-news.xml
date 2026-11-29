@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/binance-expands-into-traditional-stock-trading-3586/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:10:19.085Z</news:publication_date>
+      <news:title>Binance का बड़ा दांव: अब क्रिप्टो एक्सचेंज पर खरीद सकेंगे हांगकांग के 1000 से ज्यादा स्टॉक्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/emi-salary-ratio-financial-planning-tips-2518/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T13:35:24.134Z</news:publication_date>
       <news:title>Tata Steel और APL Apollo डील: SEBI से मिली बड़ी राहत, निवेशकों के लिए क्या हैं संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-interest-rate-hike-impact-india-6462/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T13:20:40.030Z</news:publication_date>
-      <news:title>US Fed की बदलती चाल: क्या फिर बढ़ने वाली हैं ब्याज दरें? भारतीय बाज़ार पर असर</news:title>
     </news:news>
   </url>
 </urlset>
