@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-ai-ipo-company-details-explained-1992/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:40:16.738Z</news:publication_date>
+      <news:title>Anthropic AI: क्या एंथ्रोपिक का आईपीओ आने वाला है? जानें कंपनी के बारे में सब कुछ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ancestral-gold-sale-income-tax-dispute-2729/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T12:51:04.184Z</news:publication_date>
       <news:title>सीनियर सिटीजन एफडी पर बंपर रिटर्न: सूर्योदय बैंक दे रहा है 8.5% तक ब्याज, एसबीआई और एचडीएफसी का हाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-lenders-collateral-pressure-5054/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:30:50.276Z</news:publication_date>
-      <news:title>गोल्ड लोन देने वाले बैंकों और NBFC पर क्यों बढ़ा दबाव? जानिए बड़ी वजह</news:title>
     </news:news>
   </url>
 </urlset>
