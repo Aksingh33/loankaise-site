@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/emi-salary-ratio-financial-planning-tips-2518/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T04:55:46.841Z</news:publication_date>
+      <news:title>लोन की EMI आपकी सैलरी का कितना हिस्सा होनी चाहिए? एक्सपर्ट्स ने दिया फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-approves-8-ipo-plans-market-update-0182/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T04:55:36.058Z</news:publication_date>
+      <news:title>IPO मार्केट में हलचल: SEBI की हरी झंडी के बाद 8 कंपनियों के शेयर आने को तैयार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/it-notice-after-hr-tax-proof-submission-1141/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T13:20:40.030Z</news:publication_date>
       <news:title>US Fed की बदलती चाल: क्या फिर बढ़ने वाली हैं ब्याज दरें? भारतीय बाज़ार पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-amnesty-scheme-2026-pf-trust-regularization-8338/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T13:20:22.729Z</news:publication_date>
-      <news:title>EPFO Amnesty Scheme 2026: पीएफ ट्रस्ट के नियमों में चूक हुई तो अब सुधारें, 28 दिसंबर है आखिरी मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-nifty-returns-five-year-analysis-3646/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T13:15:39.254Z</news:publication_date>
-      <news:title>गोल्ड बनाम निफ्टी: 30% की भारी गिरावट के बाद भी सोने ने शेयर बाजार को कैसे पछाड़ा?</news:title>
     </news:news>
   </url>
 </urlset>
