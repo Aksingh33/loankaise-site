@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-ipo-groww-global-stocks-india-1514/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:25:56.689Z</news:publication_date>
+      <news:title>Anthropic IPO का क्रेज: 1 लाख भारतीय निवेशकों ने दिखाई ग्लोबल स्टॉक में दिलचस्पी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/kerala-pooja-bumper-lottery-tax-calculation-4596/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:25:40.357Z</news:publication_date>
+      <news:title>केरल पूजा बंपर लॉटरी: 12 करोड़ जीतने वाले को आखिर हाथ में कितनी रकम मिलेगी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/korea-kospi-market-crash-ai-trade-5005/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T12:20:18.581Z</news:publication_date>
       <news:title>कर्ज के दलदल में फंसे निवेशक की पीएम मोदी से गुहार, क्या है लोन सेटलमेंट का सच?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-nidhi-aapke-nikat-outreach-program-2035/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:15:27.865Z</news:publication_date>
-      <news:title>EPFO Nidhi Aapke Nikat: पीएफ और पेंशन की समस्याओं का अब घर के पास समाधान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-pre-ipo-trading-platform-gmp-ban-3497/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:11:10.051Z</news:publication_date>
-      <news:title>SEBI का बड़ा कदम: प्री-IPO शेयरों के लिए आ सकता है डेडिकेटेड ट्रेडिंग प्लेटफॉर्म, GMP पर सख्त पाबंदी</news:title>
     </news:news>
   </url>
 </urlset>
