@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-bear-market-investment-strategy-5146/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:10:58.704Z</news:publication_date>
+      <news:title>शेयर बाजार की गिरावट में सुरक्षित रहने का फॉर्मूला: डूबने से बचाएं अपनी पूंजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/scss-vs-hdfc-bank-fd-senior-citizens-3325/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:10:48.712Z</news:publication_date>
+      <news:title>सीनियर सिटीजन सेविंग्स स्कीम बनाम HDFC बैंक FD: ₹30 लाख निवेश पर जानिए कहाँ मिलेगा ज्यादा ब्याज और कमाई का पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-emi-impact-3355/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T14:05:42.879Z</news:publication_date>
       <news:title>शेयर बाजार में पोर्टफोलियो को कैसे ट्रैक करें? निवेश को सुरक्षित बनाने के तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/direxion-soxl-etf-semiconductor-stock-analysis-2235/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:00:41.570Z</news:publication_date>
-      <news:title>Direxion SOXL ETF: सेमीकंडक्टर शेयरों में दांव लगाने वाले निवेशकों के लिए क्या है खास?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vijay-kedia-investment-rules-for-gen-z-6853/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:00:27.281Z</news:publication_date>
-      <news:title>शेयर बाजार में निवेश के 10 गोल्डन रूल्स: दिग्गज निवेशक विजय केडिया ने Gen Z को दिए खास टिप्स</news:title>
     </news:news>
   </url>
 </urlset>
