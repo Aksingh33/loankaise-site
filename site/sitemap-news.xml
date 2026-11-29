@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/six-new-ipos-opening-december-first-week-4024/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:15:28.764Z</news:publication_date>
+      <news:title>IPO की बहार: 1 दिसंबर से खुलेंगे 6 नए आईपीओ, क्या आपको निवेश करना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/scss-vs-bank-fd-senior-citizen-investment-0287/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:15:18.855Z</news:publication_date>
+      <news:title>रिटायरमेंट फंड के लिए SCSS बनाम बैंक FD: 8.2% रिटर्न के साथ कहां मिलेगा ज्यादा मुनाफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-bear-market-investment-strategy-5146/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T14:55:21.283Z</news:publication_date>
       <news:title>सोने की कीमतों में भारी गिरावट के बाद क्या ₹1 लाख से नीचे आएगा भाव? जानें एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-claim-rejection-consumer-court-ruling-0593/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:30:14.940Z</news:publication_date>
-      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्ट होने पर घबराएं नहीं, गुरुग्राम कोर्ट का बड़ा फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/how-to-manage-stock-portfolio-effectively-2393/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:05:42.879Z</news:publication_date>
-      <news:title>शेयर बाजार में पोर्टफोलियो को कैसे ट्रैक करें? निवेश को सुरक्षित बनाने के तरीके</news:title>
     </news:news>
   </url>
 </urlset>
