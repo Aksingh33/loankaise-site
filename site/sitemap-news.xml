@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rajasthan-hc-verdict-cpf-to-ops-pension-5896/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:30:30.101Z</news:publication_date>
+      <news:title>राजस्थान हाईकोर्ट का बड़ा फैसला: सरकारी चूक का खामियाजा अब विधवा पत्नी को नहीं भुगतना होगा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-finance-books-india-economy-banking-3011/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:30:19.886Z</news:publication_date>
+      <news:title>किताबों की दुनिया में बैंकिंग और इकोनॉमी का तड़का: इस वीकेंड क्या पढ़ें?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-ipo-groww-global-stocks-india-1514/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T12:25:17.852Z</news:publication_date>
       <news:title>50 लाख का कर्ज और बेरोजगारी: एक गलत फैसले ने कैसे बर्बाद की पूरी आर्थिक जिंदगी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/premier-league-matchweek-12-schedule-live-9203/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:20:37.763Z</news:publication_date>
-      <news:title>Premier League Matchweek 12: मैनचेस्टर यूनाइटेड से आर्सेनल-सिटी तक का पूरा शेड्यूल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/debt-trap-loan-settlement-request-pm-modi-0331/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:20:18.581Z</news:publication_date>
-      <news:title>कर्ज के दलदल में फंसे निवेशक की पीएम मोदी से गुहार, क्या है लोन सेटलमेंट का सच?</news:title>
     </news:news>
   </url>
 </urlset>
