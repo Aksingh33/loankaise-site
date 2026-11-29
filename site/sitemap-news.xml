@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-fed-meeting-impact-0668/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:45:24.690Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी हलचल: क्या फेड की बैठक के बाद और गिरेगा भाव या आएगी नई तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/axis-bank-wrong-credit-card-linking-case-9238/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:45:14.602Z</news:publication_date>
+      <news:title>Axis Bank को लगा बड़ा झटका: गलत क्रेडिट कार्ड लिंक करने पर भरना होगा हर्जाना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-market-trends-2929/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T16:15:17.600Z</news:publication_date>
       <news:title>नौकरीपेशा हैं तो सैलरी हाइक का गणित समझें: 9-10% की बढ़ोतरी के बिना नहीं बढ़ेगी बचत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-investors-nvidia-shares-buying-spree-0517/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:05:25.203Z</news:publication_date>
-      <news:title>Nvidia का जलवा: अमेरिकी बाजार में गिरावट के बीच भारतीय निवेशकों ने जमकर की खरीदारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-ipo-groww-global-investing-plans-9129/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:05:14.541Z</news:publication_date>
-      <news:title>Anthropic के IPO ने तोड़े रिकॉर्ड: अब भारतीय निवेशकों के लिए ग्लोबल मार्केट में प्री-ऑर्डर की तैयारी</news:title>
     </news:news>
   </url>
 </urlset>
