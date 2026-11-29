@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-baroda-fd-deduction-bombay-high-court-8952/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:50:13.309Z</news:publication_date>
+      <news:title>बैंक ऑफ बड़ौदा ने बुजुर्ग की FD से काटे 1.2 करोड़, बॉम्बे हाई कोर्ट की सख्ती के बाद लौटी रकम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-impact-9278/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T03:15:31.636Z</news:publication_date>
       <news:title>क्या सच में डेटा और लिथियम &apos;नया तेल&apos; हैं? निवेश की दुनिया का कड़वा सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hedge-fund-prediction-gold-nvidia-future-5529/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T03:15:21.806Z</news:publication_date>
-      <news:title>हेज फंड का अजीब दावा: सोना और एनवीडिया हो जाएंगे बेकार, निवेश के लिए मोनालिसा जैसी कलाकृति बेहतर?</news:title>
     </news:news>
   </url>
 </urlset>
