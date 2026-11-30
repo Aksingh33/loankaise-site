@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796062581694-tuxn",
+    "slug": "indian-students-us-debt-trap-analysis-7859",
+    "url": "/news/indian-students-us-debt-trap-analysis-7859/",
+    "title": "अमेरिका में पढ़ाई का सपना या कर्ज का जाल? भारतीय छात्रों की बिगड़ती आर्थिक स्थिति",
+    "subtitle": "अमेरिकी डॉलर में कमाई का सपना देख रहे भारतीय छात्रों के लिए क्यों मुश्किल हो रहा है कर्ज चुकाना और बचत करना?",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/indian-students-us-debt-trap-analysis-7859.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-11-30T18:16:21.694Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Wealth"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796062572590-8b93",
+    "slug": "nifty-record-rally-bulls-eye-26400-7828",
+    "url": "/news/nifty-record-rally-bulls-eye-26400-7828/",
+    "title": "शेयर बाज़ार में रिकॉर्ड तेजी: Nifty ने तोड़ा 26,000 का स्तर, क्या bulls की चाल जारी रहेगी?",
+    "subtitle": "शानदार नवंबर के बाद घरेलू शेयर बाज़ार में ज़बरदस्त तेजी का दौर जारी है, जानिए क्या हैं Nifty और Sensex के अहम लेवल्स।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-record-rally-bulls-eye-26400-7828.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-11-30T18:16:12.588Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796062232971-lkj3",
     "slug": "us-stock-market-23-hour-trading-impact-9070",
     "url": "/news/us-stock-market-23-hour-trading-impact-9070/",
