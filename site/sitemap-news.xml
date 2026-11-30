@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/american-dream-mall-bond-interest-shortfall-8978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:15:13.606Z</news:publication_date>
+      <news:title>अमेरिकन ड्रीम मॉल का संकट: बॉन्डहोल्डर्स को क्यों मिला ब्याज का सिर्फ 37% हिस्सा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/trump-crypto-project-collapse-investor-warning-9325/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T16:56:08.169Z</news:publication_date>
       <news:title>Anthropic की शानदार वापसी: क्या AI स्टार्टअप की रेस में OpenAI को टक्कर दे रही है कंपनी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-silver-investment-mcx-rates-4962/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:56:00.397Z</news:publication_date>
-      <news:title>गोल्ड या सिल्वर: इस उतार-चढ़ाव भरे बाज़ार में कहां लगाना चाहिए पैसा?</news:title>
     </news:news>
   </url>
 </urlset>
