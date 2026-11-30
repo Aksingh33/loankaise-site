@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/trump-crypto-project-collapse-investor-warning-9325/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:55:22.748Z</news:publication_date>
+      <news:title>ट्रम्प के क्रिप्टो प्रोजेक्ट को बड़ा झटका: अरबपति समर्थक ने मोड़ा मुंह, निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indusind-bank-clawback-policy-corporate-governance-9606/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:55:14.682Z</news:publication_date>
+      <news:title>इंडसइंड बैंक का &apos;क्लॉबैक&apos; दांव: क्या अब बैंक अधिकारियों की जवाबदेही तय होगी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/irdai-insurance-sector-growth-strategy-9528/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T16:56:00.397Z</news:publication_date>
       <news:title>गोल्ड या सिल्वर: इस उतार-चढ़ाव भरे बाज़ार में कहां लगाना चाहिए पैसा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-corporate-performance-q2-2026-27-analysis-5819/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:50:29.728Z</news:publication_date>
-      <news:title>Q2 कॉर्पोरेट रिपोर्ट: मैन्युफैक्चरिंग सेक्टर की बंपर कमाई, IT कंपनियों की रफ्तार सुस्त</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-house-price-index-q2-2026-27-report-2548/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:50:18.279Z</news:publication_date>
-      <news:title>घर खरीदना हुआ महंगा? RBI के ताजा House Price Index में 18 शहरों का क्या हाल</news:title>
     </news:news>
   </url>
 </urlset>
