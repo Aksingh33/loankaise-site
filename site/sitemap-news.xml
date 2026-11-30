@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-sons-conflict-of-interest-investigation-6596/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:45:30.546Z</news:publication_date>
+      <news:title>टाटा संस के बोर्ड में &apos;कॉन्फ्लिक्ट ऑफ इंटरेस्ट&apos; विवाद: क्या नोएल टाटा के आरोपों में दम है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sukanya-samriddhi-yojana-benefits-interest-rate-3906/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:45:20.061Z</news:publication_date>
+      <news:title>सुकन्या समृद्धि योजना: बेटी की पढ़ाई और शादी के लिए 8.2% ब्याज, ऐसे बनाएं बड़ा फंड</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kerala-sanskrit-university-student-suspension-row-0707/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:50:17.832Z</news:publication_date>
       <news:title>अमेरिका में बैंकिंग संकट: ब्लैक फ्राइडे की रात कैसे डूबा 5.9 अरब डॉलर का बैंक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-fed-meeting-impact-0668/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:45:24.690Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी हलचल: क्या फेड की बैठक के बाद और गिरेगा भाव या आएगी नई तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-bank-wrong-credit-card-linking-case-9238/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:45:14.602Z</news:publication_date>
-      <news:title>Axis Bank को लगा बड़ा झटका: गलत क्रेडिट कार्ड लिंक करने पर भरना होगा हर्जाना</news:title>
     </news:news>
   </url>
 </urlset>
