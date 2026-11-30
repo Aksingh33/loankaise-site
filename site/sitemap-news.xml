@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gst-rule-changes-december-registration-refund-4031/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:30:48.253Z</news:publication_date>
+      <news:title>GST नियम 1 दिसंबर से बदल रहे हैं: रजिस्ट्रेशन कैंसिल करना होगा बेहद आसान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/corporate-insurance-underwriting-process-explained-8629/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:30:33.091Z</news:publication_date>
+      <news:title>कॉर्पोरेट इंश्योरेंस लेने से पहले कंपनियां क्यों होती हैं अंडरराइटिंग के दायरे में?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/digital-life-certificate-rejected-pensioners-guide-5900/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:30:16.531Z</news:publication_date>
       <news:title>Urban Company में बड़ा बदलाव: 122 करोड़ के शेयर बिके, इन बड़े निवेशकों ने दिखाई दिलचस्पी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/credit-card-new-rules-december-changes-3954/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:25:28.262Z</news:publication_date>
-      <news:title>दिसंबर से क्रेडिट कार्ड के नियम बदले: SBI, HDFC और ICICI के ग्राहकों पर क्या असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/income-tax-fast-ds-foreign-assets-disclosure-9797/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:25:18.439Z</news:publication_date>
-      <news:title>विदेशी संपत्ति का खुलासा नहीं किया? FAST-DS स्कीम के तहत 2026 तक निपटाएं टैक्स पचड़े</news:title>
     </news:news>
   </url>
 </urlset>
