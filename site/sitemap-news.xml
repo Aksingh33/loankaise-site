@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kerala-sanskrit-university-student-suspension-row-0707/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:40:38.510Z</news:publication_date>
+      <news:title>केरल संस्कृत यूनिवर्सिटी छात्र निलंबन विवाद: सीएम विजयन ने छात्रों के भविष्य पर क्या कहा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-norms-corporate-lending-money-market-0429/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:40:16.933Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: अब कंपनियां भी बनेंगी लेंडर, मनी मार्केट के नियमों में मिली ढील</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-5-stock-recommendations-tuesday-trading-3907/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:45:14.602Z</news:publication_date>
       <news:title>Axis Bank को लगा बड़ा झटका: गलत क्रेडिट कार्ड लिंक करने पर भरना होगा हर्जाना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-market-trends-2929/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:40:28.438Z</news:publication_date>
-      <news:title>सोने की कीमतों में फिर आई तेजी: क्या यह सिर्फ शॉर्ट-टर्म उछाल है या लंबी दौड़ की शुरुआत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-november-rally-options-caution-0817/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:40:16.580Z</news:publication_date>
-      <news:title>भारतीय शेयर बाजार में नवंबर की तेजी के बीच क्यों डरे हुए हैं बड़े ट्रेडर्स?</news:title>
     </news:news>
   </url>
 </urlset>
