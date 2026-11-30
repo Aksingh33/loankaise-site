@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-urban-cooperative-bank-licensing-guidelines-9171/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:25:35.102Z</news:publication_date>
+      <news:title>RBI ने अर्बन को-ऑपरेटिव बैंकों के लिए बदले नियम, अब &apos;ऑन टैप&apos; लाइसेंसिंग का रास्ता साफ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/noted-marathi-writer-vijaya-rajadhyaksha-passes-away-7541/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:25:24.184Z</news:publication_date>
+      <news:title>मराठी साहित्य जगत को बड़ा झटका: दिग्गज लेखिका डॉ. विजया राजाध्यक्ष का निधन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fahad-ahmad-apology-swara-bhasker-reaction-2296/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T15:55:36.325Z</news:publication_date>
       <news:title>Bank of India का बड़ा फैसला: दिसंबर से बढ़ गई लोन की दरें, क्या आपकी EMI पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-1-lakh-mark-6928/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:36:20.245Z</news:publication_date>
-      <news:title>क्या सोने के दाम फिर 1 लाख के नीचे गिरेंगे? जानें एक्सपर्ट्स की सटीक राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-board-meeting-listing-future-1071/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T15:36:06.130Z</news:publication_date>
-      <news:title>Tata Sons Board Meeting: क्या टाटा संस की लिस्टिंग और एन. चंद्रशेखरन के भविष्य पर लगेगी मुहर?</news:title>
     </news:news>
   </url>
 </urlset>
