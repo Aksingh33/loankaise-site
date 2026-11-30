@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fidelity-avoids-december-stock-market-change-2038/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T21:15:16.933Z</news:publication_date>
+      <news:title>शेयर बाजार में 6 दिसंबर को होने वाला बड़ा बदलाव, क्यों फिडेलिटी ने बनाई दूरी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-ceo-huang-hearing-chip-stocks-rally-0106/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:15:13.689Z</news:publication_date>
       <news:title>Raymond Aerospace का बड़ा धमाका: अमेरिकी कंपनी से मिली मंज़ूरी, क्या शेयर में आएगी नई तेज़ी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-rally-sensex-nifty-surge-8389/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:10:22.086Z</news:publication_date>
-      <news:title>शेयर बाजार में तूफानी तेजी: सेंसेक्स 1681 अंक उछला, निफ्टी ने पार किया 26150 का स्तर</news:title>
     </news:news>
   </url>
 </urlset>
