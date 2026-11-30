@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/apple-record-revenue-india-market-trends-2571/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:40:26.345Z</news:publication_date>
+      <news:title>स्मार्टफोन मार्केट में मंदी के बावजूद Apple का भारत में रिकॉर्ड प्रदर्शन, क्या है सफलता का राज?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jm-financial-top-15-stocks-investment-growth-3628/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:40:18.533Z</news:publication_date>
+      <news:title>अगले 3 साल में पैसा डबल! JM Financial ने चुना निवेश का &apos;गोल्डन बास्केट&apos;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/h1-financial-results-analysis-india-inc-8731/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T16:40:23.151Z</news:publication_date>
       <news:title>क्रिप्टो टैक्स के नियम: क्या आप भी कर रहे हैं ये गलती? जानें 30% टैक्स और TDS का पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-2026-banking-tax-rule-changes-7406/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:35:21.285Z</news:publication_date>
-      <news:title>दिसंबर में बदल रहे हैं बैंकिंग और टैक्स के नियम: SBI, HDFC और ICICI ग्राहकों पर होगा सीधा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-credit-growth-industry-lending-surge-7881/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:35:12.587Z</news:publication_date>
-      <news:title>बैंक कर्ज में 19% का बड़ा उछाल: क्या भारतीय उद्योगों की रफ्तार बढ़ रही है?</news:title>
     </news:news>
   </url>
 </urlset>
