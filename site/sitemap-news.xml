@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-currency-strategy-rupee-strength-impact-0197/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:45:24.147Z</news:publication_date>
+      <news:title>RBI की नई करेंसी रणनीति: क्या अब मजबूत होगा रुपया और घटेगा विदेशी मुद्रा भंडार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/irdai-insurance-sector-reforms-climate-cyber-risk-0159/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:45:15.130Z</news:publication_date>
+      <news:title>बीमा क्षेत्र में बड़े बदलाव की तैयारी: IRDAI के सुधारों से कैसे बदलेगा आपका इंश्योरेंस?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/apple-record-revenue-india-market-trends-2571/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T16:45:19.491Z</news:publication_date>
       <news:title>भारत में FDI का नया दौर: विदेशी निवेशकों के लिए ड्रीमवर्थ का खास रोडमैप</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-loan-interest-rate-hike-october-2026-0829/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:40:55.010Z</news:publication_date>
-      <news:title>बैंक लोन हुए महंगे: अक्टूबर में 9.06% तक पहुंचा औसत ब्याज, आपकी EMI पर क्या असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crypto-tax-rules-india-tds-guide-7654/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:40:23.151Z</news:publication_date>
-      <news:title>क्रिप्टो टैक्स के नियम: क्या आप भी कर रहे हैं ये गलती? जानें 30% टैक्स और TDS का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
