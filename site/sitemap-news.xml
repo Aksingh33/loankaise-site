@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-outlook-0469/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:40:15.571Z</news:publication_date>
+      <news:title>Wall Street में AI शेयरों की जोरदार वापसी: क्या अब &apos;सांता क्लॉज रैली&apos; की है तैयारी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oracle-stock-performance-cloud-ai-strategy-9383/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:00:28.417Z</news:publication_date>
       <news:title>Nvidia को पछाड़कर इस AI शेयर को Morgan Stanley ने बनाया अपना नया टॉप पिक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bat-exits-itc-hotels-stake-sale-3651/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:00:17.440Z</news:publication_date>
-      <news:title>ITC Hotels में BAT की बड़ी एग्जिट: 2,340 करोड़ में बेचे शेयर, जानें कौन बना नया खरीदार</news:title>
     </news:news>
   </url>
 </urlset>
