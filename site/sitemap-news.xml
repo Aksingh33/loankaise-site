@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/oracle-stock-performance-cloud-ai-strategy-9383/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:35:14.927Z</news:publication_date>
+      <news:title>Oracle Share Price: क्लाउड और AI की रेस में ओरेकल ने कैसे बदली अपनी चाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/american-dream-mall-bond-interest-shortfall-8978/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:00:17.440Z</news:publication_date>
       <news:title>ITC Hotels में BAT की बड़ी एग्जिट: 2,340 करोड़ में बेचे शेयर, जानें कौन बना नया खरीदार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-rebound-ai-market-analysis-4738/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:56:08.169Z</news:publication_date>
-      <news:title>Anthropic की शानदार वापसी: क्या AI स्टार्टअप की रेस में OpenAI को टक्कर दे रही है कंपनी?</news:title>
     </news:news>
   </url>
 </urlset>
