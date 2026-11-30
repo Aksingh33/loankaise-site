@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-5-stock-recommendations-tuesday-trading-3907/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:35:38.622Z</news:publication_date>
+      <news:title>शेयर बाजार में आज इन 5 स्टॉक्स पर दांव लगाने की तैयारी, एक्सपर्ट्स ने दिए संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-nvidia-nasdaq-rally-analysis-3578/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:35:20.677Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में फिर लौटी रौनक: नैस्डैक में 1% की तेज़ी, लेकिन Nvidia के शेयरों में क्यों दिख रही सुस्ती?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/netflix-pakistan-india-content-ban-dispute-5637/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:40:16.580Z</news:publication_date>
       <news:title>भारतीय शेयर बाजार में नवंबर की तेजी के बीच क्यों डरे हुए हैं बड़े ट्रेडर्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/d-link-india-dividend-payout-analysis-3211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:35:29.310Z</news:publication_date>
-      <news:title>D-Link India का धमाकेदार डिविडेंड: क्या ₹33.50 प्रति शेयर का रिटर्न आगे भी जारी रहेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-performing-stocks-revenue-growth-india-9909/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:35:17.338Z</news:publication_date>
-      <news:title>शेयर बाज़ार के 5 मल्टीबैगर स्टॉक्स: इन कंपनियों ने साल भर में दिया शानदार रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
