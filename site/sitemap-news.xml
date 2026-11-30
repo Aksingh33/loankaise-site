@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-stock-rebound-ai-market-analysis-4738/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:56:08.169Z</news:publication_date>
+      <news:title>Anthropic की शानदार वापसी: क्या AI स्टार्टअप की रेस में OpenAI को टक्कर दे रही है कंपनी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-vs-silver-investment-mcx-rates-4962/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:56:00.397Z</news:publication_date>
+      <news:title>गोल्ड या सिल्वर: इस उतार-चढ़ाव भरे बाज़ार में कहां लगाना चाहिए पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-corporate-performance-q2-2026-27-analysis-5819/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T14:56:05.101Z</news:publication_date>
       <news:title>टाटा संस का बड़ा फैसला: RBI नियमों के तहत शेयर बाजार में लिस्टिंग को हरी झंडी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-ipo-listing-impact-on-stocks-3439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:50:27.546Z</news:publication_date>
-      <news:title>Tata Sons IPO: टाटा ग्रुप के शेयरों में दिखेगी हलचल, क्या आपको करना चाहिए निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-security-compliance-strategy-jensen-huang-2378/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:50:18.429Z</news:publication_date>
-      <news:title>Nvidia का बड़ा फैसला: जेनसेन हुआंग ने क्यों बदली कंपनी की सुरक्षा रणनीति?</news:title>
     </news:news>
   </url>
 </urlset>
