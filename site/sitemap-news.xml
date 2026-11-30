@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/companies-shifting-to-bonds-from-bank-loans-9659/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T22:30:14.662Z</news:publication_date>
+      <news:title>बैंक लोन से क्यों किनारा कर रही हैं कंपनियां? बॉन्ड मार्केट की ओर बढ़ता रुझान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fidelity-avoids-december-stock-market-change-2038/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:15:56.900Z</news:publication_date>
       <news:title>नवंबर में चमका रुपया: 8 साल का सबसे बेहतरीन प्रदर्शन, विदेशी निवेशकों का बंपर निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/raymond-aerospace-lcs-authorisation-stock-update-8640/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:15:13.689Z</news:publication_date>
-      <news:title>Raymond Aerospace का बड़ा धमाका: अमेरिकी कंपनी से मिली मंज़ूरी, क्या शेयर में आएगी नई तेज़ी?</news:title>
     </news:news>
   </url>
 </urlset>
