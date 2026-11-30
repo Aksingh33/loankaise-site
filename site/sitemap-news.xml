@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cult-fit-ipo-valuation-delay-analysis-3381/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:13:43.778Z</news:publication_date>
+      <news:title>Cult.fit के IPO पर बड़ा संकट: क्या 10,000 करोड़ से नीचे गिरेगा वैल्यूएशन?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-earnings-outlook-market-trends-0605/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:00:18.557Z</news:publication_date>
+      <news:title>Nifty की कमाई में आ सकती है सुस्ती? जानिए क्या कहते हैं एक्सपर्ट्स के संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-outlook-stocks-to-watch-monday-9868/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T04:40:55.667Z</news:publication_date>
       <news:title>HR को टैक्स प्रूफ देने के बाद भी आ सकता है इनकम टैक्स का नोटिस, जानें असली वजह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-banks-municipal-bond-lawsuit-settlement-8180/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:40:24.431Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट के बड़े बैंकों पर लगा करोड़ों डॉलर का जुर्माना, म्यूनिसिपल बॉन्ड मार्केट में हेरफेर का आरोप</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/term-insurance-cover-adequacy-review-2088/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:31:37.162Z</news:publication_date>
-      <news:title>30 की उम्र में लिया 1 करोड़ का टर्म इंश्योरेंस क्या 45 में काफी है? जानिए सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
