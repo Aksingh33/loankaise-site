@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-mpc-meeting-december-home-loan-interest-rates-7921/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:35:31.681Z</news:publication_date>
+      <news:title>RBI MPC Meeting: क्या दिसंबर में फिर बढ़ेगी होम लोन की EMI? जानें SBI और HDFC के मौजूदा रेट्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/itc-hotels-bat-stake-sale-impact-3159/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:35:16.963Z</news:publication_date>
+      <news:title>ITC Hotels से पूरी तरह बाहर हुआ BAT, 2340 करोड़ में बेचे आखिरी शेयर; निवेशकों पर क्या असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gst-rule-changes-december-registration-refund-4031/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:35:20.677Z</news:publication_date>
       <news:title>अमेरिकी बाज़ार में फिर लौटी रौनक: नैस्डैक में 1% की तेज़ी, लेकिन Nvidia के शेयरों में क्यों दिख रही सुस्ती?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/netflix-pakistan-india-content-ban-dispute-5637/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:30:30.660Z</news:publication_date>
-      <news:title>Netflix बनाम पाकिस्तान: भारत के कंटेंट पर बैन की मांग, जानिए पूरा विवाद</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/urban-company-shares-block-deal-analysis-1163/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:30:16.531Z</news:publication_date>
-      <news:title>Urban Company में बड़ा बदलाव: 122 करोड़ के शेयर बिके, इन बड़े निवेशकों ने दिखाई दिलचस्पी</news:title>
     </news:news>
   </url>
 </urlset>
