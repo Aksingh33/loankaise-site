@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:55:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:55:18 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia के CEO जेनसेन हुआंग की सुनवाई से पहले चिप शेयरों में क्यों मची हलचल?</title>
+      <link>https://loankaise.in/news/nvidia-ceo-huang-hearing-chip-stocks-rally-0106/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/nvidia-ceo-huang-hearing-chip-stocks-rally-0106/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:55:15 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>माइक्रोन, SK हाइनिक्स और सैंडिस्क जैसे चिप दिग्गज शेयरों में दिखी जोरदार तेजी, जानिए निवेशकों के लिए इसके मायने।</description>
+    </item>
     <item>
       <title>सोने की कीमतों में हलचल: फरवरी वायदा अनुबंध और गोल्ड मार्केट का पूरा हाल</title>
       <link>https://loankaise.in/news/gold-price-february-futures-market-analysis-0256/</link>
@@ -239,14 +247,6 @@
       <pubDate>Mon, 30 Nov 2026 18:00:34 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>निक्केई इंडेक्स में दो हफ्ते की ऊंचाई के बीच जानिए ग्लोबल मार्केट की हलचल और भारतीय निवेशकों के लिए काम की बात।</description>
-    </item>
-    <item>
-      <title>हेल्थ इंश्योरेंस क्लेम में अब नहीं होगी धोखाधड़ी? IRDAI का बड़ा कदम</title>
-      <link>https://loankaise.in/news/irdai-new-rules-health-insurance-claims-9699/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/irdai-new-rules-health-insurance-claims-9699/</guid>
-      <pubDate>Mon, 30 Nov 2026 18:00:24 GMT</pubDate>
-      <category>पर्सनल फाइनेंस</category>
-      <description>बीमा नियामक IRDAI ने क्लेम प्रोसेस को पारदर्शी बनाने के लिए दो विशेष स्टडी ग्रुप्स का गठन किया है, जिससे पॉलिसीधारकों को मिलेगा सीधा फायदा।</description>
     </item>
   </channel>
 </rss>

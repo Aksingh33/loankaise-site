@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-ceo-huang-hearing-chip-stocks-rally-0106/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T20:55:15.859Z</news:publication_date>
+      <news:title>Nvidia के CEO जेनसेन हुआंग की सुनवाई से पहले चिप शेयरों में क्यों मची हलचल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-february-futures-market-analysis-0256/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:10:22.086Z</news:publication_date>
       <news:title>शेयर बाजार में तूफानी तेजी: सेंसेक्स 1681 अंक उछला, निफ्टी ने पार किया 26150 का स्तर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/salman-khan-axis-bank-loan-property-9288/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:10:13.634Z</news:publication_date>
-      <news:title>सलमान खान ने गिरवी रखी सांताक्रूज की प्रॉपर्टी, एक्सिस बैंक से लिया 125 करोड़ का लोन</news:title>
     </news:news>
   </url>
 </urlset>
