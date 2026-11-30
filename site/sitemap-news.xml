@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-leads-global-ipo-market-october-1409/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:00:47.547Z</news:publication_date>
+      <news:title>IPO के मामले में भारत बना ग्लोबल लीडर: अक्टूबर में जुटाए 4.9 अरब डॉलर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/multi-asset-mutual-funds-equity-allocation-strategy-0153/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:00:16.297Z</news:publication_date>
+      <news:title>मल्टी-एसेट फंड्स में निवेश का गणित: क्यों 28% से 72% तक बदल जाता है इक्विटी का हिस्सा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-india-small-cap-fund-analysis-4144/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T11:25:17.174Z</news:publication_date>
       <news:title>कोयंबटूर में सोने की कीमतों में स्थिरता: जानिए 24K, 22K और 18K के आज के भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-policy-market-outlook-december-2024-1984/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:20:25.454Z</news:publication_date>
-      <news:title>शेयर बाजार में RBI की चाल और विदेशी निवेश का दम: इस हफ्ते निवेशकों के लिए क्या है खास?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bel-share-price-growth-analysis-1083/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:20:15.283Z</news:publication_date>
-      <news:title>BEL का कमाल: 1 लाख का निवेश कैसे बना 11.5 लाख? जानें डिफेंस सेक्टर के इस मल्टीबैगर का राज</news:title>
     </news:news>
   </url>
 </urlset>
