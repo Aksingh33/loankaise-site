@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-corporate-performance-q2-2026-27-analysis-5819/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:50:29.728Z</news:publication_date>
+      <news:title>Q2 कॉर्पोरेट रिपोर्ट: मैन्युफैक्चरिंग सेक्टर की बंपर कमाई, IT कंपनियों की रफ्तार सुस्त</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-house-price-index-q2-2026-27-report-2548/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:50:18.279Z</news:publication_date>
+      <news:title>घर खरीदना हुआ महंगा? RBI के ताजा House Price Index में 18 शहरों का क्या हाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bosch-stock-split-bonus-issue-record-date-5695/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T14:50:18.429Z</news:publication_date>
       <news:title>Nvidia का बड़ा फैसला: जेनसेन हुआंग ने क्यों बदली कंपनी की सुरक्षा रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-chandrasekaran-reappointment-delay-4532/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:45:50.241Z</news:publication_date>
-      <news:title>टाटा संस में एन चंद्रशेखरन की नियुक्ति पर पेंच, बोर्ड मीटिंग में क्यों टला फैसला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gujarat-hc-ruling-pms-capital-gains-tax-0673/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:45:17.447Z</news:publication_date>
-      <news:title>PMS निवेशकों के लिए बड़ी राहत: गुजरात हाईकोर्ट का फैसला, टैक्स बचाने में मिलेगी मदद</news:title>
     </news:news>
   </url>
 </urlset>
