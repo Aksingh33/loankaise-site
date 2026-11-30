@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/morgan-stanley-top-ai-stock-pick-5048/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:28.417Z</news:publication_date>
+      <news:title>Nvidia को पछाड़कर इस AI शेयर को Morgan Stanley ने बनाया अपना नया टॉप पिक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bat-exits-itc-hotels-stake-sale-3651/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:17.440Z</news:publication_date>
+      <news:title>ITC Hotels में BAT की बड़ी एग्जिट: 2,340 करोड़ में बेचे शेयर, जानें कौन बना नया खरीदार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-stock-rebound-ai-market-analysis-4738/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:00:23.096Z</news:publication_date>
       <news:title>अर्बन को-ऑपरेटिव बैंक बनने का रास्ता साफ: RBI ने तय किए कड़े नियम, जानें क्या हैं शर्तें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-financial-rule-changes-impact-1367/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:56:15.798Z</news:publication_date>
-      <news:title>1 दिसंबर से बदल रहे हैं बड़े वित्तीय नियम: SBI कार्ड से लेकर बैंकिंग तक, आपकी जेब पर होगा सीधा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-ipo-rbi-listing-proposal-8799/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:56:05.101Z</news:publication_date>
-      <news:title>टाटा संस का बड़ा फैसला: RBI नियमों के तहत शेयर बाजार में लिस्टिंग को हरी झंडी</news:title>
     </news:news>
   </url>
 </urlset>
