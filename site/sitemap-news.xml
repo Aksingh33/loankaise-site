@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-in-focus-today-market-update-2959/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:45:26.925Z</news:publication_date>
+      <news:title>शेयर बाजार में आज इन कंपनियों पर रहेगी नजर: HDFC बैंक से लेकर Power Grid तक, जानें क्या है हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bike-taxi-safety-thane-accident-concerns-1814/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:45:15.732Z</news:publication_date>
+      <news:title>ठाणे हादसे के बाद बाइक टैक्सी की सुरक्षा पर उठे सवाल: क्या आपकी सवारी सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-outlook-0469/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:06:09.923Z</news:publication_date>
       <news:title>महिंद्रा मनोनीत म्यूचुअल फंड का नया हाइबrid लॉन्ग-शॉर्ट फंड लॉन्च</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/godfrey-phillips-shares-lalit-modi-reconciliation-0514/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:05:14.406Z</news:publication_date>
-      <news:title>Godfrey Phillips के शेयरों में 7% की तूफानी तेजी, ललित मोदी के ऐलान का क्या है असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/morgan-stanley-top-ai-stock-pick-5048/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:00:28.417Z</news:publication_date>
-      <news:title>Nvidia को पछाड़कर इस AI शेयर को Morgan Stanley ने बनाया अपना नया टॉप पिक</news:title>
     </news:news>
   </url>
 </urlset>
