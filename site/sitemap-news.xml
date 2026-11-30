@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nomura-bullish-on-piramal-tata-capital-nbfc-2439/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:45:36.086Z</news:publication_date>
+      <news:title>NBFC सेक्टर में हलचल: नोमुरा ने क्यों जताया पिरामल और टाटा कैपिटल पर भरोसा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/kellton-tech-shares-surge-fortune-500-deal-9422/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:45:25.267Z</news:publication_date>
+      <news:title>Kellton Tech के शेयरों में 17% का उछाल: Fortune 500 कंपनी से मिला बड़ा कॉन्ट्रैक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ipo-lock-in-expiry-december-shares-unlock-0904/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:45:20.061Z</news:publication_date>
       <news:title>सुकन्या समृद्धि योजना: बेटी की पढ़ाई और शादी के लिए 8.2% ब्याज, ऐसे बनाएं बड़ा फंड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kerala-sanskrit-university-student-suspension-row-0707/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:40:38.510Z</news:publication_date>
-      <news:title>केरल संस्कृत यूनिवर्सिटी छात्र निलंबन विवाद: सीएम विजयन ने छात्रों के भविष्य पर क्या कहा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-norms-corporate-lending-money-market-0429/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:40:16.933Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: अब कंपनियां भी बनेंगी लेंडर, मनी मार्केट के नियमों में मिली ढील</news:title>
     </news:news>
   </url>
 </urlset>
