@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/netflix-pakistan-india-content-ban-dispute-5637/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:30:30.660Z</news:publication_date>
+      <news:title>Netflix बनाम पाकिस्तान: भारत के कंटेंट पर बैन की मांग, जानिए पूरा विवाद</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/urban-company-shares-block-deal-analysis-1163/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:30:16.531Z</news:publication_date>
+      <news:title>Urban Company में बड़ा बदलाव: 122 करोड़ के शेयर बिके, इन बड़े निवेशकों ने दिखाई दिलचस्पी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/credit-card-new-rules-december-changes-3954/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:35:17.338Z</news:publication_date>
       <news:title>शेयर बाज़ार के 5 मल्टीबैगर स्टॉक्स: इन कंपनियों ने साल भर में दिया शानदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/elon-musk-starlink-iran-military-controversy-6418/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:30:51.402Z</news:publication_date>
-      <news:title>एलन मस्क की स्टारलिंक का ईरान कनेक्शन: अमेरिकी सेना के खिलाफ इस्तेमाल पर मचा बवाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-outlook-december-rbi-policy-impact-0538/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:30:18.500Z</news:publication_date>
-      <news:title>दिसंबर में क्या नया रिकॉर्ड बनाएगा निफ्टी? RBI पॉलिसी से पहले बाजार की चाल</news:title>
     </news:news>
   </url>
 </urlset>
