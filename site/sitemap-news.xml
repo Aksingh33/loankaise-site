@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/personal-finance-updates-8th-pay-commission-epfo-6707/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:10:31.088Z</news:publication_date>
+      <news:title>8वां वेतन आयोग, EPFO और ATM नियम: आपकी जेब पर पड़ने वाले 7 बड़े बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/debt-snowball-vs-avalanche-loan-repayment-strategy-1045/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:10:16.695Z</news:publication_date>
+      <news:title>लोन के बोझ से हैं परेशान? छोटे लोन पहले चुकाने की &apos;स्नोबॉल&apos; स्ट्रैटेजी कितनी सही?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/google-trends-top-searched-stocks-pnb-hdfc-tata-4188/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:15:18.855Z</news:publication_date>
       <news:title>रिटायरमेंट फंड के लिए SCSS बनाम बैंक FD: 8.2% रिटर्न के साथ कहां मिलेगा ज्यादा मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-bear-market-investment-strategy-5146/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:10:58.704Z</news:publication_date>
-      <news:title>शेयर बाजार की गिरावट में सुरक्षित रहने का फॉर्मूला: डूबने से बचाएं अपनी पूंजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/scss-vs-hdfc-bank-fd-senior-citizens-3325/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:10:48.712Z</news:publication_date>
-      <news:title>सीनियर सिटीजन सेविंग्स स्कीम बनाम HDFC बैंक FD: ₹30 लाख निवेश पर जानिए कहाँ मिलेगा ज्यादा ब्याज और कमाई का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
