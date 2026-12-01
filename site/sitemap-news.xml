@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-forecast-market-outlook-investment-9453/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:45:14.445Z</news:publication_date>
+      <news:title>सोने में निवेश का सही समय या ट्रैप? एक्सपर्ट ने बताया क्यों गिर सकते हैं दाम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/child-education-fund-planning-investment-strategy-9540/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:10:15.460Z</news:publication_date>
       <news:title>Gujarat Alkalies के शेयरों में 13% की तूफानी तेजी: क्या ग्रीन एनर्जी डील से बदलेगी कंपनी की किस्मत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-ipo-listing-impact-investors-8992/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:05:22.703Z</news:publication_date>
-      <news:title>Tata Sons IPO: टाटा संस की लिस्टिंग को बोर्ड की हरी झंडी, निवेशकों के लिए क्या हैं मायने?</news:title>
     </news:news>
   </url>
 </urlset>
