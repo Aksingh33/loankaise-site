@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/child-education-fund-planning-investment-strategy-9540/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:40:13.391Z</news:publication_date>
+      <news:title>बच्चे की पढ़ाई के लिए फंड कैसे जुटाएं? महंगाई को मात देने का स्मार्ट फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tata-consumer-products-tax-litigation-update-7863/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:05:22.703Z</news:publication_date>
       <news:title>Tata Sons IPO: टाटा संस की लिस्टिंग को बोर्ड की हरी झंडी, निवेशकों के लिए क्या हैं मायने?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nri-retirement-planning-401k-vs-nps-8585/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:05:13.551Z</news:publication_date>
-      <news:title>NRIs के लिए 401(k) या NPS: रिटायरमेंट प्लानिंग में कौन सा विकल्प है सबसे बेहतर?</news:title>
     </news:news>
   </url>
 </urlset>
