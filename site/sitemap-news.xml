@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-offering-exclusive-shareholder-perks-6830/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:05:31.479Z</news:publication_date>
+      <news:title>शेयरधारकों के लिए बोनस: ये 7 कंपनियां डिविडेंड के अलावा देती हैं शानदार डिस्काउंट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bosch-stock-split-bonus-analysis-3757/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:05:20.686Z</news:publication_date>
+      <news:title>Bosch का धमाकेदार स्टॉक स्प्लिट और बोनस: क्या शेयर की तेजी सिर्फ कॉर्पोरेट एक्शन है या बिजनेस का दम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-etf-negative-returns-analysis-3826/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:55:56.673Z</news:publication_date>
       <news:title>शेयर बाजार की चिंता छोड़ें: कैसे बनाएं अपना पैसा ऑटोपायलट पर, समझें निवेश का सही गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/monetizing-domestic-gold-reserves-india-8834/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:50:22.898Z</news:publication_date>
-      <news:title>सोने की बढ़ती खपत पर लगाम: क्या घरों में रखा पुराना सोना ही बनेगा नया विकल्प?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-mcx-outlook-december-8716/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:50:13.444Z</news:publication_date>
-      <news:title>सोने की चमक क्यों हुई फीकी? 1.23 लाख के नीचे फिसले भाव, क्या दिसंबर में और गिरेगा सोना?</news:title>
     </news:news>
   </url>
 </urlset>
