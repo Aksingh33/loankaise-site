@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-opening-gift-nifty-signals-3285/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T03:25:37.847Z</news:publication_date>
+      <news:title>शेयर बाजार में आज सुस्त शुरुआत के संकेत: GIFT Nifty ने निवेशकों की बढ़ाई चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-dollar-surge-global-market-impact-7162/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:16:21.694Z</news:publication_date>
       <news:title>अमेरिका में पढ़ाई का सपना या कर्ज का जाल? भारतीय छात्रों की बिगड़ती आर्थिक स्थिति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-record-rally-bulls-eye-26400-7828/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:16:12.588Z</news:publication_date>
-      <news:title>शेयर बाज़ार में रिकॉर्ड तेजी: Nifty ने तोड़ा 26,000 का स्तर, क्या bulls की चाल जारी रहेगी?</news:title>
     </news:news>
   </url>
 </urlset>
