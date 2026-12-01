@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-foreign-exchange-reserves-growth-2026-8121/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:25:21.334Z</news:publication_date>
+      <news:title>भारत का विदेशी मुद्रा भंडार: अप्रैल-सितंबर 2026 में आई 66.8 अरब डॉलर की उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-herd-mentality-investing-tips-8170/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:25:12.923Z</news:publication_date>
+      <news:title>शेयर बाजार में भीड़ का हिस्सा न बनें: कैसे &apos;नरेटिव&apos; आपकी कमाई पर लगा रहे हैं सेंध?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-oil-companies-dollar-purchase-rupee-impact-7280/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:40:33.852Z</news:publication_date>
       <news:title>NCDEX का बड़ा दांव: क्या अब कमोडिटी मार्केट में संस्थागत निवेशक भी करेंगे निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-bank-white-marubozu-pattern-analysis-6917/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:35:40.360Z</news:publication_date>
-      <news:title>शेयर बाजार में ICICI Bank समेत इन 4 स्टॉक्स में दिखा &apos;White Marubozu&apos; का दम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strengthens-against-usd-impact-8237/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:35:32.283Z</news:publication_date>
-      <news:title>रुपये की जबरदस्त वापसी: 8 साल की सबसे बड़ी तेजी और विदेशी निवेशकों का भरोसा</news:title>
     </news:news>
   </url>
 </urlset>
