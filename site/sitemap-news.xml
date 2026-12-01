@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-stock-market-performance-analysis-9927/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:30:23.385Z</news:publication_date>
+      <news:title>Anthropic की दमदार रैली के बाद क्या है निवेशकों का मूड? जानें पूरी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-rupee-impact-0949/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:30:14.718Z</news:publication_date>
+      <news:title>सोना सस्ता, रुपया हुआ मज़बूत: क्या दिसंबर में गोल्ड-सिल्वर में निवेश का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-foreign-exchange-reserves-growth-2026-8121/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:45:17.056Z</news:publication_date>
       <news:title>InvITs के लिए RBI से राहत की मांग: 49% की उधार सीमा से क्यों बढ़ सकती है आपकी लागत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dredging-corporation-india-share-price-surge-8731/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:41:02.496Z</news:publication_date>
-      <news:title>Dredging Corporation Share: बाजार की गिरावट में भी रॉकेट बना यह स्टॉक, जानिए क्यों?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ncdex-sebi-institutional-investor-commodity-market-8670/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:40:33.852Z</news:publication_date>
-      <news:title>NCDEX का बड़ा दांव: क्या अब कमोडिटी मार्केट में संस्थागत निवेशक भी करेंगे निवेश?</news:title>
     </news:news>
   </url>
 </urlset>
