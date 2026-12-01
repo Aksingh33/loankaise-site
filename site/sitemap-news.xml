@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-strike-december-3-impact-services-8408/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:15:21.862Z</news:publication_date>
+      <news:title>3 दिसंबर को बैंक हड़ताल का एलान: क्या आपके जरूरी काम और ट्रांजैक्शन अटक जाएंगे?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/december-2026-financial-rule-changes-impact-8955/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:15:13.271Z</news:publication_date>
+      <news:title>दिसंबर 2026: क्रेडिट कार्ड से लेकर RBI के नियमों में बड़े बदलाव, आपकी जेब पर होगा सीधा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sharad-kapoor-health-comeback-update-9503/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:30:17.105Z</news:publication_date>
       <news:title>YouTuber और इन्फ्लुएंसर्स के लिए बड़ी राहत: ITAT ने टैक्स नियमों पर उठाए सवाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-500-stocks-rsi-trending-up-7041/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:25:31.743Z</news:publication_date>
-      <news:title>शेयर बाजार के ये 4 दिग्गज स्टॉक दिखा रहे मजबूती, RSI इंडिकेटर ने दिए बड़े संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-correction-investment-outlook-december-9020/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:25:17.873Z</news:publication_date>
-      <news:title>सोने की कीमतों में 32% की भारी गिरावट, क्या अब खरीदारी का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
