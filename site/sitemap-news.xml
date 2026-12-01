@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/epfo-new-systematic-withdrawal-plan-rules-0915/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:16:35.179Z</news:publication_date>
+      <news:title>EPFO का बड़ा तोहफा: रिटायरमेंट के बाद अब किश्तों में निकाल सकेंगे PF का पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/amazon-kindle-unlimited-shutting-down-india-8783/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:16:09.218Z</news:publication_date>
+      <news:title>भारत में बंद होगा Amazon Kindle Unlimited स्टोर, अब नहीं मिलेगा UPI का सपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-market-futures-ai-shares-recovery-9863/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:05:52.442Z</news:publication_date>
       <news:title>पोस्ट ऑफिस स्मॉल सेविंग्स योजनाओं में बड़ा बदलाव, 1 अप्रैल 2027 से बदलेंगे नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-plan-for-reits-invits-asset-monetisation-4395/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:00:27.859Z</news:publication_date>
-      <news:title>REITs और InvITs का बदलेगा भविष्य: सरकारी संपत्तियों के मुद्रीकरण के लिए SEBI की नई तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kareena-kapoor-shahrukh-khan-king-bts-photos-4846/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:00:19.092Z</news:publication_date>
-      <news:title>किंग के सेट से करीना-शाहरुख की अनदेखी तस्वीरें वायरल, &apos;ZALZALLLLA&apos; शब्द ने मचाया गदर</news:title>
     </news:news>
   </url>
 </urlset>
