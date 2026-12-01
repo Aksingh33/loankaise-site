@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/swara-baby-products-ipo-analysis-review-2191/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:55:25.671Z</news:publication_date>
+      <news:title>Swara Baby IPO: क्या फर्स्टक्राई के भरोसे वाली इस कंपनी में पैसा लगाना होगा मुनाफे का सौदा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-gold-etf-resilience-market-volatility-2566/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:55:17.248Z</news:publication_date>
+      <news:title>ग्लोबल मार्केट की हलचल के बाद भी क्यों नहीं डगमगाया भारतीय गोल्ड निवेशकों का भरोसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/heg-advanced-materials-eka-mobility-deal-rally-7607/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:45:13.551Z</news:publication_date>
       <news:title>बाज़ार की भारी गिरावट में भी चमका यह हेल्थकेयर स्टॉक, जानिए क्यों निवेशक हैं बुलिश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-december-policy-repo-rate-hike-outlook-8268/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:40:41.794Z</news:publication_date>
-      <news:title>दिसंबर में RBI क्या फिर बढ़ाएगा रेपो रेट? जानिए महंगाई और विकास दर का गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/holiday-home-investment-vs-fd-returns-7895/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:40:33.004Z</news:publication_date>
-      <news:title>हॉलिडे होम में निवेश का सच: क्या FD से भी कम मिल रहा है आपको रिटर्न?</news:title>
     </news:news>
   </url>
 </urlset>
