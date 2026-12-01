@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-expiry-volatility-put-buyers-profit-8271/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:05:52.233Z</news:publication_date>
+      <news:title>Nifty की एक्सपायरी पर क्यों मचा हाहाकार? 3% की गिरावट में पुट बायर्स मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-strike-december-3-impact-services-6929/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:05:42.861Z</news:publication_date>
+      <news:title>3 दिसंबर को बैंक हड़ताल: क्या आपके बैंक की शाखाएं रहेंगी बंद? जानें पूरी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/eicher-motors-share-price-analysis-investment-8298/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T09:56:04.252Z</news:publication_date>
       <news:title>कियारा आडवाणी ने शेयर की खास तस्वीरें, बेटी सारायाह की झलक और राजस्थानी थाली पर टिकी फैंस की निगाहें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pnb-indian-navy-exclusive-credit-cards-8874/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:50:22.732Z</news:publication_date>
-      <news:title>PNB और भारतीय नौसेना का बड़ा ऐलान: जवानों के लिए लॉन्च किए खास क्रेडिट कार्ड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/coal-india-dividend-share-price-update-8524/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:50:12.834Z</news:publication_date>
-      <news:title>Coal India Dividend News: क्या कोल इंडिया के शेयरधारकों को मिलने वाला है बड़ा तोहफा?</news:title>
     </news:news>
   </url>
 </urlset>
