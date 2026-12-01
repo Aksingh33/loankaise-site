@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nithin-kamath-india-economy-growth-indicators-9289/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:21:13.504Z</news:publication_date>
+      <news:title>भारतीय अर्थव्यवस्था में नई जान: नितिन कामथ ने किन 8 संकेतों से पकड़ी रिकवरी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/grasim-aditya-birla-capital-block-deal-0009/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:20:55.592Z</news:publication_date>
+      <news:title>Grasim Aditya Birla Capital Deal: ₹799 करोड़ की ब्लॉक डील से सुधरेगी हिस्सेदारी, शेयरों पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-new-systematic-withdrawal-plan-rules-0915/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:20:36.042Z</news:publication_date>
       <news:title>पोस्ट ऑफिस की नई सुविधा: अब ग्रामीण डाक सेवकों के जरिए NSC और KVP में जमा करें कैश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/personal-loan-for-holiday-travel-pros-cons-1090/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:06:04.465Z</news:publication_date>
-      <news:title>छुट्टियों के लिए पर्सनल लोन लेना सही या गलत? घूमने से पहले जान लें ये कड़वा सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-small-savings-account-form-change-2027-8582/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:05:52.442Z</news:publication_date>
-      <news:title>पोस्ट ऑफिस स्मॉल सेविंग्स योजनाओं में बड़ा बदलाव, 1 अप्रैल 2027 से बदलेंगे नियम</news:title>
     </news:news>
   </url>
 </urlset>
