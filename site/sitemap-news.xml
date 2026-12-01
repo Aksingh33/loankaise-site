@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/upi-transaction-growth-november-data-7606/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:55:21.279Z</news:publication_date>
+      <news:title>UPI का नया कीर्तिमान: नवंबर में 31 लाख करोड़ के पार पहुंचा ट्रांजेक्शन आंकड़ा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gst-collection-november-revenue-growth-7660/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:55:13.446Z</news:publication_date>
+      <news:title>GST कलेक्शन में जोरदार उछाल: नवंबर में सरकारी खजाने में आए 2.17 लाख करोड़ रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-bond-market-rupee-strengthening-impact-2601/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T19:45:15.732Z</news:publication_date>
       <news:title>ठाणे हादसे के बाद बाइक टैक्सी की सुरक्षा पर उठे सवाल: क्या आपकी सवारी सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-outlook-0469/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:40:15.571Z</news:publication_date>
-      <news:title>Wall Street में AI शेयरों की जोरदार वापसी: क्या अब &apos;सांता क्लॉज रैली&apos; की है तैयारी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oracle-stock-performance-cloud-ai-strategy-9383/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:35:14.927Z</news:publication_date>
-      <news:title>Oracle Share Price: क्लाउड और AI की रेस में ओरेकल ने कैसे बदली अपनी चाल?</news:title>
     </news:news>
   </url>
 </urlset>
