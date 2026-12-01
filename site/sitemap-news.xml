@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-bank-margin-recovery-ai-savings-1272/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:26:26.315Z</news:publication_date>
+      <news:title>Axis Bank Q4FY27 तक मार्जिन सुधार की उम्मीद, AI से ₹1,000 करोड़ बचत का टारगेट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nomura-raises-india-gdp-growth-forecast-9491/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:25:45.706Z</news:publication_date>
+      <news:title>Nomura ने बढ़ाई भारत की GDP ग्रोथ का अनुमान, FY27 में 7.5% रहने की उम्मीद</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nithin-kamath-india-economy-growth-indicators-9289/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:25:59.858Z</news:publication_date>
       <news:title>SGB 2021-22 Series II: सॉवरेन गोल्ड बॉन्ड प्रीमेच्योर रिडेम्पशन मूल्य तय, निवेशकों को प्रति यूनिट मिलेंगे इतने रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-house-price-index-property-rates-rise-1874/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:21:05.876Z</news:publication_date>
-      <news:title>RBI का नया हाउस प्राइस इंडेक्स: जयपुर-लखनऊ में घर खरीदना हुआ महंगा, जानिए क्या कहते हैं आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-nsc-kvp-cash-deposit-dak-mitra-1668/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:20:36.042Z</news:publication_date>
-      <news:title>पोस्ट ऑफिस की नई सुविधा: अब ग्रामीण डाक सेवकों के जरिए NSC और KVP में जमा करें कैश</news:title>
     </news:news>
   </url>
 </urlset>
