@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/windfall-tax-cut-petrol-diesel-impact-5551/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:20:29.222Z</news:publication_date>
+      <news:title>क्या विंडफॉल टैक्स में कटौती से घटे पेट्रोल-डीजल के दाम? जानिए आम आदमी पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sgb-2021-22-series-ii-premature-redemption-update-5567/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:20:20.569Z</news:publication_date>
+      <news:title>SGB 2021-22 Series II: क्या आपके पास भी हैं ये गोल्ड बॉन्ड? 160% तक मुनाफे का मौका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/reliance-adani-promoter-holding-decline-q2-5454/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T06:20:19.198Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी गिरावट: सेंसेक्स 700 अंक फिसला, क्या RBI के फैसले का है असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-ipo-listing-market-impact-0449/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:15:24.391Z</news:publication_date>
-      <news:title>Tata Sons की लिस्टिंग की तैयारी: निवेशकों को होगा बड़ा फायदा, शेयर बाजार में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-price-fall-margin-call-auction-0511/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:15:15.716Z</news:publication_date>
-      <news:title>सोने की कीमतों में गिरावट से बढ़ी गोल्ड लोन ग्राहकों की मुश्किलें, क्या आपकी ज्वेलरी भी हो सकती है नीलाम?</news:title>
     </news:news>
   </url>
 </urlset>
