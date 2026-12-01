@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-closing-above-vwap-technical-analysis-1067/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:45:24.643Z</news:publication_date>
+      <news:title>शेयर बाजार में हलचल: इन 4 स्टॉक्स ने VWAP के ऊपर बंद होकर दिखाया दम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/invits-rbi-borrowing-limit-proposal-3146/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:45:17.056Z</news:publication_date>
+      <news:title>InvITs के लिए RBI से राहत की मांग: 49% की उधार सीमा से क्यों बढ़ सकती है आपकी लागत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dredging-corporation-india-share-price-surge-8731/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T06:45:15.728Z</news:publication_date>
       <news:title>शेयर बाज़ार में दिसंबर की शुरुआत खराब, एक झटके में निवेशकों के डूबे 2.3 लाख करोड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-small-savings-scheme-comparison-7970/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:40:31.766Z</news:publication_date>
-      <news:title>PPF, NSC या KVP: 5 लाख के निवेश को 10 साल में कौन करेगा सबसे ज्यादा मालामाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-investment-strategy-world-gold-council-2435/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:40:21.789Z</news:publication_date>
-      <news:title>सोने की चमक बरकरार या खत्म? वर्ल्ड गोल्ड काउंसिल के CEO ने दिया बड़ा संकेत</news:title>
     </news:news>
   </url>
 </urlset>
