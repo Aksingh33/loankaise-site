@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796121631344-c4rx",
+    "slug": "rbi-digital-payments-index-slowdown-analysis-7534",
+    "url": "/news/rbi-digital-payments-index-slowdown-analysis-7534/",
+    "title": "क्या भारत में डिजिटल पेमेंट की रफ्तार हुई धीमी? RBI के लेटेस्ट आंकड़े क्या कहते हैं",
+    "subtitle": "RBI के डिजिटल पेमेंट इंडेक्स में आई सुस्ती, जानिए क्या यह आपके ट्रांजेक्शन और डिजिटल इकोसिस्टम के लिए चिंता की बात है?",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-digital-payments-index-slowdown-analysis-7534.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-01T10:40:31.344Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796121621828-reg4",
+    "slug": "upi-transaction-record-november-growth-7543",
+    "url": "/news/upi-transaction-record-november-growth-7543/",
+    "title": "UPI का नया रिकॉर्ड: नवंबर में ₹31 लाख करोड़ के पार पहुंचा डिजिटल लेनदेन का आंकड़ा",
+    "subtitle": "देश में डिजिटल पेमेंट की रफ्तार तेज, लेकिन प्रति ट्रांजैक्शन की औसत राशि में आई है मामूली गिरावट।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/upi-transaction-record-november-growth-7543.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-01T10:40:21.828Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796121330479-rhbe",
     "slug": "binance-crypto-sip-india-launch-6569",
     "url": "/news/binance-crypto-sip-india-launch-6569/",
