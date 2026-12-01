@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-ai-cryptography-security-vulnerabilities-3524/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:27:47.396Z</news:publication_date>
+      <news:title>Anthropic की AI रिसर्च: क्या आपकी डिजिटल सुरक्षा खतरे में है? जानिए सच</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ongc-bonus-share-news-update-1349/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:27:38.940Z</news:publication_date>
+      <news:title>ONGC Bonus Share: क्या ओएनजीसी के शेयरधारकों को जल्द मिलेगा बड़ा तोहफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stocks-offering-exclusive-shareholder-perks-6830/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:00:18.431Z</news:publication_date>
       <news:title>UPI ट्रांजैक्शन में मामूली गिरावट, फिर भी हर दिन हो रहे 82 करोड़ से ज्यादा पेमेंट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mtar-technologies-share-price-spacex-bloom-energy-4248/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:56:08.468Z</news:publication_date>
-      <news:title>SpaceX के AI डेटा सेंटर से MTAR Technologies की चमकी किस्मत, शेयर में 20% का बंपर उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/goal-based-investing-strategy-wealth-creation-1365/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:55:56.673Z</news:publication_date>
-      <news:title>शेयर बाजार की चिंता छोड़ें: कैसे बनाएं अपना पैसा ऑटोपायलट पर, समझें निवेश का सही गणित</news:title>
     </news:news>
   </url>
 </urlset>

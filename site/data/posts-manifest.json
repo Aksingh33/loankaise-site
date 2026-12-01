@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796124467396-7ufp",
+    "slug": "anthropic-ai-cryptography-security-vulnerabilities-3524",
+    "url": "/news/anthropic-ai-cryptography-security-vulnerabilities-3524/",
+    "title": "Anthropic की AI रिसर्च: क्या आपकी डिजिटल सुरक्षा खतरे में है? जानिए सच",
+    "subtitle": "एआई कंपनी एंथ्रोपिक ने क्रिप्टोग्राफी में खामियां ढूंढी हैं, लेकिन क्या इससे आम यूजर्स को डरने की जरूरत है?",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/anthropic-ai-cryptography-security-vulnerabilities-3524.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-01T11:27:47.396Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796124458942-241t",
+    "slug": "ongc-bonus-share-news-update-1349",
+    "url": "/news/ongc-bonus-share-news-update-1349/",
+    "title": "ONGC Bonus Share: क्या ओएनजीसी के शेयरधारकों को जल्द मिलेगा बड़ा तोहफा?",
+    "subtitle": "सरकारी कंपनी ओएनजीसी में बोनस शेयर की चर्चाओं के बीच जानिए निवेशकों को क्या उम्मीद रखनी चाहिए।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/ongc-bonus-share-news-update-1349.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-01T11:27:38.940Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 3,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796123131479-jcrb",
     "slug": "stocks-offering-exclusive-shareholder-perks-6830",
     "url": "/news/stocks-offering-exclusive-shareholder-perks-6830/",
