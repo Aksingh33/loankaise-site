@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/emerging-markets-ai-stocks-indian-rupee-update-9231/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T00:40:23.054Z</news:publication_date>
+      <news:title>इमर्जिंग मार्केट्स में लौटी रौनक: AI शेयरों की तेजी से भारतीय निवेशकों को क्या उम्मीद?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-rally-december-outlook-9148/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T00:40:14.334Z</news:publication_date>
+      <news:title>शेयर बाजार में रिकॉर्ड तोड़ तेजी: Nifty की शानदार वापसी, निवेशकों के लिए क्या है संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/companies-shifting-to-bonds-from-bank-loans-9659/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:21:45.601Z</news:publication_date>
       <news:title>ग्लोबल पोर्टफोलियो बनाना क्यों है ज़रूरी? राधिका गुप्ता ने दी बड़ी सलाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-nidhi-aapke-nikat-outreach-program-guide-1217/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:20:36.113Z</news:publication_date>
-      <news:title>EPFO Nidhi Aapke Nikat 2.0: पीएफ और पेंशन की शिकायतों का अब घर बैठे होगा समाधान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-best-month-november-2978/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:15:56.900Z</news:publication_date>
-      <news:title>नवंबर में चमका रुपया: 8 साल का सबसे बेहतरीन प्रदर्शन, विदेशी निवेशकों का बंपर निवेश</news:title>
     </news:news>
   </url>
 </urlset>
