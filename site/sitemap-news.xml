@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-sons-ipo-listing-impact-investors-8992/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:05:22.703Z</news:publication_date>
+      <news:title>Tata Sons IPO: टाटा संस की लिस्टिंग को बोर्ड की हरी झंडी, निवेशकों के लिए क्या हैं मायने?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nri-retirement-planning-401k-vs-nps-8585/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:05:13.551Z</news:publication_date>
+      <news:title>NRIs के लिए 401(k) या NPS: रिटायरमेंट प्लानिंग में कौन सा विकल्प है सबसे बेहतर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pc-jewellers-qip-fund-raise-share-price-4466/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T03:20:51.663Z</news:publication_date>
       <news:title>अमेरिकी डॉलर में तूफानी तेजी: 20 महीने के हाई के करीब, भारतीय निवेशकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reit-invit-dividend-tds-tax-waiver-0273/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:20:26.086Z</news:publication_date>
-      <news:title>REIT और InvIT निवेशकों के लिए बड़ी राहत: डिविडेंड पर TDS कटौती के नए नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-outlook-december-stocks-2764/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:15:46.596Z</news:publication_date>
-      <news:title>शेयर बाजार में आज सुस्ती के आसार: इन 5 बड़े स्टॉक्स पर रखें पैनी नजर</news:title>
     </news:news>
   </url>
 </urlset>
