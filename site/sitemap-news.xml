@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-transparent-margin-models-liquidity-planning-9357/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:46:14.797Z</news:publication_date>
+      <news:title>SEBI का नया प्लान: मार्जिन मॉडल में पारदर्शिता से निवेशकों को मिलेगी बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jensen-huang-nvidia-china-connection-clarification-3915/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:45:21.267Z</news:publication_date>
+      <news:title>Nvidia CEO Jensen Huang पर लगे गंभीर आरोपों पर आया बड़ा बयान, चीन कनेक्शन पर दी सफाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-digital-payments-index-growth-india-5508/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:45:15.210Z</news:publication_date>
       <news:title>Aarti Drugs Share: 6 महीने में 30% रिटर्न के बाद क्या अभी भी है कमाई का मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-digital-payments-index-slowdown-analysis-7534/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:40:31.344Z</news:publication_date>
-      <news:title>क्या भारत में डिजिटल पेमेंट की रफ्तार हुई धीमी? RBI के लेटेस्ट आंकड़े क्या कहते हैं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-transaction-record-november-growth-7543/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:40:21.828Z</news:publication_date>
-      <news:title>UPI का नया रिकॉर्ड: नवंबर में ₹31 लाख करोड़ के पार पहुंचा डिजिटल लेनदेन का आंकड़ा</news:title>
     </news:news>
   </url>
 </urlset>
