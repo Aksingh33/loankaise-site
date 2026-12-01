@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indigo-paints-share-buyback-announcement-9082/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:35:42.563Z</news:publication_date>
+      <news:title>Indigo Paints Buyback: बोर्ड बैठक से पहले शेयरों में 8% का उछाल, निवेशकों की बढ़ी उम्मीदें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/new-gst-rules-registration-refund-process-0289/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:35:15.366Z</news:publication_date>
+      <news:title>GST के नए नियमों का आज से आगाज: रजिस्ट्रेशन और रिफंड प्रक्रिया में बड़े बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-november-rally-december-outlook-5411/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:45:24.147Z</news:publication_date>
       <news:title>RBI की नई करेंसी रणनीति: क्या अब मजबूत होगा रुपया और घटेगा विदेशी मुद्रा भंडार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irdai-insurance-sector-reforms-climate-cyber-risk-0159/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:45:15.130Z</news:publication_date>
-      <news:title>बीमा क्षेत्र में बड़े बदलाव की तैयारी: IRDAI के सुधारों से कैसे बदलेगा आपका इंश्योरेंस?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/apple-record-revenue-india-market-trends-2571/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:40:26.345Z</news:publication_date>
-      <news:title>स्मार्टफोन मार्केट में मंदी के बावजूद Apple का भारत में रिकॉर्ड प्रदर्शन, क्या है सफलता का राज?</news:title>
     </news:news>
   </url>
 </urlset>
