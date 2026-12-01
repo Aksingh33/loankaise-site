@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-holiday-december-1-2026-update-0493/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T01:39:14.035Z</news:publication_date>
+      <news:title>1 दिसंबर को बैंक बंद: क्या आज आपके शहर में भी बैंकों में है छुट्टी? जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-ipo-market-december-rush-analysis-9124/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T01:30:24.532Z</news:publication_date>
+      <news:title>IPO का महा-धमाका: दिसंबर में बाजार में आएगी कंपनियों की बाढ़, क्या निवेश का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/emerging-markets-ai-stocks-indian-rupee-update-9231/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:26:23.264Z</news:publication_date>
       <news:title>डिजिटल लाइफ सर्टिफिकेट हुआ रिजेक्ट? ऐसे करें ठीक और पाएं पेंशन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-withdrawal-rules-new-guidelines-explained-9508/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:25:24.989Z</news:publication_date>
-      <news:title>EPF Withdrawal Rules: अब पीएफ का पैसा निकालना हुआ और भी आसान, जानें नए नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/international-investing-radhika-gupta-nifty-dal-chawal-8575/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:21:45.601Z</news:publication_date>
-      <news:title>ग्लोबल पोर्टफोलियो बनाना क्यों है ज़रूरी? राधिका गुप्ता ने दी बड़ी सलाह</news:title>
     </news:news>
   </url>
 </urlset>
