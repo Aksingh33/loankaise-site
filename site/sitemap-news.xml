@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-brahmos-missile-deal-uae-1537/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:05:25.316Z</news:publication_date>
+      <news:title>भारत की ब्रह्मोस मिसाइल पर दुनिया का भरोसा: UAE के साथ 800 मिलियन डॉलर की बड़ी डील की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/saif-ali-khan-old-sweater-financial-lesson-1680/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:05:16.883Z</news:publication_date>
+      <news:title>सैफ अली खान का 23 साल पुराना स्वेटर: क्या पुरानी चीजों से जुड़ाव पैसे की बचत है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sgb-2021-22-series-ii-redemption-strategy-0561/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:20:20.569Z</news:publication_date>
       <news:title>SGB 2021-22 Series II: क्या आपके पास भी हैं ये गोल्ड बॉन्ड? 160% तक मुनाफे का मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reliance-adani-promoter-holding-decline-q2-5454/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:15:28.958Z</news:publication_date>
-      <news:title>रिलायंस और अडानी पावर समेत इन 10 दिग्गज शेयरों में प्रमोटर्स की घटी वैल्यू, क्या आपके पोर्टफोलियो पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holiday-december-1-state-list-5789/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:15:20.276Z</news:publication_date>
-      <news:title>1 दिसंबर को बैंक बंद या खुले? जानें किन राज्यों में आज बैंक हॉलिडे और क्या है वजह</news:title>
     </news:news>
   </url>
 </urlset>
