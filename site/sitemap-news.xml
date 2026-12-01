@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-bank-share-target-jefferies-report-3784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T03:56:07.315Z</news:publication_date>
+      <news:title>Axis Bank Share: 15% की तेजी के बाद अब और उछाल की तैयारी, टारगेट ₹1,710</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pc-jeweller-qip-impact-on-shareholders-2687/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T03:55:53.163Z</news:publication_date>
+      <news:title>PC Jeweller के QIP से निवेशकों को क्या है खतरा? इक्विटी डाइल्यूशन का गणित समझें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-opening-gift-nifty-signals-3285/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:20:44.384Z</news:publication_date>
       <news:title>ITC Hotels के शेयरों में रॉकेट जैसी तेजी, BAT के एग्जिट के बाद निवेशकों में क्यों है उत्साह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sovereign-gold-bond-premature-redemption-december-2026-0235/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:20:14.908Z</news:publication_date>
-      <news:title>SGB दिसंबर 2026 एग्जिट: सॉवरेन गोल्ड बॉन्ड से पैसा निकालने का क्या है सही तरीका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-students-us-debt-trap-analysis-7859/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:16:21.694Z</news:publication_date>
-      <news:title>अमेरिका में पढ़ाई का सपना या कर्ज का जाल? भारतीय छात्रों की बिगड़ती आर्थिक स्थिति</news:title>
     </news:news>
   </url>
 </urlset>
