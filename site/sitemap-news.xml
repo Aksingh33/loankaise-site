@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/heg-advanced-materials-eka-mobility-deal-rally-7607/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:50:51.242Z</news:publication_date>
+      <news:title>HEG Advanced Materials में 20% का अपर सर्किट: क्या EKA Mobility के साथ डील से बदलेगी तस्वीर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-electronic-cheque-digital-banking-revolution-9429/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:50:43.413Z</news:publication_date>
+      <news:title>चेकबुक का झंझट खत्म: RBI ला रहा है डिजिटल ई-चेक, बैंकिंग होगी और भी आसान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/adani-group-stocks-investment-strategy-2026-4671/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:40:33.004Z</news:publication_date>
       <news:title>हॉलिडे होम में निवेश का सच: क्या FD से भी कम मिल रहा है आपको रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/november-gst-collection-surges-2-point-17-trillion-6499/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:37:10.724Z</news:publication_date>
-      <news:title>नवंबर में GST कलेक्शन 27% उछलकर ₹2.17 लाख करोड़ पहुंचा, भारतीय अर्थव्यवस्था के लिए क्या हैं संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/afcons-infrastructure-share-price-jumps-tata-deal-9450/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:36:14.304Z</news:publication_date>
-      <news:title>Afcons Infrastructure Shares: अफकॉन्स इंफ्रास्ट्रक्चर शेयर में 13% का जोरदार उछाल, टाटा-एसपी ग्रुप डील और नए ऑर्डर्स ने बदली तस्वीर</news:title>
     </news:news>
   </url>
 </urlset>
