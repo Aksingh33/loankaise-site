@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-6-indian-bank-stocks-goldman-sachs-outlook-8987/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:05:22.875Z</news:publication_date>
+      <news:title>HDFC, ICICI और Kotak समेत इन 6 बैंकों में बड़ी तेजी के संकेत, Goldman Sachs की रिपोर्ट से निवेशकों में उत्साह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/child-education-fund-investment-strategy-9435/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:05:14.542Z</news:publication_date>
+      <news:title>बच्चों की पढ़ाई के लिए फंड: 18 साल में 30 लाख का कॉर्पस बनाने का सही गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-top-gainers-november-performance-0328/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T21:15:16.933Z</news:publication_date>
       <news:title>शेयर बाजार में 6 दिसंबर को होने वाला बड़ा बदलाव, क्यों फिडेलिटी ने बनाई दूरी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-huang-hearing-chip-stocks-rally-0106/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:55:15.859Z</news:publication_date>
-      <news:title>Nvidia के CEO जेनसेन हुआंग की सुनवाई से पहले चिप शेयरों में क्यों मची हलचल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-february-futures-market-analysis-0256/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:55:15.691Z</news:publication_date>
-      <news:title>सोने की कीमतों में हलचल: फरवरी वायदा अनुबंध और गोल्ड मार्केट का पूरा हाल</news:title>
     </news:news>
   </url>
 </urlset>
