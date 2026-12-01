@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crypto-market-crash-bitcoin-ethereum-2026-analysis-3453/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:16:07.219Z</news:publication_date>
+      <news:title>क्रिप्टो मार्केट में हाहाकार: 2026 में बिटकॉइन और एथेरियम ने निवेशकों को क्यों डराया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/elon-musk-tesla-spacex-merger-deal-0131/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:15:44.600Z</news:publication_date>
+      <news:title>एलन मस्क की टेस्ला और स्पेसएक्स के विलय की तैयारी, क्या दुनिया का सबसे बड़ा कॉर्पोरेट डील होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bloom-energy-spacex-ai-datacenter-deal-1138/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T01:30:24.532Z</news:publication_date>
       <news:title>IPO का महा-धमाका: दिसंबर में बाजार में आएगी कंपनियों की बाढ़, क्या निवेश का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/emerging-markets-ai-stocks-indian-rupee-update-9231/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:40:23.054Z</news:publication_date>
-      <news:title>इमर्जिंग मार्केट्स में लौटी रौनक: AI शेयरों की तेजी से भारतीय निवेशकों को क्या उम्मीद?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-rally-december-outlook-9148/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:40:14.334Z</news:publication_date>
-      <news:title>शेयर बाजार में रिकॉर्ड तोड़ तेजी: Nifty की शानदार वापसी, निवेशकों के लिए क्या है संकेत?</news:title>
     </news:news>
   </url>
 </urlset>
