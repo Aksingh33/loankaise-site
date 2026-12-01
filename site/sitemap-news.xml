@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bloom-energy-spacex-ai-datacenter-deal-1138/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:11:15.050Z</news:publication_date>
+      <news:title>SpaceX के साथ इस बड़ी डील से Bloom Energy के शेयरों में 18% का तूफानी उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jio-platforms-share-price-ipo-performance-3328/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:10:38.454Z</news:publication_date>
+      <news:title>Jio Platforms के शेयरों में रॉकेट जैसी तेजी: IPO प्राइस से 27% ऊपर, क्या अब ₹1500 का लक्ष्य संभव है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-6-indian-bank-stocks-goldman-sachs-outlook-8987/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T00:40:14.334Z</news:publication_date>
       <news:title>शेयर बाजार में रिकॉर्ड तोड़ तेजी: Nifty की शानदार वापसी, निवेशकों के लिए क्या है संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/companies-shifting-to-bonds-from-bank-loans-9659/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T22:30:14.662Z</news:publication_date>
-      <news:title>बैंक लोन से क्यों किनारा कर रही हैं कंपनियां? बॉन्ड मार्केट की ओर बढ़ता रुझान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fidelity-avoids-december-stock-market-change-2038/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T21:15:16.933Z</news:publication_date>
-      <news:title>शेयर बाजार में 6 दिसंबर को होने वाला बड़ा बदलाव, क्यों फिडेलिटी ने बनाई दूरी?</news:title>
     </news:news>
   </url>
 </urlset>
