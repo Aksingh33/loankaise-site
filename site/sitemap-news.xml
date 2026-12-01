@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-5-stocks-to-buy-december-9151/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T02:51:13.999Z</news:publication_date>
+      <news:title>दिसंबर में मालामाल कर सकते हैं ये 5 शेयर: एक्सपर्ट्स ने दी खरीदारी की सलाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-allows-fresh-urban-cooperative-bank-licences-4540/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T02:50:40.298Z</news:publication_date>
+      <news:title>22 साल बाद RBI का बड़ा फैसला: अब नए अर्बन को-ऑपरेटिव बैंक खोलने का रास्ता साफ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/crude-oil-price-hike-impact-india-7600/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:00:24.733Z</news:publication_date>
       <news:title>हेल्थ इंश्योरेंस क्लेम में अब नहीं होगी धोखाधड़ी? IRDAI का बड़ा कदम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lic-managing-director-recruitment-process-0317/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:55:33.875Z</news:publication_date>
-      <news:title>LIC में मैनेजिंग डायरेक्टर की बड़ी वैकेंसी: प्राइवेट सेक्टर के दिग्गजों के लिए भी खुला मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pnb-mclr-hike-december-loan-emi-4811/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:55:19.589Z</news:publication_date>
-      <news:title>PNB का बड़ा झटका: 1 दिसंबर से बढ़ गए लोन के दाम, आपकी EMI पर कितना असर?</news:title>
     </news:news>
   </url>
 </urlset>
