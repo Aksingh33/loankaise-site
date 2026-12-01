@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pc-jewellers-qip-fund-raise-share-price-4466/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:00:28.119Z</news:publication_date>
+      <news:title>PC Jewellers का 1,000 करोड़ का QIP खुला: क्या निवेशकों को दांव लगाना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upi-transactions-november-data-analysis-3256/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:00:18.431Z</news:publication_date>
+      <news:title>UPI ट्रांजैक्शन में मामूली गिरावट, फिर भी हर दिन हो रहे 82 करोड़ से ज्यादा पेमेंट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mtar-technologies-share-price-spacex-bloom-energy-4248/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T03:15:46.596Z</news:publication_date>
       <news:title>शेयर बाजार में आज सुस्ती के आसार: इन 5 बड़े स्टॉक्स पर रखें पैनी नजर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-gdp-growth-rbi-policy-6380/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:15:31.549Z</news:publication_date>
-      <news:title>GDP के शानदार आंकड़ों के बाद बाजार की चाल: क्या RBI शुक्रवार को बढ़ाएगा ब्याज दरें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/first-generation-entrepreneurs-wealth-management-tips-0847/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:05:44.699Z</news:publication_date>
-      <news:title>फर्स्ट-जनरेशन एंटरप्रेन्योर्स: बिजनेस की सफलता को पर्सनल वेल्थ में कैसे बदलें?</news:title>
     </news:news>
   </url>
 </urlset>
