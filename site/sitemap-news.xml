@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/icici-bank-white-marubozu-pattern-analysis-6917/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:35:40.360Z</news:publication_date>
+      <news:title>शेयर बाजार में ICICI Bank समेत इन 4 स्टॉक्स में दिखा &apos;White Marubozu&apos; का दम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-rupee-strengthens-against-usd-impact-8237/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:35:32.283Z</news:publication_date>
+      <news:title>रुपये की जबरदस्त वापसी: 8 साल की सबसे बड़ी तेजी और विदेशी निवेशकों का भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/how-to-get-personal-loan-without-salary-slip-3839/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T06:35:15.366Z</news:publication_date>
       <news:title>GST के नए नियमों का आज से आगाज: रजिस्ट्रेशन और रिफंड प्रक्रिया में बड़े बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-november-rally-december-outlook-5411/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:32:19.154Z</news:publication_date>
-      <news:title>नवंबर की तूफानी तेजी के बाद शेयर बाजार में सुस्ती: क्या दिसंबर में नया रिकॉर्ड बनाएगा निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bpcl-stock-analysis-capex-investment-outlook-6192/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:31:40.845Z</news:publication_date>
-      <news:title>BPCL के 1.27 लाख करोड़ के मेगा प्रोजेक्ट पर ब्रोकरेज की चेतावनी, क्या शेयर में आएगी तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
