@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-plan-for-reits-invits-asset-monetisation-4395/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:00:27.859Z</news:publication_date>
+      <news:title>REITs और InvITs का बदलेगा भविष्य: सरकारी संपत्तियों के मुद्रीकरण के लिए SEBI की नई तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/kareena-kapoor-shahrukh-khan-king-bts-photos-4846/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:00:19.092Z</news:publication_date>
+      <news:title>किंग के सेट से करीना-शाहरुख की अनदेखी तस्वीरें वायरल, &apos;ZALZALLLLA&apos; शब्द ने मचाया गदर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bandhan-amc-nifty-commodities-index-fund-strategy-5392/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:00:14.602Z</news:publication_date>
       <news:title>Cupid Share Price: शेयर बाजार में Cupid की तूफानी तेजी, 300% रिटर्न के बाद अब क्या है कंपनी का प्लान?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-transaction-growth-november-data-7606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:55:21.279Z</news:publication_date>
-      <news:title>UPI का नया कीर्तिमान: नवंबर में 31 लाख करोड़ के पार पहुंचा ट्रांजेक्शन आंकड़ा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gst-collection-november-revenue-growth-7660/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:55:13.446Z</news:publication_date>
-      <news:title>GST कलेक्शन में जोरदार उछाल: नवंबर में सरकारी खजाने में आए 2.17 लाख करोड़ रुपये</news:title>
     </news:news>
   </url>
 </urlset>
