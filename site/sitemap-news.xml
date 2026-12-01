@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/lump-sum-investment-1-crore-target-1807/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:45:26.302Z</news:publication_date>
+      <news:title>10 लाख का निवेश 1 करोड़ कैसे बनेगा? 15 साल के लक्ष्य के लिए गणित और रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-crash-december-investor-loss-8896/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:45:15.728Z</news:publication_date>
+      <news:title>शेयर बाज़ार में दिसंबर की शुरुआत खराब, एक झटके में निवेशकों के डूबे 2.3 लाख करोड़</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-small-savings-scheme-comparison-7970/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:55:22.748Z</news:publication_date>
       <news:title>ट्रम्प के क्रिप्टो प्रोजेक्ट को बड़ा झटका: अरबपति समर्थक ने मोड़ा मुंह, निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indusind-bank-clawback-policy-corporate-governance-9606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:55:14.682Z</news:publication_date>
-      <news:title>इंडसइंड बैंक का &apos;क्लॉबैक&apos; दांव: क्या अब बैंक अधिकारियों की जवाबदेही तय होगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irdai-insurance-sector-growth-strategy-9528/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:50:23.096Z</news:publication_date>
-      <news:title>बीमा क्षेत्र में बड़ा बदलाव: IRDAI चेयरमैन अजय सेठ ने बताया कैसे बढ़ेगी इंश्योरेंस की पहुंच</news:title>
     </news:news>
   </url>
 </urlset>
