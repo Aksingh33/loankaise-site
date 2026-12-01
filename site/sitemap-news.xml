@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-comeback-against-us-dollar-4147/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:06:17.623Z</news:publication_date>
+      <news:title>भारतीय रुपये ने की शानदार वापसी, अमेरिकी डॉलर के मुकाबले आया सुधरा हुआ भाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/crude-oil-prices-israel-iran-tensions-impact-7504/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:05:42.035Z</news:publication_date>
+      <news:title>ईरान-इजराइल तनाव से क्रूड ऑयल में 5% का बड़ा उछाल, भारत में पेट्रोल-डीजल और महंगाई पर पड़ेगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-jumps-after-jensen-huang-hearing-2303/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:10:24.305Z</news:publication_date>
       <news:title>बॉलीवुड अभिनेता शरद कपूर की वापसी: सेहत पर दिया बड़ा अपडेट, अब सिल्वर स्क्रीन पर दिखेगा जलवा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-chip-stocks-rally-nasdaq-impact-9745/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:10:14.808Z</news:publication_date>
-      <news:title>Nvidia और चिप शेयरों में फिर लौटी बहार: क्या Nasdaq की तेजी भारतीय निवेशकों के लिए संकेत है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-brahmos-missile-deal-uae-1537/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:05:25.316Z</news:publication_date>
-      <news:title>भारत की ब्रह्मोस मिसाइल पर दुनिया का भरोसा: UAE के साथ 800 मिलियन डॉलर की बड़ी डील की तैयारी</news:title>
     </news:news>
   </url>
 </urlset>
