@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/iifcl-debut-dollar-bond-issuance-india-1525/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:15:56.280Z</news:publication_date>
+      <news:title>IIFCL की पहली डॉलर बॉन्ड सेल: 300 मिलियन डॉलर जुटाने की तैयारी, जानिए क्या है पूरी योजना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/corporate-bond-issuances-rise-nov-0802/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:15:46.358Z</news:publication_date>
+      <news:title>कंपनियों ने कॉर्पोरेट बॉंड बाजार से जुटाए ₹1 लाख करोड़ से ज्यादा, बढ़ी उधारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-policy-meet-bond-market-impact-4585/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T11:34:32.967Z</news:publication_date>
       <news:title>बाजार की बड़ी गिरावट के बीच इस पेनी स्टॉक में लगा अपर सर्किट, नतीजों ने दिखाया दम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-ai-cryptography-security-vulnerabilities-3524/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:27:47.396Z</news:publication_date>
-      <news:title>Anthropic की AI रिसर्च: क्या आपकी डिजिटल सुरक्षा खतरे में है? जानिए सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ongc-bonus-share-news-update-1349/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:27:38.940Z</news:publication_date>
-      <news:title>ONGC Bonus Share: क्या ओएनजीसी के शेयरधारकों को जल्द मिलेगा बड़ा तोहफा?</news:title>
     </news:news>
   </url>
 </urlset>
