@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-consumer-products-tax-litigation-update-7863/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:34:41.310Z</news:publication_date>
+      <news:title>टाटा कंज्यूमर प्रोडक्ट्स पर टैक्स का बड़ा संकट: जानिए क्या है पूरा मामला और निवेशकों पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/praxis-home-retail-stock-upper-circuit-q2-results-8510/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:34:32.967Z</news:publication_date>
+      <news:title>बाजार की बड़ी गिरावट के बीच इस पेनी स्टॉक में लगा अपर सर्किट, नतीजों ने दिखाया दम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-ai-cryptography-security-vulnerabilities-3524/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:05:13.551Z</news:publication_date>
       <news:title>NRIs के लिए 401(k) या NPS: रिटायरमेंट प्लानिंग में कौन सा विकल्प है सबसे बेहतर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pc-jewellers-qip-fund-raise-share-price-4466/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:00:28.119Z</news:publication_date>
-      <news:title>PC Jewellers का 1,000 करोड़ का QIP खुला: क्या निवेशकों को दांव लगाना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-transactions-november-data-analysis-3256/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:00:18.431Z</news:publication_date>
-      <news:title>UPI ट्रांजैक्शन में मामूली गिरावट, फिर भी हर दिन हो रहे 82 करोड़ से ज्यादा पेमेंट</news:title>
     </news:news>
   </url>
 </urlset>
