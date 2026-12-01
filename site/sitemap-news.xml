@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/delhi-new-liquor-policy-impact-stocks-7705/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:30:41.437Z</news:publication_date>
+      <news:title>दिल्ली की नई शराब नीति: लाइसेंसिंग और प्रीमियम ब्रांड्स पर बड़े बदलाव की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-rupee-fall-rbi-oil-companies-impact-9826/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:30:14.033Z</news:publication_date>
+      <news:title>रुपये में गिरावट का क्या है गणित? RBI के नए निर्देश से क्यों बदला बाज़ार का मिजाज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cash-deposit-income-tax-notice-rules-4146/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:20:13.086Z</news:publication_date>
       <news:title>दिल्ली की नई शराब नीति: रेडिको खेतान और यूनाइटेड स्पिरिट्स पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crypto-market-crash-bitcoin-ethereum-2026-analysis-3453/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:16:07.219Z</news:publication_date>
-      <news:title>क्रिप्टो मार्केट में हाहाकार: 2026 में बिटकॉइन और एथेरियम ने निवेशकों को क्यों डराया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/elon-musk-tesla-spacex-merger-deal-0131/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:15:44.600Z</news:publication_date>
-      <news:title>एलन मस्क की टेस्ला और स्पेसएक्स के विलय की तैयारी, क्या दुनिया का सबसे बड़ा कॉर्पोरेट डील होगा?</news:title>
     </news:news>
   </url>
 </urlset>
