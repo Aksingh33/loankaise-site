@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/binance-crypto-sip-india-launch-6569/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:35:30.479Z</news:publication_date>
+      <news:title>क्रिप्टो में SIP का नया दौर: अब महज 9 रुपये से शुरू करें डिजिटल एसेट में निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/december-advance-tax-payment-deadline-guide-4291/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:35:18.691Z</news:publication_date>
+      <news:title>15 दिसंबर एडवांस टैक्स डेडलाइन: क्या आपने अपनी 75% टैक्स लायबिलिटी चुका दी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/delhi-new-liquor-policy-impact-stocks-7705/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:25:14.607Z</news:publication_date>
       <news:title>77 की उम्र में SCSS और PMVVY से पैसा निकालना क्या समझदारी है? बेटे के भविष्य के लिए जानें सही रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-lock-in-expiry-december-shares-list-5013/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:21:08.695Z</news:publication_date>
-      <news:title>IPO Lock-In Expiry Alert: दिसंबर के पहले पखवाड़े में इन 18 शेयरों पर रहेगी नजर, दो ने दिए बंपर मल्टीबैगर रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/delhi-liquor-policy-radico-united-spirits-impact-8515/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:20:13.086Z</news:publication_date>
-      <news:title>दिल्ली की नई शराब नीति: रेडिको खेतान और यूनाइटेड स्पिरिट्स पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
