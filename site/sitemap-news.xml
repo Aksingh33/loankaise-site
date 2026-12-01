@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/income-tax-act-2025-salary-components-explained-9226/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:40:14.699Z</news:publication_date>
+      <news:title>Income Tax Act 2025: सैलरी में क्या-क्या जुड़ेगा? नए नियम में बदल गए 12 घटक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-stock-market-performance-analysis-9927/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:45:24.643Z</news:publication_date>
       <news:title>शेयर बाजार में हलचल: इन 4 स्टॉक्स ने VWAP के ऊपर बंद होकर दिखाया दम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/invits-rbi-borrowing-limit-proposal-3146/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:45:17.056Z</news:publication_date>
-      <news:title>InvITs के लिए RBI से राहत की मांग: 49% की उधार सीमा से क्यों बढ़ सकती है आपकी लागत?</news:title>
     </news:news>
   </url>
 </urlset>
