@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-gdp-growth-rbi-repo-rate-hike-4485/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T02:30:39.381Z</news:publication_date>
+      <news:title>GDP के शानदार आंकड़ों के बाद क्या RBI दिसंबर में बढ़ाएगा ब्याज दरें? जानें बड़ी रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/december-2026-financial-rule-changes-8312/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T02:30:23.643Z</news:publication_date>
+      <news:title>दिसंबर 2026 में बदल रहे हैं ये 6 बड़े नियम: आपकी जेब और निवेश पर सीधा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/lt-itc-swiggy-ola-electric-stock-analysis-3355/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:50:17.346Z</news:publication_date>
       <news:title>गोल्ड और सिल्वर ETF में आई बड़ी गिरावट: क्या अब खरीदारी का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nomura-bullish-on-piramal-tata-capital-nbfc-2439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:45:36.086Z</news:publication_date>
-      <news:title>NBFC सेक्टर में हलचल: नोमुरा ने क्यों जताया पिरामल और टाटा कैपिटल पर भरोसा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kellton-tech-shares-surge-fortune-500-deal-9422/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:45:25.267Z</news:publication_date>
-      <news:title>Kellton Tech के शेयरों में 17% का उछाल: Fortune 500 कंपनी से मिला बड़ा कॉन्ट्रैक्ट</news:title>
     </news:news>
   </url>
 </urlset>
