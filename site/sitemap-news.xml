@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-sons-ipo-listing-market-impact-0449/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:15:24.391Z</news:publication_date>
+      <news:title>Tata Sons की लिस्टिंग की तैयारी: निवेशकों को होगा बड़ा फायदा, शेयर बाजार में उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-price-fall-margin-call-auction-0511/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:15:15.716Z</news:publication_date>
+      <news:title>सोने की कीमतों में गिरावट से बढ़ी गोल्ड लोन ग्राहकों की मुश्किलें, क्या आपकी ज्वेलरी भी हो सकती है नीलाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/axis-bank-share-target-jefferies-report-3784/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:25:27.566Z</news:publication_date>
       <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की पेंशन में 67% की बढ़ोतरी? जानिए गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/retirement-corpus-planning-monthly-withdrawal-math-4807/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:25:18.729Z</news:publication_date>
-      <news:title>रिटायरमेंट के लिए 1.5 करोड़ का फंड क्या वाकई काफी है? कैलकुलेशन से समझें सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itc-hotels-share-price-bat-exit-rally-0656/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:20:44.384Z</news:publication_date>
-      <news:title>ITC Hotels के शेयरों में रॉकेट जैसी तेजी, BAT के एग्जिट के बाद निवेशकों में क्यों है उत्साह?</news:title>
     </news:news>
   </url>
 </urlset>
