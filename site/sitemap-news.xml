@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-digital-payments-index-growth-india-5508/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:40:39.222Z</news:publication_date>
+      <news:title>डिजिटल इंडिया की नई उड़ान: RBI का पेमेंट इंडेक्स 536 के पार, बढ़ रही है रफ्तार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-cuts-dollar-window-for-oil-companies-0777/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:40:15.796Z</news:publication_date>
+      <news:title>रुपये में मजबूती: RBI ने ऑयल कंपनियों के लिए डॉलर विंडो घटाई, क्या असर होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/paytm-block-deal-antfin-stake-sale-7242/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:40:21.828Z</news:publication_date>
       <news:title>UPI का नया रिकॉर्ड: नवंबर में ₹31 लाख करोड़ के पार पहुंचा डिजिटल लेनदेन का आंकड़ा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/binance-crypto-sip-india-launch-6569/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:35:30.479Z</news:publication_date>
-      <news:title>क्रिप्टो में SIP का नया दौर: अब महज 9 रुपये से शुरू करें डिजिटल एसेट में निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-advance-tax-payment-deadline-guide-4291/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:35:18.691Z</news:publication_date>
-      <news:title>15 दिसंबर एडवांस टैक्स डेडलाइन: क्या आपने अपनी 75% टैक्स लायबिलिटी चुका दी?</news:title>
     </news:news>
   </url>
 </urlset>
