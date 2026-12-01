@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/varun-beverages-sebi-settlement-disclosure-9091/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:51:22.646Z</news:publication_date>
+      <news:title>Varun Beverages ने SEBI के साथ निपटाया डिस्क्लोज़र मामला, चुकाए 22 लाख रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/paytm-meesho-lenskart-block-deals-softbank-9095/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:50:44.089Z</news:publication_date>
+      <news:title>Paytm, Meesho और Lenskart में बड़े ब्लॉक डील, निवेशकों ने निकाले 5,400 करोड़</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-transparent-margin-models-liquidity-planning-9357/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:50:43.413Z</news:publication_date>
       <news:title>चेकबुक का झंझट खत्म: RBI ला रहा है डिजिटल ई-चेक, बैंकिंग होगी और भी आसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/adani-group-stocks-investment-strategy-2026-4671/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:45:38.443Z</news:publication_date>
-      <news:title>अडानी ग्रुप के शेयरों में निवेश का सही समय? एक्सपर्ट्स से जानें कौन सा स्टॉक है बेस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aarti-drugs-share-price-target-analysis-1388/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:45:15.210Z</news:publication_date>
-      <news:title>Aarti Drugs Share: 6 महीने में 30% रिटर्न के बाद क्या अभी भी है कमाई का मौका?</news:title>
     </news:news>
   </url>
 </urlset>
