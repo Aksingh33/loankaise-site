@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/eicher-motors-share-price-analysis-investment-8298/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:45:12.793Z</news:publication_date>
+      <news:title>Eicher Motors के शेयरों में हलचल: क्या निवेश का सही समय आ गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/income-tax-act-2025-salary-components-explained-9226/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:50:12.834Z</news:publication_date>
       <news:title>Coal India Dividend News: क्या कोल इंडिया के शेयरधारकों को मिलने वाला है बड़ा तोहफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-closing-above-vwap-technical-analysis-1067/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:45:24.643Z</news:publication_date>
-      <news:title>शेयर बाजार में हलचल: इन 4 स्टॉक्स ने VWAP के ऊपर बंद होकर दिखाया दम</news:title>
     </news:news>
   </url>
 </urlset>
