@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mtar-technologies-spacex-bloom-energy-deal-4325/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:10:27.877Z</news:publication_date>
+      <news:title>MTAR Technologies के शेयरों में क्यों आया 20% का उछाल? कंपनी ने दी बड़ी सफाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gujarat-alkalies-share-price-surge-wind-solar-deal-0025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:10:15.460Z</news:publication_date>
+      <news:title>Gujarat Alkalies के शेयरों में 13% की तूफानी तेजी: क्या ग्रीन एनर्जी डील से बदलेगी कंपनी की किस्मत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tata-sons-ipo-listing-impact-investors-8992/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T03:55:53.163Z</news:publication_date>
       <news:title>PC Jeweller के QIP से निवेशकों को क्या है खतरा? इक्विटी डाइल्यूशन का गणित समझें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-opening-gift-nifty-signals-3285/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:25:37.847Z</news:publication_date>
-      <news:title>शेयर बाजार में आज सुस्त शुरुआत के संकेत: GIFT Nifty ने निवेशकों की बढ़ाई चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-surge-global-market-impact-7162/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:20:51.663Z</news:publication_date>
-      <news:title>अमेरिकी डॉलर में तूफानी तेजी: 20 महीने के हाई के करीब, भारतीय निवेशकों पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
