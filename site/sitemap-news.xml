@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-oil-companies-dollar-purchase-rupee-impact-7280/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:20:20.692Z</news:publication_date>
+      <news:title>रुपये में अचानक आई गिरावट: RBI के नए फैसले से क्या बदल गया है मार्केट का गणित?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/emcure-pharma-promoters-stake-sale-sebi-norms-8738/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:20:13.004Z</news:publication_date>
+      <news:title>Emcure Pharma में प्रमोटर्स बेचेंगे 2.87% हिस्सेदारी: क्या निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-strike-december-3-impact-services-8408/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:35:32.283Z</news:publication_date>
       <news:title>रुपये की जबरदस्त वापसी: 8 साल की सबसे बड़ी तेजी और विदेशी निवेशकों का भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/how-to-get-personal-loan-without-salary-slip-3839/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:30:27.256Z</news:publication_date>
-      <news:title>सैलरी स्लिप नहीं है? फिर भी इन बैंकों से आसानी से मिलेगा पर्सनल लोन, अपनाएं ये तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/youtuber-influencer-income-tax-rules-itat-3220/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:30:17.105Z</news:publication_date>
-      <news:title>YouTuber और इन्फ्लुएंसर्स के लिए बड़ी राहत: ITAT ने टैक्स नियमों पर उठाए सवाल</news:title>
     </news:news>
   </url>
 </urlset>
