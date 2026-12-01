@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sharad-kapoor-health-comeback-update-9503/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:10:24.305Z</news:publication_date>
+      <news:title>बॉलीवुड अभिनेता शरद कपूर की वापसी: सेहत पर दिया बड़ा अपडेट, अब सिल्वर स्क्रीन पर दिखेगा जलवा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-chip-stocks-rally-nasdaq-impact-9745/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:10:14.808Z</news:publication_date>
+      <news:title>Nvidia और चिप शेयरों में फिर लौटी बहार: क्या Nasdaq की तेजी भारतीय निवेशकों के लिए संकेत है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-brahmos-missile-deal-uae-1537/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:25:17.873Z</news:publication_date>
       <news:title>सोने की कीमतों में 32% की भारी गिरावट, क्या अब खरीदारी का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/windfall-tax-cut-petrol-diesel-impact-5551/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:20:29.222Z</news:publication_date>
-      <news:title>क्या विंडफॉल टैक्स में कटौती से घटे पेट्रोल-डीजल के दाम? जानिए आम आदमी पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sgb-2021-22-series-ii-premature-redemption-update-5567/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:20:20.569Z</news:publication_date>
-      <news:title>SGB 2021-22 Series II: क्या आपके पास भी हैं ये गोल्ड बॉन्ड? 160% तक मुनाफे का मौका</news:title>
     </news:news>
   </url>
 </urlset>
