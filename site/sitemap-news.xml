@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/lt-itc-swiggy-ola-electric-stock-analysis-3355/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T02:20:18.364Z</news:publication_date>
+      <news:title>L&amp;T से लेकर Swiggy तक: इन 6 दिग्गज शेयरों में निवेश का क्या है सही दांव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/google-search-personal-knowledge-agent-update-4691/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:45:25.267Z</news:publication_date>
       <news:title>Kellton Tech के शेयरों में 17% का उछाल: Fortune 500 कंपनी से मिला बड़ा कॉन्ट्रैक्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-lock-in-expiry-december-shares-unlock-0904/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:40:34.675Z</news:publication_date>
-      <news:title>IPO Lock-in Expiry: दिसंबर में 26 कंपनियों के 19.9 करोड़ शेयर होंगे अनलॉक, निवेशकों की बढ़ेगी हलचल</news:title>
     </news:news>
   </url>
 </urlset>
