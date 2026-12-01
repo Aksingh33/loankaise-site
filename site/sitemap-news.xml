@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/park-medi-world-expands-zirakpur-hospital-3699/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:55:37.180Z</news:publication_date>
+      <news:title>Park Medi World का विस्तार: जीरकपुर में शुरू हुआ नया 150 बेड का अस्पताल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/claim-tcs-refund-car-purchase-india-8620/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:55:23.353Z</news:publication_date>
+      <news:title>10 लाख से महंगी कार खरीदी है? ऐसे पाएं TCS का रिफंड, नहीं तो डूब जाएंगे पैसे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/varun-beverages-sebi-settlement-disclosure-9091/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T10:55:17.248Z</news:publication_date>
       <news:title>ग्लोबल मार्केट की हलचल के बाद भी क्यों नहीं डगमगाया भारतीय गोल्ड निवेशकों का भरोसा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/heg-advanced-materials-eka-mobility-deal-rally-7607/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:50:51.242Z</news:publication_date>
-      <news:title>HEG Advanced Materials में 20% का अपर सर्किट: क्या EKA Mobility के साथ डील से बदलेगी तस्वीर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-electronic-cheque-digital-banking-revolution-9429/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:50:43.413Z</news:publication_date>
-      <news:title>चेकबुक का झंझट खत्म: RBI ला रहा है डिजिटल ई-चेक, बैंकिंग होगी और भी आसान</news:title>
     </news:news>
   </url>
 </urlset>
