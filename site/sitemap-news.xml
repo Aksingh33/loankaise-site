@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pnb-bank-of-india-mclr-rate-hike-3234/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:05:56.921Z</news:publication_date>
+      <news:title>PNB और Bank of India के ग्राहकों को झटका, 1 दिसंबर से बढ़ गईं लोन की ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-recovery-ibja-rates-8741/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:05:43.786Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में जोरदार रिकवरी, IBJA के नए भाव जान चौंक जाएंगे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fedfina-auction-notices-margin-breaches-9326/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T11:05:20.686Z</news:publication_date>
       <news:title>Bosch का धमाकेदार स्टॉक स्प्लिट और बोनस: क्या शेयर की तेजी सिर्फ कॉर्पोरेट एक्शन है या बिजनेस का दम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-etf-negative-returns-analysis-3826/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:00:37.491Z</news:publication_date>
-      <news:title>सोना-चांदी में गिरावट से निवेशकों को झटका: क्या गोल्ड ETFs में निवेश का यह सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bandhan-nifty-commodities-index-fund-analysis-7961/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:00:23.002Z</news:publication_date>
-      <news:title>Bandhan Nifty Commodities Index Fund: क्या अब कमोडिटी सेक्टर में दांव लगाने का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
