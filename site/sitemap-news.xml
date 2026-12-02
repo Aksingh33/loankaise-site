@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ai-investment-risk-apollo-global-warning-9396/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:40:23.121Z</news:publication_date>
+      <news:title>AI में निवेश का है क्रेज? अपोलो ग्लोबल की चेतावनी, कहीं डूब न जाए आपकी मेहनत की कमाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-investment-strategy-lessons-1436/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:40:15.445Z</news:publication_date>
+      <news:title>वॉरेन बफेट की निवेश रणनीति: अमेरिकन एक्सप्रेस से क्या सबक लेते हैं निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/global-credit-market-default-risk-2027-6542/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:36:11.557Z</news:publication_date>
       <news:title>Paytm Block Deal: एंटफिन की हिस्सेदारी बेचने की तैयारी, निवेशकों के लिए क्या हैं मायने?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-shares-rally-space-ai-foxconn-9839/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:35:44.646Z</news:publication_date>
-      <news:title>Nvidia Shares Rally: अंतरिक्ष के लिए AI कंप्यूटिंग और फॉक्सकॉन डील से शेयरों में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-technology-governance-cybersecurity-framework-2027-8994/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:31:24.198Z</news:publication_date>
-      <news:title>SEBI का नया टेक और साइबरसिक्योरिटी नियम, अप्रैल 2027 से इन पर होगा लागू</news:title>
     </news:news>
   </url>
 </urlset>
