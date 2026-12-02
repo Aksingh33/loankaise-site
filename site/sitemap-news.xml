@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-investment-tips-jio-infosys-ntpc-3428/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:11:16.637Z</news:publication_date>
+      <news:title>बाजार की गिरावट में भी मुनाफे का मौका: वेंचुरा सिक्योरिटीज के ये 3 दमदार शेयर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-deputy-governor-bond-market-liquidity-3730/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:11:08.282Z</news:publication_date>
+      <news:title>भारतीय डेट और बॉन्ड मार्केट में सुधार की सख्त जरूरत: RBI डिप्टी गवर्नर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/special-loan-schemes-for-doctors-healthcare-professionals-7883/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:45:23.905Z</news:publication_date>
       <news:title>शेयर बाजार में क्यों मची खलबली? RBI पॉलिसी से पहले निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cbdt-new-form-173b-non-resident-tax-exemption-0809/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:45:14.671Z</news:publication_date>
-      <news:title>भारत आने वाले विदेशी एक्सपर्ट्स के लिए CBDT का नया नियम: टैक्स छूट के लिए भरना होगा फॉर्म 173B</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/investing-in-global-markets-portfolio-diversification-7998/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:40:21.384Z</news:publication_date>
-      <news:title>क्या विदेशी बाजारों में निवेश है पोर्टफोलियो की सुरक्षा का नया मंत्र? जानें एक्सपर्ट की राय</news:title>
     </news:news>
   </url>
 </urlset>
