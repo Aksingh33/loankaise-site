@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kerala-fishermen-insurance-scheme-update-6062/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:10:19.835Z</news:publication_date>
+      <news:title>केरल के मछुआरों के लिए बड़ी खुशखबरी: समुद्र में काम के दौरान अब मिलेगा ₹5 लाख का लाइफ कवर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-reasons-sensex-nifty-7312/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:51:10.821Z</news:publication_date>
       <news:title>भारतीय शेयर बाज़ार में 6 साल की सबसे बड़ी तेजी, FII ने झोंके रिकॉर्ड 17.3 अरब डॉलर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-refining-capacity-growth-oil-market-0766/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:50:15.144Z</news:publication_date>
-      <news:title>दुनिया का रिफाइनिंग हब बन रहा भारत: कैसे क्रूड ऑयल की बढ़ती ताकत घटा रही है देश का बोझ?</news:title>
     </news:news>
   </url>
 </urlset>
