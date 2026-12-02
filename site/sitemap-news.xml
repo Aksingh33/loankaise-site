@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-burden-3806/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:55:47.854Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: क्या फिर बढ़ने वाली है आपके होम और कार लोन की EMI?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/history-of-cheques-in-india-rbi-report-3309/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:55:17.967Z</news:publication_date>
+      <news:title>चेक का 250 साल पुराना सफर: 1770 में शुरू हुआ यह सिस्टम आज भी है बैंकिंग की जान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-strike-december-3-services-impact-2975/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:30:21.967Z</news:publication_date>
       <news:title>निवेश जगत का &apos;ओरेकल&apos; शांत हुआ: वॉरेन बफेट की विरासत और उनसे सीखने वाली बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-recovery-challenges-investor-sentiment-8467/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:30:12.265Z</news:publication_date>
-      <news:title>Bitcoin का $60,000 के पार टिकना क्यों है मुश्किल? इन 3 बड़े कारणों से निवेशक परेशान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-8326/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:25:32.554Z</news:publication_date>
-      <news:title>सोने-चांदी में भारी गिरावट: क्या अभी खरीदना सही है? जानें लेटेस्ट भाव और एक्सपर्ट राय</news:title>
     </news:news>
   </url>
 </urlset>
