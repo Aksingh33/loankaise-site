@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-passes-away-investment-legacy-1451/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:15:25.073Z</news:publication_date>
+      <news:title>निवेश जगत के &apos;ओरेकल&apos; वॉरेन बफेट का निधन: एक युग का अंत और उनकी विरासत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-death-obama-tribute-1252/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:15:16.940Z</news:publication_date>
+      <news:title>दुनिया के दिग्गज निवेशक वॉरेन बफे का निधन: ओबामा ने याद किया &apos;ओमाहा के ओरेकल&apos; का सादगी भरा जीवन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/goldman-sachs-spacex-ai-chip-bond-strategy-4764/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:12:03.754Z</news:publication_date>
       <news:title>अमेरिकी शेयर बाज़ार में AI शेयरों की शानदार वापसी, फ्यूचर्स में आई तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-loan-interest-rate-september-data-0206/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:10:55.994Z</news:publication_date>
-      <news:title>सस्ता कर्ज और कम ब्याज वाली एफडी का दौर; सितंबर के बैंकिंग आंकड़े हैरान करने वाले</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-expiry-volatility-put-buyers-profit-8271/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:05:52.233Z</news:publication_date>
-      <news:title>Nifty की एक्सपायरी पर क्यों मचा हाहाकार? 3% की गिरावट में पुट बायर्स मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
