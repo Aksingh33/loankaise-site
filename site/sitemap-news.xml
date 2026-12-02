@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-ai-rally-impact-indian-stock-market-2956/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:45:37.264Z</news:publication_date>
+      <news:title>Nvidia की नई उड़ान और AI का जलवा: क्या भारतीय शेयर बाज़ार में भी दिखेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-today-recommendations-dec-2-7187/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:45:22.511Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज इन स्टॉक्स पर रहेगी निवेशकों की नज़र, ब्रोकरेज की रिपोर्ट से मिला संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-comeback-against-us-dollar-4147/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:15:21.862Z</news:publication_date>
       <news:title>3 दिसंबर को बैंक हड़ताल का एलान: क्या आपके जरूरी काम और ट्रांजैक्शन अटक जाएंगे?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-2026-financial-rule-changes-impact-8955/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:15:13.271Z</news:publication_date>
-      <news:title>दिसंबर 2026: क्रेडिट कार्ड से लेकर RBI के नियमों में बड़े बदलाव, आपकी जेब पर होगा सीधा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sharad-kapoor-health-comeback-update-9503/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:10:24.305Z</news:publication_date>
-      <news:title>बॉलीवुड अभिनेता शरद कपूर की वापसी: सेहत पर दिया बड़ा अपडेट, अब सिल्वर स्क्रीन पर दिखेगा जलवा</news:title>
     </news:news>
   </url>
 </urlset>
