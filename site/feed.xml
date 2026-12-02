@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:05:13 GMT</lastBuildDate>
+    <item>
+      <title>शेयर बाजार में हाहाकार: सेंसेक्स-निफ्टी में बड़ी गिरावट के पीछे के 5 बड़े कारण</title>
+      <link>https://loankaise.in/news/stock-market-crash-reasons-sensex-nifty-7312/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/stock-market-crash-reasons-sensex-nifty-7312/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:05:11 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>बाजार में 4.26 लाख करोड़ रुपये का नुकसान, जानिए निवेशकों के लिए क्या हैं आगे के संकेत।</description>
+    </item>
     <item>
       <title>शेयर बाजार में Groww का दबदबा: 13.6 करोड़ निवेशकों का सच और ट्रेडर्स की कमी</title>
       <link>https://loankaise.in/news/groww-market-share-nse-investor-activity-0101/</link>
@@ -239,14 +247,6 @@
       <pubDate>Wed, 02 Dec 2026 05:40:21 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>अगर आप भी जियोपोलिटिकल तनाव के कारण अपने निवेश को लेकर चिंतित हैं, तो फर्स्ट ग्लोबल की देविना मेहरा की यह सलाह आपके काम आएगी।</description>
-    </item>
-    <item>
-      <title>RBI की अगली चाल पर निवेशकों की नज़र: क्या महंगाई के दबाव में बढ़ेगी ब्याज दरें?</title>
-      <link>https://loankaise.in/news/rbi-policy-inflation-bond-market-impact-8047/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-policy-inflation-bond-market-impact-8047/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:40:11 GMT</pubDate>
-      <category>बैंकिंग &amp; RBI</category>
-      <description>अक्टूबर में खुदरा महंगाई के 6% के पार जाने के बाद सरकारी बॉन्ड में गिरावट, RBI की मौद्रिक नीति पर टिकी निगाहें।</description>
     </item>
   </channel>
 </rss>
