@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-economy-7436/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:45:21.058Z</news:publication_date>
+      <news:title>रुपये में बड़ी गिरावट: क्या डॉलर की मजबूती और RBI के फैसले से बढ़ेगा आपका खर्च?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vijay-kedia-investing-rules-gen-z-8832/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:45:12.855Z</news:publication_date>
+      <news:title>विजय केडिया के 10 इन्वेस्टमेंट रूल्स: Gen Z के लिए दौलत बनाने का नया मंत्र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/warren-buffett-investment-advice-market-crash-2604/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:40:14.668Z</news:publication_date>
       <news:title>भारत के अल्ट्रा-रिच निवेशकों के लिए बदल रहा वेल्थ मैनेजमेंट का पूरा खेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ssy-vs-ppf-investment-comparison-december-2026-6950/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:35:31.801Z</news:publication_date>
-      <news:title>SSY बनाम PPF: दिसंबर 2026 में कौन सी सरकारी स्कीम देगी आपके निवेश को बेहतर रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epl-ltd-share-fii-dii-stake-hike-9353/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:35:16.300Z</news:publication_date>
-      <news:title>EPL Ltd में बड़े निवेशकों का दांव: FII और DII ने बढ़ाई हिस्सेदारी, क्या है वजह?</news:title>
     </news:news>
   </url>
 </urlset>
