@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/reit-invit-dividend-tds-exemption-update-9589/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:40:23.532Z</news:publication_date>
+      <news:title>REIT और InvIT निवेशकों के लिए बड़ी राहत: डिविडेंड पर TDS कटौती का झंझट खत्म</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-ultra-rich-wealth-management-trends-9754/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:40:14.668Z</news:publication_date>
+      <news:title>भारत के अल्ट्रा-रिच निवेशकों के लिए बदल रहा वेल्थ मैनेजमेंट का पूरा खेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ssy-vs-ppf-investment-comparison-december-2026-6950/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T16:05:42.035Z</news:publication_date>
       <news:title>ईरान-इजराइल तनाव से क्रूड ऑयल में 5% का बड़ा उछाल, भारत में पेट्रोल-डीजल और महंगाई पर पड़ेगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-jumps-after-jensen-huang-hearing-2303/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:56:16.346Z</news:publication_date>
-      <news:title>Nvidia Shares: एक महीने में 22% क्रैश के बाद एनवीडिया शेयर में 4% की जोरदार वापसी, सीईओ जेनसेन हुआंग पर टिकी निवेशकों की नजर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-auction-risk-price-fall-4037/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:55:31.576Z</news:publication_date>
-      <news:title>सोने के दाम गिरने से बढ़ी मुसीबत: क्या आपकी गिरवी रखी ज्वेलरी नीलाम हो सकती है?</news:title>
     </news:news>
   </url>
 </urlset>
