@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-rbi-policy-impact-0390/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:45:23.905Z</news:publication_date>
+      <news:title>शेयर बाजार में क्यों मची खलबली? RBI पॉलिसी से पहले निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cbdt-new-form-173b-non-resident-tax-exemption-0809/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:45:14.671Z</news:publication_date>
+      <news:title>भारत आने वाले विदेशी एक्सपर्ट्स के लिए CBDT का नया नियम: टैक्स छूट के लिए भरना होगा फॉर्म 173B</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/investing-in-global-markets-portfolio-diversification-7998/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:40:23.121Z</news:publication_date>
       <news:title>AI में निवेश का है क्रेज? अपोलो ग्लोबल की चेतावनी, कहीं डूब न जाए आपकी मेहनत की कमाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-investment-strategy-lessons-1436/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:40:15.445Z</news:publication_date>
-      <news:title>वॉरेन बफेट की निवेश रणनीति: अमेरिकन एक्सप्रेस से क्या सबक लेते हैं निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-credit-market-default-risk-2027-6542/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:35:19.923Z</news:publication_date>
-      <news:title>साल 2027 में क्रेडिट मार्केट पर मंडरा रहा डिफॉल्ट का खतरा, निवेशकों के लिए क्या हैं संकेत?</news:title>
     </news:news>
   </url>
 </urlset>
