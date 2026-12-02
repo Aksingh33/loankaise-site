@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-bond-market-liquidity-reform-plans-8301/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:35:21.844Z</news:publication_date>
+      <news:title>भारतीय बॉन्ड मार्केट में सुधार की तैयारी: RBI डिप्टी गवर्नर रोहित जैन ने बताई बड़ी चुनौती</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/matangi-rubber-ipo-subscription-gmp-update-8734/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:35:13.132Z</news:publication_date>
+      <news:title>Matangi Rubber IPO: दूसरे दिन ही निवेशकों की भारी भीड़, जानें क्या है GMP और अलॉटमेंट का हाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dodla-dairy-margin-recovery-outlook-6773/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T04:05:13.983Z</news:publication_date>
       <news:title>शेयर बाजार में हाहाकार: सेंसेक्स 700 अंक फिसला, निफ्टी 25,750 के नीचे, निवेशकों की चिंता बढ़ी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-dollar-impact-9891/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T04:00:23.207Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में गिरावट: क्या डॉलर की मजबूती और फेड के फैसलों का असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty200-stocks-white-marubozu-pattern-analysis-9847/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T04:00:15.238Z</news:publication_date>
-      <news:title>Nifty200 के इन 4 शेयरों में दिखा &apos;White Marubozu&apos; का दम, क्या तेजी के संकेत हैं?</news:title>
     </news:news>
   </url>
 </urlset>
