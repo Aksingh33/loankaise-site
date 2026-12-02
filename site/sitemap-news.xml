@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-legacy-investing-lessons-8172/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:30:21.967Z</news:publication_date>
+      <news:title>निवेश जगत का &apos;ओरेकल&apos; शांत हुआ: वॉरेन बफेट की विरासत और उनसे सीखने वाली बातें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-price-recovery-challenges-investor-sentiment-8467/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:30:12.265Z</news:publication_date>
+      <news:title>Bitcoin का $60,000 के पार टिकना क्यों है मुश्किल? इन 3 बड़े कारणों से निवेशक परेशान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-8326/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:25:22.627Z</news:publication_date>
       <news:title>Nvidia और Cerebras की नई साझेदारी से AI बाज़ार में हलचल, शेयरों में 17% की उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-reserve-interest-rate-bets-9590/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:25:14.829Z</news:publication_date>
-      <news:title>अमेरिकी फेड रिजर्व की ब्याज दरों पर बड़ा दांव, क्या मंदी की आहट से सहम गए हैं ट्रेडर्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-markets-ai-stocks-rally-impact-0251/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:20:23.812Z</news:publication_date>
-      <news:title>एशियाई बाजारों में AI स्टॉक्स की जोरदार वापसी: क्या भारतीय निवेशकों को भी मिलेगा फायदा?</news:title>
     </news:news>
   </url>
 </urlset>
