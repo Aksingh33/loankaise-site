@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-rbi-policy-crude-oil-0157/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:00:23.539Z</news:publication_date>
+      <news:title>शेयर बाज़ार में सुस्ती के संकेत: क्या RBI की मौद्रिक नीति और कच्चे तेल की बढ़ती कीमतें बिगाड़ेंगी निवेशकों का मूड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/central-government-employees-da-hike-january-2027-0070/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:00:14.879Z</news:publication_date>
+      <news:title>DA Hike 2027: केंद्रीय कर्मचारियों के लिए खुशखबरी, जनवरी में 68% तक बढ़ सकता है महंगाई भत्ता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/china-space-weapon-test-global-security-impact-1880/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:55:37.180Z</news:publication_date>
       <news:title>Park Medi World का विस्तार: जीरकपुर में शुरू हुआ नया 150 बेड का अस्पताल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/claim-tcs-refund-car-purchase-india-8620/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:55:23.353Z</news:publication_date>
-      <news:title>10 लाख से महंगी कार खरीदी है? ऐसे पाएं TCS का रिफंड, नहीं तो डूब जाएंगे पैसे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/varun-beverages-sebi-settlement-disclosure-9091/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:51:22.646Z</news:publication_date>
-      <news:title>Varun Beverages ने SEBI के साथ निपटाया डिस्क्लोज़र मामला, चुकाए 22 लाख रुपये</news:title>
     </news:news>
   </url>
 </urlset>
