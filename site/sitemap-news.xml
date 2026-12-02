@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-8326/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:25:32.554Z</news:publication_date>
+      <news:title>सोने-चांदी में भारी गिरावट: क्या अभी खरीदना सही है? जानें लेटेस्ट भाव और एक्सपर्ट राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-fall-reasons-2893/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:25:20.974Z</news:publication_date>
+      <news:title>शेयर बाजार में हाहाकार: सेंसेक्स 1100 अंक टूटा, क्या भू-राजनीतिक तनाव बना गिरावट की वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/marico-high-growth-portfolio-strategy-6443/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:20:23.812Z</news:publication_date>
       <news:title>एशियाई बाजारों में AI स्टॉक्स की जोरदार वापसी: क्या भारतीय निवेशकों को भी मिलेगा फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-gold-silver-price-crash-0902/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:20:15.291Z</news:publication_date>
-      <news:title>सोने-चांदी में आई बड़ी गिरावट: क्या वॉरेन बफे की पुरानी चेतावनी अब सच हो रही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-passes-away-investment-legacy-1451/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:15:25.073Z</news:publication_date>
-      <news:title>निवेश जगत के &apos;ओरेकल&apos; वॉरेन बफेट का निधन: एक युग का अंत और उनकी विरासत</news:title>
     </news:news>
   </url>
 </urlset>
