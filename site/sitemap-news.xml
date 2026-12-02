@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/smallcap-midcap-investment-strategy-outlook-8485/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:05:22.230Z</news:publication_date>
+      <news:title>Smallcap और Midcap में निवेश का सही मौका? जानिए क्यों अभी भी मजबूत है फंडामेंटल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-birla-capital-share-price-target-9829/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:05:13.804Z</news:publication_date>
+      <news:title>Aditya Birla Capital: क्या AI के दम पर शेयर छुएगा 500 का स्तर? जानें ब्रोकरेज की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-analysis-1020/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:00:23.539Z</news:publication_date>
       <news:title>शेयर बाज़ार में सुस्ती के संकेत: क्या RBI की मौद्रिक नीति और कच्चे तेल की बढ़ती कीमतें बिगाड़ेंगी निवेशकों का मूड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/central-government-employees-da-hike-january-2027-0070/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:00:14.879Z</news:publication_date>
-      <news:title>DA Hike 2027: केंद्रीय कर्मचारियों के लिए खुशखबरी, जनवरी में 68% तक बढ़ सकता है महंगाई भत्ता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-space-weapon-test-global-security-impact-1880/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:55:25.908Z</news:publication_date>
-      <news:title>अंतरिक्ष में छिड़ा नया &apos;कोल्ड वॉर&apos;: क्या चीन के नए हथियार से खतरे में है दुनिया?</news:title>
     </news:news>
   </url>
 </urlset>
