@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-investment-lessons-legacy-7851/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:35:21.314Z</news:publication_date>
+      <news:title>निवेश के जादूगर वॉरेन बफेट का निधन: उनकी 5 स्वर्णिम सीख जो बदल देगी आपकी ट्रेडिंग</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/motilal-oswal-top-stock-picks-december-9765/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:35:13.403Z</news:publication_date>
+      <news:title>दिसंबर में मालामाल करेंगे ये 25 स्टॉक्स: मोतीलाल ओसवाल की &apos;टॉप पिक्स&apos; लिस्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/warren-buffett-legacy-investing-lessons-8172/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:30:19.746Z</news:publication_date>
       <news:title>दिसंबर में शेयर बाजार की सुस्त शुरुआत: निफ्टी ऑटो और बैंकिंग शेयरों में क्यों दिखी घबराहट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-strike-december-3-impact-on-services-7749/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:30:11.645Z</news:publication_date>
-      <news:title>3 दिसंबर को बैंक हड़ताल: क्या आपका काम अटकेगा? जानें किन बैंकों पर होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-cerebras-partnership-ai-stock-surge-8945/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:25:22.627Z</news:publication_date>
-      <news:title>Nvidia और Cerebras की नई साझेदारी से AI बाज़ार में हलचल, शेयरों में 17% की उछाल</news:title>
     </news:news>
   </url>
 </urlset>
