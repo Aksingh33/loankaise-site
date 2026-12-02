@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:55:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:00:26 GMT</lastBuildDate>
+    <item>
+      <title>शेयर बाजार में Groww का दबदबा: 13.6 करोड़ निवेशकों का सच और ट्रेडर्स की कमी</title>
+      <link>https://loankaise.in/news/groww-market-share-nse-investor-activity-0101/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/groww-market-share-nse-investor-activity-0101/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:23 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>NSE के आंकड़ों से खुलासा, क्या डीमैट खाता खुलवाना ही काफी है या सक्रिय ट्रेडिंग है असली चुनौती?</description>
+    </item>
     <item>
       <title>15,000 की SIP और 10% स्टेप-अप: कैसे 14 साल में बनेगा 1 करोड़ का फंड?</title>
       <link>https://loankaise.in/news/sip-step-up-investment-strategy-crorepati-5682/</link>
@@ -239,14 +247,6 @@
       <pubDate>Wed, 02 Dec 2026 05:40:11 GMT</pubDate>
       <category>बैंकिंग &amp; RBI</category>
       <description>अक्टूबर में खुदरा महंगाई के 6% के पार जाने के बाद सरकारी बॉन्ड में गिरावट, RBI की मौद्रिक नीति पर टिकी निगाहें।</description>
-    </item>
-    <item>
-      <title>निवेश के जादूगर वॉरेन बफेट का निधन: उनकी 5 स्वर्णिम सीख जो बदल देगी आपकी ट्रेडिंग</title>
-      <link>https://loankaise.in/news/warren-buffett-investment-lessons-legacy-7851/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/warren-buffett-investment-lessons-legacy-7851/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:35:21 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>दुनिया के सबसे सफल निवेशक वॉरेन बफेट ने 96 साल की उम्र में दुनिया को अलविदा कहा, जानिए उनके वे सिद्धांत जिन्होंने उन्हें अरबपति बनाया।</description>
     </item>
   </channel>
 </rss>

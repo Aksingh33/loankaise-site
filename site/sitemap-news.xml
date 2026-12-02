@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/groww-market-share-nse-investor-activity-0101/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:00:23.633Z</news:publication_date>
+      <news:title>शेयर बाजार में Groww का दबदबा: 13.6 करोड़ निवेशकों का सच और ट्रेडर्स की कमी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sip-step-up-investment-strategy-crorepati-5682/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:45:28.324Z</news:publication_date>
       <news:title>सपनों का घर या कर्ज का बोझ? प्रॉपर्टी खरीदने से पहले चेक करें ये 7 जरूरी बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-liquidity-operation-1-trillion-vrr-9117/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:45:13.944Z</news:publication_date>
-      <news:title>RBI का बड़ा कदम: बैंकिंग सिस्टम में नकदी की कमी दूर करने के लिए 1 लाख करोड़ का ऐलान</news:title>
     </news:news>
   </url>
 </urlset>
