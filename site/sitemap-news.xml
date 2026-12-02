@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-rally-nifty-fii-inflows-7159/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:51:10.821Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार में 6 साल की सबसे बड़ी तेजी, FII ने झोंके रिकॉर्ड 17.3 अरब डॉलर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-refining-capacity-growth-oil-market-0766/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:50:15.144Z</news:publication_date>
+      <news:title>दुनिया का रिफाइनिंग हब बन रहा भारत: कैसे क्रूड ऑयल की बढ़ती ताकत घटा रही है देश का बोझ?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/property-buying-tips-legal-financial-check-4457/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T01:50:16.220Z</news:publication_date>
       <news:title>निवेश की दुनिया के &apos;ओरेकल ऑफ ओमाहा&apos; वॉरेन बफेट का 96 की उम्र में निधन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ai-rally-impact-indian-stock-market-2956/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T01:45:37.264Z</news:publication_date>
-      <news:title>Nvidia की नई उड़ान और AI का जलवा: क्या भारतीय शेयर बाज़ार में भी दिखेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-today-recommendations-dec-2-7187/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T01:45:22.511Z</news:publication_date>
-      <news:title>शेयर बाज़ार में आज इन स्टॉक्स पर रहेगी निवेशकों की नज़र, ब्रोकरेज की रिपोर्ट से मिला संकेत</news:title>
     </news:news>
   </url>
 </urlset>
