@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-passes-away-tribute-0429/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:15:23.882Z</news:publication_date>
+      <news:title>दुनिया ने खोया &apos;ओमाहा का ओरेकल&apos;: वॉरेन बफेट के निधन से गमगीन हुआ ग्लोबल फाइनेंस जगत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sigma-advanced-systems-share-price-analysis-0499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:15:14.380Z</news:publication_date>
+      <news:title>Sigma Advanced Systems: 430% का बंपर रिटर्न देने वाले डिफेंस शेयर में आगे क्या?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kerala-fishermen-insurance-scheme-update-6062/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:55:42.295Z</news:publication_date>
       <news:title>Bloom Energy के शेयरों में तूफानी तेजी: SpaceX के साथ डील की खबर से गदगद हुए निवेशक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atal-pension-yojana-benefits-eligibility-1117/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:55:15.352Z</news:publication_date>
-      <news:title>अटल पेंशन योजना: बिना फॉर्मल जॉब के भी पाएं सरकारी पेंशन, सिर्फ 42 रुपये से शुरुआत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-rally-nifty-fii-inflows-7159/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:51:10.821Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार में 6 साल की सबसे बड़ी तेजी, FII ने झोंके रिकॉर्ड 17.3 अरब डॉलर</news:title>
     </news:news>
   </url>
 </urlset>
