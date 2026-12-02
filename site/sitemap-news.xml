@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-us-dollar-impact-7827/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:00:21.339Z</news:publication_date>
+      <news:title>सोने की चमक क्यों हो रही है फीकी? डॉलर की मजबूती और US जॉब डेटा का क्या है कनेक्शन</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-japan-investment-strategy-impact-9057/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:00:13.189Z</news:publication_date>
+      <news:title>वॉरेन बफेट की जापानी चाल: कैसे एक निवेश ने बदल दी पूरे शेयर बाजार की तस्वीर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-urban-cooperative-bank-licensing-policy-analysis-0552/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:30:23.385Z</news:publication_date>
       <news:title>Anthropic की दमदार रैली के बाद क्या है निवेशकों का मूड? जानें पूरी सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-rupee-impact-0949/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:30:14.718Z</news:publication_date>
-      <news:title>सोना सस्ता, रुपया हुआ मज़बूत: क्या दिसंबर में गोल्ड-सिल्वर में निवेश का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-foreign-exchange-reserves-growth-2026-8121/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:25:21.334Z</news:publication_date>
-      <news:title>भारत का विदेशी मुद्रा भंडार: अप्रैल-सितंबर 2026 में आई 66.8 अरब डॉलर की उछाल</news:title>
     </news:news>
   </url>
 </urlset>
