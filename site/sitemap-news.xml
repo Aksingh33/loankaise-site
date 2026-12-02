@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sip-step-up-investment-strategy-crorepati-5682/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:55:39.069Z</news:publication_date>
+      <news:title>15,000 की SIP और 10% स्टेप-अप: कैसे 14 साल में बनेगा 1 करोड़ का फंड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-gold-price-correction-outlook-3229/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:55:26.929Z</news:publication_date>
+      <news:title>क्या 1 लाख के नीचे जाएगा सोना? MCX पर 31% की गिरावट के बाद निवेशकों की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-economy-7436/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:45:13.944Z</news:publication_date>
       <news:title>RBI का बड़ा कदम: बैंकिंग सिस्टम में नकदी की कमी दूर करने के लिए 1 लाख करोड़ का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reit-invit-dividend-tds-exemption-update-9589/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:40:23.532Z</news:publication_date>
-      <news:title>REIT और InvIT निवेशकों के लिए बड़ी राहत: डिविडेंड पर TDS कटौती का झंझट खत्म</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-ultra-rich-wealth-management-trends-9754/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:40:14.668Z</news:publication_date>
-      <news:title>भारत के अल्ट्रा-रिच निवेशकों के लिए बदल रहा वेल्थ मैनेजमेंट का पूरा खेल</news:title>
     </news:news>
   </url>
 </urlset>
