@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-nbfc-deposit-withdrawal-interest-norms-1203/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:56:24.961Z</news:publication_date>
+      <news:title>एनबीएफसी फिक्स्ड डिपॉजिट प्री-मैच्योर विदड्रॉल पर आरबीआई का बड़ा प्रस्ताव, निवेशकों को मिलेगा 4% तक ब्याज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gift-city-global-investment-strategy-indian-investors-1890/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:55:46.764Z</news:publication_date>
+      <news:title>GIFT City के जरिए ग्लोबल मार्केट में निवेश का मौका, जानिए क्या है पूरी स्ट्रैटेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/treasury-bills-auction-results-investment-guide-1956/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:55:31.542Z</news:publication_date>
       <news:title>2026 में कौन सा प्रीमियम क्रेडिट कार्ड है बेस्ट? HDFC, Axis और Amex की तुलना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/techno-electric-share-price-surge-analysis-1116/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:55:15.099Z</news:publication_date>
-      <news:title>Techno Electric का रॉकेट जैसा उछाल: 12% की तेजी के पीछे का असली गणित समझें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/government-psu-stocks-holding-increase-q2-6653/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:50:20.302Z</news:publication_date>
-      <news:title>सरकारी कंपनियों पर सरकार का दांव: HAL और SAIL समेत इन 10 PSU शेयरों में बढ़ी हिस्सेदारी</news:title>
     </news:news>
   </url>
 </urlset>
