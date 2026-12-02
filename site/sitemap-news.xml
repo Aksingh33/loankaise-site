@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/dodla-dairy-margin-recovery-outlook-6773/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:20:40.656Z</news:publication_date>
+      <news:title>Dodla Dairy के शेयरों में रिकवरी की उम्मीद, क्या दाम बढ़ना मार्जिन के लिए है संजीवनी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/warren-buffett-passes-away-tribute-0429/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T04:00:15.238Z</news:publication_date>
       <news:title>Nifty200 के इन 4 शेयरों में दिखा &apos;White Marubozu&apos; का दम, क्या तेजी के संकेत हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bloom-energy-spacex-deal-ai-data-center-8707/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:55:42.295Z</news:publication_date>
-      <news:title>Bloom Energy के शेयरों में तूफानी तेजी: SpaceX के साथ डील की खबर से गदगद हुए निवेशक</news:title>
     </news:news>
   </url>
 </urlset>
