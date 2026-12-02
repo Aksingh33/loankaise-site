@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bajaj-housing-tata-power-stock-analysis-3083/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:05:47.498Z</news:publication_date>
+      <news:title>Bajaj Housing से Tata Power तक: इन 5 दिग्गज शेयरों पर क्या है एक्सपर्ट्स की राय?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/dollar-rise-impact-indian-market-economy-0592/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:05:26.748Z</news:publication_date>
+      <news:title>मजबूत होता डॉलर और कच्चे तेल की बढ़ती कीमतें, भारतीय बाज़ार के लिए क्या हैं संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-fall-us-dollar-impact-7827/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:45:12.793Z</news:publication_date>
       <news:title>Eicher Motors के शेयरों में हलचल: क्या निवेश का सही समय आ गया है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/income-tax-act-2025-salary-components-explained-9226/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:40:14.699Z</news:publication_date>
-      <news:title>Income Tax Act 2025: सैलरी में क्या-क्या जुड़ेगा? नए नियम में बदल गए 12 घटक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-market-performance-analysis-9927/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:30:23.385Z</news:publication_date>
-      <news:title>Anthropic की दमदार रैली के बाद क्या है निवेशकों का मूड? जानें पूरी सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
