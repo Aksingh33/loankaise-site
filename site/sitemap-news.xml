@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ai-impact-on-india-job-market-2027-0629/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:30:34.336Z</news:publication_date>
+      <news:title>2027 तक बदल जाएगा भारत का जॉब मार्केट: AI के दौर में किन नौकरियों पर है संकट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/financial-services-debt-funds-investment-guide-7190/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:30:23.045Z</news:publication_date>
+      <news:title>फाइनेंशियल सर्विसेज डेट फंड्स: क्या आपके पोर्टफोलियो के लिए हैं सही चुनाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/health-insurance-no-room-rent-limit-explained-2212/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T15:40:29.321Z</news:publication_date>
       <news:title>Air India में बड़ा दांव: सिंगापुर एयरलाइंस करेगी 93.6 करोड़ डॉलर का भारी निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-spacex-space-based-ai-server-9249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:30:14.550Z</news:publication_date>
-      <news:title>Nvidia और SpaceX की नई साझेदारी: अंतरिक्ष में बनेगा AI डेटा सेंटर, बदल जाएगी तकनीक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-2026-bank-holidays-list-india-1918/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:25:17.474Z</news:publication_date>
-      <news:title>दिसंबर में बैंक की छुट्टियों की पूरी लिस्ट: कहीं आपके शहर में तो बंद नहीं है ब्रांच?</news:title>
     </news:news>
   </url>
 </urlset>
