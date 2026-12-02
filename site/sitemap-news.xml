@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-analysis-1020/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:00:34.412Z</news:publication_date>
+      <news:title>शेयर बाज़ार में भारी गिरावट: सेंसेक्स 1000 अंक टूटा, क्या अब निवेश का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-price-trend-analysis-2472/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:00:26.582Z</news:publication_date>
+      <news:title>MCX पर सोने-चांदी में लौटी चमक: क्या डॉलर की मजबूती के बीच निवेश करना सही है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-premium-credit-cards-india-2026-7829/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:55:25.908Z</news:publication_date>
       <news:title>अंतरिक्ष में छिड़ा नया &apos;कोल्ड वॉर&apos;: क्या चीन के नए हथियार से खतरे में है दुनिया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-berkshire-hathaway-success-story-2101/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:55:16.590Z</news:publication_date>
-      <news:title>टेक्सटाइल मिल से दुनिया की सबसे बड़ी निवेश कंपनी तक: वारेन बफेट की बर्कशायर हैथवे का सफर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nps-new-rules-december-1-update-7757/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:50:21.747Z</news:publication_date>
-      <news:title>NPS में बड़ा बदलाव: 1 दिसंबर से बदल जाएंगे निवेश के नियम, जानें क्या होगा असर</news:title>
     </news:news>
   </url>
 </urlset>
