@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-strike-december-3-services-impact-2975/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:51:37.008Z</news:publication_date>
+      <news:title>3 दिसंबर को बैंक हड़ताल: क्या आपके शहर में ब्रांच खुली रहेगी? जानें पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-borrowers-jewellery-auction-risk-7780/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:51:01.728Z</news:publication_date>
+      <news:title>गिरते सोने के भावों से संकट में गोल्ड लोन, क्या नीलाम हो जाएंगे आपके गहने?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bhatia-communications-share-price-surge-q2-results-1236/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:25:32.554Z</news:publication_date>
       <news:title>सोने-चांदी में भारी गिरावट: क्या अभी खरीदना सही है? जानें लेटेस्ट भाव और एक्सपर्ट राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-fall-reasons-2893/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:25:20.974Z</news:publication_date>
-      <news:title>शेयर बाजार में हाहाकार: सेंसेक्स 1100 अंक टूटा, क्या भू-राजनीतिक तनाव बना गिरावट की वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/marico-high-growth-portfolio-strategy-6443/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:21:50.196Z</news:publication_date>
-      <news:title>मैरिको का बड़ा दांव: अगले 1-2 साल में पोर्टफोलियो का आधा हिस्सा होगा इन नए सेक्टर्स का</news:title>
     </news:news>
   </url>
 </urlset>
