@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ipo-market-retail-investor-growth-trends-0991/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T21:15:04.398Z</news:publication_date>
+      <news:title>IPO मार्केट में रिटेल निवेशकों का जलवा: SpaceX और Anthropic ने बदली दुनिया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/goldman-sachs-investment-outlook-2027-strategy-9978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T21:14:55.608Z</news:publication_date>
+      <news:title>निवेशकों के लिए साल 2027 में बदलेगा रिस्क का गणित, गोल्डमैन सैक्स की बड़ी चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-rohit-jain-bond-market-liquidity-5755/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:15:23.703Z</news:publication_date>
       <news:title>शेयर बाजार में गिरावट: क्या इन 15 दिग्गज स्मॉलकैप शेयरों में खरीदारी का मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-investment-failure-lesson-0682/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:15:14.649Z</news:publication_date>
-      <news:title>दुनिया को अलविदा कह गए वॉरेन बफेट: क्या &apos;ओरेकल ऑफ ओमाहा&apos; की सबसे बड़ी हार से निवेशक सबक ले सकते हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-bank-roe-targets-analysis-7875/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:10:21.759Z</news:publication_date>
-      <news:title>Axis Bank की 16-18% RoE की बड़ी महत्वाकांक्षा: क्या निवेशकों के लिए HDFC से बेहतर विकल्प?</news:title>
     </news:news>
   </url>
 </urlset>
