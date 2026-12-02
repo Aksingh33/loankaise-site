@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/marico-high-growth-portfolio-strategy-6443/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:21:50.196Z</news:publication_date>
+      <news:title>मैरिको का बड़ा दांव: अगले 1-2 साल में पोर्टफोलियो का आधा हिस्सा होगा इन नए सेक्टर्स का</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vacant-land-property-tax-penalties-rules-2794/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:20:56.834Z</news:publication_date>
+      <news:title>खाली प्लॉट पर भी लगता है प्रॉपर्टी टैक्स, भुगतान चूके तो जब्त हो सकती है ज़मीन!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/marvell-technology-earnings-stock-market-impact-5881/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:15:25.073Z</news:publication_date>
       <news:title>निवेश जगत के &apos;ओरेकल&apos; वॉरेन बफेट का निधन: एक युग का अंत और उनकी विरासत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-death-obama-tribute-1252/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:15:16.940Z</news:publication_date>
-      <news:title>दुनिया के दिग्गज निवेशक वॉरेन बफे का निधन: ओबामा ने याद किया &apos;ओमाहा के ओरेकल&apos; का सादगी भरा जीवन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/goldman-sachs-spacex-ai-chip-bond-strategy-4764/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:10:28.580Z</news:publication_date>
-      <news:title>AI निवेश की नई रणनीति: डेटा सेंटर बॉन्ड बेचकर स्पेसएक्स चिप डेट क्यों खरीद रहे निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
