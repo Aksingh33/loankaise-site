@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/government-psu-stocks-holding-increase-q2-6653/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:50:20.302Z</news:publication_date>
+      <news:title>सरकारी कंपनियों पर सरकार का दांव: HAL और SAIL समेत इन 10 PSU शेयरों में बढ़ी हिस्सेदारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/zip-bnpl-us-nasdaq-listing-demerger-8597/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:50:12.605Z</news:publication_date>
+      <news:title>Zip का बड़ा दांव: अमेरिकी कारोबार को Nasdaq पर लिस्ट करने की क्या है तैयारी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-rbi-policy-impact-0390/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:45:23.281Z</news:publication_date>
       <news:title>Bajaj Life Insurance का नया Global Fund: अब विदेशी बाज़ारों में निवेश का मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-death-investment-legacy-lessons-1112/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:45:14.969Z</news:publication_date>
-      <news:title>निवेश की दुनिया के &apos;ओरेकल&apos; वॉरेन बफेट का निधन: 158 अरब डॉलर की विरासत और सीख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-investment-risk-apollo-global-warning-9396/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:40:23.121Z</news:publication_date>
-      <news:title>AI में निवेश का है क्रेज? अपोलो ग्लोबल की चेतावनी, कहीं डूब न जाए आपकी मेहनत की कमाई</news:title>
     </news:news>
   </url>
 </urlset>
