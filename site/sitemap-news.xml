@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/property-buying-tips-legal-financial-check-4457/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:45:28.324Z</news:publication_date>
+      <news:title>सपनों का घर या कर्ज का बोझ? प्रॉपर्टी खरीदने से पहले चेक करें ये 7 जरूरी बातें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-liquidity-operation-1-trillion-vrr-9117/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:45:13.944Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: बैंकिंग सिस्टम में नकदी की कमी दूर करने के लिए 1 लाख करोड़ का ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/reit-invit-dividend-tds-exemption-update-9589/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T01:45:22.511Z</news:publication_date>
       <news:title>शेयर बाज़ार में आज इन स्टॉक्स पर रहेगी निवेशकों की नज़र, ब्रोकरेज की रिपोर्ट से मिला संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-comeback-against-us-dollar-4147/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:06:17.623Z</news:publication_date>
-      <news:title>भारतीय रुपये ने की शानदार वापसी, अमेरिकी डॉलर के मुकाबले आया सुधरा हुआ भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crude-oil-prices-israel-iran-tensions-impact-7504/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:05:42.035Z</news:publication_date>
-      <news:title>ईरान-इजराइल तनाव से क्रूड ऑयल में 5% का बड़ा उछाल, भारत में पेट्रोल-डीजल और महंगाई पर पड़ेगा असर</news:title>
     </news:news>
   </url>
 </urlset>
