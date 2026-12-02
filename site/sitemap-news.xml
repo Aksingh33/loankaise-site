@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-bank-roe-targets-analysis-7875/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:10:21.759Z</news:publication_date>
+      <news:title>Axis Bank की 16-18% RoE की बड़ी महत्वाकांक्षा: क्या निवेशकों के लिए HDFC से बेहतर विकल्प?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-wealth-philanthropy-legacy-0019/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:10:13.922Z</news:publication_date>
+      <news:title>वॉरेन बफेट की 99% संपत्ति का क्या होगा? उनकी वसीयत और परोपकार का पूरा सच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/smallcap-midcap-investment-strategy-outlook-8485/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:05:58.970Z</news:publication_date>
       <news:title>निवेश जगत के &apos;ओरेकल&apos; वॉरेन बफेट का निधन: एक युग का अंत, जिसने शेयर बाज़ार को देखने का नज़रिया बदला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hal-share-price-target-jpmorgan-outlook-0215/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:05:34.692Z</news:publication_date>
-      <news:title>HAL Share Price: जेपी मॉर्गन ने बढ़ाया HAL का टारगेट, क्या 6505 रुपये तक जाएगा डिफेंस शेयर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-rbi-policy-crude-oil-0157/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:00:23.539Z</news:publication_date>
-      <news:title>शेयर बाज़ार में सुस्ती के संकेत: क्या RBI की मौद्रिक नीति और कच्चे तेल की बढ़ती कीमतें बिगाड़ेंगी निवेशकों का मूड?</news:title>
     </news:news>
   </url>
 </urlset>
