@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-steel-apl-apollo-deal-update-8264/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:41.974Z</news:publication_date>
+      <news:title>Tata Steel-APL Apollo डील में बड़ा बदलाव: निवेशकों के लिए क्या हैं नए मायने?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/black-box-shares-ai-stock-analysis-0228/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:14.212Z</news:publication_date>
+      <news:title>Black Box Shares: AI का जादू या डेटा सेंटर का दम? जानिए क्यों रॉकेट बना यह स्टॉक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-burden-3806/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:35:21.314Z</news:publication_date>
       <news:title>निवेश के जादूगर वॉरेन बफेट का निधन: उनकी 5 स्वर्णिम सीख जो बदल देगी आपकी ट्रेडिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/motilal-oswal-top-stock-picks-december-9765/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:35:13.403Z</news:publication_date>
-      <news:title>दिसंबर में मालामाल करेंगे ये 25 स्टॉक्स: मोतीलाल ओसवाल की &apos;टॉप पिक्स&apos; लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-legacy-investing-lessons-8172/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:30:21.967Z</news:publication_date>
-      <news:title>निवेश जगत का &apos;ओरेकल&apos; शांत हुआ: वॉरेन बफेट की विरासत और उनसे सीखने वाली बातें</news:title>
     </news:news>
   </url>
 </urlset>
