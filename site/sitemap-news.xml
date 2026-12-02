@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-rohit-jain-bond-market-liquidity-5755/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:32:59.654Z</news:publication_date>
+      <news:title>बॉंड मार्केट का दायरा बढ़ाना काफी नहीं, RBI ने दिए गहरी तरलता पर जोर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/goa-bank-holiday-december-3-rbi-calendar-6500/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:10:40.655Z</news:publication_date>
+      <news:title>3 दिसंबर को गोवा में बैंक क्यों रहेंगे बंद? RBI हॉलिडे कैलेंडर की पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/paytm-stake-sale-resilient-antfin-deal-2187/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:10:21.759Z</news:publication_date>
       <news:title>Axis Bank की 16-18% RoE की बड़ी महत्वाकांक्षा: क्या निवेशकों के लिए HDFC से बेहतर विकल्प?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-wealth-philanthropy-legacy-0019/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:10:13.922Z</news:publication_date>
-      <news:title>वॉरेन बफेट की 99% संपत्ति का क्या होगा? उनकी वसीयत और परोपकार का पूरा सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/smallcap-midcap-investment-strategy-outlook-8485/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:05:22.230Z</news:publication_date>
-      <news:title>Smallcap और Midcap में निवेश का सही मौका? जानिए क्यों अभी भी मजबूत है फंडामेंटल</news:title>
     </news:news>
   </url>
 </urlset>
