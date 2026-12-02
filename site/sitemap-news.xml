@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bhatia-communications-share-price-surge-q2-results-1236/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:46:54.709Z</news:publication_date>
+      <news:title>Bhatia Communications के शेयरों में तूफानी तेजी, मुनाफे में 100% से ज्यादा का उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/encube-ethicals-ipo-radhakishan-damani-investment-1011/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:46:46.122Z</news:publication_date>
+      <news:title>Encube Ethicals IPO: राधाकिशन दमानी समेत बड़े दिग्गजों ने लगाया दांव, क्या आपको भी करना चाहिए निवेश?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/amitabh-kant-ev-policy-delhi-model-hybrids-4406/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:21:50.196Z</news:publication_date>
       <news:title>मैरिको का बड़ा दांव: अगले 1-2 साल में पोर्टफोलियो का आधा हिस्सा होगा इन नए सेक्टर्स का</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vacant-land-property-tax-penalties-rules-2794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:20:56.834Z</news:publication_date>
-      <news:title>खाली प्लॉट पर भी लगता है प्रॉपर्टी टैक्स, भुगतान चूके तो जब्त हो सकती है ज़मीन!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/marvell-technology-earnings-stock-market-impact-5881/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:15:29.457Z</news:publication_date>
-      <news:title>Marvell के शेयर में 4% की गिरावट: शानदार नतीजों के बाद भी क्यों डरे निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
