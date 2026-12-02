@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/china-space-weapon-test-global-security-impact-1880/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:55:25.908Z</news:publication_date>
+      <news:title>अंतरिक्ष में छिड़ा नया &apos;कोल्ड वॉर&apos;: क्या चीन के नए हथियार से खतरे में है दुनिया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-berkshire-hathaway-success-story-2101/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:55:16.590Z</news:publication_date>
+      <news:title>टेक्सटाइल मिल से दुनिया की सबसे बड़ी निवेश कंपनी तक: वारेन बफेट की बर्कशायर हैथवे का सफर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nps-new-rules-december-1-update-7757/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:51:22.646Z</news:publication_date>
       <news:title>Varun Beverages ने SEBI के साथ निपटाया डिस्क्लोज़र मामला, चुकाए 22 लाख रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/paytm-meesho-lenskart-block-deals-softbank-9095/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:50:44.089Z</news:publication_date>
-      <news:title>Paytm, Meesho और Lenskart में बड़े ब्लॉक डील, निवेशकों ने निकाले 5,400 करोड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-transparent-margin-models-liquidity-planning-9357/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:46:14.797Z</news:publication_date>
-      <news:title>SEBI का नया प्लान: मार्जिन मॉडल में पारदर्शिता से निवेशकों को मिलेगी बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>
