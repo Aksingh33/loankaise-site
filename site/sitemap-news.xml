@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-today-market-update-2762/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:26:06.466Z</news:publication_date>
+      <news:title>सोने की कीमतों में भारी गिरावट, 24 कैरेट गोल्ड हुआ सस्ता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hsbc-india-launches-apple-pay-service-0838/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:25:14.921Z</news:publication_date>
+      <news:title>Apple Pay का विस्तार: अब HSBC कार्ड होल्डर्स भी उठा सकेंगे डिजिटल पेमेंट का फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tata-mf-gold-silver-investment-strategy-6957/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:20:21.290Z</news:publication_date>
       <news:title>वॉरेन बफेट: &apos;ओमाहा के ओरेकल&apos; की वो ऐतिहासिक निवेश यात्रा जिसने बदल दी दुनिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-passes-away-investment-legacy-8621/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:20:12.661Z</news:publication_date>
-      <news:title>वॉरन बफेट का निधन: निवेश की दुनिया के &apos;ओमाहा के जादूगर&apos; की अनमोल विरासत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fast-ds-foreign-assets-disclosure-deadline-8978/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:15:43.033Z</news:publication_date>
-      <news:title>FAST-DS 2026: क्या आपने विदेश में छिपाई है संपत्ति? 31 दिसंबर तक ऐसे करें खुलासा</news:title>
     </news:news>
   </url>
 </urlset>
