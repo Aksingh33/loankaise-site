@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-dollar-impact-9891/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:00:23.207Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में गिरावट: क्या डॉलर की मजबूती और फेड के फैसलों का असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty200-stocks-white-marubozu-pattern-analysis-9847/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:00:15.238Z</news:publication_date>
+      <news:title>Nifty200 के इन 4 शेयरों में दिखा &apos;White Marubozu&apos; का दम, क्या तेजी के संकेत हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bloom-energy-spacex-deal-ai-data-center-8707/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T02:00:13.189Z</news:publication_date>
       <news:title>वॉरेन बफेट की जापानी चाल: कैसे एक निवेश ने बदल दी पूरे शेयर बाजार की तस्वीर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-urban-cooperative-bank-licensing-policy-analysis-0552/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T01:55:24.461Z</news:publication_date>
-      <news:title>RBI की नई अर्बन को-ऑपरेटिव बैंक लाइसेंसिंग पॉलिसी क्यों पड़ सकती है ठंडी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/blackrock-outlook-india-stock-market-investment-0622/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T01:55:15.519Z</news:publication_date>
-      <news:title>BlackRock का बड़ा दावा: भारतीय शेयर बाज़ार में निवेश का सही समय, जानें क्यों है भरोसा</news:title>
     </news:news>
   </url>
 </urlset>
