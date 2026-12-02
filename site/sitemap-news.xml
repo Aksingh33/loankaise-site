@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/amitabh-kant-ev-policy-delhi-model-hybrids-4406/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:46:07.961Z</news:publication_date>
+      <news:title>हбриड गाड़ियों पर समय न गंवाएं, सीधे EV अपनाएं: अमिताभ कांत की बड़ी सलाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/alia-bhatt-parenting-philosophy-raha-4590/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:45:39.420Z</news:publication_date>
+      <news:title>आलिया भट्ट ने शेयर की पेरेंटिंग फिलॉसफी, बताया कैसे बना रहीं बेटी राहा को आत्मनिर्भर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/share-market-crash-sensex-nifty-investor-loss-8976/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T05:15:29.457Z</news:publication_date>
       <news:title>Marvell के शेयर में 4% की गिरावट: शानदार नतीजों के बाद भी क्यों डरे निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-legacy-investing-lessons-9455/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:15:13.614Z</news:publication_date>
-      <news:title>निवेश के &apos;ओरेकल&apos; वॉरेन बफे का निधन: दुनिया ने खोया संयम और सादगी का सबसे बड़ा गुरु</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-today-market-update-2192/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:11:26.426Z</news:publication_date>
-      <news:title>सोने की कीमतों में भारी गिरावट, जानिए 24K और 22K गोल्ड के नए रेट</news:title>
     </news:news>
   </url>
 </urlset>
