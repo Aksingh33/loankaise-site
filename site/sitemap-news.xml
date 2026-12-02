@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-investment-advice-market-crash-2604/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:40:16.291Z</news:publication_date>
+      <news:title>शेयर बाजार में गिरावट का है डर? वॉरेन बफेट की ये सलाह बचा सकती है आपका पोर्टफोलियो</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-swp-scheme-retirement-monthly-income-9444/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T03:35:16.300Z</news:publication_date>
       <news:title>EPL Ltd में बड़े निवेशकों का दांव: FII और DII ने बढ़ाई हिस्सेदारी, क्या है वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-impact-on-india-job-market-2027-0629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:30:34.336Z</news:publication_date>
-      <news:title>2027 तक बदल जाएगा भारत का जॉब मार्केट: AI के दौर में किन नौकरियों पर है संकट?</news:title>
     </news:news>
   </url>
 </urlset>
