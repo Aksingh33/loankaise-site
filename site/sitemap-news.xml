@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-december-correction-analysis-6272/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:30:19.746Z</news:publication_date>
+      <news:title>दिसंबर में शेयर बाजार की सुस्त शुरुआत: निफ्टी ऑटो और बैंकिंग शेयरों में क्यों दिखी घबराहट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-strike-december-3-impact-on-services-7749/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:30:11.645Z</news:publication_date>
+      <news:title>3 दिसंबर को बैंक हड़ताल: क्या आपका काम अटकेगा? जानें किन बैंकों पर होगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-cerebras-partnership-ai-stock-surge-8945/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:26:26.315Z</news:publication_date>
       <news:title>Axis Bank Q4FY27 तक मार्जिन सुधार की उम्मीद, AI से ₹1,000 करोड़ बचत का टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nomura-raises-india-gdp-growth-forecast-9491/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:25:45.706Z</news:publication_date>
-      <news:title>Nomura ने बढ़ाई भारत की GDP ग्रोथ का अनुमान, FY27 में 7.5% रहने की उम्मीद</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nithin-kamath-india-economy-growth-indicators-9289/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:21:13.504Z</news:publication_date>
-      <news:title>भारतीय अर्थव्यवस्था में नई जान: नितिन कामथ ने किन 8 संकेतों से पकड़ी रिकवरी?</news:title>
     </news:news>
   </url>
 </urlset>
