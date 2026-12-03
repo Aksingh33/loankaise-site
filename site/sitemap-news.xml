@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/salesforce-shares-crash-q3-earnings-outlook-3122/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:01:17.289Z</news:publication_date>
+      <news:title>Salesforce Shares Crash: Q3 नतीजे शानदार फिर भी क्यों टूटे शेयर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-israel-fta-talks-jerusalem-trade-9936/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:00:55.104Z</news:publication_date>
+      <news:title>भारत-इजराइल फ्री ट्रेड एग्रीमेंट: जेरूसलम में होने वाली हैं आर-पार की व्यापारिक चर्चाएं</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/salesforce-stock-falls-q4-guidance-0727/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:01:57.030Z</news:publication_date>
       <news:title>RBI ने बदला थर्ड-पार्टी मॉडल वैलिडेशन नियम, AI तकनीक के लिए कड़े सुरक्षा उपाय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-stocks-fall-rbi-rules-1090/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:56:24.957Z</news:publication_date>
-      <news:title>गोल्ड लोन शेयरों में गिरावट की असल वजह, क्या बदल गए हैं अप्रैल के नियम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-23-hours-trading-indian-investors-7525/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:55:51.625Z</news:publication_date>
-      <news:title>US Stock Market 23 Hours Trading: अमेरिकी शेयर बाज़ार में अब 23 घंटे ट्रेडिंग, भारतीय निवेशकों को क्या फायदा?</news:title>
     </news:news>
   </url>
 </urlset>
