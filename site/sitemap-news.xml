@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-us-job-report-impact-9316/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:35:22.720Z</news:publication_date>
+      <news:title>सोने की कीमतों में स्थिरता और चांदी में तेजी: क्या अमेरिकी नौकरियों के आंकड़े बदलेंगे ट्रेंड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bse-sebi-approval-msci-india-derivatives-9610/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:35:14.382Z</news:publication_date>
+      <news:title>BSE को मिला SEBI का बड़ा तोहफा: MSCI इंडिया डेरिवेटिव्स से बदलेगी बाजार की चाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/1-crore-fd-monthly-interest-income-tax-calculation-4958/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:11:08.282Z</news:publication_date>
       <news:title>भारतीय डेट और बॉन्ड मार्केट में सुधार की सख्त जरूरत: RBI डिप्टी गवर्नर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/special-loan-schemes-for-doctors-healthcare-professionals-7883/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:05:21.402Z</news:publication_date>
-      <news:title>डॉक्टरों के लिए खास लोन: SBI से DCB तक, क्लिनिक और मेडिकल इक्विपमेंट के लिए मिल रही भारी फंडिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-december-mpc-meeting-loan-emi-impact-9240/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:05:13.059Z</news:publication_date>
-      <news:title>RBI MPC बैठक: क्या दिसंबर में बढ़ेगी रेपो रेट? होम और कार लोन की EMI पर होगा ये असर</news:title>
     </news:news>
   </url>
 </urlset>
