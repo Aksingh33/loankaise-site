@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-90-10-investment-rule-5801/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:51:40.918Z</news:publication_date>
+      <news:title>वॉरेन बफेट का 90/10 फॉर्मूला: आम निवेशक कैसे बनाएं मोटा फंड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/morgan-stanley-raises-nse-target-price-3228/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:50:58.217Z</news:publication_date>
+      <news:title>मॉर्गन स्टैनली ने NSE के शेयरों पर बढ़ाया भरोसा, टारगेट प्राइस में 20% का इजाफा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-eases-privately-listed-invits-conversion-rules-7072/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:30:18.843Z</news:publication_date>
       <news:title>हेल्थकेयर में बड़ा बदलाव: 616 मिलियन डॉलर के म्युनिसिपल बॉन्ड से बदलेगा नशा मुक्ति केंद्रों का मालिकाना हक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/loan-guarantor-risks-cibil-score-impact-0583/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:25:24.782Z</news:publication_date>
-      <news:title>लोन गारंटर बनने से पहले 100 बार सोचें: क्या आपका सिबिल स्कोर खतरे में है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/what-are-strips-bonds-investment-guide-7926/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:25:15.365Z</news:publication_date>
-      <news:title>सरकारी बॉन्ड के टुकड़ों से होगी तगड़ी कमाई: क्या हैं STRIPS और कैसे ₹10,000 से करें निवेश?</news:title>
     </news:news>
   </url>
 </urlset>
