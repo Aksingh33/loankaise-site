@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-market-3882/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:00:27.312Z</news:publication_date>
+      <news:title>अमेरिकी डॉलर ने तोड़ा 21 महीने का रिकॉर्ड: भारतीय निवेशकों और बाजार पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-us-jobs-data-impact-3490/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:00:19.795Z</news:publication_date>
+      <news:title>सोने की चमक क्यों हुई कम? अमेरिकी जॉब डेटा और फेडरल रिजर्व की चाल का असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ai-national-emergency-bernie-sanders-warning-1920/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:45:12.855Z</news:publication_date>
       <news:title>विजय केडिया के 10 इन्वेस्टमेंट रूल्स: Gen Z के लिए दौलत बनाने का नया मंत्र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-investment-advice-market-crash-2604/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:40:16.291Z</news:publication_date>
-      <news:title>शेयर बाजार में गिरावट का है डर? वॉरेन बफेट की ये सलाह बचा सकती है आपका पोर्टफोलियो</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-swp-scheme-retirement-monthly-income-9444/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:35:23.191Z</news:publication_date>
-      <news:title>EPFO की नई SWP योजना: रिटायरमेंट के बाद हर महीने मिलेगी पेंशन, जानें क्या है सरकार का प्लान</news:title>
     </news:news>
   </url>
 </urlset>
