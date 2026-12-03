@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nse-share-price-target-axis-capital-6521/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:50:32.416Z</news:publication_date>
+      <news:title>NSE के शेयरों में 41% उछाल की उम्मीद? दिग्गज ब्रोकरेज ने दी &apos;Add&apos; रेटिंग</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-stock-market-rbi-policy-outlook-1401/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:50:20.654Z</news:publication_date>
+      <news:title>शेयर बाजार में आज तेजी के संकेत, RBI की पॉलिसी से पहले निवेशकों की नजरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-shares-drop-china-chip-export-scrutiny-7083/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:30:27.080Z</news:publication_date>
       <news:title>Nvidia के CEO जेनसेन हुआंग का बड़ा बयान: जासूसी के आरोपों पर तोड़ी चुप्पी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/swiggy-nifty500-stocks-rsi-momentum-signal-0561/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:30:14.978Z</news:publication_date>
-      <news:title>Swiggy समेत इन 4 शेयरों में दिखा तेजी का दम, RSI के संकेतों से निवेशक उत्साहित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-today-market-update-2762/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:26:06.466Z</news:publication_date>
-      <news:title>सोने की कीमतों में भारी गिरावट, 24 कैरेट गोल्ड हुआ सस्ता</news:title>
     </news:news>
   </url>
 </urlset>
