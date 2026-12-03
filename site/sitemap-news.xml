@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-december-mpc-meeting-repo-rate-impact-0052/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:06:54.353Z</news:publication_date>
+      <news:title>RBI की दिसंबर MPC बैठक: क्या फिर बढ़ेगा रेपो रेट और कितना पड़ेगा EMI पर असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/american-eagle-shares-fall-womens-denim-8287/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:06:04.570Z</news:publication_date>
+      <news:title>American Eagle के शेयरों में 10% की बड़ी गिरावट, डेनिम कारोबार की कमजोरी बनी वजह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jioblackrock-advantage-world-equity-fund-gift-city-2424/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T02:28:02.455Z</news:publication_date>
       <news:title>Gold-Silver Price Today: चांदी में 2% की बड़ी उछाल, क्या अमेरिकी नौकरियों के आंकड़े तय करेंगे अगली चाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/encube-ethicals-ipo-analysis-review-5800/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T01:34:30.523Z</news:publication_date>
-      <news:title>Encube Ethicals IPO: सोफ्रामिसिन बनाने वाली कंपनी का ₹2,830 करोड़ का आईपीओ, क्या निवेश करना है सही फैसला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-market-tech-stocks-impact-analysis-5014/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T01:19:19.587Z</news:publication_date>
-      <news:title>ग्लोबल मार्केट में टेक शेयरों की सुस्ती: क्या भारतीय बाजार पर भी दिखेगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
