@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/epfo-e-nomination-online-process-pf-account-5910/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:06:39.962Z</news:publication_date>
+      <news:title>EPFO ई-नॉमिनेशन: पीएफ खाते में नॉमिनी जोड़ना क्यों है ज़रूरी और क्या है ऑनलाइन तरीका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nri-parents-financial-health-check-2027-1742/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:05:46.467Z</news:publication_date>
+      <news:title>विदेश में रहने वाले NRI इस बात का रखें ध्यान, बुजुर्ग माता-पिता के लिए 2027 से पहले करें ये 5 वित्तीय और स्वास्थ्य जांच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-universal-banks-licensing-amendment-guidelines-2026-4209/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:00:15.511Z</news:publication_date>
       <news:title>Shoppers Stop की प्रीमियम रणनीति: क्या महंगे ब्रांड्स से बढ़ेगी कंपनी की कमाई?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/luxury-second-home-investment-himalayas-guide-8157/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:55:22.044Z</news:publication_date>
-      <news:title>लग्जरी सेकंड होम: क्या हिमालय की गोद में निवेश करना है मुनाफे का सौदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-falling-below-200-day-moving-average-8363/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:55:13.140Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी हलचल: ये 7 दिग्गज स्टॉक्स अपने 200-DMA के नीचे फिसले</news:title>
     </news:news>
   </url>
 </urlset>
