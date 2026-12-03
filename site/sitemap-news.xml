@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/maharashtra-fda-seizes-protein-supplements-herbalife-8168/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:26:42.493Z</news:publication_date>
+      <news:title>महाराष्ट्र FDA का बड़ा एक्शन: 108 करोड़ के सप्लीमेंट्स और हर्बल प्रोडक्ट्स ज़ब्त</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/meta-shares-fall-eu-probe-financial-scams-8684/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:25:34.644Z</news:publication_date>
+      <news:title>मेटा पर मंडराया भारी जुर्माने का खतरा, EU की सख्ती से शेयरों में जोरदार गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ppf-vs-nsc-investment-limits-tax-benefits-0159/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:05:15.168Z</news:publication_date>
       <news:title>शेयर बाजार में गिरावट के बीच इन 3 स्टॉक्स में दिख रहे मुनाफे के संकेत, एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-market-3882/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:00:27.312Z</news:publication_date>
-      <news:title>अमेरिकी डॉलर ने तोड़ा 21 महीने का रिकॉर्ड: भारतीय निवेशकों और बाजार पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-us-jobs-data-impact-3490/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:00:19.795Z</news:publication_date>
-      <news:title>सोने की चमक क्यों हुई कम? अमेरिकी जॉब डेटा और फेडरल रिजर्व की चाल का असर</news:title>
     </news:news>
   </url>
 </urlset>
