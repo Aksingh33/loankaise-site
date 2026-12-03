@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-direct-nri-oci-demat-account-remote-opening-0187/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:11:15.277Z</news:publication_date>
+      <news:title>Axis Direct लाया एनआरआई और ओसीआई निवेशकों के लिए बड़ा अपडेट, अब सिर्फ 2 दिन में खुलेगा डीमैट अकाउंट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-home-loan-emi-impact-5874/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:10:40.136Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: होम लोन की EMI पर आ सकता है भारी बोझ, जानिए जेब पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-stock-all-time-high-market-trend-8985/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:10:32.919Z</news:publication_date>
       <news:title>वॉल स्ट्रीट में भारी गिरावट: एन्विडिया शेयर टूटे और जेनसेन हुआंग की गवाही पर टिकी निवेशकों की निगाहें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-december-mpc-meeting-repo-rate-impact-0052/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:06:54.353Z</news:publication_date>
-      <news:title>RBI की दिसंबर MPC बैठक: क्या फिर बढ़ेगा रेपो रेट और कितना पड़ेगा EMI पर असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/american-eagle-shares-fall-womens-denim-8287/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:06:04.570Z</news:publication_date>
-      <news:title>American Eagle के शेयरों में 10% की बड़ी गिरावट, डेनिम कारोबार की कमजोरी बनी वजह</news:title>
     </news:news>
   </url>
 </urlset>
