@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/saafe-ai-tool-loan-risk-assessment-3713/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:26:08.139Z</news:publication_date>
+      <news:title>चेन्नई की फिनटेक फर्म Saafe ने लॉन्च किया AI टूल, लोन फ्रॉड और रिस्क पर लगेगी लगाम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-shares-rally-nasdaq-ipo-recovery-0415/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:25:36.280Z</news:publication_date>
+      <news:title>एन्थ्रॉफिक (Anthropic) के शेयरों में तूफानी तेजी, आईपीओ प्राइस से 48% ऊपर पहुंचे दाम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-warning-on-overseas-investing-risks-9511/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:25:34.644Z</news:publication_date>
       <news:title>मेटा पर मंडराया भारी जुर्माने का खतरा, EU की सख्ती से शेयरों में जोरदार गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ppf-vs-nsc-investment-limits-tax-benefits-0159/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:22:04.478Z</news:publication_date>
-      <news:title>PPF vs NSC: क्या एक साथ दोनों में कर सकते हैं निवेश? जानिए ब्याज और टैक्स नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/trent-mm-irfc-stock-market-expert-advice-1734/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:20:36.186Z</news:publication_date>
-      <news:title>Trent और M&amp;M पर क्या है एक्सपर्ट्स की राय? शेयर बाज़ार में निवेश से पहले जानें</news:title>
     </news:news>
   </url>
 </urlset>
