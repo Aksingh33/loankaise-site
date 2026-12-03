@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/aditya-bsl-corporate-bond-fund-review-9382/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:37:33.089Z</news:publication_date>
+      <news:title>Aditya BSL Corporate Bond Fund: क्या आपके पोर्टफोलियो के लिए है सही?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-prediction-mcx-us-fed-meeting-6755/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:37:11.845Z</news:publication_date>
+      <news:title>US Fed Meeting से तय होगी सोने की चाल, MCX Gold ₹1.5 लाख जाएगा या गिरेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rohit-bhagat-new-ceo-of-flipkart-1974/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:45:14.772Z</news:publication_date>
       <news:title>शेयर बाजार का हाल: MTAR Technologies समेत ये 4 स्टॉक्स VWAP के नीचे फिसले, क्या है संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-hike-investment-strategy-9220/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:40:22.937Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में जोरदार उछाल: क्या अब निवेश करने का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/suraksha-diagnostic-stock-block-deal-impact-9781/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:40:13.569Z</news:publication_date>
-      <news:title>Suraksha Diagnostic में ब्लॉक डील का असर: 11% लुढ़का शेयर, क्या निवेशकों को डरना चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
