@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gemini-edibles-madhur-iron-sebi-ipo-approval-1321/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:41:14.954Z</news:publication_date>
+      <news:title>Gemini Edibles और Madhur Iron को SEBI की हरी झंडी, जल्द आएंगे IPO</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/coinbase-shares-plunge-bitcoin-low-ai-fears-7668/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:40:31.835Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन में बड़ी गिरावट और कॉइनबेस शेयर 12% लुढ़के</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/aditya-bsl-corporate-bond-fund-review-9382/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:50:13.227Z</news:publication_date>
       <news:title>Crompton Greaves के CFO का इस्तीफा, शेयर में 9% की बड़ी गिरावट; क्या यह निवेश का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itat-ruling-jewellers-income-tax-dispute-0744/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:45:24.446Z</news:publication_date>
-      <news:title>ITAT का ज्वैलर्स को बड़ा राहत: अब 60% टैक्स के दायरे से बाहर होगा सरप्लस स्टॉक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mtar-technologies-stocks-vwap-analysis-1059/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:45:14.772Z</news:publication_date>
-      <news:title>शेयर बाजार का हाल: MTAR Technologies समेत ये 4 स्टॉक्स VWAP के नीचे फिसले, क्या है संकेत?</news:title>
     </news:news>
   </url>
 </urlset>
