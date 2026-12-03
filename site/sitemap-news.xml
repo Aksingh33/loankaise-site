@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-crashes-below-54k-crypto-market-8942/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:26:32.623Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन टूटा और 54 हजार डॉलर से नीचे फिसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-news-6347/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:26:02.892Z</news:publication_date>
+      <news:title>Cellecor Gadgets Share Price: BSE मेनबोर्ड लिस्टिंग की मंजूरी से सेलकोर्स गैजेट्स के शेयरों में जोरदार तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-price-crash-falls-to-53500-september-2024-low-1386/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:35:14.382Z</news:publication_date>
       <news:title>BSE को मिला SEBI का बड़ा तोहफा: MSCI इंडिया डेरिवेटिव्स से बदलेगी बाजार की चाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/1-crore-fd-monthly-interest-income-tax-calculation-4958/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:30:29.292Z</news:publication_date>
-      <news:title>1 करोड़ की FD पर हर महीने कितनी होगी कमाई? टैक्स कटने के बाद हाथ में आएगा इतना पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-investment-lessons-india-1224/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:30:17.244Z</news:publication_date>
-      <news:title>निवेश के जादूगर वॉरेन बफेट का निधन: भारतीय निवेशकों के लिए उनकी सीख क्यों है अनमोल</news:title>
     </news:news>
   </url>
 </urlset>
