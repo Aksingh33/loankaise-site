@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tvs-group-family-dispute-shareholders-impact-2699/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:15:27.220Z</news:publication_date>
+      <news:title>TVS ग्रुप में पारिवारिक कलह: वेणु श्रीनिवासन के उत्तराधिकार पर क्यों मचा है घमासान?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-stock-market-today-stocks-in-focus-9304/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:15:17.855Z</news:publication_date>
+      <news:title>शेयर बाजार में आज बड़ी रिकवरी की उम्मीद, BSE और Brigade Enterprises समेत इन स्टॉक्स पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-stock-picks-brokerage-recommendations-today-1508/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T07:10:19.835Z</news:publication_date>
       <news:title>केरल के मछुआरों के लिए बड़ी खुशखबरी: समुद्र में काम के दौरान अब मिलेगा ₹5 लाख का लाइफ कवर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-reasons-sensex-nifty-7312/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:05:11.062Z</news:publication_date>
-      <news:title>शेयर बाजार में हाहाकार: सेंसेक्स-निफ्टी में बड़ी गिरावट के पीछे के 5 बड़े कारण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/groww-market-share-nse-investor-activity-0101/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:00:23.633Z</news:publication_date>
-      <news:title>शेयर बाजार में Groww का दबदबा: 13.6 करोड़ निवेशकों का सच और ट्रेडर्स की कमी</news:title>
     </news:news>
   </url>
 </urlset>
