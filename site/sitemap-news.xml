@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hal-lt-defence-sector-outlook-2027-1652/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:05:25.328Z</news:publication_date>
+      <news:title>डिफेंस सेक्टर में बड़ा उछाल: HAL और L&amp;T के लिए 2027 में क्या हैं बड़े संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-trading-tips-divis-labs-srf-9256/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:05:15.168Z</news:publication_date>
+      <news:title>शेयर बाजार में गिरावट के बीच इन 3 स्टॉक्स में दिख रहे मुनाफे के संकेत, एक्सपर्ट की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-market-3882/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:55:26.929Z</news:publication_date>
       <news:title>क्या 1 लाख के नीचे जाएगा सोना? MCX पर 31% की गिरावट के बाद निवेशकों की चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-economy-7436/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:45:21.058Z</news:publication_date>
-      <news:title>रुपये में बड़ी गिरावट: क्या डॉलर की मजबूती और RBI के फैसले से बढ़ेगा आपका खर्च?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vijay-kedia-investing-rules-gen-z-8832/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:45:12.855Z</news:publication_date>
-      <news:title>विजय केडिया के 10 इन्वेस्टमेंट रूल्स: Gen Z के लिए दौलत बनाने का नया मंत्र</news:title>
     </news:news>
   </url>
 </urlset>
