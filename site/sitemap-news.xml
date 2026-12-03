@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-policy-indian-government-bonds-rally-9074/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:56:42.961Z</news:publication_date>
+      <news:title>RBI Policy से पहले भारतीय सरकारी बॉन्ड मार्केट में तेजी, निवेशकों की लौटी दिलचस्पी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stocks-nvidia-ceo-senate-testimony-0369/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:55:34.412Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में सुस्ती, एनवीडिया सीईओ के अमेरिकी सीनेट में बयान पर निवेशकों की नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/warren-buffett-90-10-investment-rule-5801/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:50:15.242Z</news:publication_date>
       <news:title>RBI की दिसंबर MPC बैठक: क्या रेपो रेट में फिर होगी बढ़ोतरी? आपकी EMI पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-drop-analysis-market-outlook-3391/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:30:26.893Z</news:publication_date>
-      <news:title>Bitcoin का फिसलता ग्राफ: क्या $60,000 के नीचे जाना क्रिप्टो निवेशकों के लिए बड़ी चेतावनी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/healthcare-nonprofit-municipal-bond-deal-1461/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:30:18.843Z</news:publication_date>
-      <news:title>हेल्थकेयर में बड़ा बदलाव: 616 मिलियन डॉलर के म्युनिसिपल बॉन्ड से बदलेगा नशा मुक्ति केंद्रों का मालिकाना हक</news:title>
     </news:news>
   </url>
 </urlset>
