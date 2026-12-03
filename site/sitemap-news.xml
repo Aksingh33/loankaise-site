@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-drop-analysis-market-outlook-3391/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:30:26.893Z</news:publication_date>
+      <news:title>Bitcoin का फिसलता ग्राफ: क्या $60,000 के नीचे जाना क्रिप्टो निवेशकों के लिए बड़ी चेतावनी है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/healthcare-nonprofit-municipal-bond-deal-1461/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:30:18.843Z</news:publication_date>
+      <news:title>हेल्थकेयर में बड़ा बदलाव: 616 मिलियन डॉलर के म्युनिसिपल बॉन्ड से बदलेगा नशा मुक्ति केंद्रों का मालिकाना हक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/loan-guarantor-risks-cibil-score-impact-0583/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T07:40:13.484Z</news:publication_date>
       <news:title>DEE Development के शेयरों में रॉकेट जैसी तेजी, 5% अपर सर्किट के पीछे की ये है बड़ी वजह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-bond-market-liquidity-reform-plans-8301/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:35:21.844Z</news:publication_date>
-      <news:title>भारतीय बॉन्ड मार्केट में सुधार की तैयारी: RBI डिप्टी गवर्नर रोहित जैन ने बताई बड़ी चुनौती</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/matangi-rubber-ipo-subscription-gmp-update-8734/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:35:13.132Z</news:publication_date>
-      <news:title>Matangi Rubber IPO: दूसरे दिन ही निवेशकों की भारी भीड़, जानें क्या है GMP और अलॉटमेंट का हाल</news:title>
     </news:news>
   </url>
 </urlset>
