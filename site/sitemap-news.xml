@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/port-authority-1-billion-muni-bond-deal-1083/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:07:49.393Z</news:publication_date>
+      <news:title>पोर्ट अथॉरिटी के 1.1 अरब डॉलर के म्युनिसिपल बॉन्ड पर निवेशकों का भारी उत्साह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/crypto-market-value-plunges-below-2-trillion-5306/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:10:36.160Z</news:publication_date>
       <news:title>पोस्ट ऑफिस स्मॉल सेविंग्स योजनाओं के नियम में बड़ा बदलाव, 1 अप्रैल 2027 से लागू होगी नई प्रक्रिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-e-nomination-online-process-pf-account-5910/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:06:39.962Z</news:publication_date>
-      <news:title>EPFO ई-नॉमिनेशन: पीएफ खाते में नॉमिनी जोड़ना क्यों है ज़रूरी और क्या है ऑनलाइन तरीका?</news:title>
     </news:news>
   </url>
 </urlset>
