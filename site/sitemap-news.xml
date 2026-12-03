@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ndtv-indian-of-the-year-2026-startup-nominees-6642/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:51:32.826Z</news:publication_date>
+      <news:title>NDTV इंडियन ऑफ़ द ईयर 2026: भारत के इन 5 दमदार स्टार्टअप्स पर टिकी निगाहें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-us-senate-testimony-8656/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:50:45.080Z</news:publication_date>
+      <news:title>Nvidia CEO जेन्सेन हुआंग ने अमेरिकी सीनेट में अपने रिश्ते पर क्या कहा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/travel-insurance-premium-difference-flight-passengers-6263/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T15:51:48.490Z</news:publication_date>
       <news:title>बढ़ती महंगाई और संभावित रेपो रेट हाइक का म्यूचुअल फंड पोर्टफोलियो पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/madhusudan-kela-multibagger-stocks-portfolio-0947/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T06:52:14.153Z</news:publication_date>
-      <news:title>दिग्गज निवेशक मधुसूदन केला के पोर्टफोलियो के ये 2 मल्टीबैगर शेयर, जिन्होंने निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/how-to-invest-in-commercial-real-estate-via-reits-2276/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T06:52:06.212Z</news:publication_date>
-      <news:title>बिना प्रॉपर्टी खरीदे कमर्शियल रियल एस्टेट से कमाई का मौका, जानें REITs क्या हैं?</news:title>
     </news:news>
   </url>
 </urlset>
