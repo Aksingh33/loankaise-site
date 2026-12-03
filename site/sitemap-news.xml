@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-mpc-meeting-repo-rate-impact-market-5845/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:24:40.274Z</news:publication_date>
+      <news:title>RBI की MPC बैठक से पहले शेयर बाजार में हलचल, क्या 50bps की बढ़ोतरी से गिरेगा निफ्टी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/eternal-shares-jefferies-buy-rating-analysis-3495/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:24:29.839Z</news:publication_date>
+      <news:title>Eternal Shares: जेफरीज ने दिया &apos;BUY&apos; रेटिंग, क्या 51% के शानदार रिटर्न के बाद भी है कमाई का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/one-nation-one-kyc-ckycrr-2-0-update-5918/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:00:14.212Z</news:publication_date>
       <news:title>Black Box Shares: AI का जादू या डेटा सेंटर का दम? जानिए क्यों रॉकेट बना यह स्टॉक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-burden-3806/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:55:47.854Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: क्या फिर बढ़ने वाली है आपके होम और कार लोन की EMI?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/history-of-cheques-in-india-rbi-report-3309/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:55:17.967Z</news:publication_date>
-      <news:title>चेक का 250 साल पुराना सफर: 1770 में शुरू हुआ यह सिस्टम आज भी है बैंकिंग की जान</news:title>
     </news:news>
   </url>
 </urlset>
