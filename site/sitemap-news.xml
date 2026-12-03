@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/goldman-sachs-ai-taking-american-jobs-3998/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:46:28.446Z</news:publication_date>
+      <news:title>अब सचमुच अमेरिकन नौकरियां खाने लगा है AI? गोल्डमैन सैक्स की बड़ी रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shareholder-perks-discounts-stocks-worth-buying-8675/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:45:53.226Z</news:publication_date>
+      <news:title>शेयरधारकों को फ्री बर्गर, होटल स्टे और डिस्काउंट देने वाले स्टॉक्स क्या वाकई खरीदने लायक हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-cross-border-fx-transaction-transparency-rules-0593/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:45:50.599Z</news:publication_date>
       <news:title>म्यूचुअल फंड में निवेश का नया ट्रेंड: फ्लेक्सी-कैप ने खींचे सबसे ज्यादा पैसे, पर रिटर्न में स्मॉल-कैप आगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-personal-loan-interest-rates-banks-7497/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:42:22.878Z</news:publication_date>
-      <news:title>कम ब्याज दर पर पर्सनल लोन चाहिए? बैंक चुनने से पहले जान लें ये ज़रूरी बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tiger-logistics-share-price-falls-solar-order-4638/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:40:50.450Z</news:publication_date>
-      <news:title>टाइगर लॉजिस्टिक्स शेयर में 22.50 करोड़ के सोलर ऑर्डर के बाद भी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
