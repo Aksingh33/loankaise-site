@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/blue-cloud-softech-shares-ai-order-rally-0838/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:36:15.390Z</news:publication_date>
+      <news:title>IT शेयरों में बिकवाली के बीच ब्लू क्लाउड सोफ़टेक में क्यों आया 14% का उछाल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/travel-insurance-medical-cover-claims-importance-1741/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:35:38.024Z</news:publication_date>
+      <news:title>विदेश यात्रा पर जा रहे हैं? ट्रैवल इंश्योरेंस का मेडिकल कवर बचा सकता है लाखों का खर्च</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fast-ds-scheme-2026-foreign-assets-itr-3601/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:35:38.696Z</news:publication_date>
       <news:title>One Nation One KYC: वित्त मंत्रालय के 5 बड़े बदलाव, अब बार-बार वेरिफिकेशन का झंझट होगा खत्म</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/beml-bags-767-crore-defence-order-stock-rally-2699/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:31:17.891Z</news:publication_date>
-      <news:title>BEML को मिला ₹767 करोड़ का रक्षा ऑर्डर, स्वदेशी माइन बूरियर से चमके शेयर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-seizes-herbalife-supplements-0818/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:30:47.209Z</news:publication_date>
-      <news:title>महाराजा FDA की बड़ी कार्रवाई: हर्बललाइफ के 96 करोड़ से ज्यादा के प्रोडक्ट्स ज़ब्त</news:title>
     </news:news>
   </url>
 </urlset>
