@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-cross-border-fx-transaction-transparency-rules-0593/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:41:04.472Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: क्रॉस-बॉर्डर और फॉरेक्स ट्रांजैक्शन अब होंगे ज्यादा पारदर्शी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sip-calculator-app-for-beginners-investment-guide-0830/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:40:36.023Z</news:publication_date>
+      <news:title>SIP Calculator का सही इस्तेमाल कैसे करें? जानें निवेश से पहले हर इनपुट फील्ड की पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/blue-cloud-softech-shares-ai-order-rally-0838/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:40:50.450Z</news:publication_date>
       <news:title>टाइगर लॉजिस्टिक्स शेयर में 22.50 करोड़ के सोलर ऑर्डर के बाद भी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-january-peak-investment-strategy-7167/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:36:41.284Z</news:publication_date>
-      <news:title>जनवरी के पीक से 31% टूटा सोना: क्या मौजूदा गिरावट में निवेश करना सही है या बढ़ेगा जोखिम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/one-nation-one-kyc-finance-ministry-changes-3087/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:35:38.696Z</news:publication_date>
-      <news:title>One Nation One KYC: वित्त मंत्रालय के 5 बड़े बदलाव, अब बार-बार वेरिफिकेशन का झंझट होगा खत्म</news:title>
     </news:news>
   </url>
 </urlset>
