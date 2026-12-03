@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-january-peak-investment-strategy-7167/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:36:41.284Z</news:publication_date>
+      <news:title>जनवरी के पीक से 31% टूटा सोना: क्या मौजूदा गिरावट में निवेश करना सही है या बढ़ेगा जोखिम?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/one-nation-one-kyc-finance-ministry-changes-3087/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:35:38.696Z</news:publication_date>
+      <news:title>One Nation One KYC: वित्त मंत्रालय के 5 बड़े बदलाव, अब बार-बार वेरिफिकेशन का झंझट होगा खत्म</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/beml-bags-767-crore-defence-order-stock-rally-2699/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:15:17.855Z</news:publication_date>
       <news:title>शेयर बाजार में आज बड़ी रिकवरी की उम्मीद, BSE और Brigade Enterprises समेत इन स्टॉक्स पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-stock-picks-brokerage-recommendations-today-1508/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:10:25.802Z</news:publication_date>
-      <news:title>शेयर बाजार में आज किन स्टॉक्स पर दांव लगाएं? ब्रोकरेज की इन टॉप पिक्स पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holiday-panaji-december-st-francis-xavier-feast-9689/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:10:15.227Z</news:publication_date>
-      <news:title>3 दिसंबर को बैंक बंद या खुले? पणजी में सेंट फ्रांसिस जेवियर फीस्ट पर बैंकिंग अपडेट</news:title>
     </news:news>
   </url>
 </urlset>
