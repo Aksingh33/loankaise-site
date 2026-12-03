@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/one-nation-one-kyc-ckycrr-2-0-update-5918/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:16:20.168Z</news:publication_date>
+      <news:title>One Nation, One KYC: अब बार-बार नहीं देना होगा दस्तावेज, CKYCRR 2.0 लाएगा बड़ा बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-legacy-indian-investors-impact-4594/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:16:08.757Z</news:publication_date>
+      <news:title>वॉरेन बफेट: भारत में निवेश तो नहीं किया, पर करोड़ों निवेशकों की सोच बदल दी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-opening-bell-sensex-nifty-update-9983/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T08:55:17.967Z</news:publication_date>
       <news:title>चेक का 250 साल पुराना सफर: 1770 में शुरू हुआ यह सिस्टम आज भी है बैंकिंग की जान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-strike-december-3-services-impact-2975/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:51:37.008Z</news:publication_date>
-      <news:title>3 दिसंबर को बैंक हड़ताल: क्या आपके शहर में ब्रांच खुली रहेगी? जानें पूरी जानकारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-borrowers-jewellery-auction-risk-7780/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:51:01.728Z</news:publication_date>
-      <news:title>गिरते सोने के भावों से संकट में गोल्ड लोन, क्या नीलाम हो जाएंगे आपके गहने?</news:title>
     </news:news>
   </url>
 </urlset>
