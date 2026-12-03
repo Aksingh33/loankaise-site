@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-hike-investment-strategy-9220/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:40:22.937Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में जोरदार उछाल: क्या अब निवेश करने का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/suraksha-diagnostic-stock-block-deal-impact-9781/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:40:13.569Z</news:publication_date>
+      <news:title>Suraksha Diagnostic में ब्लॉक डील का असर: 11% लुढ़का शेयर, क्या निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-us-job-report-impact-9316/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:18:04.415Z</news:publication_date>
       <news:title>इंडेक्स फंड में निवेश का सही समय: क्या वाकई एक्टिव फंड्स से बेहतर है पैसिव स्ट्रैटेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-investment-tips-jio-infosys-ntpc-3428/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:11:16.637Z</news:publication_date>
-      <news:title>बाजार की गिरावट में भी मुनाफे का मौका: वेंचुरा सिक्योरिटीज के ये 3 दमदार शेयर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-deputy-governor-bond-market-liquidity-3730/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:11:08.282Z</news:publication_date>
-      <news:title>भारतीय डेट और बॉन्ड मार्केट में सुधार की सख्त जरूरत: RBI डिप्टी गवर्नर</news:title>
     </news:news>
   </url>
 </urlset>
