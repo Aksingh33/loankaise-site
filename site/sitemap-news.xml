@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-universal-banks-licensing-amendment-guidelines-2026-4209/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:01:17.982Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला, स्मॉल फाइनेंस बैंकों के यूनिवर्सल बैंक बनने का रास्ता साफ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vip-industries-400-crore-rights-issue-9426/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:00:43.989Z</news:publication_date>
+      <news:title>VIP Industries का ₹400 करोड़ जुटाने का प्लान, लगेजमेकर शेयरholders के लिए क्या है बड़ा दांव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-policy-indian-government-bonds-rally-9074/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:55:13.140Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी हलचल: ये 7 दिग्गज स्टॉक्स अपने 200-DMA के नीचे फिसले</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-nbfc-fd-rules-impact-9876/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:50:24.086Z</news:publication_date>
-      <news:title>NBFC में FD कराने वालों के लिए RBI का बड़ा बदलाव: मैच्योरिटी और प्री-मैच्योर विड्रॉल के नियम बदलेंगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-december-mpc-meeting-repo-rate-hike-9559/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:50:15.242Z</news:publication_date>
-      <news:title>RBI की दिसंबर MPC बैठक: क्या रेपो रेट में फिर होगी बढ़ोतरी? आपकी EMI पर असर</news:title>
     </news:news>
   </url>
 </urlset>
