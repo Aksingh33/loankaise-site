@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-opening-bell-sensex-nifty-update-9983/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:00:23.832Z</news:publication_date>
+      <news:title>शेयर बाजार में आज जोरदार तेजी: सेंसेक्स 500 अंक उछला, निफ्टी 25,800 के पार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shoppers-stop-premium-sales-strategy-analysis-0849/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:00:15.511Z</news:publication_date>
+      <news:title>Shoppers Stop की प्रीमियम रणनीति: क्या महंगे ब्रांड्स से बढ़ेगी कंपनी की कमाई?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/luxury-second-home-investment-himalayas-guide-8157/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T08:51:01.728Z</news:publication_date>
       <news:title>गिरते सोने के भावों से संकट में गोल्ड लोन, क्या नीलाम हो जाएंगे आपके गहने?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bhatia-communications-share-price-surge-q2-results-1236/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:46:54.709Z</news:publication_date>
-      <news:title>Bhatia Communications के शेयरों में तूफानी तेजी, मुनाफे में 100% से ज्यादा का उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/encube-ethicals-ipo-radhakishan-damani-investment-1011/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:46:46.122Z</news:publication_date>
-      <news:title>Encube Ethicals IPO: राधाकिशन दमानी समेत बड़े दिग्गजों ने लगाया दांव, क्या आपको भी करना चाहिए निवेश?</news:title>
     </news:news>
   </url>
 </urlset>
