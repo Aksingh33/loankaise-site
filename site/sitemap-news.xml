@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-crash-falls-to-53500-september-2024-low-1386/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:20:55.714Z</news:publication_date>
+      <news:title>बिटकॉइन में 9% की भारी गिरावट, कीमत लुढ़ककर $53,500 पर पहुंची; क्या$65,000 तक वापसी मुमकिन?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/senior-citizen-savings-scheme-interest-calculation-3111/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:20:27.978Z</news:publication_date>
+      <news:title>Senior Citizen Savings Scheme: 10 लाख रुपये के निवेश पर कितनी मिलेगी तिमाही ब्याज?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/navneet-education-stocks-hit-52-week-low-2947/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:30:17.244Z</news:publication_date>
       <news:title>निवेश के जादूगर वॉरेन बफेट का निधन: भारतीय निवेशकों के लिए उनकी सीख क्यों है अनमोल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-mpc-meeting-repo-rate-impact-market-5845/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:24:40.274Z</news:publication_date>
-      <news:title>RBI की MPC बैठक से पहले शेयर बाजार में हलचल, क्या 50bps की बढ़ोतरी से गिरेगा निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/eternal-shares-jefferies-buy-rating-analysis-3495/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:24:29.839Z</news:publication_date>
-      <news:title>Eternal Shares: जेफरीज ने दिया &apos;BUY&apos; रेटिंग, क्या 51% के शानदार रिटर्न के बाद भी है कमाई का मौका?</news:title>
     </news:news>
   </url>
 </urlset>
