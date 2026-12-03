@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-stock-all-time-high-market-trend-8985/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:06:54.000Z</news:publication_date>
+      <news:title>Anthropic Stock: एंथ्रोपिक का शेयर ऑल-टाइम हाई के बेहद करीब, टेक शेयरों में क्यों मची है खलबली?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nsa-cybersecurity-warning-crowdstrike-cloudflare-stocks-2061/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:05:27.550Z</news:publication_date>
+      <news:title>NSA की चेतावनी के बाद क्राउडस्ट्राइक और क्लाउडफ्लेयर के शेयरों में क्यों आया उछाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/salesforce-shares-crash-q3-earnings-outlook-3122/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:06:04.570Z</news:publication_date>
       <news:title>American Eagle के शेयरों में 10% की बड़ी गिरावट, डेनिम कारोबार की कमजोरी बनी वजह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jioblackrock-advantage-world-equity-fund-gift-city-2424/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:03:16.550Z</news:publication_date>
-      <news:title>JioBlackRock का GIFT City फंड लॉन्च, अब ग्लोबल मार्केट में ऐसे करें निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-eases-third-party-model-validation-ai-rules-1735/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:01:57.030Z</news:publication_date>
-      <news:title>RBI ने बदला थर्ड-पार्टी मॉडल वैलिडेशन नियम, AI तकनीक के लिए कड़े सुरक्षा उपाय</news:title>
     </news:news>
   </url>
 </urlset>
