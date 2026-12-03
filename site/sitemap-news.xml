@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ai-national-emergency-bernie-sanders-warning-1920/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:55:26.054Z</news:publication_date>
+      <news:title>क्या AI है देश के लिए बड़ा खतरा? बर्नी सैंडर्स की चेतावनी से सहमे टेक दिग्गज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/quant-mutual-fund-silver-investment-outlook-8502/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:55:15.899Z</news:publication_date>
+      <news:title>Quant Mutual Fund की चांदी पर बड़ी दांव: क्या अब कीमती धातुओं में निवेश का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nse-share-price-target-axis-capital-6521/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:35:23.191Z</news:publication_date>
       <news:title>EPFO की नई SWP योजना: रिटायरमेंट के बाद हर महीने मिलेगी पेंशन, जानें क्या है सरकार का प्लान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-extends-restrictions-nasik-jilha-mahila-bank-8250/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:35:12.027Z</news:publication_date>
-      <news:title>नाशिक जिला महिला विकास सहकारी बैंक पर RBI की सख्ती बरकरार, जानें ग्राहकों के लिए क्या हैं नए निर्देश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-spy-allegations-clarification-3436/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:30:27.080Z</news:publication_date>
-      <news:title>Nvidia के CEO जेनसेन हुआंग का बड़ा बयान: जासूसी के आरोपों पर तोड़ी चुप्पी</news:title>
     </news:news>
   </url>
 </urlset>
