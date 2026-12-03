@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-india-investment-strategy-analysis-9995/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:20:23.235Z</news:publication_date>
+      <news:title>वॉरेन बफेट ने भारत के बढ़ते बाज़ार से क्यों बनाई दूरी? जानिए निवेश की कड़वी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-stock-market-buffett-indicator-analysis-8883/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:20:15.181Z</news:publication_date>
+      <news:title>क्या भारतीय शेयर बाज़ार में आ गया है बबल? 134% पर पहुंचा बफेट इंडिकेटर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tvs-group-family-dispute-shareholders-impact-2699/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T07:15:23.882Z</news:publication_date>
       <news:title>दुनिया ने खोया &apos;ओमाहा का ओरेकल&apos;: वॉरेन बफेट के निधन से गमगीन हुआ ग्लोबल फाइनेंस जगत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sigma-advanced-systems-share-price-analysis-0499/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:15:14.380Z</news:publication_date>
-      <news:title>Sigma Advanced Systems: 430% का बंपर रिटर्न देने वाले डिफेंस शेयर में आगे क्या?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kerala-fishermen-insurance-scheme-update-6062/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:10:19.835Z</news:publication_date>
-      <news:title>केरल के मछुआरों के लिए बड़ी खुशखबरी: समुद्र में काम के दौरान अब मिलेगा ₹5 लाख का लाइफ कवर</news:title>
     </news:news>
   </url>
 </urlset>
