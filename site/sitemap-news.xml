@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jioblackrock-advantage-world-equity-fund-gift-city-2424/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:03:16.550Z</news:publication_date>
+      <news:title>JioBlackRock का GIFT City फंड लॉन्च, अब ग्लोबल मार्केट में ऐसे करें निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-eases-third-party-model-validation-ai-rules-1735/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:01:57.030Z</news:publication_date>
+      <news:title>RBI ने बदला थर्ड-पार्टी मॉडल वैलिडेशन नियम, AI तकनीक के लिए कड़े सुरक्षा उपाय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-loan-stocks-fall-rbi-rules-1090/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T01:19:19.587Z</news:publication_date>
       <news:title>ग्लोबल मार्केट में टेक शेयरों की सुस्ती: क्या भारतीय बाजार पर भी दिखेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-market-retail-investor-growth-trends-0991/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:15:04.398Z</news:publication_date>
-      <news:title>IPO मार्केट में रिटेल निवेशकों का जलवा: SpaceX और Anthropic ने बदली दुनिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/goldman-sachs-investment-outlook-2027-strategy-9978/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:14:55.608Z</news:publication_date>
-      <news:title>निवेशकों के लिए साल 2027 में बदलेगा रिस्क का गणित, गोल्डमैन सैक्स की बड़ी चेतावनी</news:title>
     </news:news>
   </url>
 </urlset>
