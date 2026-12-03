@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/navneet-education-stocks-hit-52-week-low-2947/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:16:28.237Z</news:publication_date>
+      <news:title>नवनीत एजुकेशन समेत इन 7 शेयरों में भारी गिरावट, 52-वीक लो पर पहुंचे स्टॉक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/warren-buffett-lessons-for-indian-investors-0939/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:15:46.471Z</news:publication_date>
+      <news:title>वारेन बफेट के इन 4 गुरुमंत्रों से समझें भारतीय शेयर बाज़ार में पैसे कमाने का सही तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/long-term-wealth-creation-stock-market-strategy-4649/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:24:29.839Z</news:publication_date>
       <news:title>Eternal Shares: जेफरीज ने दिया &apos;BUY&apos; रेटिंग, क्या 51% के शानदार रिटर्न के बाद भी है कमाई का मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/one-nation-one-kyc-ckycrr-2-0-update-5918/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:16:20.168Z</news:publication_date>
-      <news:title>One Nation, One KYC: अब बार-बार नहीं देना होगा दस्तावेज, CKYCRR 2.0 लाएगा बड़ा बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-legacy-indian-investors-impact-4594/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T04:16:08.757Z</news:publication_date>
-      <news:title>वॉरेन बफेट: भारत में निवेश तो नहीं किया, पर करोड़ों निवेशकों की सोच बदल दी</news:title>
     </news:news>
   </url>
 </urlset>
