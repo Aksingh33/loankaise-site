@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-eases-privately-listed-invits-conversion-rules-7072/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:47:52.113Z</news:publication_date>
+      <news:title>SEBI का बड़ा फैसला: प्राइवेट InvITs को पब्लिक में बदलना हुआ आसान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mutual-fund-inflows-flexi-vs-small-cap-2026-5480/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:45:50.599Z</news:publication_date>
+      <news:title>म्यूचुअल फंड में निवेश का नया ट्रेंड: फ्लेक्सी-कैप ने खींचे सबसे ज्यादा पैसे, पर रिटर्न में स्मॉल-कैप आगे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-personal-loan-interest-rates-banks-7497/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:25:15.365Z</news:publication_date>
       <news:title>सरकारी बॉन्ड के टुकड़ों से होगी तगड़ी कमाई: क्या हैं STRIPS और कैसे ₹10,000 से करें निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-india-investment-strategy-analysis-9995/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:20:23.235Z</news:publication_date>
-      <news:title>वॉरेन बफेट ने भारत के बढ़ते बाज़ार से क्यों बनाई दूरी? जानिए निवेश की कड़वी सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-buffett-indicator-analysis-8883/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:20:15.181Z</news:publication_date>
-      <news:title>क्या भारतीय शेयर बाज़ार में आ गया है बबल? 134% पर पहुंचा बफेट इंडिकेटर</news:title>
     </news:news>
   </url>
 </urlset>
