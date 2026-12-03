@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796321845274-h7vb",
+    "slug": "interest-rates-impact-gold-equity-debt-funds-0394",
+    "url": "/news/interest-rates-impact-gold-equity-debt-funds-0394/",
+    "title": "ब्याज दरें बढ़ने पर सोना, शेयर बाज़ार और डेट फंड्स पर क्या होता है असर?",
+    "subtitle": "ब्याज दरों में उतार-चढ़ाव का आपके पोर्टफोलियो और निवेश रिटर्न पर सीधा असर पड़ता है, जानें सही रणनीति।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/interest-rates-impact-gold-equity-debt-funds-0394.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-03T18:17:25.274Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796321801951-g0g8",
+    "slug": "rbi-repo-rate-journey-covid-to-inflation-0189",
+    "url": "/news/rbi-repo-rate-journey-covid-to-inflation-0189/",
+    "title": "साल 2020 से अब तक कैसे बदला RBI का रेपो रेट? जानिए महामारी से लेकर महंगाई तक का सफर",
+    "subtitle": "कोरोना काल की राहत से लेकर महंगाई पर काबू पाने तक, जानिए पिछले कुछ सालों में आरबीआई के ब्याज दरों में हुए बड़े बदलावों का पूरा इतिहास।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-journey-covid-to-inflation-0189.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-03T18:16:41.949Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796321475280-af0n",
     "slug": "axis-direct-nri-oci-demat-account-remote-opening-0187",
     "url": "/news/axis-direct-nri-oci-demat-account-remote-opening-0187/",

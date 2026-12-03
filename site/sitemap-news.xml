@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/interest-rates-impact-gold-equity-debt-funds-0394/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:17:25.274Z</news:publication_date>
+      <news:title>ब्याज दरें बढ़ने पर सोना, शेयर बाज़ार और डेट फंड्स पर क्या होता है असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-journey-covid-to-inflation-0189/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:16:41.949Z</news:publication_date>
+      <news:title>साल 2020 से अब तक कैसे बदला RBI का रेपो रेट? जानिए महामारी से लेकर महंगाई तक का सफर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/axis-direct-nri-oci-demat-account-remote-opening-0187/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:15:58.212Z</news:publication_date>
       <news:title>Kisan Vikas Patra: सरकार ने KVP ब्याज दरों पर लिया बड़ा फैसला, इतने महीनों में डबल होगा पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-raid-protein-powder-seizure-1882/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:11:06.148Z</news:publication_date>
-      <news:title>ऑनलाइन मंगाते हैं प्रोटीन पाउडर? महाराष्ट्र FDA की बड़ी कार्रवाई में 108 करोड़ का स्टॉक जब्त</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-stocks-fall-nvidia-jensen-huang-8527/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:10:32.919Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट में भारी गिरावट: एन्विडिया शेयर टूटे और जेनसेन हुआंग की गवाही पर टिकी निवेशकों की निगाहें</news:title>
     </news:news>
   </url>
 </urlset>
