@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crypto-market-value-plunges-below-2-trillion-5306/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:30:31.141Z</news:publication_date>
+      <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन में बड़ी गिरावट से बाजार $2 ट्रिलियन के नीचे फिसला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-circular-financing-unwind-fed-rate-hike-9615/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:06:39.962Z</news:publication_date>
       <news:title>EPFO ई-नॉमिनेशन: पीएफ खाते में नॉमिनी जोड़ना क्यों है ज़रूरी और क्या है ऑनलाइन तरीका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nri-parents-financial-health-check-2027-1742/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:05:46.467Z</news:publication_date>
-      <news:title>विदेश में रहने वाले NRI इस बात का रखें ध्यान, बुजुर्ग माता-पिता के लिए 2027 से पहले करें ये 5 वित्तीय और स्वास्थ्य जांच</news:title>
     </news:news>
   </url>
 </urlset>
