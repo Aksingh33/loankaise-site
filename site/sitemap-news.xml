@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-circular-financing-unwind-fed-rate-hike-9615/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:15:49.894Z</news:publication_date>
+      <news:title>Nvidia की सर्कुलर फाइनेंसिंग में बदलाव से US मार्केट में हड़कंप, अमेरिकी फेडरल रिजर्व पर होगा बड़ा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/defence-stocks-investment-us-vs-india-9497/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:05:46.467Z</news:publication_date>
       <news:title>विदेश में रहने वाले NRI इस बात का रखें ध्यान, बुजुर्ग माता-पिता के लिए 2027 से पहले करें ये 5 वित्तीय और स्वास्थ्य जांच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-universal-banks-licensing-amendment-guidelines-2026-4209/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:01:17.982Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला, स्मॉल फाइनेंस बैंकों के यूनिवर्सल बैंक बनने का रास्ता साफ</news:title>
     </news:news>
   </url>
 </urlset>
