@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-strict-norms-universal-bank-license-7586/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:52:21.624Z</news:publication_date>
+      <news:title>यूनिवर्सल बैंक लाइसेंस पर RBI के सख्त नियम, क्या स्मॉल फाइनेंस बैंक कर पाएंगे मुकाबला?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/inflation-impact-on-mutual-fund-portfolio-3459/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:51:48.490Z</news:publication_date>
+      <news:title>बढ़ती महंगाई और संभावित रेपो रेट हाइक का म्यूचुअल फंड पोर्टफोलियो पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/madhusudan-kela-multibagger-stocks-portfolio-0947/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T16:10:40.655Z</news:publication_date>
       <news:title>3 दिसंबर को गोवा में बैंक क्यों रहेंगे बंद? RBI हॉलिडे कैलेंडर की पूरी जानकारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/paytm-stake-sale-resilient-antfin-deal-2187/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:05:45.534Z</news:publication_date>
-      <news:title>Paytm में विजय शेखर शर्मा की कंपनी बेचने जा रही है 1.98% हिस्सेदारी, ब्लॉक डील से जुड़े बड़े पहलू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reit-invit-dividend-tds-relief-cbdt-rule-9228/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:05:23.080Z</news:publication_date>
-      <news:title>REIT और InvIT निवेशकों के लिए बड़ी राहत: डिविडेंड पर अब नहीं कटेगा TDS, जानें नया नियम</news:title>
     </news:news>
   </url>
 </urlset>
