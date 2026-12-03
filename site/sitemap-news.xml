@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/defence-stocks-investment-us-vs-india-9497/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:05:34.288Z</news:publication_date>
+      <news:title>डिफेंस शेयरों में भारी तेजी के बीच क्या अमेरिकी रक्षा स्टॉक दे सकते हैं बेहतर रिटर्न?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-wilful-defaulters-draft-directions-2026-4135/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:01:17.982Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला, स्मॉल फाइनेंस बैंकों के यूनिवर्सल बैंक बनने का रास्ता साफ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vip-industries-400-crore-rights-issue-9426/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:00:43.989Z</news:publication_date>
-      <news:title>VIP Industries का ₹400 करोड़ जुटाने का प्लान, लगेजमेकर शेयरholders के लिए क्या है बड़ा दांव?</news:title>
     </news:news>
   </url>
 </urlset>
