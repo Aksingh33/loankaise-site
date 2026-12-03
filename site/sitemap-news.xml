@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-warning-on-overseas-investing-risks-9511/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:21:04.600Z</news:publication_date>
+      <news:title>विदेशी शेयरों में निवेश करने से पहले हो जाएं सावधान, सेबी ने दी बड़ी चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/large-cap-mutual-funds-november-2026-performance-7781/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:20:32.486Z</news:publication_date>
+      <news:title>नवंबर 2026 में लार्ज-कैप म्यूचुअल फंड्स का दबदबा, मीरा एसेट और डीएसपी ने किया टॉप</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/interest-rates-impact-gold-equity-debt-funds-0394/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T16:20:36.186Z</news:publication_date>
       <news:title>Trent और M&amp;M पर क्या है एक्सपर्ट्स की राय? शेयर बाज़ार में निवेश से पहले जानें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-eases-forex-risk-reserve-norms-msme-1065/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:17:05.210Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: MSME सेक्टर को फॉरेक्स रिस्क रिजर्व नियमों से मिली बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kisan-vikas-patra-interest-rate-doubling-period-3017/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T16:15:58.212Z</news:publication_date>
-      <news:title>Kisan Vikas Patra: सरकार ने KVP ब्याज दरों पर लिया बड़ा फैसला, इतने महीनों में डबल होगा पैसा</news:title>
     </news:news>
   </url>
 </urlset>
