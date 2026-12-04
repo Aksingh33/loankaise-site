@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796398918088-reto",
+    "slug": "prudent-corporate-mutual-fund-aum-milestone-3005",
+    "url": "/news/prudent-corporate-mutual-fund-aum-milestone-3005/",
+    "title": "Prudent Corporate का बड़ा कारनामा: 1.5 लाख करोड़ के AUM के साथ रचा इतिहास",
+    "subtitle": "म्यूचुअल फंड डिस्ट्रीब्यूशन के क्षेत्र में प्रूडेंट कॉरपोरेट की यह उपलब्धि भारतीय निवेशकों के बढ़ते भरोसे को दर्शाती है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/prudent-corporate-mutual-fund-aum-milestone-3005.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T15:41:58.086Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796398834648-dfdx",
+    "slug": "rbi-account-aggregator-framework-expansion-9861",
+    "url": "/news/rbi-account-aggregator-framework-expansion-9861/",
+    "title": "RBI का बड़ा फैसला: अब जॉइंट और कॉर्पोरेट अकाउंट्स भी जुड़ेंगे अकाउंट एग्रीगेटर फ्रेमवर्क से",
+    "subtitle": "आरबीआई के इस नए कदम से लोन लेने की प्रक्रिया आसान होगी और वित्तीय डेटा शेयरिंग का दायरा बढ़ेगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-account-aggregator-framework-expansion-9861.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T15:40:34.648Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796398541248-e19h",
     "slug": "mumbai-chemist-overcharging-fda-action-7636",
     "url": "/news/mumbai-chemist-overcharging-fda-action-7636/",

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/prudent-corporate-mutual-fund-aum-milestone-3005/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:41:58.086Z</news:publication_date>
+      <news:title>Prudent Corporate का बड़ा कारनामा: 1.5 लाख करोड़ के AUM के साथ रचा इतिहास</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-account-aggregator-framework-expansion-9861/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:40:34.648Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: अब जॉइंट और कॉर्पोरेट अकाउंट्स भी जुड़ेंगे अकाउंट एग्रीगेटर फ्रेमवर्क से</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mumbai-chemist-overcharging-fda-action-7636/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T07:55:16.004Z</news:publication_date>
       <news:title>सोने-चांदी में भारी गिरावट: क्या अमेरिकी डेटा के बाद और सस्ता होगा पीली धातु?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-impact-9908/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T05:45:03.599Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: होम लोन की EMI बढ़ेगी या बढ़ेगा टेन्योर? जानें क्या करें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-2026-impact-9783/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T05:44:54.480Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: रेपो रेट बढ़कर 6% हुआ, जीडीपी ग्रोथ का अनुमान भी बढ़ाया</news:title>
     </news:news>
   </url>
 </urlset>
