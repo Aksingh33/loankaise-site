@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796374526200-lu58",
+    "slug": "rbi-repo-rate-hike-fd-interest-rates-impact-0062",
+    "url": "/news/rbi-repo-rate-hike-fd-interest-rates-impact-0062/",
+    "title": "RBI Repo Rate Hike: 50 बेसिस पॉइंट्स की बढ़ोतरी के बाद क्या बढ़ेंगी FD की ब्याज दरें?",
+    "subtitle": "रिजर्व बैंक के इस बड़े फैसले का आपके बैंक डिपॉजिट और निवेश पर क्या असर पड़ेगा, जानिए विस्तार से।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-hike-fd-interest-rates-impact-0062.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T08:55:26.200Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796373614404-vlky",
+    "slug": "bitcoin-crash-ai-quantum-computing-risks-9094",
+    "url": "/news/bitcoin-crash-ai-quantum-computing-risks-9094/",
+    "title": "क्रिप्टो मार्केट में हाहाकार: बिटकॉइन $50,000 के नीचे, क्या AI और क्वांटम कंप्यूटिंग है बड़ी वजह?",
+    "subtitle": "क्रिप्टो बाजार का कुल मार्केट कैप 2 साल में पहली बार $2 ट्रिलियन के नीचे गिरा, निवेशकों में 'एक्सट्रीम फियर' का माहौल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bitcoin-crash-ai-quantum-computing-risks-9094.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T08:40:14.404Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796373322361-6hik",
     "slug": "recurring-deposit-goal-based-investing-india-8201",
     "url": "/news/recurring-deposit-goal-based-investing-india-8201/",

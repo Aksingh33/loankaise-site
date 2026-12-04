@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-interest-rates-impact-0062/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:55:26.200Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: 50 बेसिस पॉइंट्स की बढ़ोतरी के बाद क्या बढ़ेंगी FD की ब्याज दरें?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-crash-ai-quantum-computing-risks-9094/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:40:14.404Z</news:publication_date>
+      <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन $50,000 के नीचे, क्या AI और क्वांटम कंप्यूटिंग है बड़ी वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/recurring-deposit-goal-based-investing-india-8201/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:10:40.136Z</news:publication_date>
       <news:title>RBI Repo Rate Hike: होम लोन की EMI पर आ सकता है भारी बोझ, जानिए जेब पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-all-time-high-market-trend-8985/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:06:54.000Z</news:publication_date>
-      <news:title>Anthropic Stock: एंथ्रोपिक का शेयर ऑल-टाइम हाई के बेहद करीब, टेक शेयरों में क्यों मची है खलबली?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nsa-cybersecurity-warning-crowdstrike-cloudflare-stocks-2061/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:05:27.550Z</news:publication_date>
-      <news:title>NSA की चेतावनी के बाद क्राउडस्ट्राइक और क्लाउडफ्लेयर के शेयरों में क्यों आया उछाल?</news:title>
     </news:news>
   </url>
 </urlset>
