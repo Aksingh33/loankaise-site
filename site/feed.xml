@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:02:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:07:38 GMT</lastBuildDate>
+    <item>
+      <title>Nasdaq-100 में Anthropic की एंट्री: क्या AI शेयरों के लिए नया दौर शुरू हो गया है?</title>
+      <link>https://loankaise.in/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:07:34 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>Claude बनाने वाली कंपनी Anthropic का Nasdaq-100 में शामिल होना निवेशकों के लिए बड़े बदलाव का संकेत है।</description>
+    </item>
+    <item>
+      <title>बैंकिंग सेक्टर के लिए बड़ा ऐलान, जनरल पर्पस बॉन्ड से जुटा सकेंगे फंड</title>
+      <link>https://loankaise.in/news/banks-general-purpose-bonds-funding-option-4384/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/banks-general-purpose-bonds-funding-option-4384/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:06:10 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>भारतीय बैंकों को अपनी वित्तीय जरूरतों को पूरा करने के लिए मिला एक नया और शानदार विकल्प।</description>
+    </item>
     <item>
       <title>RBI का नया बॉन्ड फ्रेमवर्क: अब बैंक आसानी से जुटा सकेंगे फंड, जानिए क्या है पूरी योजना</title>
       <link>https://loankaise.in/news/rbi-new-bond-framework-banks-guidelines-0144/</link>
@@ -231,22 +247,6 @@
       <pubDate>Fri, 04 Dec 2026 08:10:15 GMT</pubDate>
       <category>लोन &amp; EMI</category>
       <description>रिजर्व बैंक ने गोल्ड लोन देने वाली गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के तौर-तरीकों पर चिंता जताई है, जानें इसका आप पर क्या असर होगा।</description>
-    </item>
-    <item>
-      <title>RBI Repo Rate Hike: रेपो रेट बढ़ने के बाद IT शेयरों में क्यों आई तेज़ी? क्या है निवेश की सही रणनीति</title>
-      <link>https://loankaise.in/news/rbi-repo-rate-hike-impact-it-stocks-0905/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-impact-it-stocks-0905/</guid>
-      <pubDate>Fri, 04 Dec 2026 08:05:44 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>RBI के 50 बेसिस पॉइंट्स की बढ़ोतरी के बाद IT सेक्टर में हलचल, जानें निवेशकों के लिए क्या है खास मौका।</description>
-    </item>
-    <item>
-      <title>RBI का बड़ा फैसला: रेपो रेट 6% पर पहुंचा, जानिए आपके लोन और EMI पर क्या होगा असर</title>
-      <link>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-0417/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-0417/</guid>
-      <pubDate>Fri, 04 Dec 2026 08:05:35 GMT</pubDate>
-      <category>बैंकिंग &amp; RBI</category>
-      <description>RBI गवर्नर संजय मल्होत्रा ने रेपो रेट में 50 आधार अंकों की बढ़ोतरी की है, जिससे कर्ज महंगा होना तय है।</description>
     </item>
   </channel>
 </rss>

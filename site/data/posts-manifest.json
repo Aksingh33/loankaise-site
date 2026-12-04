@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796396854463-zq6c",
+    "slug": "anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202",
+    "url": "/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202/",
+    "title": "Nasdaq-100 में Anthropic की एंट्री: क्या AI शेयरों के लिए नया दौर शुरू हो गया है?",
+    "subtitle": "Claude बनाने वाली कंपनी Anthropic का Nasdaq-100 में शामिल होना निवेशकों के लिए बड़े बदलाव का संकेत है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T15:07:34.461Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796396770278-m5sv",
+    "slug": "banks-general-purpose-bonds-funding-option-4384",
+    "url": "/news/banks-general-purpose-bonds-funding-option-4384/",
+    "title": "बैंकिंग सेक्टर के लिए बड़ा ऐलान, जनरल पर्पस बॉन्ड से जुटा सकेंगे फंड",
+    "subtitle": "भारतीय बैंकों को अपनी वित्तीय जरूरतों को पूरा करने के लिए मिला एक नया और शानदार विकल्प।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/banks-general-purpose-bonds-funding-option-4384.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T15:06:10.277Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796396564681-4ezn",
     "slug": "rbi-new-bond-framework-banks-guidelines-0144",
     "url": "/news/rbi-new-bond-framework-banks-guidelines-0144/",

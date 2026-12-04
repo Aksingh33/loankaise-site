@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:07:34.461Z</news:publication_date>
+      <news:title>Nasdaq-100 में Anthropic की एंट्री: क्या AI शेयरों के लिए नया दौर शुरू हो गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banks-general-purpose-bonds-funding-option-4384/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:06:10.277Z</news:publication_date>
+      <news:title>बैंकिंग सेक्टर के लिए बड़ा ऐलान, जनरल पर्पस बॉन्ड से जुटा सकेंगे फंड</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-bond-framework-banks-guidelines-0144/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:50:37.402Z</news:publication_date>
       <news:title>बैंकों और एनबीएफसी के खिलाफ शिकायतों में 24% उछाल, आरबीआई को मिले 3.68 लाख मामले</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/goldman-sachs-ai-taking-american-jobs-3998/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:46:28.446Z</news:publication_date>
-      <news:title>अब सचमुच अमेरिकन नौकरियां खाने लगा है AI? गोल्डमैन सैक्स की बड़ी रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shareholder-perks-discounts-stocks-worth-buying-8675/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:45:53.226Z</news:publication_date>
-      <news:title>शेयरधारकों को फ्री बर्गर, होटल स्टे और डिस्काउंट देने वाले स्टॉक्स क्या वाकई खरीदने लायक हैं?</news:title>
     </news:news>
   </url>
 </urlset>
