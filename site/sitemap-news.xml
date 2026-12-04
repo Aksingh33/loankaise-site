@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-it-stocks-0905/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:05:44.220Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: रेपो रेट बढ़ने के बाद IT शेयरों में क्यों आई तेज़ी? क्या है निवेश की सही रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-0417/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:05:35.206Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: रेपो रेट 6% पर पहुंचा, जानिए आपके लोन और EMI पर क्या होगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-2026-8865/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:37:11.845Z</news:publication_date>
       <news:title>US Fed Meeting से तय होगी सोने की चाल, MCX Gold ₹1.5 लाख जाएगा या गिरेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rohit-bhagat-new-ceo-of-flipkart-1974/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:31:25.359Z</news:publication_date>
-      <news:title>फ्लिपकार्ट की कमान संभालने आ रहे हैं रोहित भगत, जानें कौन हैं नए CEO</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shiprocket-share-price-rally-december-2026-8835/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:31:03.329Z</news:publication_date>
-      <news:title>Shiprocket Share Price: शिप्राकेट शेयरों में 10% की जोरदार तेजी, लगातार चौथे दिन स्टॉक में तूफानी उछाल</news:title>
     </news:news>
   </url>
 </urlset>
