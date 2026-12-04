@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-dividend-yielding-stocks-india-2026-1962/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:40:25.411Z</news:publication_date>
+      <news:title>शेयर बाज़ार में कमाई का &apos;डबल इंजन&apos;: 4% से 7% डिविडेंड यील्ड वाले ये 10 दमदार स्टॉक्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-liquidity-management-call-rate-strategy-1216/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:40:16.088Z</news:publication_date>
+      <news:title>RBI का लिक्विडिटी पर बड़ा एक्शन: रेपो रेट के करीब बनी रहेगी कॉल मनी रेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/post-office-ppf-investment-limits-guide-7327/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:25:36.280Z</news:publication_date>
       <news:title>एन्थ्रॉफिक (Anthropic) के शेयरों में तूफानी तेजी, आईपीओ प्राइस से 48% ऊपर पहुंचे दाम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-warning-on-overseas-investing-risks-9511/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:21:04.600Z</news:publication_date>
-      <news:title>विदेशी शेयरों में निवेश करने से पहले हो जाएं सावधान, सेबी ने दी बड़ी चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/large-cap-mutual-funds-november-2026-performance-7781/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:20:32.486Z</news:publication_date>
-      <news:title>नवंबर 2026 में लार्ज-कैप म्यूचुअल फंड्स का दबदबा, मीरा एसेट और डीएसपी ने किया टॉप</news:title>
     </news:news>
   </url>
 </urlset>
