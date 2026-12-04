@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-market-9722/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:55:23.927Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: रेपो रेट में 50 bps की बढ़ोतरी, शेयर बाजार में आई जबरदस्त तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-drop-december-2026-1018/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:55:16.004Z</news:publication_date>
+      <news:title>सोने-चांदी में भारी गिरावट: क्या अमेरिकी डेटा के बाद और सस्ता होगा पीली धातु?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-impact-9908/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:26:02.892Z</news:publication_date>
       <news:title>Cellecor Gadgets Share Price: BSE मेनबोर्ड लिस्टिंग की मंजूरी से सेलकोर्स गैजेट्स के शेयरों में जोरदार तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-crash-falls-to-53500-september-2024-low-1386/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:20:55.714Z</news:publication_date>
-      <news:title>बिटकॉइन में 9% की भारी गिरावट, कीमत लुढ़ककर $53,500 पर पहुंची; क्या$65,000 तक वापसी मुमकिन?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/senior-citizen-savings-scheme-interest-calculation-3111/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:20:27.978Z</news:publication_date>
-      <news:title>Senior Citizen Savings Scheme: 10 लाख रुपये के निवेश पर कितनी मिलेगी तिमाही ब्याज?</news:title>
     </news:news>
   </url>
 </urlset>

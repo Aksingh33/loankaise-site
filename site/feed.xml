@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:55:27 GMT</lastBuildDate>
+    <item>
+      <title>RBI का बड़ा फैसला: रेपो रेट में 50 bps की बढ़ोतरी, शेयर बाजार में आई जबरदस्त तेजी</title>
+      <link>https://loankaise.in/news/rbi-repo-rate-hike-impact-market-9722/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-impact-market-9722/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:55:23 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>महंगाई पर लगाम कसने के लिए RBI की सख्ती के बाद सेंसेक्स और निफ्टी में दिखा उत्साह, जानिए निवेशकों और लोन ग्राहकों पर इसका क्या असर होगा।</description>
+    </item>
+    <item>
+      <title>सोने-चांदी में भारी गिरावट: क्या अमेरिकी डेटा के बाद और सस्ता होगा पीली धातु?</title>
+      <link>https://loankaise.in/news/gold-silver-price-drop-december-2026-1018/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/gold-silver-price-drop-december-2026-1018/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:55:16 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>4 दिसंबर 2026 को सोने और चांदी की कीमतों में बड़ी गिरावट के पीछे के असली कारण और निवेशकों के लिए आगे की राह।</description>
+    </item>
     <item>
       <title>RBI Repo Rate Hike: होम लोन की EMI बढ़ेगी या बढ़ेगा टेन्योर? जानें क्या करें</title>
       <link>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-impact-9908/</link>
@@ -231,22 +247,6 @@
       <pubDate>Thu, 03 Dec 2026 18:16:41 GMT</pubDate>
       <category>बैंकिंग &amp; RBI</category>
       <description>कोरोना काल की राहत से लेकर महंगाई पर काबू पाने तक, जानिए पिछले कुछ सालों में आरबीआई के ब्याज दरों में हुए बड़े बदलावों का पूरा इतिहास।</description>
-    </item>
-    <item>
-      <title>Axis Direct लाया एनआरआई और ओसीआई निवेशकों के लिए बड़ा अपडेट, अब सिर्फ 2 दिन में खुलेगा डीमैट अकाउंट</title>
-      <link>https://loankaise.in/news/axis-direct-nri-oci-demat-account-remote-opening-0187/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/axis-direct-nri-oci-demat-account-remote-opening-0187/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:11:15 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>एक्सिस डायरेक्ट की इस नई डिजिटल पहल से विदेश में रहने वाले भारतीयों के लिए शेयर बाज़ार में निवेश करना हुआ बेहद आसान।</description>
-    </item>
-    <item>
-      <title>RBI Repo Rate Hike: होम लोन की EMI पर आ सकता है भारी बोझ, जानिए जेब पर असर</title>
-      <link>https://loankaise.in/news/rbi-repo-rate-home-loan-emi-impact-5874/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-home-loan-emi-impact-5874/</guid>
-      <pubDate>Thu, 03 Dec 2026 18:10:40 GMT</pubDate>
-      <category>लोन &amp; EMI</category>
-      <description>अगर आरबीआई रेपो रेट में 25 बेसिस पॉइंट्स की बढ़ोतरी करता है, तो 15 साल के होम लोन पर ईएमआई का गणित पूरी तरह बदल जाएगा।</description>
     </item>
   </channel>
 </rss>
