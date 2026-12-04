@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cooperative-society-fd-dispute-consumer-court-ruling-3984/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:36:57.495Z</news:publication_date>
+      <news:title>FD मैच्योर होने के बाद भी नहीं मिला पैसा? बेंगलुरु कंज्यूमर कोर्ट का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-consumer-confidence-inflation-survey-november-2026-0046/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:36:24.814Z</news:publication_date>
+      <news:title>RBI के नए सर्वे से देश की आर्थिक सेहत का क्या संकेत मिल रहा है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-universal-bank-licensing-norms-sfb-9902/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:37:23.026Z</news:publication_date>
       <news:title>RBI Repo Rate Hike: क्या अब लोन की EMI और FD पर मिलेगा ज्यादा ब्याज? जानें पूरी गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-crash-market-liquidation-analysis-0658/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:32:03.908Z</news:publication_date>
-      <news:title>बिटकॉइन में ऐतिहासिक गिरावट: $50,000 के करीब पहुंची कीमत, निवेशकों को 4 अरब डॉलर का झटका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/openai-report-nasdaq-futures-ai-stocks-fall-8253/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:31:52.885Z</news:publication_date>
-      <news:title>OpenAI की नई रिपोर्ट्स से हिला नैस्डैक, AI शेयरों में भारी बिकवाली से टेक निवेशकों की बढ़ी चिंता</news:title>
     </news:news>
   </url>
 </urlset>
