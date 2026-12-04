@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-drop-december-2026-tanishq-kalyan-6365/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:56:50.460Z</news:publication_date>
+      <news:title>Gold Price Drop Today: तनिष्क और कल्याण ज्वैलर्स के सोने के भाव में भारी गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-loan-emi-0077/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:55:13.969Z</news:publication_date>
+      <news:title>RBI का बड़ा झटका: रेपो रेट में 50 बेसिस पॉइंट्स की बढ़ोतरी, अब महंगा होगा आपका लोन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/integris-medtech-ipo-subscription-analysis-0362/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:10:15.694Z</news:publication_date>
       <news:title>गोल्ड लोन लेने की सोच रहे हैं? RBI की NBFCs को सख्त चेतावनी और ग्राहकों के लिए अलर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-it-stocks-0905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:05:44.220Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: रेपो रेट बढ़ने के बाद IT शेयरों में क्यों आई तेज़ी? क्या है निवेश की सही रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-emi-0417/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:05:35.206Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: रेपो रेट 6% पर पहुंचा, जानिए आपके लोन और EMI पर क्या होगा असर</news:title>
     </news:news>
   </url>
 </urlset>
