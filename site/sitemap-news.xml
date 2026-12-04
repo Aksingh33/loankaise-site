@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mumbai-fda-action-karan-johar-malaika-arora-restaurants-8846/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:10:32.595Z</news:publication_date>
+      <news:title>मुंबई के नामी रेस्टोरेंट्स पर FDA की बड़ी कार्रवाई: करण जौहर और मलाइका अरोड़ा के आउटलेट्स सील</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banks-net-interest-margin-q4-outlook-6119/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:10:21.034Z</news:publication_date>
+      <news:title>बैंकों के मार्जिन में फिर आएगी तेज़ी, Q4 से मुनाफे पर दिखेगा बड़ा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-crash-quantum-computing-threat-analysis-1647/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:25:14.069Z</news:publication_date>
       <news:title>RBI के 50 bps रेपो रेट हाइक के बाद बाजार में हलचल: इन 3 शेयरों पर दांव लगाने का मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-tips-0584/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:20:34.470Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: होम लोन की EMI का बोझ कम करने के लिए अपनाएं ये 5 कारगर तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-update-rbi-gold-loan-stress-7834/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:20:22.891Z</news:publication_date>
-      <news:title>शेयर बाज़ार में हलचल: सेंसेक्स-निफ्टी की सुस्त चाल और RBI का गोल्ड लोन पर बड़ा बयान</news:title>
     </news:news>
   </url>
 </urlset>

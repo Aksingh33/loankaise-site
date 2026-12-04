@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796400632595-q4xv",
+    "slug": "mumbai-fda-action-karan-johar-malaika-arora-restaurants-8846",
+    "url": "/news/mumbai-fda-action-karan-johar-malaika-arora-restaurants-8846/",
+    "title": "मुंबई के नामी रेस्टोरेंट्स पर FDA की बड़ी कार्रवाई: करण जौहर और मलाइका अरोड़ा के आउटलेट्स सील",
+    "subtitle": "महाराष्ट्र FDA की छापेमारी में मशहूर हस्तियों से जुड़े रेस्टोरेंट्स में गंदगी और साफ-सफाई में गंभीर लापरवाही पाई गई है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/mumbai-fda-action-karan-johar-malaika-arora-restaurants-8846.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-04T16:10:32.595Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796400621034-u81a",
+    "slug": "banks-net-interest-margin-q4-outlook-6119",
+    "url": "/news/banks-net-interest-margin-q4-outlook-6119/",
+    "title": "बैंकों के मार्जिन में फिर आएगी तेज़ी, Q4 से मुनाफे पर दिखेगा बड़ा असर",
+    "subtitle": "RBI की स्वैप विंडो के प्रभाव कम होते ही बैंकों की शुद्ध ब्याज आय (NIM) में सुधार की उम्मीद है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/banks-net-interest-margin-q4-outlook-6119.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T16:10:21.034Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796400415292-jwit",
     "slug": "bitcoin-crash-quantum-computing-threat-analysis-1647",
     "url": "/news/bitcoin-crash-quantum-computing-threat-analysis-1647/",
