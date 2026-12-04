@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nasdaq-sec-fine-ipo-rules-violation-1843/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:25:35.522Z</news:publication_date>
+      <news:title>Nasdaq पर SEC का बड़ा एक्शन: IPO नियमों के उल्लंघन पर भरना होगा 8 मिलियन डॉलर जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-car-loan-emi-3699/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:25:17.722Z</news:publication_date>
+      <news:title>RBI ने बढ़ाया रेपो रेट: क्या अब महंगी हो जाएगी आपकी सपनों की कार की EMI?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bajaj-life-insurance-bse-500-growth-index-fund-5751/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:40:14.404Z</news:publication_date>
       <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन $50,000 के नीचे, क्या AI और क्वांटम कंप्यूटिंग है बड़ी वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/recurring-deposit-goal-based-investing-india-8201/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:35:22.361Z</news:publication_date>
-      <news:title>रिकरिंग डिपॉजिट (RD) से कैसे पूरे करें अपने बड़े सपने? जानें क्यों है यह निवेश का सबसे सुरक्षित तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/heg-advanced-materials-share-price-rally-8707/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:35:13.400Z</news:publication_date>
-      <news:title>HEG Advanced Materials के शेयरों में 25% की तूफानी तेजी, क्या है नया EV पार्टनरशिप प्लान?</news:title>
     </news:news>
   </url>
 </urlset>
