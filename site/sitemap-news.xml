@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-price-crash-rbi-repo-rate-7413/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:41:21.292Z</news:publication_date>
+      <news:title>MCX Gold Silver Crash: सोना 3500 और चांदी 9500 रुपये धड़ाम, RBI के इस बड़े फैसले से चमकी पीली धातु की चमक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bis-prohibits-rhenium-tungsten-gold-jewellery-9503/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:40:24.242Z</news:publication_date>
+      <news:title>सोने की शुद्धता पर बड़ा फैसला: अब गहनों में नहीं मिलेंगे ये 2 मेटल, BIS ने कसी कमर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cooperative-society-fd-dispute-consumer-court-ruling-3984/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:40:16.088Z</news:publication_date>
       <news:title>RBI का लिक्विडिटी पर बड़ा एक्शन: रेपो रेट के करीब बनी रहेगी कॉल मनी रेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-ppf-investment-limits-guide-7327/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:37:31.544Z</news:publication_date>
-      <news:title>पोस्ट ऑफिस PPF में निवेश का बना रहे हैं मन? जानें मिनिमम और मैक्सिमम लिमिट के नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-loan-fd-8211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:37:23.026Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: क्या अब लोन की EMI और FD पर मिलेगा ज्यादा ब्याज? जानें पूरी गणित</news:title>
     </news:news>
   </url>
 </urlset>
