@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:17:52.957Z</news:publication_date>
+      <news:title>Geojit Financial Services का कमाल, अब NRI घर बैठे खोल सकेंगे ट्रेडिंग और डीमैट अकाउंट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-approval-3031/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:16:57.894Z</news:publication_date>
+      <news:title>Cellecor Gadgets को मिला बड़ा अप्रूवल, अब BSE मेनबोर्ड पर होगी लिस्टिंग</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-bond-investment-strategy-8884/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T19:00:37.846Z</news:publication_date>
       <news:title>टेस्ला का बड़ा दांव: एआई चिप्स निर्माण के लिए इंटेल से हो रही चर्चा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-broadening-investor-base-government-bonds-3965/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:56:59.640Z</news:publication_date>
-      <news:title>RBI का बड़ा कदम: लंबी अवधि के सरकारी बॉन्ड में निवेशकों का दायरा बढ़ाने पर जोर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-quotes-life-markets-wealth-7105/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:56:22.263Z</news:publication_date>
-      <news:title>वॉरेन बफेट के 49 अनमोल वित्तीय मंत्र जो शेयर बाजार और जिंदगी बदल देंगे</news:title>
     </news:news>
   </url>
 </urlset>
