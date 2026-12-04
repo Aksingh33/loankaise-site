@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-allows-nri-oci-corporate-bonds-investment-0361/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:17:24.207Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: अब बिना किसी लिमिट के कॉर्पोरेट बॉन्ड में निवेश कर सकेंगे NRI और OCI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gift-ifsc-fcnrb-loan-uae-share-2540/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:16:40.374Z</news:publication_date>
+      <news:title>GIFT IFSC से FCNR(B) लोन का बंपर वितरण, UAE के निवेशकों ने मारी बाजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mumbai-fda-action-karan-johar-malaika-arora-restaurants-8846/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:30:13.474Z</news:publication_date>
       <news:title>गोल्ड लोन लेने वालों की बढ़ी मुश्किलें: DCB और बजाज फाइनेंस की नीलामी से क्यों सहमे कर्जदार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-allows-nri-investment-corporate-bonds-2782/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:25:26.655Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: अब NRI भी भारत के कॉरपोरेट बॉन्ड मार्केट में कर सकेंगे निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-market-impact-stock-picks-9237/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:25:14.069Z</news:publication_date>
-      <news:title>RBI के 50 bps रेपो रेट हाइक के बाद बाजार में हलचल: इन 3 शेयरों पर दांव लगाने का मौका?</news:title>
     </news:news>
   </url>
 </urlset>
