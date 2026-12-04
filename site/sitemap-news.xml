@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jet-airways-naresh-goyal-cbi-chargesheet-fraud-4570/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:50:48.767Z</news:publication_date>
+      <news:title>Jet Airways Fraud: नरेश गोयल और पूर्व CFO पर 4,085 करोड़ की धोखाधड़ी का आरोप</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/maharashtra-fda-action-mumbai-restaurants-hygiene-4157/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:50:19.463Z</news:publication_date>
+      <news:title>मुंबई के मशहूर रेस्टोरेंट्स पर FDA का चाबुक: करण जौहर और मलाइका अरोड़ा के आउटलेट्स की बढ़ी मुश्किलें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/income-tax-rule-75-foreign-investors-guide-2154/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:35:38.024Z</news:publication_date>
       <news:title>विदेश यात्रा पर जा रहे हैं? ट्रैवल इंश्योरेंस का मेडिकल कवर बचा सकता है लाखों का खर्च</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fast-ds-scheme-2026-foreign-assets-itr-3601/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:32:20.009Z</news:publication_date>
-      <news:title>ITR में विदेशी संपत्ति छुपाना पड़ सकता है भारी, FAST-DS स्कीम 2026 के तहत ऐसे बचाएं भारी जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banks-raise-liquidity-rbi-policy-rate-hike-6017/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:30:42.599Z</news:publication_date>
-      <news:title>RBI मॉनिटरी पॉलिसी से पहले बैंकों ने बढ़ाई लिक्विडिटी, क्या बढ़ेगी आपकी EMI?</news:title>
     </news:news>
   </url>
 </urlset>
