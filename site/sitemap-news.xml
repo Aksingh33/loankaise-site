@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/integris-medtech-ipo-subscription-analysis-0362/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:50:54.019Z</news:publication_date>
+      <news:title>Integris Medtech IPO: क्या निवेश करना है फायदेमंद? जानें GMP और एक्सपर्ट की राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-rate-hike-market-impact-analysis-8781/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:50:23.218Z</news:publication_date>
+      <news:title>RBI की 50-bps की बड़ी बढ़ोतरी के बाद भी क्यों जोश में दिखे शेयर बाज़ार?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bombay-hc-senior-citizen-health-insurance-hike-9350/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:05:35.206Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला: रेपो रेट 6% पर पहुंचा, जानिए आपके लोन और EMI पर क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-2026-8865/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:52.835Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: रेपो रेट में 0.50% की बढ़ोतरी, अब महंगा होगा आपका लोन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-partially-closes-oil-marketing-companies-forex-window-8343/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:23.087Z</news:publication_date>
-      <news:title>रुपये को बचाने के लिए RBI का बड़ा कदम: ऑयल कंपनियों के लिए विशेष विंडो में कटौती</news:title>
     </news:news>
   </url>
 </urlset>
