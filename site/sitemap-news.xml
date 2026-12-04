@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-eases-foreign-investment-norms-corporate-debt-1824/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:27:16.805Z</news:publication_date>
+      <news:title>RBI ने विदेशी निवेश के नियमों को किया आसान, कॉर्पोरेट डेट के लिए नया रूट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-bond-market-impact-1351/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:26:07.722Z</news:publication_date>
+      <news:title>RBI का 50 बेसिस पॉइंट रेट हाइक: सरकारी बॉन्ड्स पर क्या है असर और निवेशकों को अब क्या करना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sec-charges-nasdaq-ipo-rules-violation-7150/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T19:30:31.141Z</news:publication_date>
       <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन में बड़ी गिरावट से बाजार $2 ट्रिलियन के नीचे फिसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-circular-financing-unwind-fed-rate-hike-9615/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:15:49.894Z</news:publication_date>
-      <news:title>Nvidia की सर्कुलर फाइनेंसिंग में बदलाव से US मार्केट में हड़कंप, अमेरिकी फेडरल रिजर्व पर होगा बड़ा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/defence-stocks-investment-us-vs-india-9497/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:05:34.288Z</news:publication_date>
-      <news:title>डिफेंस शेयरों में भारी तेजी के बीच क्या अमेरिकी रक्षा स्टॉक दे सकते हैं बेहतर रिटर्न?</news:title>
     </news:news>
   </url>
 </urlset>
