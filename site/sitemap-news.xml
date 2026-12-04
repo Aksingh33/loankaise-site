@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shree-renuka-sugars-share-price-analysis-8566/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:46:12.530Z</news:publication_date>
+      <news:title>Shree Renuka Sugars: क्या चीनी की घटती पैदावार से शेयर में आएगी बड़ी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-impact-gold-loan-borrowers-0538/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:45:15.549Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों की बढ़ी मुसीबत: सोने की कीमतों में बड़ी गिरावट का आपकी EMI और ज्वेलरी पर क्या असर होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mcx-gold-silver-price-crash-rbi-repo-rate-7413/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:46:06.499Z</news:publication_date>
       <news:title>अमेरिकी शेयर बाज़ार में मिला-जुला कारोबार, नैस्डैक में भारी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-dividend-yielding-stocks-india-2026-1962/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:40:25.411Z</news:publication_date>
-      <news:title>शेयर बाज़ार में कमाई का &apos;डबल इंजन&apos;: 4% से 7% डिविडेंड यील्ड वाले ये 10 दमदार स्टॉक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-liquidity-management-call-rate-strategy-1216/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:40:16.088Z</news:publication_date>
-      <news:title>RBI का लिक्विडिटी पर बड़ा एक्शन: रेपो रेट के करीब बनी रहेगी कॉल मनी रेट</news:title>
     </news:news>
   </url>
 </urlset>
