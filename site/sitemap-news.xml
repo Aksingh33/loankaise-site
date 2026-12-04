@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/defence-stocks-to-buy-phillip-capital-recommendations-8085/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:32:03.207Z</news:publication_date>
+      <news:title>डिफेंस सेक्टर में तूफानी तेजी के संकेत: फिलीप कैपिटल ने इन 8 शेयरों पर जताया भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-new-cas-rules-december-7-2443/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:30:47.305Z</news:publication_date>
+      <news:title>सेबी का नया क्लोजिंग ऑक्शन नियम: 7 दिसंबर से शेयर बाजार और F&amp;O ट्रेडर्स के लिए क्या बदलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-eases-foreign-investment-norms-corporate-debt-1824/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T01:30:18.014Z</news:publication_date>
       <news:title>भारतीय शेयर बाज़ार में क्यों लौट रही है विदेशी निवेशकों की रौनक? जानिए क्या हैं बड़े संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/port-authority-1-billion-muni-bond-deal-1083/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:07:49.393Z</news:publication_date>
-      <news:title>पोर्ट अथॉरिटी के 1.1 अरब डॉलर के म्युनिसिपल बॉन्ड पर निवेशकों का भारी उत्साह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crypto-market-value-plunges-below-2-trillion-5306/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:30:31.141Z</news:publication_date>
-      <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन में बड़ी गिरावट से बाजार $2 ट्रिलियन के नीचे फिसला</news:title>
     </news:news>
   </url>
 </urlset>
