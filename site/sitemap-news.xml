@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-stock-price-drop-ai-market-jitters-6529/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:02:00.169Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में क्यों आई अचानक गिरावट? AI सेक्टर में निवेशकों की चिंता बढ़ी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-tax-treaty-reforms-investor-confidence-6046/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:31.482Z</news:publication_date>
+      <news:title>भारत का नया टैक्स संधि ढांचा: विदेशी निवेशकों के लिए बढ़ेगी पारदर्शिता और भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-drop-december-2026-tanishq-kalyan-6365/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:15:15.732Z</news:publication_date>
       <news:title>गोल्ड लोन देने वाली NBFCs पर RBI की कड़ी नज़र, क्या आपकी EMI और लोन सुरक्षित हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-nbfc-crisis-price-fall-1507/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:10:25.482Z</news:publication_date>
-      <news:title>गोल्ड लोन में भारी रिस्क: सोने की कीमतों में गिरावट से मुथूट-मनापुरम पर संकट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-warning-gold-loan-nbfc-risk-0773/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:10:15.694Z</news:publication_date>
-      <news:title>गोल्ड लोन लेने की सोच रहे हैं? RBI की NBFCs को सख्त चेतावनी और ग्राहकों के लिए अलर्ट</news:title>
     </news:news>
   </url>
 </urlset>
