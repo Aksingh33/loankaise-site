@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bajaj-life-insurance-bse-500-growth-index-fund-5751/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:21:29.246Z</news:publication_date>
+      <news:title>Bajaj Life Insurance का नया BSE 500 Growth 50 Index Fund: क्या आपको निवेश करना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-governor-external-sector-bop-surplus-fy27-2530/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:21:17.359Z</news:publication_date>
+      <news:title>वित्त वर्ष 2027 में मजबूत रहेगा भारत का एक्सटर्नल सेक्टर, RBI गवर्नर का बड़ा बयान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-allows-nri-oci-corporate-bonds-investment-0361/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:35:13.400Z</news:publication_date>
       <news:title>HEG Advanced Materials के शेयरों में 25% की तूफानी तेजी, क्या है नया EV पार्टनरशिप प्लान?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ivalue-infosolutions-share-price-target-0775/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:30:24.651Z</news:publication_date>
-      <news:title>iValue Infosolutions में 20% का तूफानी उछाल: क्या ₹300 तक जाएगा शेयर? जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-auction-dcb-bajaj-finance-impact-8531/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:30:13.474Z</news:publication_date>
-      <news:title>गोल्ड लोन लेने वालों की बढ़ी मुश्किलें: DCB और बजाज फाइनेंस की नीलामी से क्यों सहमे कर्जदार?</news:title>
     </news:news>
   </url>
 </urlset>
