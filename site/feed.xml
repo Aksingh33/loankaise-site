@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:25:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:31:26 GMT</lastBuildDate>
+    <item>
+      <title>यूनिवर्सल बैंक बनने की राह हुई आसान: RBI के नए नियमों से SFB को मिलेगा बड़ा फायदा</title>
+      <link>https://loankaise.in/news/rbi-universal-bank-licensing-norms-sfb-9902/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-universal-bank-licensing-norms-sfb-9902/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:31:23 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>स्मॉल फाइनेंस बैंक अब बिना किसी अतिरिक्त दबाव के यूनिवर्सल बैंक का लाइसेंस हासिल कर पाएंगे, RBI गवर्नर ने स्थिति की साफ.</description>
+    </item>
+    <item>
+      <title>RBI ने रेपो रेट बढ़ाकर किया 6%: डेट म्यूचुअल फंड निवेशकों के लिए क्या है सही रणनीति?</title>
+      <link>https://loankaise.in/news/rbi-repo-rate-hike-debt-mutual-fund-strategy-8741/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-debt-mutual-fund-strategy-8741/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:31:12 GMT</pubDate>
+      <category>म्यूचुअल फंड &amp; SIP</category>
+      <description>आरबीआई के इस बड़े फैसले का आपके निवेश पोर्टफोलियो और बॉन्ड यील्ड पर सीधा असर पड़ेगा, जानें अब आगे क्या करें।</description>
+    </item>
     <item>
       <title>Nasdaq पर SEC का बड़ा एक्शन: IPO नियमों के उल्लंघन पर भरना होगा 8 मिलियन डॉलर जुर्माना</title>
       <link>https://loankaise.in/news/nasdaq-sec-fine-ipo-rules-violation-1843/</link>
@@ -231,22 +247,6 @@
       <pubDate>Fri, 04 Dec 2026 15:21:02 GMT</pubDate>
       <category>लोन &amp; EMI</category>
       <description>रिजर्व बैंक द्वारा रेपो रेट में 50 बेसिस प्वाइंट की बढ़ोतरी के बाद जानिए आपके लोन की EMI पर इसका क्या असर होगा।</description>
-    </item>
-    <item>
-      <title>Geojit Financial Services का कमाल, अब NRI घर बैठे खोल सकेंगे ट्रेडिंग और डीमैट अकाउंट</title>
-      <link>https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:17:52 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>जियोजित फाइनेंशियल सर्विसेज की इस नई डिजिटल पहल से भारत के बाहर रहने वाले निवेशकों के लिए निवेश करना बेहद आसान हो गया है।</description>
-    </item>
-    <item>
-      <title>Cellecor Gadgets को मिला बड़ा अप्रूवल, अब BSE मेनबोर्ड पर होगी लिस्टिंग</title>
-      <link>https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-approval-3031/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-approval-3031/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:16:57 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>NSE SME स्टॉक सेलेकॉर गैजेट्स को बीएसई मेनबोर्ड पर कारोबार की मंजूरी मिल गई है, जबकि एनएसई की हरी झंडी अभी बाकी है।</description>
     </item>
   </channel>
 </rss>

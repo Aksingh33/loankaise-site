@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-universal-bank-licensing-norms-sfb-9902/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:31:23.350Z</news:publication_date>
+      <news:title>यूनिवर्सल बैंक बनने की राह हुई आसान: RBI के नए नियमों से SFB को मिलेगा बड़ा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-debt-mutual-fund-strategy-8741/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:31:12.912Z</news:publication_date>
+      <news:title>RBI ने रेपो रेट बढ़ाकर किया 6%: डेट म्यूचुअल फंड निवेशकों के लिए क्या है सही रणनीति?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nasdaq-sec-fine-ipo-rules-violation-1843/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:31:52.885Z</news:publication_date>
       <news:title>OpenAI की नई रिपोर्ट्स से हिला नैस्डैक, AI शेयरों में भारी बिकवाली से टेक निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-interest-rates-impact-0062/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:55:26.200Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: 50 बेसिस पॉइंट्स की बढ़ोतरी के बाद क्या बढ़ेंगी FD की ब्याज दरें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-crash-ai-quantum-computing-risks-9094/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:40:14.404Z</news:publication_date>
-      <news:title>क्रिप्टो मार्केट में हाहाकार: बिटकॉइन $50,000 के नीचे, क्या AI और क्वांटम कंप्यूटिंग है बड़ी वजह?</news:title>
     </news:news>
   </url>
 </urlset>
