@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796395576013-s8wz",
+    "slug": "income-tax-rule-75-foreign-investors-guide-2154",
+    "url": "/news/income-tax-rule-75-foreign-investors-guide-2154/",
+    "title": "विदेशी निवेशकों के लिए टैक्स नियमों में बड़ा बदलाव: अब क्लेम करना होगा बेहद आसान",
+    "subtitle": "इनकम टैक्स डिपार्टमेंट ने नए नियम (Rule 75) लागू किए हैं, जिससे विदेशी निवेशकों के लिए टैक्स ट्रीटी का लाभ लेना सरल हो गया है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/income-tax-rule-75-foreign-investors-guide-2154.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-04T14:46:16.013Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796395566499-q7fp",
+    "slug": "us-stock-market-nasdaq-nvidia-ai-chip-rout-1887",
+    "url": "/news/us-stock-market-nasdaq-nvidia-ai-chip-rout-1887/",
+    "title": "अमेरिकी शेयर बाज़ार में मिला-जुला कारोबार, नैस्डैक में भारी गिरावट",
+    "subtitle": "एनवीडिया के नेतृत्व में AI चिप शेयरों में बिकवाली से अमेरिकी शेयर बाजार के नैस्डैक और एसएंडपी 500 में सुस्ती देखी गई।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-stock-market-nasdaq-nvidia-ai-chip-rout-1887.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T14:46:06.499Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796395225411-o26w",
     "slug": "top-dividend-yielding-stocks-india-2026-1962",
     "url": "/news/top-dividend-yielding-stocks-india-2026-1962/",

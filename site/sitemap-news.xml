@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/income-tax-rule-75-foreign-investors-guide-2154/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:46:16.013Z</news:publication_date>
+      <news:title>विदेशी निवेशकों के लिए टैक्स नियमों में बड़ा बदलाव: अब क्लेम करना होगा बेहद आसान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-nasdaq-nvidia-ai-chip-rout-1887/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:46:06.499Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में मिला-जुला कारोबार, नैस्डैक में भारी गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-dividend-yielding-stocks-india-2026-1962/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:30:42.599Z</news:publication_date>
       <news:title>RBI मॉनिटरी पॉलिसी से पहले बैंकों ने बढ़ाई लिक्विडिटी, क्या बढ़ेगी आपकी EMI?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/saafe-ai-tool-loan-risk-assessment-3713/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:26:08.139Z</news:publication_date>
-      <news:title>चेन्नई की फिनटेक फर्म Saafe ने लॉन्च किया AI टूल, लोन फ्रॉड और रिस्क पर लगेगी लगाम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-shares-rally-nasdaq-ipo-recovery-0415/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:25:36.280Z</news:publication_date>
-      <news:title>एन्थ्रॉफिक (Anthropic) के शेयरों में तूफानी तेजी, आईपीओ प्राइस से 48% ऊपर पहुंचे दाम</news:title>
     </news:news>
   </url>
 </urlset>
