@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sec-charges-nasdaq-ipo-rules-violation-7150/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:21:30.702Z</news:publication_date>
+      <news:title>SEC की कार्रवाई से हिला नैस्डैक, IPO नियमों के उल्लंघन पर कड़े सवाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-loan-emi-impact-7958/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:21:02.733Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: क्या आपकी होम और कार लोन की EMI बढ़ने वाली है? जानिए पूरा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T19:05:34.288Z</news:publication_date>
       <news:title>डिफेंस शेयरों में भारी तेजी के बीच क्या अमेरिकी रक्षा स्टॉक दे सकते हैं बेहतर रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-wilful-defaulters-draft-directions-2026-4135/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:01:22.841Z</news:publication_date>
-      <news:title>विल्फुल डिफॉल्टर नियमों में बड़ा बदलाव, RBI के नए ड्राफ्ट पर क्या है अपडेट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tesla-discusses-intel-ai-chips-manufacturing-2134/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:00:37.846Z</news:publication_date>
-      <news:title>टेस्ला का बड़ा दांव: एआई चिप्स निर्माण के लिए इंटेल से हो रही चर्चा</news:title>
     </news:news>
   </url>
 </urlset>

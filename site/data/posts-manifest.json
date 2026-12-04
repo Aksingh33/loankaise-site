@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796397690702-gdas",
+    "slug": "sec-charges-nasdaq-ipo-rules-violation-7150",
+    "url": "/news/sec-charges-nasdaq-ipo-rules-violation-7150/",
+    "title": "SEC की कार्रवाई से हिला नैस्डैक, IPO नियमों के उल्लंघन पर कड़े सवाल",
+    "subtitle": "अमेरिकी नियामक SEC ने लिस्टिंग नियमों का पालन न करने पर नैस्डैक स्टॉक एक्सचेंज पर गंभीर आरोप लगाए हैं, जिससे ग्लोबल मार्केट में हड़कंप मच गया है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sec-charges-nasdaq-ipo-rules-violation-7150.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T15:21:30.702Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796397662735-588f",
+    "slug": "rbi-repo-rate-hike-loan-emi-impact-7958",
+    "url": "/news/rbi-repo-rate-hike-loan-emi-impact-7958/",
+    "title": "RBI Repo Rate Hike: क्या आपकी होम और कार लोन की EMI बढ़ने वाली है? जानिए पूरा असर",
+    "subtitle": "रिजर्व बैंक द्वारा रेपो रेट में 50 बेसिस प्वाइंट की बढ़ोतरी के बाद जानिए आपके लोन की EMI पर इसका क्या असर होगा।",
+    "category": "loans-emi",
+    "categoryLabel": "लोन & EMI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-hike-loan-emi-impact-7958.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T15:21:02.733Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796397472958-i844",
     "slug": "geojit-financial-services-digital-nri-account-9034",
     "url": "/news/geojit-financial-services-digital-nri-account-9034/",

@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:17:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:21:34 GMT</lastBuildDate>
+    <item>
+      <title>SEC की कार्रवाई से हिला नैस्डैक, IPO नियमों के उल्लंघन पर कड़े सवाल</title>
+      <link>https://loankaise.in/news/sec-charges-nasdaq-ipo-rules-violation-7150/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/sec-charges-nasdaq-ipo-rules-violation-7150/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:21:30 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>अमेरिकी नियामक SEC ने लिस्टिंग नियमों का पालन न करने पर नैस्डैक स्टॉक एक्सचेंज पर गंभीर आरोप लगाए हैं, जिससे ग्लोबल मार्केट में हड़कंप मच गया है।</description>
+    </item>
+    <item>
+      <title>RBI Repo Rate Hike: क्या आपकी होम और कार लोन की EMI बढ़ने वाली है? जानिए पूरा असर</title>
+      <link>https://loankaise.in/news/rbi-repo-rate-hike-loan-emi-impact-7958/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-loan-emi-impact-7958/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:21:02 GMT</pubDate>
+      <category>लोन &amp; EMI</category>
+      <description>रिजर्व बैंक द्वारा रेपो रेट में 50 बेसिस प्वाइंट की बढ़ोतरी के बाद जानिए आपके लोन की EMI पर इसका क्या असर होगा।</description>
+    </item>
     <item>
       <title>Geojit Financial Services का कमाल, अब NRI घर बैठे खोल सकेंगे ट्रेडिंग और डीमैट अकाउंट</title>
       <link>https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</link>
@@ -231,22 +247,6 @@
       <pubDate>Fri, 04 Dec 2026 08:25:14 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>आरबीआई के बड़े फैसले और बाजार की अस्थिरता के बीच एक्सपर्ट्स ने किन चुनिंदा स्टॉक्स पर भरोसा जताया है, जानें पूरी डिटेल।</description>
-    </item>
-    <item>
-      <title>RBI Repo Rate Hike: होम लोन की EMI का बोझ कम करने के लिए अपनाएं ये 5 कारगर तरीके</title>
-      <link>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-tips-0584/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-tips-0584/</guid>
-      <pubDate>Fri, 04 Dec 2026 08:20:34 GMT</pubDate>
-      <category>लोन &amp; EMI</category>
-      <description>रेपो रेट में बढ़ोतरी के बाद बढ़ते ब्याज और EMI के दबाव से बचने के लिए लोन ग्राहकों के पास अब क्या विकल्प बचे हैं?</description>
-    </item>
-    <item>
-      <title>शेयर बाज़ार में हलचल: सेंसेक्स-निफ्टी की सुस्त चाल और RBI का गोल्ड लोन पर बड़ा बयान</title>
-      <link>https://loankaise.in/news/stock-market-update-rbi-gold-loan-stress-7834/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/stock-market-update-rbi-gold-loan-stress-7834/</guid>
-      <pubDate>Fri, 04 Dec 2026 08:20:22 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>बाज़ार के उतार-चढ़ाव के बीच RBI गवर्नर ने गोल्ड लोन सेक्टर की चिंताओं को किया खारिज, निवेशकों के लिए क्या हैं संकेत?</description>
     </item>
   </channel>
 </rss>
