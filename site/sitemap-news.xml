@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-tips-0584/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:20:34.470Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: होम लोन की EMI का बोझ कम करने के लिए अपनाएं ये 5 कारगर तरीके</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-update-rbi-gold-loan-stress-7834/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:20:22.891Z</news:publication_date>
+      <news:title>शेयर बाज़ार में हलचल: सेंसेक्स-निफ्टी की सुस्त चाल और RBI का गोल्ड लोन पर बड़ा बयान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-loan-auction-bank-notice-alert-1930/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:50:45.080Z</news:publication_date>
       <news:title>Nvidia CEO जेन्सेन हुआंग ने अमेरिकी सीनेट में अपने रिश्ते पर क्या कहा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/travel-insurance-premium-difference-flight-passengers-6263/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:46:10.510Z</news:publication_date>
-      <news:title>एक ही उड़ान के दो यात्रियों का ट्रैवल इंश्योरेंस प्रीमियम अलग क्यों होता है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bengaluru-bank-account-frozen-police-action-9827/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:45:45.710Z</news:publication_date>
-      <news:title>बैंको में साइबर फ्रॉड के बढ़ते मामलों के बीच बेंगलुरु में बैंक खाता फ्रीज होने पर हुआ भारी हंगामा</news:title>
     </news:news>
   </url>
 </urlset>
