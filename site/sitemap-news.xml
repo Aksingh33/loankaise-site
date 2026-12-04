@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/post-office-ppf-investment-limits-guide-7327/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:37:31.544Z</news:publication_date>
+      <news:title>पोस्ट ऑफिस PPF में निवेश का बना रहे हैं मन? जानें मिनिमम और मैक्सिमम लिमिट के नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-loan-fd-8211/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:37:23.026Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: क्या अब लोन की EMI और FD पर मिलेगा ज्यादा ब्याज? जानें पूरी गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-price-crash-market-liquidation-analysis-0658/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:20:32.486Z</news:publication_date>
       <news:title>नवंबर 2026 में लार्ज-कैप म्यूचुअल फंड्स का दबदबा, मीरा एसेट और डीएसपी ने किया टॉप</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/interest-rates-impact-gold-equity-debt-funds-0394/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:17:25.274Z</news:publication_date>
-      <news:title>ब्याज दरें बढ़ने पर सोना, शेयर बाज़ार और डेट फंड्स पर क्या होता है असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-journey-covid-to-inflation-0189/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:16:41.949Z</news:publication_date>
-      <news:title>साल 2020 से अब तक कैसे बदला RBI का रेपो रेट? जानिए महामारी से लेकर महंगाई तक का सफर</news:title>
     </news:news>
   </url>
 </urlset>
