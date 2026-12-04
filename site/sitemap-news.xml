@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-crash-quantum-computing-threat-analysis-1647/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:06:55.292Z</news:publication_date>
+      <news:title>बिटकॉइन में भारी गिरावट: क्या क्वांटम कंप्यूटिंग का खतरा क्रिप्टो मार्केट को ले डूबेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/govt-floating-rate-bond-2031-interest-rate-9918/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:06:36.053Z</news:publication_date>
+      <news:title>सरकारी बॉन्ड FRB 2031 पर ब्याज दरें तय: निवेशकों को अब मिलेगा 7.55% रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-price-drop-ai-market-jitters-6529/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:20:22.891Z</news:publication_date>
       <news:title>शेयर बाज़ार में हलचल: सेंसेक्स-निफ्टी की सुस्त चाल और RBI का गोल्ड लोन पर बड़ा बयान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-auction-bank-notice-alert-1930/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:15:26.343Z</news:publication_date>
-      <news:title>गोल्ड लोन डिफॉल्ट पर बैंकों की सख्ती, क्या आपकी गिरवी रखी ज्वेलरी नीलाम होगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-warning-gold-loan-nbfc-lending-9346/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:15:15.732Z</news:publication_date>
-      <news:title>गोल्ड लोन देने वाली NBFCs पर RBI की कड़ी नज़र, क्या आपकी EMI और लोन सुरक्षित हैं?</news:title>
     </news:news>
   </url>
 </urlset>
