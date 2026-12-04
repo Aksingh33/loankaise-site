@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796372126343-04un",
+    "slug": "gold-loan-auction-bank-notice-alert-1930",
+    "url": "/news/gold-loan-auction-bank-notice-alert-1930/",
+    "title": "गोल्ड लोन डिफॉल्ट पर बैंकों की सख्ती, क्या आपकी गिरवी रखी ज्वेलरी नीलाम होगी?",
+    "subtitle": "सोने की कीमतों में भारी गिरावट के बाद बैंक और एनबीएफसी ने लोन रिकवरी के लिए नीलामी की प्रक्रिया तेज कर दी है।",
+    "category": "loans-emi",
+    "categoryLabel": "लोन & EMI",
+    "featuredImage": "/uploads/news/gold-loan-auction-bank-notice-alert-1930.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T08:15:26.343Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796372115732-3way",
+    "slug": "rbi-warning-gold-loan-nbfc-lending-9346",
+    "url": "/news/rbi-warning-gold-loan-nbfc-lending-9346/",
+    "title": "गोल्ड लोन देने वाली NBFCs पर RBI की कड़ी नज़र, क्या आपकी EMI और लोन सुरक्षित हैं?",
+    "subtitle": "भारतीय रिज़र्व बैंक ने गोल्ड लोन कारोबार में बढ़ती आक्रामकता को लेकर चेताया है, जानें इसका आपके वित्तीय फैसलों पर क्या असर होगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-warning-gold-loan-nbfc-lending-9346.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T08:15:15.732Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796371825482-fjmw",
     "slug": "gold-loan-nbfc-crisis-price-fall-1507",
     "url": "/news/gold-loan-nbfc-crisis-price-fall-1507/",

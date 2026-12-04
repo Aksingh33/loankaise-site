@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-loan-auction-bank-notice-alert-1930/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:15:26.343Z</news:publication_date>
+      <news:title>गोल्ड लोन डिफॉल्ट पर बैंकों की सख्ती, क्या आपकी गिरवी रखी ज्वेलरी नीलाम होगी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-warning-gold-loan-nbfc-lending-9346/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:15:15.732Z</news:publication_date>
+      <news:title>गोल्ड लोन देने वाली NBFCs पर RBI की कड़ी नज़र, क्या आपकी EMI और लोन सुरक्षित हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-loan-nbfc-crisis-price-fall-1507/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:45:45.710Z</news:publication_date>
       <news:title>बैंको में साइबर फ्रॉड के बढ़ते मामलों के बीच बेंगलुरु में बैंक खाता फ्रीज होने पर हुआ भारी हंगामा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gemini-edibles-madhur-iron-sebi-ipo-approval-1321/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:41:14.954Z</news:publication_date>
-      <news:title>Gemini Edibles और Madhur Iron को SEBI की हरी झंडी, जल्द आएंगे IPO</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/coinbase-shares-plunge-bitcoin-low-ai-fears-7668/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:40:31.835Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन में बड़ी गिरावट और कॉइनबेस शेयर 12% लुढ़के</news:title>
     </news:news>
   </url>
 </urlset>
