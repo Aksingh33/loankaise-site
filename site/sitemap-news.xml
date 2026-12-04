@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bombay-hc-senior-citizen-health-insurance-hike-9350/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:47:23.344Z</news:publication_date>
+      <news:title>बुजुर्गों के हेल्थ इंश्योरेंस प्रीमियम पर 10% की सीमा तय, कंपनी पर ₹1 लाख जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-asset-allocation-strategy-for-investors-3905/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:45:18.517Z</news:publication_date>
+      <news:title>इन्वेस्टमेंट का सही तरीका: क्या आपको अपनी पोर्टफोलियो स्ट्रैटेजी बदलनी चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/prudent-corporate-mutual-fund-aum-milestone-3005/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:00:23.087Z</news:publication_date>
       <news:title>रुपये को बचाने के लिए RBI का बड़ा कदम: ऑयल कंपनियों के लिए विशेष विंडो में कटौती</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-market-9722/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:55:23.927Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: रेपो रेट में 50 bps की बढ़ोतरी, शेयर बाजार में आई जबरदस्त तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-drop-december-2026-1018/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:55:16.004Z</news:publication_date>
-      <news:title>सोने-चांदी में भारी गिरावट: क्या अमेरिकी डेटा के बाद और सस्ता होगा पीली धातु?</news:title>
     </news:news>
   </url>
 </urlset>
