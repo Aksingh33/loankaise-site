@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796371825482-fjmw",
+    "slug": "gold-loan-nbfc-crisis-price-fall-1507",
+    "url": "/news/gold-loan-nbfc-crisis-price-fall-1507/",
+    "title": "गोल्ड लोन में भारी रिस्क: सोने की कीमतों में गिरावट से मुथूट-मनापुरम पर संकट",
+    "subtitle": "सोने के गिरते दाम और बढ़ती डिफॉल्ट दरें गोल्ड लोन देने वाली कंपनियों के मुनाफे पर लगा सकती हैं सेंध।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/gold-loan-nbfc-crisis-price-fall-1507.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-04T08:10:25.482Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796371815694-zk5z",
+    "slug": "rbi-warning-gold-loan-nbfc-risk-0773",
+    "url": "/news/rbi-warning-gold-loan-nbfc-risk-0773/",
+    "title": "गोल्ड लोन लेने की सोच रहे हैं? RBI की NBFCs को सख्त चेतावनी और ग्राहकों के लिए अलर्ट",
+    "subtitle": "रिजर्व बैंक ने गोल्ड लोन देने वाली गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के तौर-तरीकों पर चिंता जताई है, जानें इसका आप पर क्या असर होगा।",
+    "category": "loans-emi",
+    "categoryLabel": "लोन & EMI",
+    "featuredImage": "/uploads/news/rbi-warning-gold-loan-nbfc-risk-0773.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-04T08:10:15.694Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796371544220-sckp",
     "slug": "rbi-repo-rate-hike-impact-it-stocks-0905",
     "url": "/news/rbi-repo-rate-hike-impact-it-stocks-0905/",
