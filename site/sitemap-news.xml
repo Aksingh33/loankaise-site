@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-bond-investment-strategy-8884/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:10:53.226Z</news:publication_date>
+      <news:title>RBI की रेपो रेट चाल: क्या अब FD में निवेश करना है सही फैसला या बॉन्ड में है दम?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/importance-of-will-estate-planning-india-7020/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:10:42.365Z</news:publication_date>
+      <news:title>वसीयत बनाने में क्यों घबराते हैं भारतीय? आपकी मेहनत की कमाई को सुरक्षित करने का सही तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-nasdaq-100-inclusion-ai-stocks-impact-9202/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:56:22.263Z</news:publication_date>
       <news:title>वॉरेन बफेट के 49 अनमोल वित्तीय मंत्र जो शेयर बाजार और जिंदगी बदल देंगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-draft-deposit-norms-nbfc-hfc-0865/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:51:16.183Z</news:publication_date>
-      <news:title>NBFC और HFC निवेशकों के लिए RBI का बड़ा कदम, डिपॉजिट नियमों में बदलाव का ड्राफ्ट जारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-receives-3-68-lakh-complaints-against-banks-2632/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:50:37.402Z</news:publication_date>
-      <news:title>बैंकों और एनबीएफसी के खिलाफ शिकायतों में 24% उछाल, आरबीआई को मिले 3.68 लाख मामले</news:title>
     </news:news>
   </url>
 </urlset>
