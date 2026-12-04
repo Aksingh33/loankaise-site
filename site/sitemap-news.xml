@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-home-loan-emi-impact-9908/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T05:45:03.599Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: होम लोन की EMI बढ़ेगी या बढ़ेगा टेन्योर? जानें क्या करें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-2026-impact-9783/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T05:44:54.480Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: रेपो रेट बढ़कर 6% हुआ, जीडीपी ग्रोथ का अनुमान भी बढ़ाया</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-mpc-meeting-fpi-selling-market-impact-0955/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:20:27.978Z</news:publication_date>
       <news:title>Senior Citizen Savings Scheme: 10 लाख रुपये के निवेश पर कितनी मिलेगी तिमाही ब्याज?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/navneet-education-stocks-hit-52-week-low-2947/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:16:28.237Z</news:publication_date>
-      <news:title>नवनीत एजुकेशन समेत इन 7 शेयरों में भारी गिरावट, 52-वीक लो पर पहुंचे स्टॉक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/warren-buffett-lessons-for-indian-investors-0939/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:15:46.471Z</news:publication_date>
-      <news:title>वारेन बफेट के इन 4 गुरुमंत्रों से समझें भारतीय शेयर बाज़ार में पैसे कमाने का सही तरीका</news:title>
     </news:news>
   </url>
 </urlset>
