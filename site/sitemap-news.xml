@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-december-2026-8865/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:00:52.835Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: रेपो रेट में 0.50% की बढ़ोतरी, अब महंगा होगा आपका लोन</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-partially-closes-oil-marketing-companies-forex-window-8343/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:00:23.087Z</news:publication_date>
+      <news:title>रुपये को बचाने के लिए RBI का बड़ा कदम: ऑयल कंपनियों के लिए विशेष विंडो में कटौती</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-market-9722/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:31:03.329Z</news:publication_date>
       <news:title>Shiprocket Share Price: शिप्राकेट शेयरों में 10% की जोरदार तेजी, लगातार चौथे दिन स्टॉक में तूफानी उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-crashes-below-54k-crypto-market-8942/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:26:32.623Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन टूटा और 54 हजार डॉलर से नीचे फिसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-news-6347/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:26:02.892Z</news:publication_date>
-      <news:title>Cellecor Gadgets Share Price: BSE मेनबोर्ड लिस्टिंग की मंजूरी से सेलकोर्स गैजेट्स के शेयरों में जोरदार तेजी</news:title>
     </news:news>
   </url>
 </urlset>
