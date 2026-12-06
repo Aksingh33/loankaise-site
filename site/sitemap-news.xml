@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fpi-inflows-indian-stock-market-december-7271/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:30:31.427Z</news:publication_date>
+      <news:title>दिसंबर में विदेशी निवेशकों की जोरदार वापसी: क्या भारतीय बाजार में फिर आएगी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/karnataka-private-sector-job-reservation-plan-5803/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:30:21.143Z</news:publication_date>
+      <news:title>कर्नाटक में प्राइवेट सेक्टर नौकरियों में स्थानीय आरक्षण पर फिर हलचल, क्या है सरकार का नया प्लान?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/work-from-home-tax-benefits-india-4460/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T07:29:32.671Z</news:publication_date>
       <news:title>अगले हफ्ते IPO की आंधी: 11 नए निवेश के मौके और 10 कंपनियों की शेयर बाजार में एंट्री</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shakti-pumps-stock-analysis-correction-1657/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:05:25.164Z</news:publication_date>
-      <news:title>शक्ति पंप्स का 19x रिटर्न और 60% की गिरावट: क्या फिर से चमकेंगे शेयर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-general-purpose-bonds-banking-impact-9439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:05:14.976Z</news:publication_date>
-      <news:title>RBI का नया बॉन्ड प्लान: क्या बैंकों के लिए फंड जुटाना होगा महंगा और जोखिम भरा?</news:title>
     </news:news>
   </url>
 </urlset>
