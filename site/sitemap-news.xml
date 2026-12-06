@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-500-top-performing-stocks-weekly-7756/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:55:21.414Z</news:publication_date>
+      <news:title>शेयर बाजार की सुस्ती में भी चमके ये 7 स्टॉक्स, निवेशकों को दिया 24% तक का मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-5-high-dividend-yield-stocks-india-8373/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:55:13.322Z</news:publication_date>
+      <news:title>डिविडेंड के शौकीन निवेशकों के लिए 5 बेहतरीन स्टॉक्स: क्या आपके पोर्टफोलियो में हैं ये नाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-investment-portfolio-allocation-strategy-0083/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:06:36.053Z</news:publication_date>
       <news:title>सरकारी बॉन्ड FRB 2031 पर ब्याज दरें तय: निवेशकों को अब मिलेगा 7.55% रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-price-drop-ai-market-jitters-6529/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:02:00.169Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में क्यों आई अचानक गिरावट? AI सेक्टर में निवेशकों की चिंता बढ़ी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-tax-treaty-reforms-investor-confidence-6046/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:31.482Z</news:publication_date>
-      <news:title>भारत का नया टैक्स संधि ढांचा: विदेशी निवेशकों के लिए बढ़ेगी पारदर्शिता और भरोसा</news:title>
     </news:news>
   </url>
 </urlset>
