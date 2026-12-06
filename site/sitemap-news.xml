@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-floating-rate-bond-2031-interest-hike-0608/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:15:24.763Z</news:publication_date>
+      <news:title>RBI Floating Rate Bond 2031: 7.55% ब्याज दर का निवेशकों को कैसे मिलेगा फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/post-office-mis-monthly-income-scheme-guide-0121/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:15:15.928Z</news:publication_date>
+      <news:title>Post Office MIS: 9 लाख के निवेश पर हर महीने पाएं 5,550 रुपये, जानिए पूरी गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-forecast-2027-bitcoin-volatility-3547/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:26:07.722Z</news:publication_date>
       <news:title>RBI का 50 बेसिस पॉइंट रेट हाइक: सरकारी बॉन्ड्स पर क्या है असर और निवेशकों को अब क्या करना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sec-charges-nasdaq-ipo-rules-violation-7150/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:21:30.702Z</news:publication_date>
-      <news:title>SEC की कार्रवाई से हिला नैस्डैक, IPO नियमों के उल्लंघन पर कड़े सवाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-loan-emi-impact-7958/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:21:02.733Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: क्या आपकी होम और कार लोन की EMI बढ़ने वाली है? जानिए पूरा असर</news:title>
     </news:news>
   </url>
 </urlset>
