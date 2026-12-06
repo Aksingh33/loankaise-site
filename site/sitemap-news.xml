@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wall-street-ai-crypto-market-downturn-9740/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T03:00:23.537Z</news:publication_date>
+      <news:title>क्या AI और क्रिप्टो की आंधी में फंस गया है वॉल स्ट्रीट? निवेशकों के लिए बड़ा अलर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/axis-securities-top-mid-small-cap-picks-0006/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T03:00:14.702Z</news:publication_date>
+      <news:title>Axis Securities की इन 7 मिड और स्मॉल कैप शेयरों पर बड़ी दांव, 31% तक की तेजी के संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-500-top-performing-stocks-weekly-7756/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:10:21.034Z</news:publication_date>
       <news:title>बैंकों के मार्जिन में फिर आएगी तेज़ी, Q4 से मुनाफे पर दिखेगा बड़ा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-crash-quantum-computing-threat-analysis-1647/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:06:55.292Z</news:publication_date>
-      <news:title>बिटकॉइन में भारी गिरावट: क्या क्वांटम कंप्यूटिंग का खतरा क्रिप्टो मार्केट को ले डूबेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/govt-floating-rate-bond-2031-interest-rate-9918/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:06:36.053Z</news:publication_date>
-      <news:title>सरकारी बॉन्ड FRB 2031 पर ब्याज दरें तय: निवेशकों को अब मिलेगा 7.55% रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
