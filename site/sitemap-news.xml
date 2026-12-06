@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-clarification-on-different-coin-designs-1724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:30:17.156Z</news:publication_date>
+      <news:title>क्या 1, 2, 5, 10 और 20 के अलग डिज़ाइन वाले सिक्के असली हैं? RBI ने दी बड़ी सफाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/axis-securities-top-largecap-stocks-recommendation-7697/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T03:35:20.430Z</news:publication_date>
       <news:title>पत्नी के नाम पर निवेश कर बचा रहे हैं टैक्स? इनकम टैक्स की &apos;क्लबिंग&apos; धारा में फंस सकते हैं आप</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-ai-crypto-market-downturn-9740/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T03:00:23.537Z</news:publication_date>
-      <news:title>क्या AI और क्रिप्टो की आंधी में फंस गया है वॉल स्ट्रीट? निवेशकों के लिए बड़ा अलर्ट</news:title>
     </news:news>
   </url>
 </urlset>
