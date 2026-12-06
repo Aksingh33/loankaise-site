@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-demat-vs-soa-comparison-7930/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:10:31.827Z</news:publication_date>
+      <news:title>म्यूचुअल फंड के लिए डीमैट खाता बेहतर या स्टेटमेंट ऑफ अकाउंट? निवेश से पहले समझें ये बारीकियां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upcoming-mainboard-ipo-incred-veritas-finance-7217/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:10:21.340Z</news:publication_date>
+      <news:title>अगले हफ्ते IPO मार्केट में हलचल: InCred और Veritas समेत 5 कंपनियों पर दांव लगाने की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-rules-misprinted-notes-valid-coins-7964/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T02:35:15.701Z</news:publication_date>
       <news:title>केरल में सोने की कीमतों में बड़ा उछाल: 8 ग्राम सोना अब 96,800 रुपये का, जानें क्या है असली भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jio-platforms-share-price-target-analysis-8498/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:30:22.164Z</news:publication_date>
-      <news:title>Jio Platforms Share: क्या ₹1700 का लक्ष्य छुएगा रिलायंस का यह शेयर? जानें ब्रोकरेज की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-market-impact-9479/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:30:13.768Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी, बाजार पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
