@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-crash-quantum-computing-risk-6334/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:20:30.890Z</news:publication_date>
+      <news:title>बिटकॉइन में 35 अरब डॉलर का नुकसान: क्या क्वांटम कंप्यूटिंग का डर है असली वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-gold-price-outlook-2027-forecast-4790/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:20:20.529Z</news:publication_date>
+      <news:title>MCX Gold Price: सोने में क्या फिर आएगी ₹1.5 लाख की चमक या गिरेगा ₹1 लाख तक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-floating-rate-bond-2031-interest-hike-0608/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:30:47.305Z</news:publication_date>
       <news:title>सेबी का नया क्लोजिंग ऑक्शन नियम: 7 दिसंबर से शेयर बाजार और F&amp;O ट्रेडर्स के लिए क्या बदलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-eases-foreign-investment-norms-corporate-debt-1824/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:27:16.805Z</news:publication_date>
-      <news:title>RBI ने विदेशी निवेश के नियमों को किया आसान, कॉर्पोरेट डेट के लिए नया रूट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-bond-market-impact-1351/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:26:07.722Z</news:publication_date>
-      <news:title>RBI का 50 बेसिस पॉइंट रेट हाइक: सरकारी बॉन्ड्स पर क्या है असर और निवेशकों को अब क्या करना चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
