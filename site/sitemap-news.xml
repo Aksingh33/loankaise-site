@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-investment-strategy-9625/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:45:15.232Z</news:publication_date>
+      <news:title>Repo Rate Hike: क्या बैंक FD पर मिलेगा ज्यादा ब्याज? जानें कहां निवेश करना है फायदे का सौदा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/swara-baby-products-ipo-size-reduction-2137/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T04:55:19.505Z</news:publication_date>
       <news:title>पेनी स्टॉक्स में निवेश का जोखिम: 6 महीने में 71% तक टूटे ये 4 स्मॉलकैप शेयर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-fd-rate-hike-8333/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:50:22.517Z</news:publication_date>
-      <news:title>Bank of Maharashtra का बड़ा तोहफा: FD की ब्याज दरों में 1.25% तक का जोरदार इजाफा</news:title>
     </news:news>
   </url>
 </urlset>
