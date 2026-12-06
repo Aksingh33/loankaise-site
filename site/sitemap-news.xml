@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-forecast-2027-bitcoin-volatility-3547/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:10:33.695Z</news:publication_date>
+      <news:title>सोने में फिर लौटी चमक: क्या 2027 तक 5,000 डॉलर के पार निकल जाएगा गोल्ड का भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-margin-shortfall-rbi-guidelines-0336/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:10:17.525Z</news:publication_date>
+      <news:title>गोल्ड लोन ग्राहकों के लिए बड़ी मुसीबत: सोने की गिरती कीमतों से बैंकों का सख्त रुख</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-recovery-fed-outlook-0804/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:21:02.733Z</news:publication_date>
       <news:title>RBI Repo Rate Hike: क्या आपकी होम और कार लोन की EMI बढ़ने वाली है? जानिए पूरा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/geojit-financial-services-digital-nri-account-9034/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:17:52.957Z</news:publication_date>
-      <news:title>Geojit Financial Services का कमाल, अब NRI घर बैठे खोल सकेंगे ट्रेडिंग और डीमैट अकाउंट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cellecor-gadgets-bse-mainboard-listing-approval-3031/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:16:57.894Z</news:publication_date>
-      <news:title>Cellecor Gadgets को मिला बड़ा अप्रूवल, अब BSE मेनबोर्ड पर होगी लिस्टिंग</news:title>
     </news:news>
   </url>
 </urlset>
