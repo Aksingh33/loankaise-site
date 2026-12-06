@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sc-agrotech-shares-surge-earnings-order-9086/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:40:22.693Z</news:publication_date>
+      <news:title>SC Agrotech के शेयरों में तूफानी तेजी: 86 करोड़ का ऑर्डर और दमदार नतीजों का कमाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shukra-medtech-multibagger-stock-returns-9245/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:40:14.106Z</news:publication_date>
+      <news:title>पेनी स्टॉक का कमाल: 1 लाख रुपये के निवेश को 5 साल में बनाया 2 करोड़ का फंड</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-digital-banking-wallet-integration-guide-9759/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:50:23.218Z</news:publication_date>
       <news:title>RBI की 50-bps की बड़ी बढ़ोतरी के बाद भी क्यों जोश में दिखे शेयर बाज़ार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bombay-hc-senior-citizen-health-insurance-hike-9350/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:47:23.344Z</news:publication_date>
-      <news:title>बुजुर्गों के हेल्थ इंश्योरेंस प्रीमियम पर 10% की सीमा तय, कंपनी पर ₹1 लाख जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-asset-allocation-strategy-for-investors-3905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:45:18.517Z</news:publication_date>
-      <news:title>इन्वेस्टमेंट का सही तरीका: क्या आपको अपनी पोर्टफोलियो स्ट्रैटेजी बदलनी चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
