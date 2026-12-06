@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-fd-rate-hike-8333/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:50:22.517Z</news:publication_date>
+      <news:title>Bank of Maharashtra का बड़ा तोहफा: FD की ब्याज दरों में 1.25% तक का जोरदार इजाफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-corporate-action-december-updates-7974/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:50:13.519Z</news:publication_date>
+      <news:title>अगले हफ्ते शेयर बाजार में हलचल: पतंजलि फूड्स समेत इन कंपनियों के एक्शन पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stocks-23-hour-trading-investor-impact-8803/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:31:12.912Z</news:publication_date>
       <news:title>RBI ने रेपो रेट बढ़ाकर किया 6%: डेट म्यूचुअल फंड निवेशकों के लिए क्या है सही रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nasdaq-sec-fine-ipo-rules-violation-1843/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:25:35.522Z</news:publication_date>
-      <news:title>Nasdaq पर SEC का बड़ा एक्शन: IPO नियमों के उल्लंघन पर भरना होगा 8 मिलियन डॉलर जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-car-loan-emi-3699/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:25:17.722Z</news:publication_date>
-      <news:title>RBI ने बढ़ाया रेपो रेट: क्या अब महंगी हो जाएगी आपकी सपनों की कार की EMI?</news:title>
     </news:news>
   </url>
 </urlset>
