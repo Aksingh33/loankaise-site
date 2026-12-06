@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cbdt-dtaa-tax-residency-verification-rules-9991/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:45:24.149Z</news:publication_date>
+      <news:title>CBDT का नया फरमान: DTAA के तहत टैक्स छूट चाहिए तो अब देने होंगे अतिरिक्त दस्तावेज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-pensioners-interim-relief-demand-9096/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:45:14.521Z</news:publication_date>
+      <news:title>8th Pay Commission: पेंशनर्स की बड़ी मांग, 20% अंतरिम राहत और DR मर्जर पर क्या है सरकार का रुख?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sc-agrotech-shares-surge-earnings-order-9086/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:55:13.969Z</news:publication_date>
       <news:title>RBI का बड़ा झटका: रेपो रेट में 50 बेसिस पॉइंट्स की बढ़ोतरी, अब महंगा होगा आपका लोन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/integris-medtech-ipo-subscription-analysis-0362/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:50:54.019Z</news:publication_date>
-      <news:title>Integris Medtech IPO: क्या निवेश करना है फायदेमंद? जानें GMP और एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-rate-hike-market-impact-analysis-8781/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:50:23.218Z</news:publication_date>
-      <news:title>RBI की 50-bps की बड़ी बढ़ोतरी के बाद भी क्यों जोश में दिखे शेयर बाज़ार?</news:title>
     </news:news>
   </url>
 </urlset>
