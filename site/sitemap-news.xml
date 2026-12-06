@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-loan-price-fall-fm-advice-2122/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:50:37.943Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों के लिए वित्त मंत्री का बड़ा बयान, गिरती कीमतों पर क्या है सरकार की राय?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/emerging-markets-resilience-against-strong-dollar-7842/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:50:26.139Z</news:publication_date>
+      <news:title>क्या डॉलर की मजबूती से अब नहीं डरेंगे भारतीय निवेशक? बदल रही है इमर्जिंग मार्केट्स की चाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/retirement-planning-sip-strategy-5-crore-8157/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T07:50:16.546Z</news:publication_date>
       <news:title>सोने की शुद्धता पर बड़ा फैसला: अब गहनों में इन दो धातुओं की मिलावट होगी बैन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-delays-10q-report-internal-safeguards-9880/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:45:23.660Z</news:publication_date>
-      <news:title>Nvidia की रिपोर्ट में देरी से निवेशकों की बढ़ी चिंता, इंटरनल कंट्रोल में खामी का क्या है असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/23-hour-stock-trading-market-impact-1219/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:45:15.110Z</news:publication_date>
-      <news:title>शेयर बाजार में 23 घंटे ट्रेडिंग की तैयारी: क्या भारत के निवेशकों पर पड़ेगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
