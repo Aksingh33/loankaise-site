@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-recovery-fed-outlook-0804/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:05:24.940Z</news:publication_date>
+      <news:title>सोने-चांदी में आई शानदार रिकवरी: क्या फिर से रिकॉर्ड ऊंचाई पर पहुंचेंगी कीमतें?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-rally-december-outlook-0485/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:05:16.056Z</news:publication_date>
+      <news:title>सोना-चांदी में आई जोरदार तेजी: क्या 15 महीने के निचले स्तर से वापसी के बाद अब आएगी &apos;सांता रैली&apos;?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/repo-rate-hike-impact-home-loan-emi-6228/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:16:57.894Z</news:publication_date>
       <news:title>Cellecor Gadgets को मिला बड़ा अप्रूवल, अब BSE मेनबोर्ड पर होगी लिस्टिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-bond-investment-strategy-8884/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:10:53.226Z</news:publication_date>
-      <news:title>RBI की रेपो रेट चाल: क्या अब FD में निवेश करना है सही फैसला या बॉन्ड में है दम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/importance-of-will-estate-planning-india-7020/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:10:42.365Z</news:publication_date>
-      <news:title>वसीयत बनाने में क्यों घबराते हैं भारतीय? आपकी मेहनत की कमाई को सुरक्षित करने का सही तरीका</news:title>
     </news:news>
   </url>
 </urlset>
