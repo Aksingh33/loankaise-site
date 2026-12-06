@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-financial-inclusion-drive-rajasthan-0666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:50:24.535Z</news:publication_date>
+      <news:title>राजस्थान में बैंकिंग क्रांति: RBI का बड़ा अभियान, अब हर पंचायत तक पहुंचेगी ये सुविधा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/global-investors-shift-from-ai-to-india-1265/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:50:16.735Z</news:publication_date>
+      <news:title>AI के &apos;क्रेज&apos; से अब पीछे हट रहे ग्लोबल निवेशक, क्या भारत की ओर मुड़ रही है पूंजी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nirmala-sitharaman-economic-risks-crude-oil-chips-2889/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:02:31.439Z</news:publication_date>
       <news:title>विदेशी मुद्रा भंडार में गिरावट पर RBI गवर्नर संजय मल्होत्रा का बड़ा बयान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-baroda-hikes-lending-rates-repo-rate-2609/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:55:36.065Z</news:publication_date>
-      <news:title>Bank of Baroda का बड़ा झटका: रेपो रेट में बढ़ोतरी के बाद लोन हुए महंगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/chris-wood-india-portfolio-rebalancing-groww-entry-9074/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:55:23.696Z</news:publication_date>
-      <news:title>क्रिस वुड के पोर्टफोलियो में बड़ा बदलाव: भारती एयरटेल की छुट्टी, इस स्टॉक की एंट्री</news:title>
     </news:news>
   </url>
 </urlset>
