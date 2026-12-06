@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-gdp-growth-rbi-inflation-outlook-4115/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:05:27.705Z</news:publication_date>
+      <news:title>भारत की GDP ग्रोथ क्यों है सुपरफास्ट? एल-नीनो की चुनौती के बीच RBI का बड़ा अनुमान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-december-meeting-impact-indian-market-0553/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:05:15.094Z</news:publication_date>
+      <news:title>US Fed की दिसंबर मीटिंग से भारतीय बाज़ार पर कितना खतरा? Sensex और Nifty का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-chip-scandal-trump-impeachment-risks-1592/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T04:50:13.519Z</news:publication_date>
       <news:title>अगले हफ्ते शेयर बाजार में हलचल: पतंजलि फूड्स समेत इन कंपनियों के एक्शन पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stocks-23-hour-trading-investor-impact-8803/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:30:32.296Z</news:publication_date>
-      <news:title>US Stocks 23-Hour Trading: अब भारतीय निवेशक दिन के उजाले में करेंगे अमेरिकी शेयरों में ट्रेड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/retirement-planning-caregiver-fund-strategy-8589/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:30:23.826Z</news:publication_date>
-      <news:title>रिटायरमेंट प्लानिंग में अब सिर्फ फंड काफी नहीं: बढ़ते मेडिकल खर्चों के लिए ऐसे तैयार करें अपना &apos;केयरगिवर फंड&apos;</news:title>
     </news:news>
   </url>
 </urlset>

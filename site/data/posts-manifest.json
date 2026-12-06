@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796551527705-cn91",
+    "slug": "india-gdp-growth-rbi-inflation-outlook-4115",
+    "url": "/news/india-gdp-growth-rbi-inflation-outlook-4115/",
+    "title": "भारत की GDP ग्रोथ क्यों है सुपरफास्ट? एल-नीनो की चुनौती के बीच RBI का बड़ा अनुमान",
+    "subtitle": "मैन्युफैक्चरिंग और सर्विस सेक्टर की दम पर भारतीय अर्थव्यवस्था ने रफ्तार पकड़ी, महंगाई पर RBI की नई चेतावनी समझें।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/india-gdp-growth-rbi-inflation-outlook-4115.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-06T10:05:27.705Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796551515094-dohh",
+    "slug": "us-fed-december-meeting-impact-indian-market-0553",
+    "url": "/news/us-fed-december-meeting-impact-indian-market-0553/",
+    "title": "US Fed की दिसंबर मीटिंग से भारतीय बाज़ार पर कितना खतरा? Sensex और Nifty का गणित",
+    "subtitle": "अमेरिकी फेडरल रिजर्व के फैसलों का भारतीय शेयर बाज़ार और आपकी निवेश रणनीति पर क्या होगा सीधा असर, जानिए एक्सपर्ट्स की राय।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-december-meeting-impact-indian-market-0553.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-06T10:05:15.094Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796551225107-oqtd",
     "slug": "nvidia-chip-scandal-trump-impeachment-risks-1592",
     "url": "/news/nvidia-chip-scandal-trump-impeachment-risks-1592/",
