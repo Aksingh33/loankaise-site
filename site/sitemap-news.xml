@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-crash-ai-security-fears-1723/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:35:25.438Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन 3 साल के निचले स्तर पर, AI और हैकिंग का डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sip-investment-early-start-compounding-benefit-1616/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:35:16.411Z</news:publication_date>
+      <news:title>SIP में सिर्फ 5 साल की देरी से कैसे हाथ से निकल सकते हैं 90 लाख रुपये?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-pf-balance-check-whatsapp-guide-6864/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T02:00:20.100Z</news:publication_date>
       <news:title>क्या आज आपके शहर में बैंक बंद हैं? दिसंबर में छुट्टियों की पूरी लिस्ट देखें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-interest-rate-hike-fed-impact-1722/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:55:26.137Z</news:publication_date>
-      <news:title>ग्लोबल मार्केट में ब्याज दरों की आंधी: फेड और बैंक ऑफ कनाडा के फैसलों से क्या बदलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-impact-loan-vs-fd-9279/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:55:15.566Z</news:publication_date>
-      <news:title>RBI के रेपो रेट बढ़ाने पर लोन तो हो जाते हैं महंगे, पर FD पर क्यों नहीं मिलता तुरंत फायदा?</news:title>
     </news:news>
   </url>
 </urlset>
