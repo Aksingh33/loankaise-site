@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-securities-top-largecap-stocks-recommendation-7697/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:20:31.494Z</news:publication_date>
+      <news:title>शेयर बाजार में बड़ी तेजी की तैयारी: एक्सिस सिक्योरिटीज ने चुने ये 8 दमदार लार्जकैप स्टॉक्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-wallet-movement-market-impact-6444/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:20:21.390Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में हड़कंप: 1.2 अरब डॉलर के पुराने बिटकॉइन अचानक क्यों हिले?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-tips-havells-dlf-hdfc-bank-9181/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T03:00:23.537Z</news:publication_date>
       <news:title>क्या AI और क्रिप्टो की आंधी में फंस गया है वॉल स्ट्रीट? निवेशकों के लिए बड़ा अलर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-securities-top-mid-small-cap-picks-0006/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T03:00:14.702Z</news:publication_date>
-      <news:title>Axis Securities की इन 7 मिड और स्मॉल कैप शेयरों पर बड़ी दांव, 31% तक की तेजी के संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-500-top-performing-stocks-weekly-7756/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:55:21.414Z</news:publication_date>
-      <news:title>शेयर बाजार की सुस्ती में भी चमके ये 7 स्टॉक्स, निवेशकों को दिया 24% तक का मुनाफा</news:title>
     </news:news>
   </url>
 </urlset>
