@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:45:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:55:19 GMT</lastBuildDate>
+    <item>
+      <title>7 दिसंबर को SBI की बैंकिंग सेवाएं रहेंगी ठप: UPI और YONO यूजर्स के लिए चेतावनी</title>
+      <link>https://loankaise.in/news/sbi-banking-services-outage-december-7-8742/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/sbi-banking-services-outage-december-7-8742/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:55:14 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>SBI ने अपने ग्राहकों को तकनीकी मेंटेनेंस के चलते 1 घंटे से ज्यादा के लिए बैंकिंग सेवाएं बंद रहने की जानकारी दी है।</description>
+    </item>
     <item>
       <title>Gold Price Forecast: क्या US Fed की बैठक के बाद सोने की कीमतों में आएगा उछाल?</title>
       <link>https://loankaise.in/news/gold-price-outlook-us-fed-meeting-impact-0539/</link>
@@ -239,14 +247,6 @@
       <pubDate>Sun, 06 Dec 2026 08:10:21 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>शेयर बाजार में प्राइमरी मार्केट की रौनक बरकरार, अगले सप्ताह आने वाले 5 बड़े मेनबोर्ड IPO के लिए अपनी तैयारी रखें पूरी।</description>
-    </item>
-    <item>
-      <title>नोट पर छपाई की गलती या अलग डिज़ाइन के सिक्के: क्या ये असली हैं? RBI ने बताया सच</title>
-      <link>https://loankaise.in/news/rbi-rules-misprinted-notes-valid-coins-7964/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-rules-misprinted-notes-valid-coins-7964/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:05:41 GMT</pubDate>
-      <category>बैंकिंग &amp; RBI</category>
-      <description>अगर आपके पास गलत छपे हुए नोट या अलग डिज़ाइन वाले सिक्के हैं, तो घबराने की ज़रूरत नहीं, RBI के नियमों को समझें।</description>
     </item>
   </channel>
 </rss>

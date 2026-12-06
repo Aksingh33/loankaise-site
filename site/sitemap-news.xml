@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-banking-services-outage-december-7-8742/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:55:14.216Z</news:publication_date>
+      <news:title>7 दिसंबर को SBI की बैंकिंग सेवाएं रहेंगी ठप: UPI और YONO यूजर्स के लिए चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-us-fed-meeting-impact-0539/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T06:50:14.760Z</news:publication_date>
       <news:title>CIBIL रिपोर्ट में दिख रहा है फर्जी लोन? ऐसे हटाएं फ्रॉड एंट्री और बचाएं अपना क्रेडिट स्कोर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/silver-price-trend-december-market-update-0249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T06:16:54.745Z</news:publication_date>
-      <news:title>चांदी की कीमतों में फिर से हलचल: क्या 1.75 लाख के स्तर पर स्थिर हुआ भाव?</news:title>
     </news:news>
   </url>
 </urlset>
