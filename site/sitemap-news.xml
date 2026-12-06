@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-november-jobs-report-market-impact-4494/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:55:28.272Z</news:publication_date>
+      <news:title>अमेरिकी जॉब मार्केट में सुस्ती: नवंबर में 6,000 नौकरियां घटीं, क्या मंदी की आहट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-calibrated-tightening-interest-rate-outlook-4576/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:55:20.232Z</news:publication_date>
+      <news:title>RBI का &apos;कैलिब्रेटेड टाइटनिंग&apos; स्टैंड: क्या ब्याज दरों में अब और होगी बढ़ोतरी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cbd-new-tax-treaty-rules-foreign-investors-1746/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T02:20:20.529Z</news:publication_date>
       <news:title>MCX Gold Price: सोने में क्या फिर आएगी ₹1.5 लाख की चमक या गिरेगा ₹1 लाख तक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-floating-rate-bond-2031-interest-hike-0608/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:15:24.763Z</news:publication_date>
-      <news:title>RBI Floating Rate Bond 2031: 7.55% ब्याज दर का निवेशकों को कैसे मिलेगा फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-mis-monthly-income-scheme-guide-0121/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:15:15.928Z</news:publication_date>
-      <news:title>Post Office MIS: 9 लाख के निवेश पर हर महीने पाएं 5,550 रुपये, जानिए पूरी गणित</news:title>
     </news:news>
   </url>
 </urlset>
