@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nikhil-kamath-dubai-india-urban-development-debate-2049/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:25:27.502Z</news:publication_date>
+      <news:title>क्या भारत में 1,000 दुबई बनाना संभव है? निखिल कामथ के पॉडकास्ट में छिड़ी बहस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/whatsapp-trading-scam-investment-fraud-alert-8989/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:25:16.314Z</news:publication_date>
+      <news:title>WhatsApp ट्रेडिंग स्कैम: 25 लाख गंवाने वाले युवक की कहानी, कैसे बचें ऐसे फ्रॉड से?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pentagon-munitions-gap-defense-funding-crisis-6765/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:21:17.359Z</news:publication_date>
       <news:title>वित्त वर्ष 2027 में मजबूत रहेगा भारत का एक्सटर्नल सेक्टर, RBI गवर्नर का बड़ा बयान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-allows-nri-oci-corporate-bonds-investment-0361/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:17:24.207Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: अब बिना किसी लिमिट के कॉर्पोरेट बॉन्ड में निवेश कर सकेंगे NRI और OCI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gift-ifsc-fcnrb-loan-uae-share-2540/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:16:40.374Z</news:publication_date>
-      <news:title>GIFT IFSC से FCNR(B) लोन का बंपर वितरण, UAE के निवेशकों ने मारी बाजी</news:title>
     </news:news>
   </url>
 </urlset>
