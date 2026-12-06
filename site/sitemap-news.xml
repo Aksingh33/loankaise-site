@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-crash-below-42k-explained-3627/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:55:26.996Z</news:publication_date>
+      <news:title>बिटकॉइन में बड़ी गिरावट: 42,000 डॉलर के नीचे फिसली क्रिप्टोकरेंसी, निवेशक हैरान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/penny-stocks-crash-smallcap-investing-warning-1436/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:55:19.505Z</news:publication_date>
+      <news:title>पेनी स्टॉक्स में निवेश का जोखिम: 6 महीने में 71% तक टूटे ये 4 स्मॉलकैप शेयर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-fd-rate-hike-8333/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:36:24.814Z</news:publication_date>
       <news:title>RBI के नए सर्वे से देश की आर्थिक सेहत का क्या संकेत मिल रहा है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-universal-bank-licensing-norms-sfb-9902/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:31:23.350Z</news:publication_date>
-      <news:title>यूनिवर्सल बैंक बनने की राह हुई आसान: RBI के नए नियमों से SFB को मिलेगा बड़ा फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-debt-mutual-fund-strategy-8741/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:31:12.912Z</news:publication_date>
-      <news:title>RBI ने रेपो रेट बढ़ाकर किया 6%: डेट म्यूचुअल फंड निवेशकों के लिए क्या है सही रणनीति?</news:title>
     </news:news>
   </url>
 </urlset>
