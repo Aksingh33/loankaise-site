@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:50:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:55:30 GMT</lastBuildDate>
+    <item>
+      <title>ग्लोबल मार्केट में ब्याज दरों की आंधी: फेड और बैंक ऑफ कनाडा के फैसलों से क्या बदलेगा?</title>
+      <link>https://loankaise.in/news/global-interest-rate-hike-fed-impact-1722/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/global-interest-rate-hike-fed-impact-1722/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:55:26 GMT</pubDate>
+      <category>बिज़नेस &amp; इकोनॉमी</category>
+      <description>दुनियाभर के केंद्रीय बैंक महंगाई पर लगाम लगाने के लिए फिर से दरों में बढ़ोतरी की तैयारी कर रहे हैं, जिसका असर वैश्विक बाजारों पर दिखना तय है।</description>
+    </item>
+    <item>
+      <title>RBI के रेपो रेट बढ़ाने पर लोन तो हो जाते हैं महंगे, पर FD पर क्यों नहीं मिलता तुरंत फायदा?</title>
+      <link>https://loankaise.in/news/rbi-repo-rate-impact-loan-vs-fd-9279/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-repo-rate-impact-loan-vs-fd-9279/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:55:15 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>जानिए क्यों आरबीआई की मौद्रिक नीति का असर कर्जदारों और जमाकर्ताओं पर अलग-अलग रफ्तार से पड़ता है।</description>
+    </item>
     <item>
       <title>राजस्थान में बैंकिंग क्रांति: RBI का बड़ा अभियान, अब हर पंचायत तक पहुंचेगी ये सुविधा</title>
       <link>https://loankaise.in/news/rbi-financial-inclusion-drive-rajasthan-0666/</link>
@@ -231,22 +247,6 @@
       <pubDate>Fri, 04 Dec 2026 15:55:13 GMT</pubDate>
       <category>लोन &amp; EMI</category>
       <description>रिजर्व बैंक के इस फैसले से होम, कार और पर्सनल लोन की EMI में हो सकती है भारी बढ़ोतरी, जानें क्या है पूरी खबर।</description>
-    </item>
-    <item>
-      <title>Integris Medtech IPO: क्या निवेश करना है फायदेमंद? जानें GMP और एक्सपर्ट की राय</title>
-      <link>https://loankaise.in/news/integris-medtech-ipo-subscription-analysis-0362/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/integris-medtech-ipo-subscription-analysis-0362/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:50:54 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>इंटीग्रिस मेडटेक का IPO सब्सक्रिप्शन के लिए खुल गया है, जानिए इस इश्यू में पैसा लगाने से पहले आपको किन बातों का ध्यान रखना चाहिए।</description>
-    </item>
-    <item>
-      <title>RBI की 50-bps की बड़ी बढ़ोतरी के बाद भी क्यों जोश में दिखे शेयर बाज़ार?</title>
-      <link>https://loankaise.in/news/rbi-rate-hike-market-impact-analysis-8781/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/rbi-rate-hike-market-impact-analysis-8781/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:50:23 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>रिजर्व बैंक के कड़े फैसलों के बावजूद सेंसेक्स और निफ्टी में दिखी बढ़त, जानिए बैंकिंग शेयरों के लिए इसे क्या मायने हैं।</description>
     </item>
   </channel>
 </rss>

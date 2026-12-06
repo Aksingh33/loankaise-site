@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/global-interest-rate-hike-fed-impact-1722/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:55:26.137Z</news:publication_date>
+      <news:title>ग्लोबल मार्केट में ब्याज दरों की आंधी: फेड और बैंक ऑफ कनाडा के फैसलों से क्या बदलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-impact-loan-vs-fd-9279/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:55:15.566Z</news:publication_date>
+      <news:title>RBI के रेपो रेट बढ़ाने पर लोन तो हो जाते हैं महंगे, पर FD पर क्यों नहीं मिलता तुरंत फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-financial-inclusion-drive-rajasthan-0666/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:06:10.277Z</news:publication_date>
       <news:title>बैंकिंग सेक्टर के लिए बड़ा ऐलान, जनरल पर्पस बॉन्ड से जुटा सकेंगे फंड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-bond-framework-banks-guidelines-0144/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:02:44.681Z</news:publication_date>
-      <news:title>RBI का नया बॉन्ड फ्रेमवर्क: अब बैंक आसानी से जुटा सकेंगे फंड, जानिए क्या है पूरी योजना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-governor-sanjay-malhotra-forex-reserves-4468/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:02:31.439Z</news:publication_date>
-      <news:title>विदेशी मुद्रा भंडार में गिरावट पर RBI गवर्नर संजय मल्होत्रा का बड़ा बयान</news:title>
     </news:news>
   </url>
 </urlset>

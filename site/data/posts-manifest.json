@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796522126137-qhik",
+    "slug": "global-interest-rate-hike-fed-impact-1722",
+    "url": "/news/global-interest-rate-hike-fed-impact-1722/",
+    "title": "ग्लोबल मार्केट में ब्याज दरों की आंधी: फेड और बैंक ऑफ कनाडा के फैसलों से क्या बदलेगा?",
+    "subtitle": "दुनियाभर के केंद्रीय बैंक महंगाई पर लगाम लगाने के लिए फिर से दरों में बढ़ोतरी की तैयारी कर रहे हैं, जिसका असर वैश्विक बाजारों पर दिखना तय है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/global-interest-rate-hike-fed-impact-1722.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-06T01:55:26.137Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796522115567-6c86",
+    "slug": "rbi-repo-rate-impact-loan-vs-fd-9279",
+    "url": "/news/rbi-repo-rate-impact-loan-vs-fd-9279/",
+    "title": "RBI के रेपो रेट बढ़ाने पर लोन तो हो जाते हैं महंगे, पर FD पर क्यों नहीं मिलता तुरंत फायदा?",
+    "subtitle": "जानिए क्यों आरबीआई की मौद्रिक नीति का असर कर्जदारों और जमाकर्ताओं पर अलग-अलग रफ्तार से पड़ता है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-impact-loan-vs-fd-9279.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-06T01:55:15.566Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796521824535-zuh0",
     "slug": "rbi-financial-inclusion-drive-rajasthan-0666",
     "url": "/news/rbi-financial-inclusion-drive-rajasthan-0666/",
