@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shakti-pumps-stock-analysis-correction-1657/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:05:25.164Z</news:publication_date>
+      <news:title>शक्ति पंप्स का 19x रिटर्न और 60% की गिरावट: क्या फिर से चमकेंगे शेयर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-general-purpose-bonds-banking-impact-9439/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:05:14.976Z</news:publication_date>
+      <news:title>RBI का नया बॉन्ड प्लान: क्या बैंकों के लिए फंड जुटाना होगा महंगा और जोखिम भरा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/manage-health-insurance-premium-after-sixty-0416/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T01:50:16.735Z</news:publication_date>
       <news:title>AI के &apos;क्रेज&apos; से अब पीछे हट रहे ग्लोबल निवेशक, क्या भारत की ओर मुड़ रही है पूंजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nirmala-sitharaman-economic-risks-crude-oil-chips-2889/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:45:26.622Z</news:publication_date>
-      <news:title>क्रूड ऑयल और सेमीकंडक्टर सप्लाई: वित्त मंत्री सीतारमण ने बताई देश की बड़ी आर्थिक चिंताएं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nirmala-sitharaman-advice-on-politics-career-3395/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:45:17.594Z</news:publication_date>
-      <news:title>राजनीति में आने का बना रहे हैं मन? वित्त मंत्री निर्मला सीतारमण ने युवाओं को दी ये खास सलाह</news:title>
     </news:news>
   </url>
 </urlset>
