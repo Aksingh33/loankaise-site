@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-decision-market-impact-7266/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:15:31.297Z</news:publication_date>
+      <news:title>अमेरिकी फेडरल रिजर्व के फैसले से हिलेगा ग्लोबल मार्केट? ब्याज दरों पर बड़े ऐलान की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-us-jobs-data-7365/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:15:22.768Z</news:publication_date>
+      <news:title>सोने की चाल में आया बदलाव: अमेरिकी जॉब डेटा के बाद क्या अब चमकेंगे गोल्ड के दाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nikhil-kamath-startup-city-project-failed-5488/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:15:22.005Z</news:publication_date>
       <news:title>Gold vs Silver 2027: सोने की चमक या चांदी का दम? निवेश के लिए क्या है सही विकल्प</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-demat-vs-soa-comparison-7930/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:10:31.827Z</news:publication_date>
-      <news:title>म्यूचुअल फंड के लिए डीमैट खाता बेहतर या स्टेटमेंट ऑफ अकाउंट? निवेश से पहले समझें ये बारीकियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upcoming-mainboard-ipo-incred-veritas-finance-7217/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:10:21.340Z</news:publication_date>
-      <news:title>अगले हफ्ते IPO मार्केट में हलचल: InCred और Veritas समेत 5 कंपनियों पर दांव लगाने की तैयारी</news:title>
     </news:news>
   </url>
 </urlset>
