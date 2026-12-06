@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/prism-oyo-ipo-valuation-details-0770/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:10:25.270Z</news:publication_date>
+      <news:title>OYO की पैरेंट कंपनी PRISM का IPO: 27,000 करोड़ की वैल्यूएशन पर दांव, जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-price-crash-ai-threat-forecast-0321/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:10:16.051Z</news:publication_date>
+      <news:title>बिटकॉइन में 50% की भारी गिरावट: क्या AI और क्वांटम कंप्यूटिंग बन गए हैं सबसे बड़ा खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-fd-investment-strategy-9625/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T06:00:20.184Z</news:publication_date>
       <news:title>Gold Rate Today: क्या सोने की कीमतों में आएगा बड़ा बदलाव? जानें फेड की बैठक का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-crash-below-42k-explained-3627/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:55:26.996Z</news:publication_date>
-      <news:title>बिटकॉइन में बड़ी गिरावट: 42,000 डॉलर के नीचे फिसली क्रिप्टोकरेंसी, निवेशक हैरान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/penny-stocks-crash-smallcap-investing-warning-1436/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:55:19.505Z</news:publication_date>
-      <news:title>पेनी स्टॉक्स में निवेश का जोखिम: 6 महीने में 71% तक टूटे ये 4 स्मॉलकैप शेयर</news:title>
     </news:news>
   </url>
 </urlset>
