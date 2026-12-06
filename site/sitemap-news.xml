@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-delays-10q-report-internal-safeguards-9880/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:45:23.660Z</news:publication_date>
+      <news:title>Nvidia की रिपोर्ट में देरी से निवेशकों की बढ़ी चिंता, इंटरनल कंट्रोल में खामी का क्या है असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/23-hour-stock-trading-market-impact-1219/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:45:15.110Z</news:publication_date>
+      <news:title>शेयर बाजार में 23 घंटे ट्रेडिंग की तैयारी: क्या भारत के निवेशकों पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ai-automation-future-job-market-skills-2032-3182/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T02:10:17.525Z</news:publication_date>
       <news:title>गोल्ड लोन ग्राहकों के लिए बड़ी मुसीबत: सोने की गिरती कीमतों से बैंकों का सख्त रुख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-recovery-fed-outlook-0804/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:05:24.940Z</news:publication_date>
-      <news:title>सोने-चांदी में आई शानदार रिकवरी: क्या फिर से रिकॉर्ड ऊंचाई पर पहुंचेंगी कीमतें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-rally-december-outlook-0485/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:05:16.056Z</news:publication_date>
-      <news:title>सोना-चांदी में आई जोरदार तेजी: क्या 15 महीने के निचले स्तर से वापसी के बाद अब आएगी &apos;सांता रैली&apos;?</news:title>
     </news:news>
   </url>
 </urlset>
