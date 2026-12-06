@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/republican-party-future-vance-rubio-impact-0849/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:40:24.020Z</news:publication_date>
+      <news:title>ट्रम्प के बाद रिपब्लिकन पार्टी की दिशा: जेडी वेंस बनाम मार्को रुबियो की जंग</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-6-stocks-with-high-upside-potential-9817/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:40:14.057Z</news:publication_date>
+      <news:title>शेयर बाजार में कमाई का मौका: इन 6 दिग्गज शेयरों में दिख रही 35% तक की तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shree-renuka-sugars-share-price-analysis-8566/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:50:19.463Z</news:publication_date>
       <news:title>मुंबई के मशहूर रेस्टोरेंट्स पर FDA का चाबुक: करण जौहर और मलाइका अरोड़ा के आउटलेट्स की बढ़ी मुश्किलें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/income-tax-rule-75-foreign-investors-guide-2154/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:46:16.013Z</news:publication_date>
-      <news:title>विदेशी निवेशकों के लिए टैक्स नियमों में बड़ा बदलाव: अब क्लेम करना होगा बेहद आसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-nasdaq-nvidia-ai-chip-rout-1887/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:46:06.499Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाज़ार में मिला-जुला कारोबार, नैस्डैक में भारी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
