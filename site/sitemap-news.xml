@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jio-platforms-share-price-target-analysis-8498/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:30:22.164Z</news:publication_date>
+      <news:title>Jio Platforms Share: क्या ₹1700 का लक्ष्य छुएगा रिलायंस का यह शेयर? जानें ब्रोकरेज की राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-market-impact-9479/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:30:13.768Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी, बाजार पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-market-impact-9781/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:40:34.648Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला: अब जॉइंट और कॉर्पोरेट अकाउंट्स भी जुड़ेंगे अकाउंट एग्रीगेटर फ्रेमवर्क से</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mumbai-chemist-overcharging-fda-action-7636/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:35:41.248Z</news:publication_date>
-      <news:title>दवाओं पर 10 गुना ज्यादा वसूली: मुंबई केमिस्ट की मनमानी पर FDA का कड़ा एक्शन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-silver-price-recovery-us-jobs-data-6749/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:35:21.933Z</news:publication_date>
-      <news:title>सोने में जोरदार रिकवरी: US जॉब डेटा के बाद बदले हालात, क्या फिर चमकेंगे आपके गहने?</news:title>
     </news:news>
   </url>
 </urlset>
