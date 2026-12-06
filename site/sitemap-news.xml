@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nikhil-kamath-startup-city-project-failed-5488/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:55:29.597Z</news:publication_date>
+      <news:title>निखिल कामथ का &apos;सिलिकॉन वैली&apos; जैसा स्टार्टअप शहर क्यों नहीं बन पाया? जानिए पूरी कहानी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-fd-interest-rate-hike-8256/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:55:13.994Z</news:publication_date>
+      <news:title>Bank of Maharashtra का बड़ा तोहफा: FD पर ब्याज दरें 1.25% तक बढ़ीं, सुपर सीनियर सिटीजन्स को होगा सबसे ज्यादा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-lawsuit-legal-trouble-0100/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:10:21.340Z</news:publication_date>
       <news:title>अगले हफ्ते IPO मार्केट में हलचल: InCred और Veritas समेत 5 कंपनियों पर दांव लगाने की तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-rules-misprinted-notes-valid-coins-7964/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:05:41.658Z</news:publication_date>
-      <news:title>नोट पर छपाई की गलती या अलग डिज़ाइन के सिक्के: क्या ये असली हैं? RBI ने बताया सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mark-cuban-crypto-warning-bitcoin-investors-1482/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:05:26.462Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में मार्क क्यूबन की चेतावनी: क्या बिटकॉइन में निवेश करना अभी सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
