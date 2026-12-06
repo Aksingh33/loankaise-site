@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796568046600-vwu1",
+    "slug": "rbi-general-purpose-bond-proposal-banks-0486",
+    "url": "/news/rbi-general-purpose-bond-proposal-banks-0486/",
+    "title": "RBI का नया बॉन्ड प्लान: बैंकों की फंडिंग की दिक्कतें होंगी दूर, ग्राहकों को क्या फायदा?",
+    "subtitle": "भारतीय रिजर्व बैंक के नए जनरल-पर्पस बॉन्ड प्रस्ताव से बैंकों की लिक्विडिटी और लोन देने की क्षमता में बड़ा सुधार आने की उम्मीद है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-general-purpose-bond-proposal-banks-0486.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-06T14:40:46.599Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796568034186-nx4d",
+    "slug": "gold-loan-auction-fm-advisory-borrowers-7316",
+    "url": "/news/gold-loan-auction-fm-advisory-borrowers-7316/",
+    "title": "गोल्ड लोन ग्राहकों के लिए बड़ी राहत: निर्मला सीतारमण ने बैंकों को दी ये नसीहत",
+    "subtitle": "वित्त मंत्री ने बैंकर्स से कहा कि गोल्ड गिरवी रखने वाले ग्राहकों को नीलामी से पहले पर्याप्त समय दें और मानवीय रुख अपनाएं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/gold-loan-auction-fm-advisory-borrowers-7316.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-06T14:40:34.186Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796567744802-3b0u",
     "slug": "nps-tax-benefits-fy-2026-27-guide-5103",
     "url": "/news/nps-tax-benefits-fy-2026-27-guide-5103/",
@@ -27000,45 +27036,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794413445601-obez",
-    "slug": "iifl-finance-fairfax-exit-blackstone-investment-0557",
-    "url": "/news/iifl-finance-fairfax-exit-blackstone-investment-0557/",
-    "title": "IIFL फाइनेंस में बड़ा दांव: फेयरफैक्स बेचेगा हिस्सेदारी, ब्लैकस्टोन निवेश से मिलेगी मजबूती",
-    "subtitle": "फेयरफैक्स अपनी करीब 11% हिस्सेदारी बेचकर IDBI बैंक में निवेश की तैयारी में है, जबकि ब्लैकस्टोन के निवेश से IIFL फाइनेंस को मिली है लंबी अवधि की स्थिरता।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/iifl-finance-fairfax-exit-blackstone-investment-0557.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-11T16:10:45.601Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Financial Express Finance",
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794413417665-h9u2",
-    "slug": "us-tech-ai-stocks-surge-nvidia-coreweave-0099",
-    "url": "/news/us-tech-ai-stocks-surge-nvidia-coreweave-0099/",
-    "title": "अमेरिकी टेक शेयरों में आया ज़ोरदार उछाल, AI स्टॉक्स ने भरी उड़ान",
-    "subtitle": "CoreWeave और Nvidia के दम पर नैस्डेक और S&P 500 में तेज़ी, निवेशकों की चिंताएं हुईं कम।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-tech-ai-stocks-surge-nvidia-coreweave-0099.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-11T16:10:17.665Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 6,
-    "sourceNames": [
-      "NDTV Profit",
-      "Economic Times Markets",
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },
