@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-rules-misprinted-notes-valid-coins-7964/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:05:41.658Z</news:publication_date>
+      <news:title>नोट पर छपाई की गलती या अलग डिज़ाइन के सिक्के: क्या ये असली हैं? RBI ने बताया सच</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mark-cuban-crypto-warning-bitcoin-investors-1482/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:05:26.462Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में मार्क क्यूबन की चेतावनी: क्या बिटकॉइन में निवेश करना अभी सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/government-clarifies-tax-fears-foreign-investors-1559/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T02:30:13.768Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला: रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी, बाजार पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-market-impact-9781/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:25:24.937Z</news:publication_date>
-      <news:title>RBI का बड़ा दांव: रेपो रेट में 0.50% की बढ़ोतरी के बाद बाजार में क्यों लौटी रौनक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-jensen-huang-exit-rumors-8872/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:25:14.655Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में बड़ी गिरावट, क्या CEO जेनसेन हुआंग के इस्तीफे की तैयारी?</news:title>
     </news:news>
   </url>
 </urlset>
