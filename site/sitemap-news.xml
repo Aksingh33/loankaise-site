@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-us-fed-meeting-impact-0539/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:45:15.579Z</news:publication_date>
+      <news:title>Gold Price Forecast: क्या US Fed की बैठक के बाद सोने की कीमतों में आएगा उछाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/microsoft-stock-worst-weekly-performance-since-2020-3973/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T06:16:54.745Z</news:publication_date>
       <news:title>चांदी की कीमतों में फिर से हलचल: क्या 1.75 लाख के स्तर पर स्थिर हुआ भाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-high-dividend-yield-stocks-december-2026-8188/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T06:16:44.456Z</news:publication_date>
-      <news:title>दिसंबर 2026 में मालामाल करेंगे ये 5 हाई-डिविडेंड स्टॉक, निवेश से पहले चेक करें पूरी लिस्ट</news:title>
     </news:news>
   </url>
 </urlset>
