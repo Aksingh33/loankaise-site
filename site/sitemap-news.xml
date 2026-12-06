@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/green-energy-stocks-ai-downturn-analysis-8344/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:33.406Z</news:publication_date>
+      <news:title>ग्रीन एनर्जी शेयरों में निवेश का सपना क्यों टूटा? AI और डेटा सेंटर्स का कनेक्शन समझें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/corporate-actions-stock-split-buyback-list-5253/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:22.927Z</news:publication_date>
+      <news:title>अगले हफ्ते शेयर बाजार में हलचल: इन 5 कंपनियों के कॉर्पोरेट एक्शन पर रखें नजर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/avoid-micro-spending-save-money-tips-4801/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:00:16.948Z</news:publication_date>
       <news:title>भारत में क्रिप्टो का भविष्य: क्या टैक्स और रेगुलेशन के दायरे से आगे बढ़ेगी सरकार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-november-jobs-report-market-impact-4494/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:55:28.272Z</news:publication_date>
-      <news:title>अमेरिकी जॉब मार्केट में सुस्ती: नवंबर में 6,000 नौकरियां घटीं, क्या मंदी की आहट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-calibrated-tightening-interest-rate-outlook-4576/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:55:20.232Z</news:publication_date>
-      <news:title>RBI का &apos;कैलिब्रेटेड टाइटनिंग&apos; स्टैंड: क्या ब्याज दरों में अब और होगी बढ़ोतरी?</news:title>
     </news:news>
   </url>
 </urlset>
