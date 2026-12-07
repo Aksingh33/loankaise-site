@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-price-drop-federal-reserve-6269/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:52:31.158Z</news:publication_date>
+      <news:title>MCX पर सोने-चांदी में बड़ी गिरावट, फेड रिजर्व बैठक से पहले औंधे मुंह गिरे दाम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-birla-sun-life-overnight-etf-nfo-0885/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:50:47.364Z</news:publication_date>
+      <news:title>Aditya Birla Sun Life ने लॉन्च किया ओवरनाइट ETF, जानें NFO और फायदे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-february-poll-4652/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T15:56:20.337Z</news:publication_date>
       <news:title>Nvidia शेयर में 9% की बड़ी गिरावट, SEC फाइलिंग में देरी और जेन्सेन हुआंग की मुश्किलें बढ़ीं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/raymond-shares-surge-auto-aftermarket-expansion-0963/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:48:46.989Z</news:publication_date>
-      <news:title>Raymond के शेयरों में 6% की शानदार तेज़ी, ऑटो सेक्टर में बड़े विस्तार का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-us-fed-decision-2602/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:46:39.165Z</news:publication_date>
-      <news:title>गोल्ड और सिल्वर में रिकवरी के बीच बड़ा इम्तिहान, जानिए क्या हैं अहम लेवल्स</news:title>
     </news:news>
   </url>
 </urlset>
