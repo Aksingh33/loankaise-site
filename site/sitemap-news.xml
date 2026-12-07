@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-new-bond-rules-banking-funding-cost-7248/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:12:40.712Z</news:publication_date>
+      <news:title>बैंकों के लिए बड़ी राहत: बॉन्ड जारी करने के नए नियमों से कम होगी फंडिंग लागत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/apollo-micro-systems-drdo-defence-order-impact-9746/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:12:33.638Z</news:publication_date>
+      <news:title>Apollo Micro Systems: DRDO और PSU से मिला ₹440 करोड़ का बड़ा ऑर्डर, शेयर में उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/muthoot-fincorp-ncd-investment-interest-rates-9792/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:20:18.750Z</news:publication_date>
       <news:title>काकू नखाते का निधन: बैंकिंग जगत की दिग्गज जिन्होंने भारत में विदेशी बैंकों की तस्वीर बदली</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-ipo-market-7933/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:15:32.464Z</news:publication_date>
-      <news:title>RBI की रेपो रेट में बढ़ोतरी: अब कंपनियों के लिए लोन महंगा, क्या IPO बाजार में आएगी तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strength-outlook-2026-2848/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:15:18.932Z</news:publication_date>
-      <news:title>रुपये में मजबूती का दौर: क्या 92 के नीचे जाएगा डॉलर? जानें क्या कहते हैं आंकड़े</news:title>
     </news:news>
   </url>
 </urlset>
