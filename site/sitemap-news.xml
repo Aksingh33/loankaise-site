@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/paras-defence-tata-motors-stock-advice-2768/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:11:06.837Z</news:publication_date>
+      <news:title>Paras Defence और Tata Motors समेत इन 5 शेयरों पर एक्सपर्ट्स की बड़ी सलाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/itat-ruling-income-tax-scrutiny-deduction-7778/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:10:32.378Z</news:publication_date>
+      <news:title>ITAT का बड़ा फैसला: नोटिस के दायरे से बाहर जाकर नहीं मांग सकते टैक्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-federal-reserve-rate-hike-impact-0923/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:30:13.297Z</news:publication_date>
       <news:title>अमेरिकी शेयर बाज़ार में 23 घंटे की ट्रेडिंग शुरू: क्या भारतीय निवेशकों के लिए बदलेंगे नियम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crude-oil-price-forecast-global-market-impact-1238/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:25:24.620Z</news:publication_date>
-      <news:title>क्रूड ऑयल की कीमतों में फिर आ सकता है बड़ा उछाल, जानिए क्या कहते हैं ग्लोबल एक्सपर्ट्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/q2-results-stocks-to-watch-india-8356/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:25:12.091Z</news:publication_date>
-      <news:title>Q2 नतीजों के बाद इन 8 शेयरों में दिखेगी बड़ी हलचल, निवेश से पहले जानें पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
