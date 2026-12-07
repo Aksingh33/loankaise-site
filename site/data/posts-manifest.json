@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796612733284-e0vh",
+    "slug": "us-stock-market-23-hour-trading-impact-9504",
+    "url": "/news/us-stock-market-23-hour-trading-impact-9504/",
+    "title": "अमेरिकी शेयर बाजार में 23 घंटे ट्रेडिंग की शुरुआत, क्या अब भारतीय निवेशकों की भी बदल जाएगी रणनीति?",
+    "subtitle": "वॉल स्ट्रीट के नए बदलावों से वैश्विक बाजार में आएगी हलचल, जानिए क्या है 23-घंटे की ट्रेडिंग का पूरा गणित और भारत पर इसका असर।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-stock-market-23-hour-trading-impact-9504.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T03:05:33.283Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796612723948-h958",
+    "slug": "nifty-target-2027-nomura-investment-strategy-9286",
+    "url": "/news/nifty-target-2027-nomura-investment-strategy-9286/",
+    "title": "क्या 2027 तक निफ्टी 28,000 के पार? नोमुरा की रिपोर्ट से निवेशकों के लिए बड़े संकेत",
+    "subtitle": "ग्लोबल ब्रोकरेज नोमुरा ने भारतीय बाजार के लिए जारी किया आउटलुक, जानें किन सेक्टरों में है कमाई का दम।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-target-2027-nomura-investment-strategy-9286.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T03:05:23.948Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796598931297-wozx",
     "slug": "us-fed-rate-decision-market-impact-7266",
     "url": "/news/us-fed-rate-decision-market-impact-7266/",
@@ -26995,43 +27031,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794445900666-im7j",
-    "slug": "dollar-strengthens-fed-rate-hike-expectations-5925",
-    "url": "/news/dollar-strengthens-fed-rate-hike-expectations-5925/",
-    "title": "डॉलर की उड़ान, फेडरल रिजर्व की बढ़ी ब्याज दर की उम्मीदें",
-    "subtitle": "अमेरिकी महंगाई दर बढ़ने से डॉलर मजबूत हुआ, जिससे वैश्विक बाजारों में हलचल",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/dollar-strengthens-fed-rate-hike-expectations-5925.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-12T01:11:40.665Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Livemint Markets",
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794445875716-vbwh",
-    "slug": "nvidia-ceo-jensen-huang-affair-rumors-8451",
-    "url": "/news/nvidia-ceo-jensen-huang-affair-rumors-8451/",
-    "title": "Nvidia CEO जेन्सन हुआंग पर गंभीर आरोप, कंपनी से निकाले जाने की खबर!",
-    "subtitle": "तकनीकी दुनिया की दिग्गज कंपनी Nvidia के CEO जेन्सन हुआंग पर लगे अनैतिक संबंधों के आरोपों ने मचाया हड़कंप।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/nvidia-ceo-jensen-huang-affair-rumors-8451.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-12T01:11:15.716Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 3,
-    "sourceNames": [
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },

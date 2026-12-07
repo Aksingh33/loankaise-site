@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-impact-9504/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:05:33.283Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाजार में 23 घंटे ट्रेडिंग की शुरुआत, क्या अब भारतीय निवेशकों की भी बदल जाएगी रणनीति?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-target-2027-nomura-investment-strategy-9286/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:05:23.948Z</news:publication_date>
+      <news:title>क्या 2027 तक निफ्टी 28,000 के पार? नोमुरा की रिपोर्ट से निवेशकों के लिए बड़े संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-decision-market-impact-7266/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:20:20.930Z</news:publication_date>
       <news:title>इनकम टैक्स नोटिस मिला है? दिल्ली हाईकोर्ट के इस फैसले से टैक्सपेयर्स को बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/business-class-vs-premium-economy-travel-guide-8792/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:15:32.924Z</news:publication_date>
-      <news:title>बिजनेस क्लास या प्रीमियम इकोनॉमी: लंबी अंतरराष्ट्रीय यात्रा में पैसे कहां खर्चें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-silver-investment-outlook-2027-7892/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:15:22.005Z</news:publication_date>
-      <news:title>Gold vs Silver 2027: सोने की चमक या चांदी का दम? निवेश के लिए क्या है सही विकल्प</news:title>
     </news:news>
   </url>
 </urlset>
