@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-february-poll-4652/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:46:49.582Z</news:publication_date>
+      <news:title>फरवरी में फिर बढ़ सकता है रेपो रेट? RBI की अगली चाल पर क्या कहते हैं बड़े अर्थशास्त्री</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-tesla-stocks-fall-us-markets-7278/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:45:51.054Z</news:publication_date>
+      <news:title>Nvidia और Tesla शेयरों में भारी गिरावट, फेडरल रिजर्व की बैठक से पहले अमेरिकी बाजारों में उथल-पुथल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sudarshan-pharma-stock-rally-q2-results-0770/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T15:46:39.165Z</news:publication_date>
       <news:title>गोल्ड और सिल्वर में रिकवरी के बीच बड़ा इम्तिहान, जानिए क्या हैं अहम लेवल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-mega-ipo-stake-sale-plan-3468/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:39:00.999Z</news:publication_date>
-      <news:title>टाटा संस के मेगा आईपीओ की तैयारी तेज़, टाटा ग्रुप की इन कंपनियों की होगी बड़ी हिस्सेदारी बिक्री</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stocks-nasdaq-falls-ai-jitters-fed-meeting-3903/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:31:55.462Z</news:publication_date>
-      <news:title>US Markets: फेडरल रिजर्व की बैठक से पहले नैस्डैक में 1% की गिरावट, टेस्ला के शेयरों में भी फिसलन</news:title>
     </news:news>
   </url>
 </urlset>
