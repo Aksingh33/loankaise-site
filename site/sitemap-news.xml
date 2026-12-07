@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-breakout-hcltech-axis-bank-focus-1913/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:11:10.807Z</news:publication_date>
+      <news:title>सोमवार के शेयर बाज़ार में Nifty की बड़ी चाल पर नज़र, HCLTech और Axis Bank रहेंगे फोकस में</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cash-strapped-airline-government-loan-update-4737/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:26:13.542Z</news:publication_date>
       <news:title>ICICI प्रूडेंशियल म्यूचुअल फंड ने 5 स्कीमों पर किया IDCW का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-eps-withdrawal-job-switch-rules-8661/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:25:35.961Z</news:publication_date>
-      <news:title>नौकरी बदलते ही न निकालें EPS का पैसा, EPFO ने दी बड़ी चेतावनी</news:title>
     </news:news>
   </url>
 </urlset>
