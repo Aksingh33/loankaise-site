@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796664682418-a91s",
+    "slug": "nvidia-stock-micron-downgrade-tech-market-8131",
+    "url": "/news/nvidia-stock-micron-downgrade-tech-market-8131/",
+    "title": "Nvidia और Micron में बड़ी गिरावट: टेक शेयरों में मची खलबली से निवेशक सहमे",
+    "subtitle": "माइक्रोन की रेटिंग घटने और एनवीडिया शेयरों में भारी बिकवाली से ग्लोबल टेक शेयरों में दबाव बढ़ गया है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nvidia-stock-micron-downgrade-tech-market-8131.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T17:31:22.418Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796664630099-sz0l",
+    "slug": "generali-central-business-cycle-fund-launched-5686",
+    "url": "/news/generali-central-business-cycle-fund-launched-5686/",
+    "title": "Generali Central Business Cycle Fund लॉन्च, जानिए कैसे मिलेगा फायदा",
+    "subtitle": "जेनराली सेंट्रल लाइफ इंश्योरेंस ने नया इक्विटी-ओरिएंटेड फंड लॉन्च किया है, जो बिजनेस साइकिल के आधार पर निवेश के अवसर तलाशता है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/generali-central-business-cycle-fund-launched-5686.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T17:30:30.099Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796664231798-o7tn",
     "slug": "rbi-imposes-penalty-karnatak-central-cooperative-bank-7472",
     "url": "/news/rbi-imposes-penalty-karnatak-central-cooperative-bank-7472/",
@@ -26986,42 +27022,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794636627226-arhh",
-    "slug": "rbi-forex-reserves-data-analysis-1837",
-    "url": "/news/rbi-forex-reserves-data-analysis-1837/",
-    "title": "RBI का नया डेटा: विदेशी मुद्रा भंडार में बदलाव और सरकारी कर्ज की स्थिति पर नज़र",
-    "subtitle": "भारतीय अर्थव्यवस्था के लिए ताज़ा आंकड़े क्या संकेत दे रहे हैं, जानिए आपके निवेश और देश की वित्तीय सेहत पर इसका क्या असर होगा।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-forex-reserves-data-analysis-1837.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-14T06:10:27.226Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Reserve Bank of India (RBI)"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794636615306-pj7b",
-    "slug": "india-gem-jewellery-exports-october-growth-0080",
-    "url": "/news/india-gem-jewellery-exports-october-growth-0080/",
-    "title": "भारतीय ज्वेलरी एक्सपोर्ट में आया बड़ा उछाल, अक्टूबर में 34% बढ़ी विदेशी मांग",
-    "subtitle": "त्योहारी सीजन और अंतरराष्ट्रीय बाजार में बढ़ती खरीदारी से भारतीय रत्न और आभूषण निर्यात ने पकड़ी रफ्तार।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/india-gem-jewellery-exports-october-growth-0080.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-14T06:10:15.306Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
