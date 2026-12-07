@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-sons-mega-ipo-stake-sale-plan-3468/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:39:00.999Z</news:publication_date>
+      <news:title>टाटा संस के मेगा आईपीओ की तैयारी तेज़, टाटा ग्रुप की इन कंपनियों की होगी बड़ी हिस्सेदारी बिक्री</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stocks-nasdaq-falls-ai-jitters-fed-meeting-3903/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:31:55.462Z</news:publication_date>
+      <news:title>US Markets: फेडरल रिजर्व की बैठक से पहले नैस्डैक में 1% की गिरावट, टेस्ला के शेयरों में भी फिसलन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bajaj-finance-raises-aum-growth-guidance-0065/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T07:25:13.698Z</news:publication_date>
       <news:title>MCX के शेयर में क्या अभी और दम है? गोल्ड-सिल्वर की गिरती चमक का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-bond-rules-banking-funding-cost-7248/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:12:40.712Z</news:publication_date>
-      <news:title>बैंकों के लिए बड़ी राहत: बॉन्ड जारी करने के नए नियमों से कम होगी फंडिंग लागत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/apollo-micro-systems-drdo-defence-order-impact-9746/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:12:33.638Z</news:publication_date>
-      <news:title>Apollo Micro Systems: DRDO और PSU से मिला ₹440 करोड़ का बड़ा ऑर्डर, शेयर में उछाल</news:title>
     </news:news>
   </url>
 </urlset>
