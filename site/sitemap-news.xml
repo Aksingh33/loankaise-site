@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-equity-market-selloff-investor-strategy-0498/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:45:24.374Z</news:publication_date>
+      <news:title>एशियाई शेयर बाज़ार में भारी गिरावट का साया: क्या निवेशकों के लिए खतरे की घंटी है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/box-office-collection-eetha-vrushakarma-maathrubhumi-0058/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:45:14.004Z</news:publication_date>
+      <news:title>बॉक्स ऑफिस का &apos;ट्रिपल धमाका&apos;: ईथा, मातृभूमि और वृषकर्म में कौन निकला बाजीगर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/24-7-stock-market-trading-future-8875/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T10:10:17.455Z</news:publication_date>
       <news:title>Swara Baby Products IPO: फर्स्टक्राय की पैरेंट कंपनी ने घटाया आईपीओ का साइज, जानिए निवेशकों पर क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-gdp-growth-rbi-inflation-outlook-4115/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:05:27.705Z</news:publication_date>
-      <news:title>भारत की GDP ग्रोथ क्यों है सुपरफास्ट? एल-नीनो की चुनौती के बीच RBI का बड़ा अनुमान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-december-meeting-impact-indian-market-0553/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:05:15.094Z</news:publication_date>
-      <news:title>US Fed की दिसंबर मीटिंग से भारतीय बाज़ार पर कितना खतरा? Sensex और Nifty का गणित</news:title>
     </news:news>
   </url>
 </urlset>
