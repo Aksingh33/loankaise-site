@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crude-oil-price-forecast-global-market-impact-1238/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:25:24.620Z</news:publication_date>
+      <news:title>क्रूड ऑयल की कीमतों में फिर आ सकता है बड़ा उछाल, जानिए क्या कहते हैं ग्लोबल एक्सपर्ट्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/q2-results-stocks-to-watch-india-8356/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:25:12.091Z</news:publication_date>
+      <news:title>Q2 नतीजों के बाद इन 8 शेयरों में दिखेगी बड़ी हलचल, निवेश से पहले जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-it-rally-nifty-update-9037/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T15:25:24.360Z</news:publication_date>
       <news:title>Nvidia के CEO जेनसेन हुआंग का वाशिंगटन दौरा: क्या निवेशकों के लिए खतरे की घंटी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/green-energy-stocks-ai-downturn-analysis-8344/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:33.406Z</news:publication_date>
-      <news:title>ग्रीन एनर्जी शेयरों में निवेश का सपना क्यों टूटा? AI और डेटा सेंटर्स का कनेक्शन समझें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/corporate-actions-stock-split-buyback-list-5253/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:22.927Z</news:publication_date>
-      <news:title>अगले हफ्ते शेयर बाजार में हलचल: इन 5 कंपनियों के कॉर्पोरेट एक्शन पर रखें नजर</news:title>
     </news:news>
   </url>
 </urlset>
