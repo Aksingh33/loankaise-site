@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-fed-meeting-impact-9328/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:25:23.171Z</news:publication_date>
+      <news:title>सोने की चमक में आई गिरावट: क्या अमेरिकी फेडरल रिजर्व के फैसले से बदलेंगे दाम?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/international-mutual-fund-schemes-reopening-rules-9913/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:25:14.068Z</news:publication_date>
+      <news:title>विदेशी फंड्स में निवेश का मौका: 9 इंटरनेशनल म्यूचुअल फंड स्कीमों में फिर से शुरू हुआ निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cement-sector-stocks-investment-opportunity-2026-3433/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T09:20:31.494Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी तेजी की तैयारी: एक्सिस सिक्योरिटीज ने चुने ये 8 दमदार लार्जकैप स्टॉक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-wallet-movement-market-impact-6444/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:20:21.390Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में हड़कंप: 1.2 अरब डॉलर के पुराने बिटकॉइन अचानक क्यों हिले?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-tips-havells-dlf-hdfc-bank-9181/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:00:23.338Z</news:publication_date>
-      <news:title>शेयर बाज़ार में तेज़ी के संकेत: गणेश डोंगरे ने बताए Havells, DLF और HDFC Bank पर दांव लगाने के तरीके</news:title>
     </news:news>
   </url>
 </urlset>
