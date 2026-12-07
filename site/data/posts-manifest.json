@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796663778932-7srj",
+    "slug": "sbi-upi-server-down-glitch-resumed-4899",
+    "url": "/news/sbi-upi-server-down-glitch-resumed-4899/",
+    "title": "SBI UPI सर्विसेज फिर हुईं ठप, ग्राहकों ने सोशल मीडिया पर निकाला गुस्सा",
+    "subtitle": "देश के सबसे बड़े सरकारी बैंक एसबीआई के यूपीआई सर्वर में अचानक तकनीकी खराबी आने से ग्राहकों को भारी परेशानी का सामना करना पड़ा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/sbi-upi-server-down-glitch-resumed-4899.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-07T17:16:18.931Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796663744043-ztds",
+    "slug": "rbi-warns-shared-tech-infrastructure-systemic-risks-9375",
+    "url": "/news/rbi-warns-shared-tech-infrastructure-systemic-risks-9375/",
+    "title": "साझा टेक इंफ्रास्ट्रक्चर से बैंकिंग सिस्टम पर मंडरा रहा बड़ा खतरा, RBI डिप्टी गवर्नर की दो टूक",
+    "subtitle": "रिजर्व बैंक के डिप्टी गवर्नर स्वामीनाथन जे ने वित्तीय क्षेत्र में साझा तकनीक के बढ़ते इस्तेमाल और उससे जुड़े संभावित सिस्टमिक रिस्क को लेकर बड़ी चेतावनी दी है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-warns-shared-tech-infrastructure-systemic-risks-9375.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-07T17:15:44.043Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796663466837-rg4g",
     "slug": "paras-defence-tata-motors-stock-advice-2768",
     "url": "/news/paras-defence-tata-motors-stock-advice-2768/",
@@ -26986,42 +27022,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Economic Times Wealth"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794636029713-5ehv",
-    "slug": "smart-financial-planning-for-rented-homes-4208",
-    "url": "/news/smart-financial-planning-for-rented-homes-4208/",
-    "title": "किराये के घर में रह रहे हैं? अपनी सेविंग्स और भविष्य के सपनों को ऐसे रखें सुरक्षित",
-    "subtitle": "महंगे होते घरों और बढ़ते किराए के बीच, रेंटल लाइफस्टाइल को मैनेज करने के लिए अपनाएं ये स्मार्ट फाइनेंस टिप्स।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/smart-financial-planning-for-rented-homes-4208.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-14T06:00:29.713Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794636018313-ks78",
-    "slug": "india-forex-reserves-increase-rbi-data-3043",
-    "url": "/news/india-forex-reserves-increase-rbi-data-3043/",
-    "title": "भारत का विदेशी मुद्रा भंडार फिर हुआ मजबूत, RBI के नए आंकड़ों में दिखी बड़ी उछाल",
-    "subtitle": "विदेशी मुद्रा भंडार में 2.49 अरब डॉलर की बढ़ोतरी से भारतीय अर्थव्यवस्था को मिली मजबूती की नई उम्मीद।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/india-forex-reserves-increase-rbi-data-3043.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-14T06:00:18.313Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },

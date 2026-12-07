@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-upi-server-down-glitch-resumed-4899/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:16:18.931Z</news:publication_date>
+      <news:title>SBI UPI सर्विसेज फिर हुईं ठप, ग्राहकों ने सोशल मीडिया पर निकाला गुस्सा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-warns-shared-tech-infrastructure-systemic-risks-9375/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:15:44.043Z</news:publication_date>
+      <news:title>साझा टेक इंफ्रास्ट्रक्चर से बैंकिंग सिस्टम पर मंडरा रहा बड़ा खतरा, RBI डिप्टी गवर्नर की दो टूक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/paras-defence-tata-motors-stock-advice-2768/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:35:36.605Z</news:publication_date>
       <news:title>US Fed Rate Hike: क्या सोने-चांदी में गिरावट का दौर जारी रहेगा? निवेशकों के लिए खास रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/investment-options-for-women-above-40-0830/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:30:24.436Z</news:publication_date>
-      <news:title>40 की उम्र के बाद महिलाएं कैसे तैयार करें अपना रिटायरमेंट फंड? ये सरकारी स्कीम हैं बेस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-impact-9467/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:30:13.297Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाज़ार में 23 घंटे की ट्रेडिंग शुरू: क्या भारतीय निवेशकों के लिए बदलेंगे नियम?</news:title>
     </news:news>
   </url>
 </urlset>
