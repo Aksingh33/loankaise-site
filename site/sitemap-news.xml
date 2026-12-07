@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-tax-notice-itat-ruling-mumbai-student-5956/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:13:40.258Z</news:publication_date>
+      <news:title>क्रिप्टो निवेशकों के लिए बड़ी राहत: ITAT का फैसला, स्टूडेंट को ₹11 लाख के टैक्स नोटिस से मुक्ति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/monomark-engineering-ipo-allotment-status-check-8909/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:12:45.712Z</news:publication_date>
+      <news:title>Monomark Engineering IPO Allotment: अलॉटमेंट स्टेटस ऐसे करें चेक, जानिए लिस्टिंग की तारीख</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/home-loan-balance-transfer-save-money-3282/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T13:10:37.806Z</news:publication_date>
       <news:title>भारतीय बॉन्ड मार्केट में तेजी, RBI के लिक्विडिटी इंफ्यूजन और रेट हाइक की चर्चा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-rate-today-mcx-price-drop-6287/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:54:10.570Z</news:publication_date>
-      <news:title>सोना खरीदने का सही मौका! एमसीएक्स पर कीमतें फिसलीं, जानिए आज के भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pc-jeweller-share-price-analysis-growth-6018/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:30:20.590Z</news:publication_date>
-      <news:title>PC Jeweller के शेयरों में 72% की तूफानी तेजी: क्या है मुनाफे का गणित?</news:title>
     </news:news>
   </url>
 </urlset>
