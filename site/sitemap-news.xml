@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/encube-ethicals-ipo-radhakishan-damani-subscription-2382/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:17:26.601Z</news:publication_date>
+      <news:title>राधाकिसन दमानी समर्थित एन्क्यूबे एथिकल आईपीओ ने मचाया धमाल, तीसरे दिन मिला बंपर रिस्पॉन्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/maharashtra-fda-tukaram-mundhe-food-safety-action-1965/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:16:37.723Z</news:publication_date>
+      <news:title>मिलावटखोरों पर कसा शिकंजा: महाराष्ट्र FDA चीफ तुकराम मुंडे ने उठाए बड़े कदम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-tax-notice-itat-ruling-mumbai-student-5956/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T13:49:20.456Z</news:publication_date>
       <news:title>Nifty IT Rally: KPIT Tech में 8% की जोरदार तेजी, TCS और HCLTech भी चमके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-vs-nps-retirement-corpus-comparison-7592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:11:01.011Z</news:publication_date>
-      <news:title>EPF बनाम NPS: रिटायरमेंट के लिए कौन सी स्कीम बनाएगी बड़ा फंड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-bond-market-rbi-liquidity-inflation-3126/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:10:37.806Z</news:publication_date>
-      <news:title>भारतीय बॉन्ड मार्केट में तेजी, RBI के लिक्विडिटी इंफ्यूजन और रेट हाइक की चर्चा</news:title>
     </news:news>
   </url>
 </urlset>
