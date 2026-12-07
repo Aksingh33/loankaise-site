@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-market-outlook-fed-decision-2320/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:35:55.731Z</news:publication_date>
+      <news:title>Nifty 26,000 का आंकड़ा छूने को तैयार: क्या फेडरल रिजर्व के फैसले से बाजार में आएगा नया उछाल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stocks-to-watch-today-market-updates-1603/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:35:37.853Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज इन 5 बड़े स्टॉक्स पर रखें नज़र, नतीजों और निवेश से बदलेगी चाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-breakout-hcltech-axis-bank-focus-1913/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:35:44.845Z</news:publication_date>
       <news:title>OYO IPO: ₹1,000 करोड़ के एंकर बुक पर GIC और LIC की नजर, तय हुआ प्राइस बैंड</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-mutual-funds-5-year-returns-hdfc-nippon-0691/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:31:26.930Z</news:publication_date>
-      <news:title>5 साल का रिटर्न और जोखिम: HDFC से लेकर Nippon तक, कौन से म्यूचुअल फंड रहे सबसे आगे?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-prudential-mf-idcw-payout-december-9047/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:26:13.542Z</news:publication_date>
-      <news:title>ICICI प्रूडेंशियल म्यूचुअल फंड ने 5 स्कीमों पर किया IDCW का ऐलान</news:title>
     </news:news>
   </url>
 </urlset>
