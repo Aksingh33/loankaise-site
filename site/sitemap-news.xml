@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/icici-prudential-mf-idcw-payout-december-9047/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:26:13.542Z</news:publication_date>
+      <news:title>ICICI प्रूडेंशियल म्यूचुअल फंड ने 5 स्कीमों पर किया IDCW का ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epfo-eps-withdrawal-job-switch-rules-8661/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:25:35.961Z</news:publication_date>
+      <news:title>नौकरी बदलते ही न निकालें EPS का पैसा, EPFO ने दी बड़ी चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-plastic-currency-notes-10-20-rupees-6900/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:05:34.672Z</news:publication_date>
       <news:title>अमेरिकी शेयर बाजार में बड़ा बदलाव: अब 23/5 ट्रेडिंग मॉडल से होगा कारोबार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-bank-fd-rates-update-1606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:55.200Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: बैंक ऑफ महाराष्ट्र और UCO बैंक ने बढ़ाईं FD दरें, क्या आपको निवेश करना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/raymond-share-price-surge-automotive-expansion-7533/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:42.267Z</news:publication_date>
-      <news:title>Raymond Share Price: डिफेंस सेक्टर के इस मल्टीबैगर शेयर में 6% की तूफानी तेजी, 52-वीक हाई पर पहुंचा स्टॉक</news:title>
     </news:news>
   </url>
 </urlset>
