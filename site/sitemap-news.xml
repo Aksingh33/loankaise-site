@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-revised-closing-auction-rules-impact-0517/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:38:34.768Z</news:publication_date>
+      <news:title>SEBI के नए Closing Auction नियमों का बाजार पर असर: Sensex और Nifty में क्यों आई तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/property-gift-to-family-tax-registration-rules-0748/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:36:55.297Z</news:publication_date>
+      <news:title>परिजनों को प्रॉपर्टी गिफ्ट करने से पहले जान लें टैक्स और रजिस्ट्रेशन के नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-micron-downgrade-tech-market-8131/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:50:13.271Z</news:publication_date>
       <news:title>मिरे एसेट का नया दांव: भारतीय कैपिटल मार्केट्स में निवेश का अनोखा मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-cards-interest-rate-impact-analysis-0735/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:45:24.075Z</news:publication_date>
-      <news:title>SBI Cards पर क्यों मंडरा रहा है ब्याज दरों का खतरा? निवेशकों के लिए क्या हैं संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microfinance-sector-portfolio-decline-analysis-2266/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:45:16.161Z</news:publication_date>
-      <news:title>माइक्रोफाइनेंस सेक्टर में बड़ा बदलाव: पोर्टफोलियो में 4.3% की गिरावट, जानिए क्या है असर</news:title>
     </news:news>
   </url>
 </urlset>
