@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-banks-loan-costlier-5180/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:26:28.924Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: इन 9 बैंकों ने महंगे किए लोन, आपकी EMI पर कितना असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ias-tukaram-mundhe-health-leader-ndtv-award-9547/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:25:53.955Z</news:publication_date>
+      <news:title>IAS तुकाराम मुंडे बने NDTV हेल्थ लीडर, FDA की सख्ती से हिला मिलावटखोरों का बाजार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/au-small-finance-bank-qip-raise-funds-3784/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T14:52:12.178Z</news:publication_date>
       <news:title>वॉल स्ट्रीट में भारी भूचाल: टेस्ला और एनविया के शेयर धड़ाम, नैस्डैक में बड़ी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rupee-gains-against-dollar-rbi-rate-hike-3900/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:43:38.985Z</news:publication_date>
-      <news:title>Rupee Strength: डॉलर के मुकाबले मजबूत हुआ रुपया, RBI के इस बड़े कदम का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/elon-musk-tesla-spacex-merger-cancelled-1639/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:41:36.639Z</news:publication_date>
-      <news:title>एलन मस्क को झटका: टेस्ला और स्पेसएक्स का मेगा मर्जर प्लान रद्द, शेयरों में बड़ी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
