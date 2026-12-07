@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/banking-sector-q2-results-analysis-4585/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:29.163Z</news:publication_date>
+      <news:title>Q2 नतीजों का विश्लेषण: बैंकिंग सेक्टर में क्रेडिट ग्रोथ और मार्जिन का नया गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/one-nation-one-kyc-impact-india-0901/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:18.174Z</news:publication_date>
+      <news:title>One Nation, One KYC: अब बार-बार दस्तावेज देने की झंझट खत्म, जानें सरकार का नया प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/edelweiss-mid-cap-fund-manager-exit-impact-0597/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:19:59.691Z</news:publication_date>
       <news:title>Gold ETF बनाम Gold Mutual Fund: निवेश से पहले जान लें कौन सा विकल्प है बेहतर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-rd-vs-ppf-investment-analysis-8825/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:09:07.062Z</news:publication_date>
-      <news:title>हर महीने 12,500 रुपये की बचत: पोस्ट ऑफिस RD या PPF, 15 साल में कौन बनाएगा बड़ा फंड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-prism-ipo-details-price-band-2862/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:03:19.662Z</news:publication_date>
-      <news:title>Oyo Parent Prism IPO: 3,350 करोड़ का आईपीओ इस हफ्ते खुलेगा, जानें प्राइस बैंड और पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
