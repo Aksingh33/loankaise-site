@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gujarat-victory-forgings-ipo-analysis-9217/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:15:42.460Z</news:publication_date>
+      <news:title>Gujarat Victory Forgings IPO: क्या आपको दांव लगाना चाहिए? जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-price-recovery-ai-quantum-threat-0017/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:15:33.964Z</news:publication_date>
+      <news:title>Bitcoin में भारी गिरावट के बाद रिकवरी, क्या AI और क्वांटम कंप्यूटिंग है असली खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nse-market-timing-trading-settlement-changes-8269/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:35:22.667Z</news:publication_date>
       <news:title>डिफेंस सेक्टर में निवेश का मौका: रेमंड, आजाद इंजीनियरिंग और पीटीसी में कौन है बेस्ट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/financial-express-epaper-access-guide-6785/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:25:30.631Z</news:publication_date>
-      <news:title>वित्तीय खबरों के लिए द फाइनेंशियल एक्सप्रेस ई-पेपर का इस्तेमाल कैसे करें? जानें पूरी प्रक्रिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-hits-92-against-dollar-7573/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:25:21.922Z</news:publication_date>
-      <news:title>रुपये में बड़ी गिरावट: डॉलर के मुकाबले 92 के पार पहुंचा भारतीय रुपया, क्या है कारण?</news:title>
     </news:news>
   </url>
 </urlset>
