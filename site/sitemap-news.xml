@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/neft-transfer-limit-rbi-rules-fees-4923/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:46:29.090Z</news:publication_date>
+      <news:title>NEFT ट्रांजैक्शन लिमिट क्या है? जानिए पैसे भेजने के नए नियम और फीस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fiis-record-inflows-indian-stocks-november-1837/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:45:46.250Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार पर मेहरबान विदेशी निवेशक, नवंबर में बरसे 17.3 अरब डॉलर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-crash-deutsche-bank-warning-crypto-2406/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:01:50.315Z</news:publication_date>
       <news:title>ICICI Prudential का नया सेक्टर रोटेशन फंड: क्या ये पोर्टफोलियो को देगा नई रफ्तार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/investment-strategy-2027-ai-interest-rates-9302/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:55:22.775Z</news:publication_date>
-      <news:title>2027 में निवेश का बदलें तरीका: AI बूम और हाई इंटरेस्ट रेट्स के बीच कैसे बचाएं अपनी पूंजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-5-stocks-for-short-term-gains-8364/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:55:12.051Z</news:publication_date>
-      <news:title>शेयर बाजार में कमाई का मौका: इन 5 स्टॉक्स में दिख रहे तेजी के दमदार संकेत</news:title>
     </news:news>
   </url>
 </urlset>
