@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/microsoft-stock-fall-openai-slowdown-impact-1049/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:10:20.789Z</news:publication_date>
+      <news:title>Microsoft के शेयरों में बड़ी गिरावट: क्या OpenAI की धीमी रफ्तार बनी मुसीबत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-market-outlook-fed-decision-2320/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:46:10.802Z</news:publication_date>
       <news:title>AI एजेंट्स पर रिजर्व बैंक की सख्त चेतावनी, तय करने होंगे स्पष्ट दायरे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-ipo-anchor-book-gic-lic-investment-9962/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:35:44.845Z</news:publication_date>
-      <news:title>OYO IPO: ₹1,000 करोड़ के एंकर बुक पर GIC और LIC की नजर, तय हुआ प्राइस बैंड</news:title>
     </news:news>
   </url>
 </urlset>
