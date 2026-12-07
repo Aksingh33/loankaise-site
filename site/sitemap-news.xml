@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kpit-technologies-share-price-analysis-december-8499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:25:22.053Z</news:publication_date>
+      <news:title>KPIT Tech में जोरदार तेजी: क्या 7% के उछाल के बाद अब शेयर खरीदने का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-share-price-gold-silver-volatility-9853/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:25:13.698Z</news:publication_date>
+      <news:title>MCX के शेयर में क्या अभी और दम है? गोल्ड-सिल्वर की गिरती चमक का असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-bond-rules-banking-funding-cost-7248/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:45:15.579Z</news:publication_date>
       <news:title>Gold Price Forecast: क्या US Fed की बैठक के बाद सोने की कीमतों में आएगा उछाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microsoft-stock-worst-weekly-performance-since-2020-3973/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:20:28.007Z</news:publication_date>
-      <news:title>Microsoft के शेयरों में मार्च 2020 के बाद की सबसे बड़ी गिरावट, निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kaku-nakhate-bofa-india-legacy-4234/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:20:18.750Z</news:publication_date>
-      <news:title>काकू नखाते का निधन: बैंकिंग जगत की दिग्गज जिन्होंने भारत में विदेशी बैंकों की तस्वीर बदली</news:title>
     </news:news>
   </url>
 </urlset>
