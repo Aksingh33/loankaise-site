@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-explained-5240/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:30:28.467Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में बड़ा बदलाव: अब 23 घंटे होगी ट्रेडिंग, निवेशकों के लिए क्या बदलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epfo-eps-fund-withdrawal-rules-explained-3273/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:30:17.460Z</news:publication_date>
+      <news:title>नौकरी छोड़ रहे हैं? EPFO के इस नियम को नज़रअंदाज़ करना पड़ सकता है भारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kpit-technologies-share-price-analysis-december-8499/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T14:26:07.171Z</news:publication_date>
       <news:title>सोने की कीमतों में फिर आया उछाल: RBI के रेपो रेट बढ़ाने के बाद भी क्यों महंगा हुआ गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-banking-services-outage-december-7-8742/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:55:14.216Z</news:publication_date>
-      <news:title>7 दिसंबर को SBI की बैंकिंग सेवाएं रहेंगी ठप: UPI और YONO यूजर्स के लिए चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-us-fed-meeting-impact-0539/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:45:15.579Z</news:publication_date>
-      <news:title>Gold Price Forecast: क्या US Fed की बैठक के बाद सोने की कीमतों में आएगा उछाल?</news:title>
     </news:news>
   </url>
 </urlset>
