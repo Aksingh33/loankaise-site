@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/beml-share-price-target-elara-capital-defence-stock-1935/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:31:32.316Z</news:publication_date>
+      <news:title>BEML शेयर में तूफानी तेजी: 52 हफ्ते के हाई पर पहुंचा स्टॉक, ब्रोकरेज ने दिया बड़ा टारगेट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-fails-to-return-property-papers-penalty-5137/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:30:47.184Z</news:publication_date>
+      <news:title>लोन चुकता करने के 9 साल बाद भी नहीं लौटाए प्रॉपर्टी पेपर, बैंक पर लगा ₹2.15 लाख का जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-repo-rate-hike-banks-loan-costlier-5180/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T15:05:51.933Z</news:publication_date>
       <news:title>Budget 2027: लॉन्ग-टर्म निवेशकों को मिल सकती है STT में बड़ी राहत, सरकार कर रही है विचार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-security-quantum-computing-vs-gold-6380/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:52:40.875Z</news:publication_date>
-      <news:title>क्वांटम कंप्यूटिंग से बिटकॉइन पर मंडराया बड़ा खतरा, क्या निवेशकों को सोना खरीदना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-nasdaq-tesla-nvidia-crash-7364/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:52:12.178Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट में भारी भूचाल: टेस्ला और एनविया के शेयर धड़ाम, नैस्डैक में बड़ी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
