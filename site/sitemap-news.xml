@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-sip-returns-performance-analysis-2883/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:50:26.240Z</news:publication_date>
+      <news:title>म्यूचुअल फंड में 5 साल का निवेश: मिड-कैप और स्मॉल-कैप की कैसी रही परफॉरमेंस?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mirae-asset-capital-markets-nfo-launch-9488/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:50:13.271Z</news:publication_date>
+      <news:title>मिरे एसेट का नया दांव: भारतीय कैपिटल मार्केट्स में निवेश का अनोखा मौका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-cards-interest-rate-impact-analysis-0735/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T03:15:33.964Z</news:publication_date>
       <news:title>Bitcoin में भारी गिरावट के बाद रिकवरी, क्या AI और क्वांटम कंप्यूटिंग है असली खतरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nse-market-timing-trading-settlement-changes-8269/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:10:21.996Z</news:publication_date>
-      <news:title>NSE मार्केट टाइमिंग में बड़ा बदलाव: आज से ट्रेडिंग और सेटलमेंट के नए नियम लागू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atomberg-technologies-ipo-launch-date-details-8917/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:10:12.981Z</news:publication_date>
-      <news:title>Atomberg IPO: 11 दिसंबर को आ रहा है स्मार्ट फैन कंपनी का आईपीओ, घटाया इश्यू साइज</news:title>
     </news:news>
   </url>
 </urlset>
