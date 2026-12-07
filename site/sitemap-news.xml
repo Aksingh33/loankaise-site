@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-cards-interest-rate-impact-analysis-0735/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:45:24.075Z</news:publication_date>
+      <news:title>SBI Cards पर क्यों मंडरा रहा है ब्याज दरों का खतरा? निवेशकों के लिए क्या हैं संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/microfinance-sector-portfolio-decline-analysis-2266/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:45:16.161Z</news:publication_date>
+      <news:title>माइक्रोफाइनेंस सेक्टर में बड़ा बदलाव: पोर्टफोलियो में 4.3% की गिरावट, जानिए क्या है असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-ratio-investment-strategy-2027-8264/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T03:10:12.981Z</news:publication_date>
       <news:title>Atomberg IPO: 11 दिसंबर को आ रहा है स्मार्ट फैन कंपनी का आईपीओ, घटाया इश्यू साइज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-impact-9504/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:05:33.283Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाजार में 23 घंटे ट्रेडिंग की शुरुआत, क्या अब भारतीय निवेशकों की भी बदल जाएगी रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-target-2027-nomura-investment-strategy-9286/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:05:23.948Z</news:publication_date>
-      <news:title>क्या 2027 तक निफ्टी 28,000 के पार? नोमुरा की रिपोर्ट से निवेशकों के लिए बड़े संकेत</news:title>
     </news:news>
   </url>
 </urlset>
