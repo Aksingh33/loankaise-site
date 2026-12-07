@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-federal-reserve-rate-hike-impact-0923/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:06:15.113Z</news:publication_date>
+      <news:title>US Federal Reserve Rate Hike: अमेरिकी फेडरल रिजर्व के ब्याज दरों पर फैसले से क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/incred-holdings-ipo-price-band-details-3081/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:04:47.621Z</news:publication_date>
+      <news:title>InCred Holdings IPO: 9 दिसंबर को खुलेगा आईपीओ, जानिए प्राइस बैंड और पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-axis-bank-inhouse-tech-it-impact-2639/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:25:12.091Z</news:publication_date>
       <news:title>Q2 नतीजों के बाद इन 8 शेयरों में दिखेगी बड़ी हलचल, निवेश से पहले जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-it-rally-nifty-update-9037/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:20:22.376Z</news:publication_date>
-      <news:title>शेयर बाजार में IT शेयरों की दमदार वापसी: निफ्टी 25,700 के पार, क्या तेजी बरकरार रहेगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-impact-home-loan-9982/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:20:13.806Z</news:publication_date>
-      <news:title>RBI Repo Rate Hike: होम लोन की EMI में कितनी होगी बढ़ोतरी? चेक करें लेटेस्ट रेट्स</news:title>
     </news:news>
   </url>
 </urlset>
