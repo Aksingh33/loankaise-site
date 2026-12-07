@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/au-small-finance-bank-qip-raise-funds-3784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:22:18.956Z</news:publication_date>
+      <news:title>AU Small Finance Bank ने QIP से जुटाए 6,000 करोड़ रुपये, जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/international-mutual-funds-edelweiss-hsbc-reopen-9117/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:20:34.026Z</news:publication_date>
+      <news:title>International Mutual Funds में निवेश का मौका: Edelweiss और HSBC ने हटाई कई पाबंदियां</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/encube-ethicals-ipo-radhakishan-damani-subscription-2382/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T14:41:36.639Z</news:publication_date>
       <news:title>एलन मस्क को झटका: टेस्ला और स्पेसएक्स का मेगा मर्जर प्लान रद्द, शेयरों में बड़ी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-price-fall-fed-meeting-investment-strategy-0485/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:05:14.236Z</news:publication_date>
-      <news:title>MCX गोल्ड में आई सुस्ती: क्या मुनाफावूल का वक्त है या निवेशकों को रहना चाहिए सतर्क?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-it-rally-kpit-tech-surge-tcs-hcltech-6952/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:49:20.456Z</news:publication_date>
-      <news:title>Nifty IT Rally: KPIT Tech में 8% की जोरदार तेजी, TCS और HCLTech भी चमके</news:title>
     </news:news>
   </url>
 </urlset>
