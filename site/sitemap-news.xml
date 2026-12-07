@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bharat-forge-beml-stealth-fighter-jet-deal-3221/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:57:47.984Z</news:publication_date>
+      <news:title>भारत का पहला स्टेल्थ फाइटर जेट: भारत फोर्ज और BEML को मिली बड़ी डिफेंस डील</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-plunge-sec-filing-delay-jensen-huang-4436/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:56:20.337Z</news:publication_date>
+      <news:title>Nvidia शेयर में 9% की बड़ी गिरावट, SEC फाइलिंग में देरी और जेन्सेन हुआंग की मुश्किलें बढ़ीं</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/raymond-shares-surge-auto-aftermarket-expansion-0963/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T07:35:14.224Z</news:publication_date>
       <news:title>क्या साल 2027 तक 1.60 लाख रुपये पहुंच जाएगा सोना? ग्लोबल ब्रोकरेज का बड़ा अनुमान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-explained-5240/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:30:28.467Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाज़ार में बड़ा बदलाव: अब 23 घंटे होगी ट्रेडिंग, निवेशकों के लिए क्या बदलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-eps-fund-withdrawal-rules-explained-3273/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:30:17.460Z</news:publication_date>
-      <news:title>नौकरी छोड़ रहे हैं? EPFO के इस नियम को नज़रअंदाज़ करना पड़ सकता है भारी</news:title>
     </news:news>
   </url>
 </urlset>
