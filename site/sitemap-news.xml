@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mcx-gold-price-fall-fed-meeting-investment-strategy-0485/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:05:14.236Z</news:publication_date>
+      <news:title>MCX गोल्ड में आई सुस्ती: क्या मुनाफावूल का वक्त है या निवेशकों को रहना चाहिए सतर्क?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-it-rally-kpit-tech-surge-tcs-hcltech-6952/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:49:20.456Z</news:publication_date>
+      <news:title>Nifty IT Rally: KPIT Tech में 8% की जोरदार तेजी, TCS और HCLTech भी चमके</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epf-vs-nps-retirement-corpus-comparison-7592/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T03:40:13.611Z</news:publication_date>
       <news:title>सोने की चमक क्यों हुई कम? फेड के फैसले से पहले कीमती धातुओं में भारी हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/whi-holdings-ipo-cyber-attack-update-9427/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:35:23.051Z</news:publication_date>
-      <news:title>WHI Holdings IPO: साइबर हमले के कारण रुक गई लिस्टिंग, निवेशकों के लिए क्या हैं संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-stocks-to-buy-nifty-analysis-0377/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:35:14.404Z</news:publication_date>
-      <news:title>शेयर बाज़ार में आज ये 3 स्टॉक्स दिखा सकते हैं दम, एक्सपर्ट्स ने दी खरीदारी की सलाह</news:title>
     </news:news>
   </url>
 </urlset>
