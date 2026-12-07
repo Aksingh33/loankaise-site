@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bajaj-finance-raises-aum-growth-guidance-0065/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:22:26.188Z</news:publication_date>
+      <news:title>बजाज फाइनेंस ने बढ़ाई ग्रोथ गाइडेंस, निवेशकों और ग्राहकों के लिए क्या हैं मायने?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/assetgro-fintech-stockgro-sebi-ipo-approval-2842/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:16:18.775Z</news:publication_date>
+      <news:title>StockGro की पैतृक कंपनी AssetGro Fintech को SEBI से IPO की मंजूरी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/banks-microfinance-portfolio-shrinks-nbfc-mfi-8099/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T07:12:33.638Z</news:publication_date>
       <news:title>Apollo Micro Systems: DRDO और PSU से मिला ₹440 करोड़ का बड़ा ऑर्डर, शेयर में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/muthoot-fincorp-ncd-investment-interest-rates-9792/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:10:23.442Z</news:publication_date>
-      <news:title>Muthoot FinCorp NCD: 9.45% तक का शानदार रिटर्न पाने का मौका, जानें पूरी डिटेल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crude-oil-price-drop-impact-india-9311/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:10:13.700Z</news:publication_date>
-      <news:title>कच्चे तेल की कीमतों में लगातार तीसरे दिन गिरावट, क्या पेट्रोल-डीजल के दाम होंगे कम?</news:title>
     </news:news>
   </url>
 </urlset>
