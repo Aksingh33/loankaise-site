@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796629236809-raq9",
+    "slug": "indian-bond-market-us-treasury-impact-3213",
+    "url": "/news/indian-bond-market-us-treasury-impact-3213/",
+    "title": "भारतीय बॉन्ड मार्केट में तेजी के संकेत: अमेरिकी डेटा और फेड के फैसलों का असर",
+    "subtitle": "अमेरिकी ट्रेजरी यील्ड में गिरावट और फेडरल रिजर्व के रुख से भारतीय सरकारी बॉन्ड की कीमतों में उछाल की उम्मीद है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/indian-bond-market-us-treasury-impact-3213.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T07:40:36.809Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796629228840-7p5t",
+    "slug": "indian-bond-market-fed-rate-decision-4506",
+    "url": "/news/indian-bond-market-fed-rate-decision-4506/",
+    "title": "अमेरिकी फेड के फैसले पर टिकी भारतीय बॉन्ड बाजार की नजरें, क्या बढ़ेगी हलचल?",
+    "subtitle": "अमेरिकी फेडरल रिजर्व की आगामी नीतिगत बैठक से पहले भारतीय सरकारी बॉन्ड स्थिर, निवेशकों में अनिश्चितता का माहौल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/indian-bond-market-fed-rate-decision-4506.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T07:40:28.840Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796628926598-ccdq",
     "slug": "fpi-outflow-indian-textile-stocks-analysis-3262",
     "url": "/news/fpi-outflow-indian-textile-stocks-analysis-3262/",
@@ -26987,42 +27023,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794529323720-gm3p",
-    "slug": "gpu-financing-abs-market-trends-7943",
-    "url": "/news/gpu-financing-abs-market-trends-7943/",
-    "title": "AI चिप्स के दम पर अब बदलेगा निवेश का तरीका, GPU फाइनेंसिंग से जुड़ी बड़ी डील की तैयारी",
-    "subtitle": "आर्टिफिशियल इंटेलिजेंस की बढ़ती डिमांड के बीच, अब GPU लोन और लीज से जुड़ी एसेट-बैक्ड सिक्योरिटीज (ABS) बाजार में निवेश का नया जरिया बन रही हैं।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/gpu-financing-abs-market-trends-7943.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-13T00:22:03.717Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794528379990-qehr",
-    "slug": "indian-stock-market-update-banking-stocks-nifty-9064",
-    "url": "/news/indian-stock-market-update-banking-stocks-nifty-9064/",
-    "title": "शेयर बाजार का आज का हाल: उतार-चढ़ाव के बीच बैंकिंग शेयरों में दिखा दम, निवेशकों के लिए क्या हैं संकेत?",
-    "subtitle": "भारतीय शेयर बाजार में मामूली बढ़त के साथ कारोबार खत्म, जानिए ग्लोबल मार्केट के संकेतों का आपके पोर्टफोलियो पर क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/indian-stock-market-update-banking-stocks-nifty-9064.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-13T00:06:19.986Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
