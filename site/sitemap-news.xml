@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/zero-joining-fee-credit-cards-india-1836/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:36:52.208Z</news:publication_date>
+      <news:title>बिना जॉइनिंग और एनुअल फीस वाले बेस्ट क्रेडिट कार्ड्स की पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-consumer-survey-rural-urban-sentiment-2849/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:35:54.780Z</news:publication_date>
+      <news:title>गाँव में सुधरा मूड पर शहरों में अनिश्चितता, RBI सर्वे में चौंकाने वाले खुलासे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/beml-share-price-target-elara-capital-defence-stock-1935/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T15:16:18.775Z</news:publication_date>
       <news:title>StockGro की पैतृक कंपनी AssetGro Fintech को SEBI से IPO की मंजूरी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banks-microfinance-portfolio-shrinks-nbfc-mfi-8099/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:09:33.432Z</news:publication_date>
-      <news:title>माइक्रोफाइनेंस मार्केट में बड़ा उलटफेर: Q2 में बैंकों का पोर्टफोलियो 33% घटा, NBFC-MFI आगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-govt-considers-stt-reduction-equity-trades-5011/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:05:51.933Z</news:publication_date>
-      <news:title>Budget 2027: लॉन्ग-टर्म निवेशकों को मिल सकती है STT में बड़ी राहत, सरकार कर रही है विचार</news:title>
     </news:news>
   </url>
 </urlset>
