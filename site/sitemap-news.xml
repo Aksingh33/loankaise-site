@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/muthoot-fincorp-ncd-investment-interest-rates-9792/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:10:23.442Z</news:publication_date>
+      <news:title>Muthoot FinCorp NCD: 9.45% तक का शानदार रिटर्न पाने का मौका, जानें पूरी डिटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/crude-oil-price-drop-impact-india-9311/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:10:13.700Z</news:publication_date>
+      <news:title>कच्चे तेल की कीमतों में लगातार तीसरे दिन गिरावट, क्या पेट्रोल-डीजल के दाम होंगे कम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dollar-strength-fed-impact-indian-markets-7249/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:15:18.932Z</news:publication_date>
       <news:title>रुपये में मजबूती का दौर: क्या 92 के नीचे जाएगा डॉलर? जानें क्या कहते हैं आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/prism-oyo-ipo-valuation-details-0770/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:10:25.270Z</news:publication_date>
-      <news:title>OYO की पैरेंट कंपनी PRISM का IPO: 27,000 करोड़ की वैल्यूएशन पर दांव, जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-crash-ai-threat-forecast-0321/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:10:16.051Z</news:publication_date>
-      <news:title>बिटकॉइन में 50% की भारी गिरावट: क्या AI और क्वांटम कंप्यूटिंग बन गए हैं सबसे बड़ा खतरा?</news:title>
     </news:news>
   </url>
 </urlset>
