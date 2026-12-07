@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/banks-microfinance-portfolio-shrinks-nbfc-mfi-8099/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:09:33.432Z</news:publication_date>
+      <news:title>माइक्रोफाइनेंस मार्केट में बड़ा उलटफेर: Q2 में बैंकों का पोर्टफोलियो 33% घटा, NBFC-MFI आगे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/budget-2027-govt-considers-stt-reduction-equity-trades-5011/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:05:51.933Z</news:publication_date>
+      <news:title>Budget 2027: लॉन्ग-टर्म निवेशकों को मिल सकती है STT में बड़ी राहत, सरकार कर रही है विचार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-security-quantum-computing-vs-gold-6380/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T04:10:13.700Z</news:publication_date>
       <news:title>कच्चे तेल की कीमतों में लगातार तीसरे दिन गिरावट, क्या पेट्रोल-डीजल के दाम होंगे कम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dollar-strength-fed-impact-indian-markets-7249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:50:20.996Z</news:publication_date>
-      <news:title>मजबूत डॉलर और फेड के फैसलों का भारतीय बाज़ार पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-us-fed-impact-8356/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:50:12.371Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में हलचल: US Fed की बैठक से पहले बाजार का क्या है रुख?</news:title>
     </news:news>
   </url>
 </urlset>

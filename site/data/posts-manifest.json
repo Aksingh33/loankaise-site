@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796656173432-sths",
+    "slug": "banks-microfinance-portfolio-shrinks-nbfc-mfi-8099",
+    "url": "/news/banks-microfinance-portfolio-shrinks-nbfc-mfi-8099/",
+    "title": "माइक्रोफाइनेंस मार्केट में बड़ा उलटफेर: Q2 में बैंकों का पोर्टफोलियो 33% घटा, NBFC-MFI आगे",
+    "subtitle": "चालू वित्त वर्ष की दूसरी तिमाही में देश के बैंकों का माइक्रोफाइनेंस पोर्टफोलियो तेजी से सिकुड़ा है, जबकि एनबीएफसी-एमएफआई ने इस मोर्चे पर मजबूत बढ़त दर्ज की है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/banks-microfinance-portfolio-shrinks-nbfc-mfi-8099.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-07T15:09:33.432Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796655951933-ingp",
+    "slug": "budget-2027-govt-considers-stt-reduction-equity-trades-5011",
+    "url": "/news/budget-2027-govt-considers-stt-reduction-equity-trades-5011/",
+    "title": "Budget 2027: लॉन्ग-टर्म निवेशकों को मिल सकती है STT में बड़ी राहत, सरकार कर रही है विचार",
+    "subtitle": "आगामी बजट में कैश इक्विटी डिलीवरी ट्रेड पर सिक्योरिटीज ट्रांजैक्शन टैक्स (STT) को घटाने पर विचार चल रहा है, जिससे F&O के मुकाबले लॉन्ग-टर्म निवेश को बढ़ावा मिल सके।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/budget-2027-govt-considers-stt-reduction-equity-trades-5011.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T15:05:51.933Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796655160875-721y",
     "slug": "bitcoin-security-quantum-computing-vs-gold-6380",
     "url": "/news/bitcoin-security-quantum-computing-vs-gold-6380/",
@@ -26987,42 +27023,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794632211456-tngt",
-    "slug": "yes-bank-at1-bonds-supreme-court-review-plea-5347",
-    "url": "/news/yes-bank-at1-bonds-supreme-court-review-plea-5347/",
-    "title": "YES Bank AT-1 Bonds: सुप्रीम कोर्ट में पुनर्विचार याचिका से फिर गरमाया मामला",
-    "subtitle": "YES Bank ने 8,415 करोड़ रुपये के AT-1 बॉन्ड मामले में सुप्रीम कोर्ट के फैसले पर पुनर्विचार याचिका दाखिल की है, जिससे निवेशकों की नजरें शेयर पर टिक गई हैं।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/yes-bank-at1-bonds-supreme-court-review-plea-5347.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-14T04:56:51.454Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794632141280-qm6x",
-    "slug": "gold-price-fall-global-market-impact-5808",
-    "url": "/news/gold-price-fall-global-market-impact-5808/",
-    "title": "सोने की चमक क्यों हो रही फीकी? जानें ग्लोबल मार्केट में गिरावट की असली वजह",
-    "subtitle": "अमेरिकी महंगाई के आंकड़ों और फेडरल रिजर्व के सख्त रुख का असर सोने की कीमतों पर साफ दिख रहा है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-fall-global-market-impact-5808.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-14T04:55:41.280Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
