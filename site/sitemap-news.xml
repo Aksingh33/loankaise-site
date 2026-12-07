@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-security-quantum-computing-vs-gold-6380/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:52:40.875Z</news:publication_date>
+      <news:title>क्वांटम कंप्यूटिंग से बिटकॉइन पर मंडराया बड़ा खतरा, क्या निवेशकों को सोना खरीदना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/wall-street-nasdaq-tesla-nvidia-crash-7364/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:52:12.178Z</news:publication_date>
+      <news:title>वॉल स्ट्रीट में भारी भूचाल: टेस्ला और एनविया के शेयर धड़ाम, नैस्डैक में बड़ी गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rupee-gains-against-dollar-rbi-rate-hike-3900/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T03:50:12.371Z</news:publication_date>
       <news:title>सोने-चांदी की कीमतों में हलचल: US Fed की बैठक से पहले बाजार का क्या है रुख?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-equity-market-selloff-investor-strategy-0498/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:45:24.374Z</news:publication_date>
-      <news:title>एशियाई शेयर बाज़ार में भारी गिरावट का साया: क्या निवेशकों के लिए खतरे की घंटी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/box-office-collection-eetha-vrushakarma-maathrubhumi-0058/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:45:14.004Z</news:publication_date>
-      <news:title>बॉक्स ऑफिस का &apos;ट्रिपल धमाका&apos;: ईथा, मातृभूमि और वृषकर्म में कौन निकला बाजीगर?</news:title>
     </news:news>
   </url>
 </urlset>
