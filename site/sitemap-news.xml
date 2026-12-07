@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/investment-options-for-women-above-40-0830/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:30:24.436Z</news:publication_date>
+      <news:title>40 की उम्र के बाद महिलाएं कैसे तैयार करें अपना रिटायरमेंट फंड? ये सरकारी स्कीम हैं बेस्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-impact-9467/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:30:13.297Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में 23 घंटे की ट्रेडिंग शुरू: क्या भारतीय निवेशकों के लिए बदलेंगे नियम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/crude-oil-price-forecast-global-market-impact-1238/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T18:55:13.994Z</news:publication_date>
       <news:title>Bank of Maharashtra का बड़ा तोहफा: FD पर ब्याज दरें 1.25% तक बढ़ीं, सुपर सीनियर सिटीजन्स को होगा सबसे ज्यादा फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-lawsuit-legal-trouble-0100/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:25:34.021Z</news:publication_date>
-      <news:title>Nvidia की मुश्किलें बढ़ीं: जेनसेन हुआंग की सीनेट गवाही बनी कानूनी दांव का &apos;गोल्ड माइन&apos;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-washington-geopolitical-risk-9163/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:25:24.360Z</news:publication_date>
-      <news:title>Nvidia के CEO जेनसेन हुआंग का वाशिंगटन दौरा: क्या निवेशकों के लिए खतरे की घंटी है?</news:title>
     </news:news>
   </url>
 </urlset>
