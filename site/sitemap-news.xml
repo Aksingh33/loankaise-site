@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cash-strapped-airline-government-loan-update-4737/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:05:39.252Z</news:publication_date>
+      <news:title>नकदी संकट से जूझ रही एयरलाइन को सरकारी मदद का इंतजार, 854 करोड़ रुपये पर टिकीं निगाहें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/taiwan-stocks-tumble-nvidia-chip-shipments-1386/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:05:26.811Z</news:publication_date>
+      <news:title>ताइवान शेयर बाज़ार में 5% की भारी गिरावट, एनविया के चिप शिपमेंट रिव्यू से सहमे निवेशक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/banking-sector-q2-results-analysis-4585/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:25:35.961Z</news:publication_date>
       <news:title>नौकरी बदलते ही न निकालें EPS का पैसा, EPFO ने दी बड़ी चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-plastic-currency-notes-10-20-rupees-6900/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:21:07.103Z</news:publication_date>
-      <news:title>अब देश में चलेंगे प्लास्टिक के नोट! RBI गवर्नर संजय मल्होत्रा ने दिए बड़े संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-etf-vs-gold-mutual-fund-investment-3979/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:19:59.691Z</news:publication_date>
-      <news:title>Gold ETF बनाम Gold Mutual Fund: निवेश से पहले जान लें कौन सा विकल्प है बेहतर</news:title>
     </news:news>
   </url>
 </urlset>
