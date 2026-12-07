@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796665306458-mykl",
+    "slug": "bitcoin-crash-deutsche-bank-warning-crypto-2406",
+    "url": "/news/bitcoin-crash-deutsche-bank-warning-crypto-2406/",
+    "title": "बिटकॉइन में आई भारी गिरावट: क्या अभी और टूटेगा क्रिप्टो बाजार या शुरू होगी रिकवरी?",
+    "subtitle": "डॉयचे बैंक ने निवेशकों को बिटकॉइन में बड़ी बिकवाली के बीच 3 अहम बातों पर नजर रखने की सलाह दी है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bitcoin-crash-deutsche-bank-warning-crypto-2406.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-07T17:41:46.458Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796665270078-594j",
+    "slug": "rbi-rate-hike-fd-debt-fund-strategy-5235",
+    "url": "/news/rbi-rate-hike-fd-debt-fund-strategy-5235/",
+    "title": "RBI Rate Hike: रेपो रेट में 50 बेसिस प्वाइंट की बढ़ोतरी के बाद FD और डेट फंड निवेशक क्या करें?",
+    "subtitle": "भारतीय रिजर्व बैंक द्वारा ब्याज दरों में बढ़ोतरी के बाद निवेशकों को अपनी वित्तीय रणनीति में तुरंत बदलाव करने की जरूरत है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-rate-hike-fd-debt-fund-strategy-5235.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-07T17:41:10.078Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796665114768-0c7c",
     "slug": "sebi-revised-closing-auction-rules-impact-0517",
     "url": "/news/sebi-revised-closing-auction-rules-impact-0517/",
@@ -26986,42 +27022,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794637259055-v35p",
-    "slug": "bank-lending-rates-drop-september-impact-3394",
-    "url": "/news/bank-lending-rates-drop-september-impact-3394/",
-    "title": "लोन लेने वालों के लिए खुशखबरी: सितंबर में सस्ता हुआ कर्ज, जानिए आपकी EMI पर क्या होगा असर",
-    "subtitle": "सितंबर महीने में फ्रेश लेंडिंग रेट्स में 10 बेसिस पॉइंट्स की गिरावट दर्ज की गई है, जिसका सीधा फायदा ग्राहकों को मिल सकता है।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/bank-lending-rates-drop-september-impact-3394.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-14T06:20:59.055Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794637226483-4i1f",
-    "slug": "rbi-sebi-demat-2-0-blockchain-bond-market-1451",
-    "url": "/news/rbi-sebi-demat-2-0-blockchain-bond-market-1451/",
-    "title": "Demat 2.0: क्या है RBI और SEBI का नया ब्लॉकचेन प्लान? बॉन्ड मार्केट में आएगा बड़ा बदलाव",
-    "subtitle": "ब्लॉकचेन तकनीक के जरिए कॉर्पोरेट बॉन्ड में निवेश और सेटलमेंट की प्रक्रिया को आसान बनाने की तैयारी, जानें निवेशकों को क्या होगा फायदा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/rbi-sebi-demat-2-0-blockchain-bond-market-1451.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-14T06:20:26.483Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Wealth"
     ],
     "isLegacyGuide": false
   },
