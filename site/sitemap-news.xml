@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-meeting-december-2026-expectations-3672/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:46:17.196Z</news:publication_date>
+      <news:title>US Fed Meeting 2026: दिसंबर में यूएस फेडरल रिजर्व की बैठक से क्या हैं उम्मीदें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/encube-ethicals-ipo-allotment-status-check-6421/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:45:41.220Z</news:publication_date>
+      <news:title>Encube Ethicals IPO ऑलटमेंट स्टेटस हुआ जारी, ऐसे चेक करें शेयरों का स्टेटस</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-prices-steady-us-fed-decision-6153/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:02:44.733Z</news:publication_date>
       <news:title>क्रिप्टो निवेशकों के लिए राहत! क्या बिटकॉइन में सबसे बुरा दौर गुजर चुका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/neft-transfer-limit-rbi-rules-fees-4923/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:46:29.090Z</news:publication_date>
-      <news:title>NEFT ट्रांजैक्शन लिमिट क्या है? जानिए पैसे भेजने के नए नियम और फीस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fiis-record-inflows-indian-stocks-november-1837/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:45:46.250Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार पर मेहरबान विदेशी निवेशक, नवंबर में बरसे 17.3 अरब डॉलर</news:title>
     </news:news>
   </url>
 </urlset>
