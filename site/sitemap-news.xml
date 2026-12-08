@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-cghs-nps-impact-3686/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:35:47.716Z</news:publication_date>
+      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों के वेतन, CGHS और NPS पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rupee-appreciates-against-us-dollar-crude-oil-1110/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:35:27.273Z</news:publication_date>
+      <news:title>अमेरिकी डॉलर के मुकाबले रुपया 24 पैसे मजबूत होकर 92.48 पर पहुंचा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shukra-medtech-share-price-multibagger-rally-2026-3575/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T01:45:16.207Z</news:publication_date>
       <news:title>शेयर बाज़ार: क्या आज सुस्त रहेगी चाल? Nvidia और अमेरिकी फेड के फैसले का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-market-ai-share-price-impact-6778/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:10:41.008Z</news:publication_date>
-      <news:title>एशियाई बाजारों में AI शेयरों की सुस्ती का क्या है कारण? जानिए निवेशकों पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-aif-regulation-fund-manager-accountability-6813/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:10:23.570Z</news:publication_date>
-      <news:title>SEBI का बड़ा बदलाव: अब AIF फंड्स के बजाय फंड मैनेजर्स पर होगी रेगुलेटर की सीधी नज़र</news:title>
     </news:news>
   </url>
 </urlset>
