@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/retirement-planning-fd-vs-annuity-plan-2350/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:45:37.534Z</news:publication_date>
+      <news:title>रिटायरमेंट के लिए 1 करोड़ का फंड: FD चुनें या एन्युटी प्लान? समझें कहां मिलेगा ज्यादा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-nvidia-fed-impact-8807/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:45:16.207Z</news:publication_date>
+      <news:title>शेयर बाज़ार: क्या आज सुस्त रहेगी चाल? Nvidia और अमेरिकी फेड के फैसले का असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/asian-market-ai-share-price-impact-6778/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T17:10:32.378Z</news:publication_date>
       <news:title>ITAT का बड़ा फैसला: नोटिस के दायरे से बाहर जाकर नहीं मांग सकते टैक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-federal-reserve-rate-hike-impact-0923/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:06:15.113Z</news:publication_date>
-      <news:title>US Federal Reserve Rate Hike: अमेरिकी फेडरल रिजर्व के ब्याज दरों पर फैसले से क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/incred-holdings-ipo-price-band-details-3081/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:04:47.621Z</news:publication_date>
-      <news:title>InCred Holdings IPO: 9 दिसंबर को खुलेगा आईपीओ, जानिए प्राइस बैंड और पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
