@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/share-market-live-sensex-nifty-rise-4770/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:26:18.600Z</news:publication_date>
+      <news:title>शेयर बाज़ार में शुरुआती तेज़ी, सेंसेक्स 100 अंक उछला और निफ्टी 25,950 के पार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fd-vs-bond-ladder-vs-debt-fund-safest-savings-1318/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:25:46.161Z</news:publication_date>
+      <news:title>FD, बॉन्ड लैडर या डेट फंड: बचत के लिए सबसे सुरक्षित विकल्प कौन सा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/taiwan-leveraged-etf-retail-demand-volatility-1115/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:40:41.888Z</news:publication_date>
       <news:title>फेडरल रिजर्व की बैठक से लेकर Nvidia के शेयरों तक, इस हफ्ते ग्लोबल मार्केट में क्या रहेगा खास?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/zero-joining-fee-credit-cards-india-1836/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:36:52.208Z</news:publication_date>
-      <news:title>बिना जॉइनिंग और एनुअल फीस वाले बेस्ट क्रेडिट कार्ड्स की पूरी जानकारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-consumer-survey-rural-urban-sentiment-2849/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:35:54.780Z</news:publication_date>
-      <news:title>गाँव में सुधरा मूड पर शहरों में अनिश्चितता, RBI सर्वे में चौंकाने वाले खुलासे</news:title>
     </news:news>
   </url>
 </urlset>
