@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sc-agrotech-stock-split-bonus-qip-dec-14-8186/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:06:14.083Z</news:publication_date>
+      <news:title>SC Agrotech का बड़ा ऐलान: 1:10 स्टॉक स्प्लिट और 300 करोड़ फंड जुटाने पर बोर्ड की बैठक 14 दिसंबर को</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-50-market-recovery-2026-outlook-4881/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:05:05.210Z</news:publication_date>
+      <news:title>Nifty 50 का शानदार कमबैक: क्या 2026 में लगातार 11वें साल भी मुनाफे में बंद होगा बाजार?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-nfo-investment-strategy-tips-9195/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T04:50:42.641Z</news:publication_date>
       <news:title>हेल्थ इंश्योरेंस के दाوॆ क्यों अटक जाते हैं? जानिए पॉलिसीधारकों का दर्द</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/motilal-oswal-market-signals-december-2026-0629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:41:14.207Z</news:publication_date>
-      <news:title>दिसंबर 2026 के लिए मोतीलाल ओसवाल की 10 बड़ी मार्केट सिग्नल और फ्रेश बाय कॉल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-it-index-rally-tcs-coforge-stocks-4102/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:40:38.470Z</news:publication_date>
-      <news:title>Nifty IT Index में भारी तेजी: TCS और Coforge सहित इन 6 शेयरों ने निवेशकों को किया मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
