@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wall-street-nasdaq-nyse-23-hour-trading-6319/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:08:34.391Z</news:publication_date>
+      <news:title>वॉल स्ट्रीट में सबसे बड़ा बदलाव: नैस्डैक और एनवाईएसई शुरू करने जा रहे हैं 23 घंटे की ट्रेडिंग</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-secret-agreement-shareholder-lawsuit-2590/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:07:04.399Z</news:publication_date>
+      <news:title>Nvidia Share Crash: &apos;सीक्रेट समझौते&apos; और मुकदमे से धड़ाम हुआ एनवीडिया का शेयर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/australian-dollar-rba-decision-fed-meeting-3052/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:25:53.955Z</news:publication_date>
       <news:title>IAS तुकाराम मुंडे बने NDTV हेल्थ लीडर, FDA की सख्ती से हिला मिलावटखोरों का बाजार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/au-small-finance-bank-qip-raise-funds-3784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:22:18.956Z</news:publication_date>
-      <news:title>AU Small Finance Bank ने QIP से जुटाए 6,000 करोड़ रुपये, जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/international-mutual-funds-edelweiss-hsbc-reopen-9117/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:20:34.026Z</news:publication_date>
-      <news:title>International Mutual Funds में निवेश का मौका: Edelweiss और HSBC ने हटाई कई पाबंदियां</news:title>
     </news:news>
   </url>
 </urlset>
