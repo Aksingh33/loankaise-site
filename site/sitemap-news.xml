@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-market-ai-share-price-impact-6778/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:10:41.008Z</news:publication_date>
+      <news:title>एशियाई बाजारों में AI शेयरों की सुस्ती का क्या है कारण? जानिए निवेशकों पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-aif-regulation-fund-manager-accountability-6813/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:10:23.570Z</news:publication_date>
+      <news:title>SEBI का बड़ा बदलाव: अब AIF फंड्स के बजाय फंड मैनेजर्स पर होगी रेगुलेटर की सीधी नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-performing-small-lenders-loan-growth-8629/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T17:04:47.621Z</news:publication_date>
       <news:title>InCred Holdings IPO: 9 दिसंबर को खुलेगा आईपीओ, जानिए प्राइस बैंड और पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-axis-bank-inhouse-tech-it-impact-2639/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:57:06.997Z</news:publication_date>
-      <news:title>HDFC बैंक और एक्सिस बैंक के इन-हाउस टेक दांव से IT कंपनियों की बढ़ी मुश्किल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tips-films-delisting-share-price-400-8862/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:55:43.463Z</news:publication_date>
-      <news:title>Tips Films Delisting: ₹400 के फिक्स भाव पर प्रमोटर खरीदेंगे पब्लिक शेयर, जानें निवेशकों पर असर</news:title>
     </news:news>
   </url>
 </urlset>
