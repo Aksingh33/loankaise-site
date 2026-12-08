@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/repo-rate-cut-expectations-neelkanth-mishra-1774/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:51:36.229Z</news:publication_date>
+      <news:title>रेपो रेट में बड़ी कटौती के संकेत, दशक के सबसे निचले स्तर पर आ सकते हैं ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jet-airways-pf-gratuity-dues-disbursement-2786/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:50:37.281Z</news:publication_date>
+      <news:title>जेट एयरवेज के पूर्व कर्मचारियों के लिए बड़ी राहत, 480 करोड़ रुपये के PF और ग्रेच्युटी बकाये का भुगतान शुरू</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tesla-spacex-merger-collapse-elon-musk-6783/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T03:24:21.635Z</news:publication_date>
       <news:title>US Fed Rate Decision: अमेरिकी फेडरल रिजर्व के फैसले से पहले गोल्ड और सिल्वर में उतार-चढ़ाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-bank-stop-sms-alerts-small-transactions-9933/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:06:37.085Z</news:publication_date>
-      <news:title>ICICI Bank का बड़ा फैसला: 7 जनवरी से 500 रुपये से कम के ट्रांजैक्शन पर बंद होंगे SMS अलर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-recovers-from-three-year-low-crypto-market-update-7885/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:05:56.121Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में तहलका: तीन साल के निचले स्तर से बिटकॉइन में रिकवरी, आखिर क्या है वजह?</news:title>
     </news:news>
   </url>
 </urlset>
