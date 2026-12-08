@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796700288040-2h1j",
+    "slug": "wall-street-23-hour-trading-liquidity-test-3546",
+    "url": "/news/wall-street-23-hour-trading-liquidity-test-3546/",
+    "title": "वॉल स्ट्रीट का 23 घंटे ट्रेडिंग का नया दांव, क्या ग्लोबल शेयर मार्केट में आएगा भूचाल?",
+    "subtitle": "वॉल स्ट्रीट द्वारा 23 घंटे की ट्रेडिंग शुरू करने से निवेशकों को मिलेगा बड़ा मौका, लेकिन लिक्विडिटी को लेकर उठ रहे हैं गंभीर सवाल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/wall-street-23-hour-trading-liquidity-test-3546.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-08T03:24:48.040Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796700261635-yig4",
+    "slug": "us-fed-decision-gold-silver-prices-2926",
+    "url": "/news/us-fed-decision-gold-silver-prices-2926/",
+    "title": "US Fed Rate Decision: अमेरिकी फेडरल रिजर्व के फैसले से पहले गोल्ड और सिल्वर में उतार-चढ़ाव",
+    "subtitle": "अमेरिकी फेड रिजर्व की बैठक से पहले वैश्विक बाजारों में सोने और चांदी की कीमतों पर निवेशकों की नजर टिकी हुई है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-decision-gold-silver-prices-2926.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-08T03:24:21.635Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796699197085-tlbe",
     "slug": "icici-bank-stop-sms-alerts-small-transactions-9933",
     "url": "/news/icici-bank-stop-sms-alerts-small-transactions-9933/",
@@ -26985,42 +27021,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794817698011-6a1k",
-    "slug": "gold-silver-price-crash-mcx-analysis-2843",
-    "url": "/news/gold-silver-price-crash-mcx-analysis-2843/",
-    "title": "सोने-चांदी की कीमतों में हाहाकार: MCX पर बड़ी गिरावट, क्या खरीदारी का सही मौका है?",
-    "subtitle": "कीमती धातुओं में आई इस जोरदार गिरावट के पीछे की वजह समझें और जानें कि निवेशकों को अब क्या कदम उठाने चाहिए।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-silver-price-crash-mcx-analysis-2843.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-16T08:28:18.011Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794817528661-x94j",
-    "slug": "credit-card-reward-points-holiday-savings-0542",
-    "url": "/news/credit-card-reward-points-holiday-savings-0542/",
-    "title": "क्रेडिट कार्ड के रिवॉर्ड पॉइंट से ऐसे बचाएं लाखों रुपये, वेकेशन का खर्च होगा आधा",
-    "subtitle": "रोजमर्रा के खर्चों और बड़े भुगतानों को क्रेडिट कार्ड से रूट कर कैसे जुटाएं हवाई सफर और होटल स्टे के लिए भारी-भरकम पॉइंट",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/credit-card-reward-points-holiday-savings-0542.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-16T08:25:28.661Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
