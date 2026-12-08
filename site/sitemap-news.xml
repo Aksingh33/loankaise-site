@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tejas-networks-share-price-target-emkay-global-9872/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:36:24.404Z</news:publication_date>
+      <news:title>Tejas Networks Share Price: ब्रोकरेज ने दिया ₹1100 का नया टारगेट, जानिए क्यों है बुलिश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-ecb-fccb-october-2026-data-4484/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:35:49.845Z</news:publication_date>
+      <news:title>RBI ने जारी किए अक्टूबर 2026 के ECB और विदेशी कर्ज के ताजा आंकड़े</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-share-price-target-icici-securities-6025/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:50:47.364Z</news:publication_date>
       <news:title>Aditya Birla Sun Life ने लॉन्च किया ओवरनाइट ETF, जानें NFO और फायदे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-hike-february-poll-4652/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:46:49.582Z</news:publication_date>
-      <news:title>फरवरी में फिर बढ़ सकता है रेपो रेट? RBI की अगली चाल पर क्या कहते हैं बड़े अर्थशास्त्री</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-tesla-stocks-fall-us-markets-7278/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:45:51.054Z</news:publication_date>
-      <news:title>Nvidia और Tesla शेयरों में भारी गिरावट, फेडरल रिजर्व की बैठक से पहले अमेरिकी बाजारों में उथल-पुथल</news:title>
     </news:news>
   </url>
 </urlset>
