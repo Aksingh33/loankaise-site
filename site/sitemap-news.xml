@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-prices-december-8-5499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:26:00.145Z</news:publication_date>
+      <news:title>MCX Gold Silver Rates: एमसीएक्स पर चमका सोना और चांदी, जानिए 8 दिसंबर के ताज़ा खुदरा भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/matangi-rubber-ipo-nse-listing-flat-debut-5255/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T00:15:21.975Z</news:publication_date>
       <news:title>छोटे बैंक जो दिखा रहे हैं बड़ी रफ्तार: निवेश के लिए 4 चुनिंदा स्मॉल लेंडर्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-fed-rate-hike-8782/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:15:14.522Z</news:publication_date>
-      <news:title>सोने में स्थिरता, क्या फेडरल रिजर्व के फैसले से बदल जाएगी कीमती धातुओं की चाल?</news:title>
     </news:news>
   </url>
 </urlset>
