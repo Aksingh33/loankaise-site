@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tech-mahindra-share-price-ai-growth-strategy-3388/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:55:37.394Z</news:publication_date>
+      <news:title>Tech Mahindra के शेयरों में जबरदस्त उछाल: क्या AI की नई रणनीति बना पाएगी निवेशकों को मालामाल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/china-gold-reserves-ranking-india-position-7601/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:55:23.107Z</news:publication_date>
+      <news:title>दुनिया के सबसे बड़े गोल्ड रिज़र्व वाले देशों की लिस्ट में चीन का दबदबा, जानिए भारत कहाँ खड़ा है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-defence-stocks-sipri-top-100-analysis-8586/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T04:30:53.290Z</news:publication_date>
       <news:title>Data Patterns Share Rally: 15,000 करोड़ के फाइटर जेट प्रोजेक्ट से डिफेंस स्टॉक में भूचाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/share-market-live-sensex-nifty-rise-4770/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:26:18.600Z</news:publication_date>
-      <news:title>शेयर बाज़ार में शुरुआती तेज़ी, सेंसेक्स 100 अंक उछला और निफ्टी 25,950 के पार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fd-vs-bond-ladder-vs-debt-fund-safest-savings-1318/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:25:46.161Z</news:publication_date>
-      <news:title>FD, बॉन्ड लैडर या डेट फंड: बचत के लिए सबसे सुरक्षित विकल्प कौन सा?</news:title>
     </news:news>
   </url>
 </urlset>
