@@ -1,5 +1,42 @@
 [
   {
+    "id": "lk-1796739435694-7yoz",
+    "slug": "federal-bank-fd-interest-rates-revised-1212",
+    "url": "/news/federal-bank-fd-interest-rates-revised-1212/",
+    "title": "Federal Bank FD Rates: फेडरल बैंक ने बढ़ाई फिक्स्ड डिपॉजिट ब्याज दरें, सीनियर सिटीजन को मिलेगा 7.75% तक रिटर्न",
+    "subtitle": "RBI के रेपो रेट में बदलाव के बाद फेडरल बैंक ने अपनी एफडी दरों को रिवाइज किया है, जानें नई ब्याज दरें।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/federal-bank-fd-interest-rates-revised-1212.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-08T14:17:15.694Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "Livemint Money",
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796739365924-23xs",
+    "slug": "aditya-creative-ornaments-ipo-details-6885",
+    "url": "/news/aditya-creative-ornaments-ipo-details-6885/",
+    "title": "Aditya Creative Ornaments IPO: 9 दिसंबर को खुलेगा आईपीओ, जानिए प्राइस बैंड और पूरी डिटेल्स",
+    "subtitle": "ज्वेलरी सेक्टर की कंपनी आदित्य क्रिएटिव ऑर्नaments का ₹55 करोड़ से अधिक का आईपीओ निवेशकों के लिए आ रहा है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/aditya-creative-ornaments-ipo-details-6885.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-08T14:16:05.920Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796739222471-6tx8",
     "slug": "bhopal-boy-siddhant-nikhra-wins-ai-competition-russia-8132",
     "url": "/news/bhopal-boy-siddhant-nikhra-wins-ai-competition-russia-8132/",
@@ -26980,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794981465279-yrqz",
-    "slug": "netweb-technologies-share-price-analysis-ai-stock-0185",
-    "url": "/news/netweb-technologies-share-price-analysis-ai-stock-0185/",
-    "title": "Netweb Technologies: AI की दौड़ में क्या फिर से दौड़ेगा यह शेयर? जानें ब्रोकरेज की राय",
-    "subtitle": "52-हफ्ते के निचले स्तर से 42% उछलने के बाद क्या नेटवेब टेक्नोलॉजीज के शेयरों में अभी और दम बाकी है?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/netweb-technologies-share-price-analysis-ai-stock-0185.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-18T05:57:45.279Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794981455124-7d2w",
-    "slug": "nvidia-ai-volatility-impact-indian-market-strategy-8456",
-    "url": "/news/nvidia-ai-volatility-impact-indian-market-strategy-8456/",
-    "title": "क्या Nvidia की हलचल से भारतीय बाज़ार में आएगा बड़ा बदलाव? HDFC AMC के CEO की राय",
-    "subtitle": "AI शेयरों में वैश्विक अनिश्चितता के बीच भारतीय लार्ज-कैप शेयरों में निवेश का सही समय आ गया है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nvidia-ai-volatility-impact-indian-market-strategy-8456.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-18T05:57:35.122Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },

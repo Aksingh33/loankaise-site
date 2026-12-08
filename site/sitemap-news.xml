@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/federal-bank-fd-interest-rates-revised-1212/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:17:15.694Z</news:publication_date>
+      <news:title>Federal Bank FD Rates: फेडरल बैंक ने बढ़ाई फिक्स्ड डिपॉजिट ब्याज दरें, सीनियर सिटीजन को मिलेगा 7.75% तक रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-creative-ornaments-ipo-details-6885/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:16:05.920Z</news:publication_date>
+      <news:title>Aditya Creative Ornaments IPO: 9 दिसंबर को खुलेगा आईपीओ, जानिए प्राइस बैंड और पूरी डिटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bhopal-boy-siddhant-nikhra-wins-ai-competition-russia-8132/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T05:10:28.095Z</news:publication_date>
       <news:title>होम लोन फोरक्लोजर के नए नियम: बैंक कब वसूल सकते हैं फीस और क्या कहते हैं RBI के निर्देश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fii-holding-decline-swiggy-pb-fintech-q2-1984/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:06:25.790Z</news:publication_date>
-      <news:title>Q2 में Swiggy और PB Fintech से किसने खींचे हाथ? FII बिकवाली वाले 10 शेयर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bharat-forge-beml-data-patterns-defence-stocks-rally-4701/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:05:39.909Z</news:publication_date>
-      <news:title>भारत फोर्ज, बीईएमएल और डेटा पैटर्न के शेयरों में 13% तक की जोरदार तेजी, जानें क्या है पूरी वजह</news:title>
     </news:news>
   </url>
 </urlset>
