@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-sensex-nifty-8595/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:15:22.483Z</news:publication_date>
+      <news:title>US Fed का ब्याज दरों पर क्या होगा फैसला? Sensex और Nifty पर दिखेगा ये असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/china-gold-reserves-impact-indian-investors-9467/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:15:13.980Z</news:publication_date>
+      <news:title>चीन की सोने की भूख ने तोड़े रिकॉर्ड: क्या अब आपके गोल्ड पोर्टफोलियो पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fredun-pharmaceuticals-stock-analysis-buy-rating-5170/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T03:45:41.220Z</news:publication_date>
       <news:title>Encube Ethicals IPO ऑलटमेंट स्टेटस हुआ जारी, ऐसे चेक करें शेयरों का स्टेटस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-prices-steady-us-fed-decision-6153/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:43:00.831Z</news:publication_date>
-      <news:title>फेडरल रिजर्व के फैसले से पहले गोल्ड कीमतों में ठहराव, निवेशकों की नज़रें अमेरिका पर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sgb-2021-22-series-iii-premature-redemption-price-0089/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:41:45.910Z</news:publication_date>
-      <news:title>SGB 2021-22 Series III: सॉवरेन गोल्ड बॉन्ड निवेशकों को मिला 163% तक बंपर रिटर्न, जानिए RBI का रिडेम्पशन भाव</news:title>
     </news:news>
   </url>
 </urlset>
