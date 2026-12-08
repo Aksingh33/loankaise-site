@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/piccadily-agro-stocks-hit-52-week-lows-2067/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:02:15.871Z</news:publication_date>
+      <news:title>शेयर बाज़ार में बड़ी गिरावट: पिकैडिला एग्रो समेत 8 स्टॉक्स 52-वीक लो पर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-decision-gold-price-impact-8475/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:01:33.233Z</news:publication_date>
+      <news:title>US Fed Rate Decision: क्या 9 दिसंबर को महंगे होंगे ब्याज दर, भारत में सोने की कीमतों पर कितना गिरेगी गाज?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/adani-power-shares-bernstein-outperform-rating-9112/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T05:40:37.944Z</news:publication_date>
       <news:title>रिलायंस इंडस्ट्रीज पर गोल्डमैन सैक्स बुलिश, क्या शेयर में आ सकती है 33% की जोरदार तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-cghs-nps-impact-3686/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:35:47.716Z</news:publication_date>
-      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों के वेतन, CGHS और NPS पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rupee-appreciates-against-us-dollar-crude-oil-1110/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:35:27.273Z</news:publication_date>
-      <news:title>अमेरिकी डॉलर के मुकाबले रुपया 24 पैसे मजबूत होकर 92.48 पर पहुंचा</news:title>
     </news:news>
   </url>
 </urlset>
