@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796699197085-tlbe",
+    "slug": "icici-bank-stop-sms-alerts-small-transactions-9933",
+    "url": "/news/icici-bank-stop-sms-alerts-small-transactions-9933/",
+    "title": "ICICI Bank का बड़ा फैसला: 7 जनवरी से 500 रुपये से कम के ट्रांजैक्शन पर बंद होंगे SMS अलर्ट",
+    "subtitle": "RBI के नए दिशा-निर्देशों के तहत ICICI बैंक ने 500 रुपये या उससे कम के छोटे डिजिटल ट्रांजैक्शन पर SMS अलर्ट बंद करने की घोषणा की है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/icici-bank-stop-sms-alerts-small-transactions-9933.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-08T03:06:37.085Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796699156123-ky8g",
+    "slug": "bitcoin-recovers-from-three-year-low-crypto-market-update-7885",
+    "url": "/news/bitcoin-recovers-from-three-year-low-crypto-market-update-7885/",
+    "title": "क्रिप्टो बाजार में तहलका: तीन साल के निचले स्तर से बिटकॉइन में रिकवरी, आखिर क्या है वजह?",
+    "subtitle": "एआई तकनीक की चुनौतियों और सुरक्षा चिंताओं के बीच बिटकॉइन की कीमतों में जबरदस्त उतार-चढ़ाव देखने को मिल रहा है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bitcoin-recovers-from-three-year-low-crypto-market-update-7885.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-08T03:05:56.121Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796697996242-nhdr",
     "slug": "indian-share-market-gifting-oil-prices-1331",
     "url": "/news/indian-share-market-gifting-oil-prices-1331/",
@@ -26985,42 +27021,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794803220510-2ab8",
-    "slug": "inox-wind-share-price-q2-results-analysis-5679",
-    "url": "/news/inox-wind-share-price-q2-results-analysis-5679/",
-    "title": "Inox Wind के शेयरों में 10% की बड़ी गिरावट, क्या Q2 के कमजोर नतीजे हैं वजह?",
-    "subtitle": "कंपनी के मुनाफे में आई भारी कमी और मैनेजमेंट के बदले गाइडेंस का निवेशकों पर क्या असर पड़ेगा?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/inox-wind-share-price-q2-results-analysis-5679.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-16T04:27:00.510Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1794803209536-z7p2",
-    "slug": "tata-motors-share-price-fall-analysis-7792",
-    "url": "/news/tata-motors-share-price-fall-analysis-7792/",
-    "title": "Tata Motors के शेयरों में 8% की भारी गिरावट: क्या अब निवेशकों को घबराना चाहिए?",
-    "subtitle": "सितंबर तिमाही में कंपनी को हुए भारी नुकसान का असर सीधे तौर पर निवेशकों की जेब पर दिख रहा है, जानिए आगे क्या करें।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/tata-motors-share-price-fall-analysis-7792.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-16T04:26:49.519Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
