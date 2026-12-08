@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/canara-bank-mclr-federal-bank-fd-rates-9688/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:52:23.714Z</news:publication_date>
+      <news:title>केनरा बैंक और फेडरल बैंक ने बदले ब्याज दर, लोन और FD ग्राहकों पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-pawnbrokers-loan-0997/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:51:55.887Z</news:publication_date>
+      <news:title>सोने की कीमतों में भारी गिरावट: क्या लोन के लिए अब गिरवी रखना पड़ेगा सोना?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/vascon-engineers-hdfc-bank-orders-share-price-7009/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T05:26:00.145Z</news:publication_date>
       <news:title>MCX Gold Silver Rates: एमसीएक्स पर चमका सोना और चांदी, जानिए 8 दिसंबर के ताज़ा खुदरा भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/matangi-rubber-ipo-nse-listing-flat-debut-5255/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:20:59.208Z</news:publication_date>
-      <news:title>Matangi Rubber IPO Listing: एनएसई पर मटंगी रबर की सुस्त शुरुआत, निवेशकों को मिला फ्लैट डेब्यू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-retirement-three-bucket-strategy-2320/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:20:38.248Z</news:publication_date>
-      <news:title>म्यूचुअल फंड में 1 करोड़ रुपये से ऐसे बनाएं रिटायरमेंट का अचूक प्लान</news:title>
     </news:news>
   </url>
 </urlset>
