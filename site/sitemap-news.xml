@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-stock-motilal-oswal-top-psb-pick-1801/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:51:05.832Z</news:publication_date>
+      <news:title>SBI शेयर पर मोतीलाल ओसवाल बुलिश, जानिए क्यों बताया टॉप पब्लिक सेक्टर बैंक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sovereign-gold-bond-premature-redemption-returns-6673/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:50:32.053Z</news:publication_date>
+      <news:title>सॉवरेन गोल्ड बॉन्ड निवेशकों की मौज, 163% तक का बंपर मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-meeting-december-2026-expectations-3672/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:12:45.712Z</news:publication_date>
       <news:title>Monomark Engineering IPO Allotment: अलॉटमेंट स्टेटस ऐसे करें चेक, जानिए लिस्टिंग की तारीख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/home-loan-balance-transfer-save-money-3282/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:04:17.637Z</news:publication_date>
-      <news:title>होम लोन की ईएमआई से परेशान? ऐसे बचाएं लाखों रुपये, अपनाएं ये अचूक तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-worst-over-binance-richard-teng-8102/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:02:44.733Z</news:publication_date>
-      <news:title>क्रिप्टो निवेशकों के लिए राहत! क्या बिटकॉइन में सबसे बुरा दौर गुजर चुका है?</news:title>
     </news:news>
   </url>
 </urlset>
