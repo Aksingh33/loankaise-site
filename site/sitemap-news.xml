@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/vascon-engineers-hdfc-bank-orders-share-price-7009/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:44:41.546Z</news:publication_date>
+      <news:title>Vascon Engineers को मिले ₹354 करोड़ के बड़े ऑर्डर, शेयरों में उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/union-bank-senior-citizen-odisha-case-7445/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:40:51.745Z</news:publication_date>
+      <news:title>33 साल पुराना निवेश: बैंक ने दिए सिर्फ 9743 रुपये, फिर ग्राहक ने अदालत में ऐसे जीता हक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-fuel-demand-petrol-diesel-november-8281/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T05:20:38.248Z</news:publication_date>
       <news:title>म्यूचुअल फंड में 1 करोड़ रुपये से ऐसे बनाएं रिटायरमेंट का अचूक प्लान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sensex-nifty-jumps-defence-stocks-rally-1075/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:16:05.795Z</news:publication_date>
-      <news:title>शेयर बाज़ार में जोरदार तेजी: सेंसेक्स 400 अंक उछला, निफ्टी 26,000 के पार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-14-day-vrr-auction-december-2026-3448/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T05:15:38.966Z</news:publication_date>
-      <news:title>RBI की 14-दिवसीय VRR नीलामी में बैंकों ने दिखाए तेवर, मिले 1.32 लाख करोड़ के भारी-भरकम बिट्स</news:title>
     </news:news>
   </url>
 </urlset>
