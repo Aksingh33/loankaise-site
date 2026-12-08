@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shukra-medtech-share-price-multibagger-rally-2026-3575/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:30:28.288Z</news:publication_date>
+      <news:title>शुक्र मेडटेक शेयरों में तूफानी तेजी, 6 महीने में दिया 218% रिटर्न; क्या अब लगाएं दांव या करें मुनाफा वसूली?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mcx-gold-silver-prices-december-8-5499/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T01:10:23.570Z</news:publication_date>
       <news:title>SEBI का बड़ा बदलाव: अब AIF फंड्स के बजाय फंड मैनेजर्स पर होगी रेगुलेटर की सीधी नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-performing-small-lenders-loan-growth-8629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:15:21.975Z</news:publication_date>
-      <news:title>छोटे बैंक जो दिखा रहे हैं बड़ी रफ्तार: निवेश के लिए 4 चुनिंदा स्मॉल लेंडर्स</news:title>
     </news:news>
   </url>
 </urlset>
