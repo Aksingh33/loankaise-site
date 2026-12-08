@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hdfc-bank-share-price-target-icici-securities-6025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:31:52.782Z</news:publication_date>
+      <news:title>HDFC Bank Share Price Target: ब्रोकरेज ने दिया ₹1850 का टार्गेट, शेयरों में निवेश का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/data-patterns-share-rally-amca-fighter-jet-project-9351/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:30:53.290Z</news:publication_date>
+      <news:title>Data Patterns Share Rally: 15,000 करोड़ के फाइटर जेट प्रोजेक्ट से डिफेंस स्टॉक में भूचाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/share-market-live-sensex-nifty-rise-4770/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:45:51.054Z</news:publication_date>
       <news:title>Nvidia और Tesla शेयरों में भारी गिरावट, फेडरल रिजर्व की बैठक से पहले अमेरिकी बाजारों में उथल-पुथल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sudarshan-pharma-stock-rally-q2-results-0770/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:41:15.268Z</news:publication_date>
-      <news:title>50 रुपये से कम कीमत वाले इस फार्मा स्टॉक में अपर सर्किट, तिमाही नतीजों ने बढ़ाया दम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fed-meeting-nvidia-earnings-global-market-4905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:40:41.888Z</news:publication_date>
-      <news:title>फेडरल रिजर्व की बैठक से लेकर Nvidia के शेयरों तक, इस हफ्ते ग्लोबल मार्केट में क्या रहेगा खास?</news:title>
     </news:news>
   </url>
 </urlset>
