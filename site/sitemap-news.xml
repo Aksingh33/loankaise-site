@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/australian-dollar-rba-decision-fed-meeting-3052/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:01:06.745Z</news:publication_date>
+      <news:title>ऑस्ट्रेलियन डॉलर में कमजोरी: RBA के ब्याज दर फैसले पर टिकी ग्लोबल निवेशकों की नजरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-tesla-nvidia-tumble-6877/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:00:32.313Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में बड़ी गिरावट, टेस्ला और एनवीडिया शेयरों में भारी बिकवाली</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jio-platforms-share-price-target-hdfc-securities-7778/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:20:34.026Z</news:publication_date>
       <news:title>International Mutual Funds में निवेश का मौका: Edelweiss और HSBC ने हटाई कई पाबंदियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/encube-ethicals-ipo-radhakishan-damani-subscription-2382/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:17:26.601Z</news:publication_date>
-      <news:title>राधाकिसन दमानी समर्थित एन्क्यूबे एथिकल आईपीओ ने मचाया धमाल, तीसरे दिन मिला बंपर रिस्पॉन्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-tukaram-mundhe-food-safety-action-1965/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:16:37.723Z</news:publication_date>
-      <news:title>मिलावटखोरों पर कसा शिकंजा: महाराष्ट्र FDA चीफ तुकराम मुंडे ने उठाए बड़े कदम</news:title>
     </news:news>
   </url>
 </urlset>
