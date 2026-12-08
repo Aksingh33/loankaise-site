@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sensex-nifty-jumps-defence-stocks-rally-1075/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:16:05.795Z</news:publication_date>
+      <news:title>शेयर बाज़ार में जोरदार तेजी: सेंसेक्स 400 अंक उछला, निफ्टी 26,000 के पार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-14-day-vrr-auction-december-2026-3448/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:15:38.966Z</news:publication_date>
+      <news:title>RBI की 14-दिवसीय VRR नीलामी में बैंकों ने दिखाए तेवर, मिले 1.32 लाख करोड़ के भारी-भरकम बिट्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/suresh-prabhu-flexible-office-timings-traffic-solution-7407/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T19:35:55.731Z</news:publication_date>
       <news:title>Nifty 26,000 का आंकड़ा छूने को तैयार: क्या फेडरल रिजर्व के फैसले से बाजार में आएगा नया उछाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-to-watch-today-market-updates-1603/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:35:37.853Z</news:publication_date>
-      <news:title>शेयर बाज़ार में आज इन 5 बड़े स्टॉक्स पर रखें नज़र, नतीजों और निवेश से बदलेगी चाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-breakout-hcltech-axis-bank-focus-1913/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:11:10.807Z</news:publication_date>
-      <news:title>सोमवार के शेयर बाज़ार में Nifty की बड़ी चाल पर नज़र, HCLTech और Axis Bank रहेंगे फोकस में</news:title>
     </news:news>
   </url>
 </urlset>
