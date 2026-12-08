@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-crypto-tax-rules-offshore-platforms-1531/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:28:26.096Z</news:publication_date>
+      <news:title>भारत में क्रिप्टो टैक्स के कड़े नियम और विदेशी एक्सचेंजों का जाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gqg-partners-sells-adani-power-shares-9507/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:27:14.925Z</news:publication_date>
+      <news:title>GQG Partners ने बेचे अडानी पावर के शेयर, 1.35 अरब डॉलर की इस बड़ी डील से स्टॉक में आई गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-us-fed-meeting-strategy-2026-1570/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:10:20.845Z</news:publication_date>
       <news:title>9-to-5 की गुलामी से आजादी: &apos;The 4-Hour Workweek&apos; के वो 7 मनी रूल्स जो बदल देंगे आपकी लाइफ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/incred-holdings-ipo-analysis-subscription-1846/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:07:07.201Z</news:publication_date>
-      <news:title>InCred Holdings IPO: KKR समर्थित NBFC का 1,494 करोड़ का IPO, क्या निवेश करना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-lock-in-expiry-market-impact-1981/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:06:57.301Z</news:publication_date>
-      <news:title>IPO लॉक-इन खत्म होने से बाजार में हलचल, 94 अरब डॉलर के शेयर होंगे अनलॉक</news:title>
     </news:news>
   </url>
 </urlset>
