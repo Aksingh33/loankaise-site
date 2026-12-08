@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/taiwan-leveraged-etf-retail-demand-volatility-1115/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:21:45.135Z</news:publication_date>
+      <news:title>ताइवान के लिवरेज्ड ETF में रिटेल निवेशकों की आंधी, बाजार में बढ़ा जोखिम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/karur-vysya-bank-stocks-vwap-analysis-7929/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:20:31.971Z</news:publication_date>
+      <news:title>करूर वैश्य बैंक समेत इन 3 शेयरों ने VWAP पर दी मजबूत क्लोजिंग, टेक्निकल स्कैन में बड़ा खुलासा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-rate-hike-boosts-large-cap-stocks-8214/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:35:54.780Z</news:publication_date>
       <news:title>गाँव में सुधरा मूड पर शहरों में अनिश्चितता, RBI सर्वे में चौंकाने वाले खुलासे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/beml-share-price-target-elara-capital-defence-stock-1935/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:31:32.316Z</news:publication_date>
-      <news:title>BEML शेयर में तूफानी तेजी: 52 हफ्ते के हाई पर पहुंचा स्टॉक, ब्रोकरेज ने दिया बड़ा टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-fails-to-return-property-papers-penalty-5137/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:30:47.184Z</news:publication_date>
-      <news:title>लोन चुकता करने के 9 साल बाद भी नहीं लौटाए प्रॉपर्टी पेपर, बैंक पर लगा ₹2.15 लाख का जुर्माना</news:title>
     </news:news>
   </url>
 </urlset>
