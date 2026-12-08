@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-defence-stocks-sipri-top-100-analysis-8586/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:50:52.424Z</news:publication_date>
+      <news:title>दुनिया की टॉप 100 रक्षा कंपनियों में शामिल भारत के दिग्गज, HAL-BEL और Mazagon Dock का जलवा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/atomberg-ipo-growth-strategy-analysis-7696/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:50:43.157Z</news:publication_date>
+      <news:title>Atomberg IPO: क्या BLDC पंखों वाली कंपनी का दांव निवेशकों को दिलाएगा मुनाफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/telangana-investment-growth-ai-data-centers-0678/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T04:25:46.161Z</news:publication_date>
       <news:title>FD, बॉन्ड लैडर या डेट फंड: बचत के लिए सबसे सुरक्षित विकल्प कौन सा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/taiwan-leveraged-etf-retail-demand-volatility-1115/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:21:45.135Z</news:publication_date>
-      <news:title>ताइवान के लिवरेज्ड ETF में रिटेल निवेशकों की आंधी, बाजार में बढ़ा जोखिम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/karur-vysya-bank-stocks-vwap-analysis-7929/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:20:31.971Z</news:publication_date>
-      <news:title>करूर वैश्य बैंक समेत इन 3 शेयरों ने VWAP पर दी मजबूत क्लोजिंग, टेक्निकल स्कैन में बड़ा खुलासा</news:title>
     </news:news>
   </url>
 </urlset>
