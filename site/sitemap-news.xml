@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/government-bond-yield-market-outlook-0332/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:24.581Z</news:publication_date>
+      <news:title>सरकारी बॉन्ड बाजार में सुस्ती: क्या निवेशकों की तेजी का दौर खत्म?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sgb-2021-22-series-iii-early-exit-price-7944/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T03:30:31.457Z</news:publication_date>
       <news:title>फेडरल रिजर्व की बैठक से पहले सोने में स्थिरता और चांदी में शानदार तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-23-hour-trading-liquidity-test-3546/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:24:48.040Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट का 23 घंटे ट्रेडिंग का नया दांव, क्या ग्लोबल शेयर मार्केट में आएगा भूचाल?</news:title>
     </news:news>
   </url>
 </urlset>
