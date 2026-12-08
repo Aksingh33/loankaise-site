@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/share-market-today-stocks-in-focus-dec-8-8201/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:36:12.259Z</news:publication_date>
+      <news:title>Share Market Today: शेयर बाजार की फ्लैट शुरुआत के संकेत, AU Small Finance Bank और Fortis समेत इन शेयरों पर रहेगी निवेशकों की नजर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tesla-spacex-merger-talks-cancelled-elon-musk-7451/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:35:42.059Z</news:publication_date>
+      <news:title>टेस्ला और स्पेसएक्स का मेगा मर्जर रद्द, शेयरों में बड़ी गिरावट; एलन मस्क को झटका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/digital-nbfc-personal-loans-h1-fy27-6053/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T17:41:10.078Z</news:publication_date>
       <news:title>RBI Rate Hike: रेपो रेट में 50 बेसिस प्वाइंट की बढ़ोतरी के बाद FD और डेट फंड निवेशक क्या करें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-revised-closing-auction-rules-impact-0517/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:38:34.768Z</news:publication_date>
-      <news:title>SEBI के नए Closing Auction नियमों का बाजार पर असर: Sensex और Nifty में क्यों आई तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/property-gift-to-family-tax-registration-rules-0748/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:36:55.297Z</news:publication_date>
-      <news:title>परिजनों को प्रॉपर्टी गिफ्ट करने से पहले जान लें टैक्स और रजिस्ट्रेशन के नियम</news:title>
     </news:news>
   </url>
 </urlset>
