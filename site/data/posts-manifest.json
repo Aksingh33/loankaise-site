@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796746024876-llxf",
+    "slug": "rbi-draft-disclosure-interest-rates-loans-9304",
+    "url": "/news/rbi-draft-disclosure-interest-rates-loans-9304/",
+    "title": "RBI का बड़ा कदम: लोन ब्याज दरों पर पारदर्शिता के लिए नया ड्राफ्ट जारी",
+    "subtitle": "रिजर्व बैंक ने सभी विनियमित संस्थाओं के लिए लोन ब्याज दरों के खुलासे को लेकर एक एकीकृत और पारदर्शी नियम फ्रेमवर्क का प्रस्ताव रखा है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-draft-disclosure-interest-rates-loans-9304.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-08T16:07:04.876Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796745056470-d0yn",
+    "slug": "us-fed-rate-hike-inflation-impact-2403",
+    "url": "/news/us-fed-rate-hike-inflation-impact-2403/",
+    "title": "US Fed Rate Hike: क्या फिर महंगे होंगे लोन? अमेरिकी फेडरल रिजर्व के इस फैसले से हिल सकता है ग्लोबल मार्केट",
+    "subtitle": "अमेरिका में बढ़ती महंगाई और मजबूत होती अर्थव्यवस्था के बीच यूएस फेडरल रिजर्व ब्याज दरों में 25 बेसिस पॉइंट्स की बढ़ोतरी कर सकता है, जिसका असर वैश्विक बाजारों पर दिखना तय है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-rate-hike-inflation-impact-2403.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-08T15:50:56.470Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796743889438-eabg",
     "slug": "supreme-court-compassionate-appointment-family-pension-4863",
     "url": "/news/supreme-court-compassionate-appointment-family-pension-4863/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795035649170-jvx5",
-    "slug": "gold-price-drop-fed-interest-rates-5393",
-    "url": "/news/gold-price-drop-fed-interest-rates-5393/",
-    "title": "सोने की कीमतों में भारी गिरावट: 14 महीने के निचले स्तर पर फिसला गोल्ड, क्या है वजह?",
-    "subtitle": "अमेरिकी फेडरल रिजर्व के सख्त रुख और डॉलर की मजबूती ने सोने के निवेशकों की चिंताएं बढ़ा दी हैं।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-drop-fed-interest-rates-5393.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-18T21:00:49.170Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795035639382-7oia",
-    "slug": "anthropic-ipo-leveraged-etf-market-race-3468",
-    "url": "/news/anthropic-ipo-leveraged-etf-market-race-3468/",
-    "title": "Anthropic IPO से पहले ही मचा ETFs में घमासान: क्या निवेशकों को मिलेगा मालामाल होने का मौका?",
-    "subtitle": "AI कंपनी Anthropic के बाजार में आने से पहले ही दिग्गज एसेट मैनेजरों के बीच लेवरेज्ड ETFs लॉन्च करने की होड़ मच गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/anthropic-ipo-leveraged-etf-market-race-3468.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-18T21:00:39.382Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },

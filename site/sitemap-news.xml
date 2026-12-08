@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-draft-disclosure-interest-rates-loans-9304/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:07:04.876Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: लोन ब्याज दरों पर पारदर्शिता के लिए नया ड्राफ्ट जारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-inflation-impact-2403/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:50:56.470Z</news:publication_date>
+      <news:title>US Fed Rate Hike: क्या फिर महंगे होंगे लोन? अमेरिकी फेडरल रिजर्व के इस फैसले से हिल सकता है ग्लोबल मार्केट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/supreme-court-compassionate-appointment-family-pension-4863/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:20:20.081Z</news:publication_date>
       <news:title>चांदी में आएगी बड़ी तेजी? 2027 तक $70 के स्तर को छू सकती है सिल्वर की चमक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-sensex-nifty-8595/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:15:22.483Z</news:publication_date>
-      <news:title>US Fed का ब्याज दरों पर क्या होगा फैसला? Sensex और Nifty पर दिखेगा ये असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-gold-reserves-impact-indian-investors-9467/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:15:13.980Z</news:publication_date>
-      <news:title>चीन की सोने की भूख ने तोड़े रिकॉर्ड: क्या अब आपके गोल्ड पोर्टफोलियो पर पड़ेगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
