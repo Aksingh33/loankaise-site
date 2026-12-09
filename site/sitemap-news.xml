@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-interest-rate-decision-impact-india-3199/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:27.181Z</news:publication_date>
+      <news:title>US Fed Meeting: क्या आज रात बढ़ेगी ब्याज दरें? भारतीय बाज़ार पर होगा बड़ा असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-today-mcx-update-2751/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:18.326Z</news:publication_date>
+      <news:title>सोना-चांदी खरीदने का बना रहे हैं प्लान? आज के लेटेस्ट रेट और बाजार का मिजाज समझें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-bond-market-fed-decision-impact-3137/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:50:56.470Z</news:publication_date>
       <news:title>US Fed Rate Hike: क्या फिर महंगे होंगे लोन? अमेरिकी फेडरल रिजर्व के इस फैसले से हिल सकता है ग्लोबल मार्केट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/supreme-court-compassionate-appointment-family-pension-4863/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:31:29.438Z</news:publication_date>
-      <news:title>सुप्रीम कोर्ट का बड़ा फैसला: सरकारी नौकरी की अनुकंपा नियुक्ति पर फैमिली पेंशन का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/castrol-india-open-offer-sebi-dividend-ruling-3592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:30:59.222Z</news:publication_date>
-      <news:title>कैस्ट्रॉल इंडिया ओपन ऑफर: क्या SEBI के हस्तक्षेप से निवेशकों को मिलेगा बड़ा फायदा?</news:title>
     </news:news>
   </url>
 </urlset>
