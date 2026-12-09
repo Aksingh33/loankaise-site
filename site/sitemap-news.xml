@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/warren-buffett-investing-lessons-wealth-creation-8106/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:45:22.389Z</news:publication_date>
+      <news:title>वॉरेन बफेट के निवेश फॉर्मूले से कैसे बनाएं बड़ी वेल्थ? इन 3 गलतियों से बचें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/small-city-investors-bond-market-trend-9179/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:45:13.255Z</news:publication_date>
+      <news:title>छोटे शहरों में निवेश की नई क्रांति: 970 करोड़ के बॉन्ड निवेश में टियर-2 और टियर-3 का दबदबा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/veritas-finance-ipo-subscription-details-review-2230/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:21:32.553Z</news:publication_date>
       <news:title>सर्दी में सांस की बीमारियों का हेल्थ इंश्योरेंस कैसे रखेगा ख्याल? जानिए कवरेज और नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-prediction-fed-rate-hike-angel-one-4181/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:16:58.108Z</news:publication_date>
-      <news:title>फेडरल रिजर्व के रेट हाइक से क्या 1 लाख रुपये से नीचे आ जाएंगे सोने के दाम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-on-markets-3803/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:16:18.121Z</news:publication_date>
-      <news:title>US Fed Rate Hike: क्या दिसंबर में फिर महंगे होंगे कर्ज? जानिए अमेरिकी ब्याज दरों का भारतीय बाज़ार और डॉलर पर असर</news:title>
     </news:news>
   </url>
 </urlset>
