@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/veritas-finance-ipo-subscription-details-review-2230/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:40:36.107Z</news:publication_date>
+      <news:title>Veritas Finance IPO: क्या आपको दांव लगाना चाहिए? जानें प्राइस बैंड और पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nri-tax-property-rules-2026-update-2208/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:40:17.167Z</news:publication_date>
+      <news:title>साल 2026 में बदल गए NRI के लिए निवेश और टैक्स नियम: क्या अब प्रॉपर्टी बेचना होगा आसान?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-vs-china-stock-market-performance-0764/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:16:18.121Z</news:publication_date>
       <news:title>US Fed Rate Hike: क्या दिसंबर में फिर महंगे होंगे कर्ज? जानिए अमेरिकी ब्याज दरों का भारतीय बाज़ार और डॉलर पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-cuts-offshore-short-dollar-bets-rupee-november-5726/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:11:50.259Z</news:publication_date>
-      <news:title>नवंबर में रुपये की शानदार वापसी से RBI ने कम किया डॉलर का दखल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lottery-winning-income-tax-rules-india-9556/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:11:24.702Z</news:publication_date>
-      <news:title>लॉटरी जीतने पर कितना लगता है टैक्स? जानिए इनकम टैक्स के नियम और जरूरी बातें</news:title>
     </news:news>
   </url>
 </urlset>
