@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rising-household-debt-impact-indian-banks-0195/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:10:24.591Z</news:publication_date>
+      <news:title>बढ़ता कर्ज और अनसिक्योर्ड लोन: क्या भारतीय बैंकों के लिए मुसीबत बन रही है हाउसहोल्ड डेट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nse-social-stock-exchange-fundraising-milestone-1087/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:10:15.411Z</news:publication_date>
+      <news:title>NSE Social Stock Exchange का बड़ा कमाल: 19 सामाजिक प्रोजेक्ट्स के लिए जुटाए 50 करोड़</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/iob-fixed-deposit-interest-rate-hike-0801/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T07:20:16.354Z</news:publication_date>
       <news:title>10 लाख करोड़ का बूस्ट: इन 6 सेक्टर में आएगी बहार, कोटक म्यूचुअल फंड की रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irdai-insurance-sector-reforms-impact-stocks-3883/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:15:37.902Z</news:publication_date>
-      <news:title>IRDAI का बड़ा एक्शन: क्या LIC और SBI Life जैसे इंश्योरेंस शेयरों पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aurionpro-solutions-shares-nagpur-metro-order-5229/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:15:19.473Z</news:publication_date>
-      <news:title>Aurionpro Solutions को मिला 150 करोड़ का बड़ा प्रोजेक्ट, शेयर में 24% की तूफानी तेजी</news:title>
     </news:news>
   </url>
 </urlset>
