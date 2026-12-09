@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/benjamin-graham-value-investing-stocks-india-8555/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:00:22.290Z</news:publication_date>
+      <news:title>वैल्यू इन्वेस्टिंग का जादू: बेंजामिन ग्राहम के फॉर्मूले पर खरे उतरते हैं ये 3 दमदार स्टॉक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-tips-dr-reddys-infosys-uno-minda-9660/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:00:14.003Z</news:publication_date>
+      <news:title>शेयर बाजार में सुस्ती के बीच इन 3 स्टॉक्स में दिख रही कमाई की बड़ी संभावना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-us-fed-rate-decision-7729/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:40:51.745Z</news:publication_date>
       <news:title>33 साल पुराना निवेश: बैंक ने दिए सिर्फ 9743 रुपये, फिर ग्राहक ने अदालत में ऐसे जीता हक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-fuel-demand-petrol-diesel-november-8281/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:38:12.242Z</news:publication_date>
-      <news:title>नवंबर में पेट्रोल की मांग रिकॉर्ड बढ़ी, डीजल की खपत सुस्त; क्या कहते हैं इकोनॉमी के ये संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-employee-dues-pf-tds-crisis-3199/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:35:27.706Z</news:publication_date>
-      <news:title>SpiceJet पर ₹450 करोड़ का कर्मचारियों का बकाया, सैलरी-PF और TDS अटका</news:title>
     </news:news>
   </url>
 </urlset>
