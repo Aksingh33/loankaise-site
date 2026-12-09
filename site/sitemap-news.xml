@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/swiggy-shares-instamart-exit-market-analysis-8542/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:10:32.301Z</news:publication_date>
+      <news:title>Swiggy Share Price: रिकॉर्ड निचले स्तर से स्वगी के शेयरों में 10% की उछाल, क्या है 10 शहरों से बाहर निकलने का सच?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-update-fed-rate-decision-8670/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:10:23.948Z</news:publication_date>
+      <news:title>शेयर बाजार में सुस्ती: फेड के फैसले से पहले निफ्टी 25,900 पर स्थिर, निवेशकों की नजरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-multibagger-stocks-2026-performance-7154/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T00:10:13.007Z</news:publication_date>
       <news:title>Gold Price Outlook: फेड के फैसले से पहले सोने की चाल में बदलाव, क्या निवेश का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-market-trump-support-analysis-0469/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:06:25.018Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में क्यों मची हलचल? ट्रंप के बयान से सेमीकंडक्टर सेक्टर को मिली संजीवनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-december-9-trade-setup-1604/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:06:16.327Z</news:publication_date>
-      <news:title>शेयर बाजार में सुस्ती: क्या 9 दिसंबर के कारोबार में निफ्टी 26,100 का स्तर पार कर पाएगा?</news:title>
     </news:news>
   </url>
 </urlset>
