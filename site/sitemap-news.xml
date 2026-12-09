@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/global-rice-supply-crunch-inflation-impact-8682/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:40:22.466Z</news:publication_date>
+      <news:title>चावल की बढ़ती कीमतों से रसोई का बजट बिगड़ेगा? जानिए क्यों सता रहा है वैश्विक संकट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-loan-interest-disclosure-rules-8979/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:40:13.184Z</news:publication_date>
+      <news:title>लोन लेना होगा अब और भी पारदर्शी: 2027 से बदल जाएंगे ब्याज दर बताने के नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-stock-picks-december-market-strategy-9541/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:05:05.210Z</news:publication_date>
       <news:title>Nifty 50 का शानदार कमबैक: क्या 2026 में लगातार 11वें साल भी मुनाफे में बंद होगा बाजार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-nfo-investment-strategy-tips-9195/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:05:23.332Z</news:publication_date>
-      <news:title>म्यूचुअल फंड NFO की चमक में न खोएं अपना पोर्टफोलियो, निवेश से पहले जान लें ये 3 कड़वे सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jio-platforms-share-price-target-hdfc-securities-8477/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:05:14.710Z</news:publication_date>
-      <news:title>Jio Platforms Share Price: ₹1,676 का लक्ष्य, क्या आपके पोर्टफोलियो में शामिल करने का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
