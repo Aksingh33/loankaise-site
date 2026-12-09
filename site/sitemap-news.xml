@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-extends-sbu-framework-deadline-merchant-bankers-5423/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:20:44.019Z</news:publication_date>
+      <news:title>मर्चेंट बैंकर्स को बड़ी राहत: SEBI ने SBU फ्रेमवर्क लागू करने की समयसीमा बढ़ाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-stocks-to-buy-today-market-analysis-6705/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:20:22.517Z</news:publication_date>
+      <news:title>शेयर बाजार में आज इन 4 स्टॉक्स में दिख रही तेजी, क्या पोर्टफोलियो में करें शामिल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rising-household-debt-impact-indian-banks-0195/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T07:25:13.081Z</news:publication_date>
       <news:title>Jane Street vs SEBI: मार्केट मैनिपुलेशन केस में अमेरिकी दिग्गज को बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/arjit-taneja-clarifies-interview-controversy-1040/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:20:25.072Z</news:publication_date>
-      <news:title>अरजीत तनेजा ने को-स्टार पर तंज कसने की खबरों को बताया गलत, सोशल मीडिया पर तोड़ी चुप्पी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-mutual-fund-market-outlook-consumption-boost-1260/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:20:16.354Z</news:publication_date>
-      <news:title>10 लाख करोड़ का बूस्ट: इन 6 सेक्टर में आएगी बहार, कोटक म्यूचुअल फंड की रिपोर्ट</news:title>
     </news:news>
   </url>
 </urlset>
