@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-fed-rate-impact-3335/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:10:26.805Z</news:publication_date>
+      <news:title>अमेरिकी फेड के फैसले से पहले भारतीय बाज़ार में हलचल, क्या आज संभलेगा निफ्टी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/british-american-tobacco-profit-growth-slowdown-0709/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:10:16.746Z</news:publication_date>
+      <news:title>British American Tobacco का मुनाफा घटा: क्या सिगरेट कंपनियों के लिए खत्म हो रहा है अच्छा दौर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stocks-to-watch-hudco-vedanta-market-update-3241/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:40:35.941Z</news:publication_date>
       <news:title>बिना डॉक्टर की सलाह सप्लीमेंट्स खाना पड़ सकता है भारी, सर्वे में चौंकाने वाले खुलासे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-prudential-sector-rotation-sif-investment-guide-9905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:35:35.407Z</news:publication_date>
-      <news:title>ICICI Prudential का नया Sector Rotation SIF: क्या 10 लाख का दांव लगाना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-technical-analysis-trend-guide-3239/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:35:19.866Z</news:publication_date>
-      <news:title>शेयर बाजार में ट्रेंड कैसे पहचानें? टेक्निकल एनालिसिस के इन 2 गोल्डन रूल्स को समझें</news:title>
     </news:news>
   </url>
 </urlset>
