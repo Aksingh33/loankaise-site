@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-vs-china-stock-market-performance-0764/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:35:25.825Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार बनाम चीन: क्यों निवेशकों की पहली पसंद बन रहा है भारत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jane-street-sebi-sat-market-manipulation-case-8685/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:35:16.285Z</news:publication_date>
+      <news:title>Jane Street बनाम SEBI: मार्केट मैनिपुलेशन मामले में SAT का बड़ा आदेश, अब शेयर बाजार में क्या होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/physicswallah-share-price-surge-analysis-8306/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:11:24.702Z</news:publication_date>
       <news:title>लॉटरी जीतने पर कितना लगता है टैक्स? जानिए इनकम टैक्स के नियम और जरूरी बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-dsp-mutual-fund-analysis-5298/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:07:29.254Z</news:publication_date>
-      <news:title>जनवरी के पीक से 31% गिरे सोने के दाम, क्या खरीदारी का सही मौका है या और घटेंगी कीमतें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fibe-ipo-chiratae-ventures-piramal-finance-returns-1748/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:06:36.438Z</news:publication_date>
-      <news:title>Fibe IPO: चिरैया वेंचर्स और पिरामल फाइनेंस समेत इन निवेशकों को मिलेगा 10 गुना तक बंपर रिटर्न!</news:title>
     </news:news>
   </url>
 </urlset>
