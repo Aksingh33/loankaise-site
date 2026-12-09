@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/govt-to-sell-sail-stake-via-ofs-1975/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:45:57.874Z</news:publication_date>
+      <news:title>SAIL में सरकार बेचेगी बड़ी हिस्सेदारी: OFS के जरिए जुटाएगी 4,200 करोड़ से ज्यादा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/invesco-nifty-it-etf-nfo-launch-details-7297/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:45:39.247Z</news:publication_date>
+      <news:title>Invesco Nifty IT ETF NFO: क्या आईटी सेक्टर में दांव लगाने का है सही समय? जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/copper-price-trends-us-fed-impact-7054/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T07:05:12.760Z</news:publication_date>
       <news:title>US Fed का ब्याज दरों पर बड़ा फैसला: क्या अमेरिकी अर्थव्यवस्था में मचेगी खलबली?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-interest-rate-decision-impact-india-3199/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:00:27.181Z</news:publication_date>
-      <news:title>US Fed Meeting: क्या आज रात बढ़ेगी ब्याज दरें? भारतीय बाज़ार पर होगा बड़ा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-today-mcx-update-2751/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:00:18.326Z</news:publication_date>
-      <news:title>सोना-चांदी खरीदने का बना रहे हैं प्लान? आज के लेटेस्ट रेट और बाजार का मिजाज समझें</news:title>
     </news:news>
   </url>
 </urlset>
