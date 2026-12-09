@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796803226426-2ql6",
+    "slug": "rbi-quantum-safe-financial-ecosystem-report-2451",
+    "url": "/news/rbi-quantum-safe-financial-ecosystem-report-2451/",
+    "title": "क्वांटम युग के लिए तैयार हो रहा भारतीय बैंकिंग सिस्टम: RBI की नई रिपोर्ट में क्या है खास?",
+    "subtitle": "रिजर्व बैंक ने वित्तीय सुरक्षा को भविष्य के खतरों से बचाने के लिए 'Q-SAFE' और 'SETU' फ्रेमवर्क का खाका पेश किया है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-quantum-safe-financial-ecosystem-report-2451.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-09T08:00:26.426Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796803214949-o26a",
+    "slug": "quick-heal-shares-rally-microsoft-ai-warning-0187",
+    "url": "/news/quick-heal-shares-rally-microsoft-ai-warning-0187/",
+    "title": "Quick Heal के शेयरों में 54% की आंधी: क्या माइक्रोसॉफ्ट की चेतावनी ने बदल दी साइबर सुरक्षा कंपनियों की किस्मत?",
+    "subtitle": "माइक्रोसॉफ्ट की AI चेतावनी के बाद साइबर सुरक्षा क्षेत्र में आई हलचल का असर भारतीय कंपनियों पर भी दिख रहा है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/quick-heal-shares-rally-microsoft-ai-warning-0187.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T08:00:14.949Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796802922478-0oho",
     "slug": "choice-international-bonus-share-1-1-ratio-8304",
     "url": "/news/choice-international-bonus-share-1-1-ratio-8304/",
@@ -26974,42 +27010,6 @@
     "featuredImage": "/uploads/news/motilal-oswal-new-etf-reopening-details-6100.webp",
     "authorName": "अमित मिश्रा",
     "publishedAt": "2026-11-22T08:40:29.880Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795336821400-mxq1",
-    "slug": "sebi-new-margin-rules-agri-commodities-5691",
-    "url": "/news/sebi-new-margin-rules-agri-commodities-5691/",
-    "title": "सेबी का बड़ा फैसला: कृषि कमोडिटी ट्रेडिंग में मार्जिन घटा, ट्रेडर्स को होगा ये फायदा",
-    "subtitle": "सेबी के नए नियमों से कमोडिटी मार्केट में लिक्विडिटी बढ़ने की उम्मीद, ट्रेडर्स की पूंजी पर होगा सीधा असर।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sebi-new-margin-rules-agri-commodities-5691.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-22T08:40:21.400Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795318527155-u9qw",
-    "slug": "itat-ruling-tax-dispute-business-income-2847",
-    "url": "/news/itat-ruling-tax-dispute-business-income-2847/",
-    "title": "ITAT का बड़ा फैसला: 12 करोड़ की संपत्ति पर टैक्स विवाद में बिजनेसमैन को बड़ी राहत",
-    "subtitle": "बेंगलुरु के व्यवसायी के मामले में ITAT ने आयकर विभाग की उस दलील को खारिज कर दिया जिसमें जब्त कैश और गहनों को 'अघोषित आय' माना गया था।",
-    "category": "tax-saving",
-    "categoryLabel": "टैक्स & बचत",
-    "featuredImage": "/uploads/news/itat-ruling-tax-dispute-business-income-2847.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-22T03:35:27.155Z",
     "indexedInGoogle": true,
     "sourcesCount": 1,
     "sourceNames": [
