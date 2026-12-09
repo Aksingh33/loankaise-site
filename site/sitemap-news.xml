@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/idfc-first-vs-federal-bank-q2-analysis-7564/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:10:42.467Z</news:publication_date>
+      <news:title>IDFC First Bank बनाम Federal Bank: 197% मुनाफे के बाद भी क्यों है सस्ता?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-investment-strategy-10-lakh-rupees-7650/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:10:33.317Z</news:publication_date>
+      <news:title>₹10 लाख के निवेश का सही फॉर्मूला: 2027 के लिए कैसे तैयार करें अपना पोर्टफोलियो?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-fmcg-stocks-rebound-analysis-1785/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:56:07.032Z</news:publication_date>
       <news:title>IRDAI का बड़ा कदम: क्या अब बीमा कंपनियां गोल्ड ETF और कमोडिटी में कर सकेंगी निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/canara-bank-mclr-federal-bank-fd-rates-9688/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:52:23.714Z</news:publication_date>
-      <news:title>केनरा बैंक और फेडरल बैंक ने बदले ब्याज दर, लोन और FD ग्राहकों पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-pawnbrokers-loan-0997/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:51:55.887Z</news:publication_date>
-      <news:title>सोने की कीमतों में भारी गिरावट: क्या लोन के लिए अब गिरवी रखना पड़ेगा सोना?</news:title>
     </news:news>
   </url>
 </urlset>
