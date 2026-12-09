@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/23-hour-stock-trading-global-impact-1060/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:58:06.649Z</news:publication_date>
+      <news:title>23-Hour Stock Trading: क्या अब कभी नहीं सोएगा शेयर बाज़ार? जानिए कैसे बदल रही है दुनिया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/investment-outlook-2027-ai-risk-strategy-1817/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:22:55.260Z</news:publication_date>
+      <news:title>2027 में निवेश का नया मंत्र: AI का जोखिम और पोर्टफोलियो बचाने की पूरी रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/paytm-shares-fall-2000-crore-block-deal-4185/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T06:30:14.418Z</news:publication_date>
       <news:title>US Fed की बैठक से पहले सोना हुआ सस्ता: क्या अब खरीदारी का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/titan-kalyan-jewellers-gold-investment-analysis-2088/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:18:15.690Z</news:publication_date>
-      <news:title>Titan और Kalyan Jewellers में निवेश का सही समय? गोल्ड की कीमतों पर क्या कहते हैं एक्सपर्ट्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kellton-tech-share-price-ai-update-7960/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:18:04.870Z</news:publication_date>
-      <news:title>Kellton Tech: AI इंफ्रास्ट्रक्चर में एंट्री के बाद रॉकेट बना यह स्मॉल-कैप IT शेयर, 19% की आई जबरदस्त तेजी</news:title>
     </news:news>
   </url>
 </urlset>
