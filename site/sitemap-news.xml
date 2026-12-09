@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/junk-bond-market-risk-investor-caution-0813/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:15:24.504Z</news:publication_date>
+      <news:title>जंक बॉन्ड बाजार में भारी गिरावट: क्या निवेशकों के लिए जोखिम भरा है साल का अंत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-action-adani-power-aster-dm-9059/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:15:13.191Z</news:publication_date>
+      <news:title>शेयर बाजार में आज इन स्टॉक्स पर रखें नज़र: Adani Power और Aster DM में बड़े बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-stock-market-fed-rate-impact-3335/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:45:27.705Z</news:publication_date>
       <news:title>सस्ती स्कॉच ने बढ़ाई भारतीय शराब कंपनियों की टेंशन, प्रीमियम ब्रांड्स की बिक्री में भारी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/whatsapp-scam-alert-sebi-investment-fraud-4786/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:40:50.778Z</news:publication_date>
-      <news:title>WhatsApp Scam Alert: अब निवेश के नाम पर ठगी करना होगा मुश्किल, SEBI के साथ मिलकर उठाया बड़ा कदम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-supplements-side-effects-india-survey-5335/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:40:35.941Z</news:publication_date>
-      <news:title>बिना डॉक्टर की सलाह सप्लीमेंट्स खाना पड़ सकता है भारी, सर्वे में चौंकाने वाले खुलासे</news:title>
     </news:news>
   </url>
 </urlset>
