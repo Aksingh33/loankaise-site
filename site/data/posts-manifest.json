@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796836241353-qt1d",
+    "slug": "government-bank-disinvestment-india-economy-4323",
+    "url": "/news/government-bank-disinvestment-india-economy-4323/",
+    "title": "सरकारी बैंकों के निजीकरण से देश की अर्थव्यवस्था को मिलेगी नई रफ्तार?",
+    "subtitle": "सरकारी बैंकों में विनिवेश की चर्चाओं के बीच जानिए कैसे यह कदम भारतीय वित्तीय प्रणाली और विकास की गति को बदल सकता है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/government-bank-disinvestment-india-economy-4323.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-09T17:10:41.351Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796836228368-229v",
+    "slug": "nvidia-stock-recovery-sec-filing-delay-1934",
+    "url": "/news/nvidia-stock-recovery-sec-filing-delay-1934/",
+    "title": "Nvidia के शेयरों में 3% की रिकवरी, क्या विवादों के बीच कंपनी संभल पाएगी?",
+    "subtitle": "AI चिप दिग्गज Nvidia के शेयरों में आई गिरावट थमी, लेकिन कंपनी की आंतरिक जांच और SEC फाइलिंग में देरी ने निवेशकों की चिंताएं बढ़ा दी हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nvidia-stock-recovery-sec-filing-delay-1934.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T17:10:28.367Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796835659061-i2d6",
     "slug": "top-5-stocks-with-high-upside-potential-8235",
     "url": "/news/top-5-stocks-with-high-upside-potential-8235/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795673416757-r07p",
-    "slug": "epfo-upi-based-withdrawal-launch-details-0954",
-    "url": "/news/epfo-upi-based-withdrawal-launch-details-0954/",
-    "title": "EPFO का बड़ा तोहफा: अब UPI से निकाल सकेंगे PF का पैसा, जानिए क्या है नई डेडलाइन",
-    "subtitle": "कर्मचारी भविष्य निधि संगठन (EPFO) अपने खाताधारकों के लिए जल्द ही UPI-आधारित निकासी की सुविधा शुरू करने जा रहा है, जिससे पैसे निकालना अब चुटकियों का काम होगा।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/epfo-upi-based-withdrawal-launch-details-0954.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-26T06:10:16.755Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795673136319-pb73",
-    "slug": "us-tariff-impact-on-india-trade-strategy-1869",
-    "url": "/news/us-tariff-impact-on-india-trade-strategy-1869/",
-    "title": "US टैरिफ का भारत पर असर: क्या ट्रंप की नई पॉलिसी से बढ़ेगी भारतीय निर्यातकों की मुश्किलें?",
-    "subtitle": "अमेरिका की प्रस्तावित 25% टैरिफ पॉलिसी पर जेफरीज की रिपोर्ट ने भारतीय कंपनियों और निवेशकों के लिए स्थिति साफ की है।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/us-tariff-impact-on-india-trade-strategy-1869.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-26T06:05:36.319Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },

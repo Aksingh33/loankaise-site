@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/government-bank-disinvestment-india-economy-4323/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:10:41.351Z</news:publication_date>
+      <news:title>सरकारी बैंकों के निजीकरण से देश की अर्थव्यवस्था को मिलेगी नई रफ्तार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-recovery-sec-filing-delay-1934/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:10:28.367Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में 3% की रिकवरी, क्या विवादों के बीच कंपनी संभल पाएगी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-5-stocks-with-high-upside-potential-8235/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:30:20.640Z</news:publication_date>
       <news:title>शेयर बाज़ार के नुकसान से प्रॉपर्टी का टैक्स कैसे बचाएं? जानें सेट-ऑफ का गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/job-loss-loan-emi-management-tips-5682/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:25:29.629Z</news:publication_date>
-      <news:title>नौकरी छूटी तो लोन EMI का क्या होगा? बैंक की कार्रवाई से बचने के 5 स्मार्ट तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-us-fed-decision-0794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:25:15.684Z</news:publication_date>
-      <news:title>US Fed की बैठक से पहले सोने-चांदी में उठा-पटक: क्या निवेश करना अभी सही है?</news:title>
     </news:news>
   </url>
 </urlset>
