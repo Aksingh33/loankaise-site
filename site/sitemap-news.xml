@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repatriates-gold-reserves-to-india-3108/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:25:27.955Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: विदेशी वॉल्ट से भारत वापस आया 60 टन सोना, अब क्या है रणनीति?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-50-market-outlook-resistance-levels-1823/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:25:17.839Z</news:publication_date>
+      <news:title>Nifty 50 का अगला पड़ाव: 26,000 के रेजिस्टेंस के बीच क्या बाजार में आएगी नई तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-extends-sbu-framework-deadline-merchant-bankers-5423/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T07:49:19.622Z</news:publication_date>
       <news:title>2026 के ये 17 मल्टीबैगर स्टॉक्स: स्टरलाइट से क्यूपिड तक, निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-markets-nvidia-fed-impact-analysis-7203/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:25:22.162Z</news:publication_date>
-      <news:title>एशियाई बाजारों में घबराहट: एनवीडिया के शेयरों में गिरावट और फेडरल रिजर्व की चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jane-street-sebi-market-manipulation-case-update-8697/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:25:13.081Z</news:publication_date>
-      <news:title>Jane Street vs SEBI: मार्केट मैनिपुलेशन केस में अमेरिकी दिग्गज को बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>

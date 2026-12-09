@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796833527956-mpq6",
+    "slug": "rbi-repatriates-gold-reserves-to-india-3108",
+    "url": "/news/rbi-repatriates-gold-reserves-to-india-3108/",
+    "title": "RBI का बड़ा फैसला: विदेशी वॉल्ट से भारत वापस आया 60 टन सोना, अब क्या है रणनीति?",
+    "subtitle": "रिजर्व बैंक ऑफ इंडिया ने अपनी गोल्ड रिजर्व मैनेजमेंट पॉलिसी में बड़ा बदलाव करते हुए विदेशी बैंकों से भारी मात्रा में सोना स्वदेश मंगवाया है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repatriates-gold-reserves-to-india-3108.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-09T16:25:27.955Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796833517839-fmiu",
+    "slug": "nifty-50-market-outlook-resistance-levels-1823",
+    "url": "/news/nifty-50-market-outlook-resistance-levels-1823/",
+    "title": "Nifty 50 का अगला पड़ाव: 26,000 के रेजिस्टेंस के बीच क्या बाजार में आएगी नई तेजी?",
+    "subtitle": "शेयर बाजार में जारी उतार-चढ़ाव के बीच निफ्टी के लिए 26,000 का स्तर अहम चुनौती बना हुआ है, जानें एक्सपर्ट्स की राय।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-50-market-outlook-resistance-levels-1823.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T16:25:17.839Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796833244026-hjxt",
     "slug": "sebi-extends-sbu-framework-deadline-merchant-bankers-5423",
     "url": "/news/sebi-extends-sbu-framework-deadline-merchant-bankers-5423/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 2,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795671061182-gn5i",
-    "slug": "tech-mahindra-bonus-share-record-date-2026-5776",
-    "url": "/news/tech-mahindra-bonus-share-record-date-2026-5776/",
-    "title": "Tech Mahindra Bonus Share 2026: 1:1 बोनस शेयर के लिए रिकॉर्ड डेट तय, आखिरी मौका कल!",
-    "subtitle": "टेक महिंद्रा के शेयरधारकों को कंपनी के 40 साल पूरे होने पर मिल रहा है 1:1 के अनुपात में मुफ्त बोनस शेयर का तोहफा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/tech-mahindra-bonus-share-record-date-2026-5776.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T05:31:01.182Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795664733062-7s7u",
-    "slug": "money-market-operations-rbi-analysis-9266",
-    "url": "/news/money-market-operations-rbi-analysis-9266/",
-    "title": "मनी मार्केट का हाल: 25 नवंबर के आंकड़ों से क्या संकेत दे रही है बैंकिंग प्रणाली?",
-    "subtitle": "भारतीय मुद्रा बाजार में लिक्विडिटी का प्रवाह और ब्याज दरों में उतार-चढ़ाव का सीधा विश्लेषण।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/money-market-operations-rbi-analysis-9266.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-26T03:45:33.062Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Reserve Bank of India (RBI)"
     ],
     "isLegacyGuide": false
   },
