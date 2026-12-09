@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sec-crackdown-foreign-stock-manipulation-fraud-7943/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:10:21.974Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाजार में बड़ा स्कैम: SEC की कार्रवाई से दलालों और कंपनियों में हड़कंप</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fed-policy-impact-outlook-7570/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:10:13.007Z</news:publication_date>
+      <news:title>Gold Price Outlook: फेड के फैसले से पहले सोने की चाल में बदलाव, क्या निवेश का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-market-trump-support-analysis-0469/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:30:18.277Z</news:publication_date>
       <news:title>रुपये में मजबूती के बाद RBI ने बदली रणनीति, विदेशी मुद्रा बाजार में हस्तक्षेप कम करने की तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sc-agrotech-fundraise-qip-stock-update-2333/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:25:36.939Z</news:publication_date>
-      <news:title>SC Agrotech: 300 करोड़ जुटाने की तैयारी में यह मल्टीबैगर स्टॉक, लगातार 30 दिनों से लग रहा अपर सर्किट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nomura-nifty-outlook-2027-investment-picks-5398/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:25:21.103Z</news:publication_date>
-      <news:title>Nomura का बड़ा दावा: 2027 तक 28,000 के पार पहुंचेगा Nifty, इन 10 सेक्टर्स में दिखेगी कमाई</news:title>
     </news:news>
   </url>
 </urlset>

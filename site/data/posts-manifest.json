@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796775021974-g2x6",
+    "slug": "sec-crackdown-foreign-stock-manipulation-fraud-7943",
+    "url": "/news/sec-crackdown-foreign-stock-manipulation-fraud-7943/",
+    "title": "अमेरिकी शेयर बाजार में बड़ा स्कैम: SEC की कार्रवाई से दलालों और कंपनियों में हड़कंप",
+    "subtitle": "विदेशी कंपनियों के जरिए हो रहे 'पंप-एंड-डंप' घोटालों पर अमेरिकी नियामक सख्त, कई ब्रोकर्स पर लगा भारी जुर्माना।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sec-crackdown-foreign-stock-manipulation-fraud-7943.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T00:10:21.974Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796775013008-fsrh",
+    "slug": "gold-price-fed-policy-impact-outlook-7570",
+    "url": "/news/gold-price-fed-policy-impact-outlook-7570/",
+    "title": "Gold Price Outlook: फेड के फैसले से पहले सोने की चाल में बदलाव, क्या निवेश का है सही मौका?",
+    "subtitle": "अमेरिकी फेडरल रिजर्व की बैठक और महंगाई के आंकड़ों के बीच सोने की कीमतों में उतार-चढ़ाव, निवेशकों के लिए क्या हैं संकेत?",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/gold-price-fed-policy-impact-outlook-7570.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T00:10:13.007Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796774785018-ll4k",
     "slug": "nvidia-stock-market-trump-support-analysis-0469",
     "url": "/news/nvidia-stock-market-trump-support-analysis-0469/",
@@ -26980,42 +27016,6 @@
     "sourceNames": [
       "Livemint Markets",
       "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795107054796-lygb",
-    "slug": "anthropic-ipo-listing-impact-ai-stocks-8860",
-    "url": "/news/anthropic-ipo-listing-impact-ai-stocks-8860/",
-    "title": "Anthropic IPO: एंथ्रोपिक की शानदार लिस्टिंग से AI सेक्टर में हलचल, अल्फाबेट और चिप शेयरों में बहार",
-    "subtitle": "ग्लोबल मार्केट में एंथ्रोपिक की धमाकेदार शुरुआत ने टेक निवेशकों का भरोसा बढ़ाया, जानें इसका भारतीय बाजार और एआई शेयरों पर क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/anthropic-ipo-listing-impact-ai-stocks-8860.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-19T16:50:54.794Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795106117972-3rv3",
-    "slug": "8th-pay-commission-pension-hike-demand-0314",
-    "url": "/news/8th-pay-commission-pension-hike-demand-0314/",
-    "title": "8th Pay Commission: क्या सरकारी पेंशनभोगियों को मिलेगा ₹45,000 का न्यूनतम लाभ?",
-    "subtitle": "भारत पेंशनभोगी समाज की नई मांग से सरकारी रिटायर कर्मचारियों के पेंशन स्ट्रक्चर में बड़े बदलाव की उम्मीद है।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/8th-pay-commission-pension-hike-demand-0314.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-19T16:35:17.964Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
