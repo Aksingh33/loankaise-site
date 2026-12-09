@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-pension-rules-update-2644/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:45:26.358Z</news:publication_date>
+      <news:title>8th Pay Commission: पेंशनर्स की मांग, क्या सरकार 2025 के नए पेंशन नियमों को करेगी रद्द?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/orkla-india-share-price-jpmorgan-outlook-3442/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:45:17.454Z</news:publication_date>
+      <news:title>Orkla India के शेयरों में क्यों आ रही गिरावट? जेपी मॉर्गन की चेतावनी से निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/global-rice-supply-crunch-inflation-impact-8682/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:12:44.140Z</news:publication_date>
       <news:title>GIFT सिटी के IFSC जानकारों की बजट से मांग: टैक्स छूट और MAT राहत पर बड़ा जोर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sc-agrotech-stock-split-bonus-qip-dec-14-8186/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:06:14.083Z</news:publication_date>
-      <news:title>SC Agrotech का बड़ा ऐलान: 1:10 स्टॉक स्प्लिट और 300 करोड़ फंड जुटाने पर बोर्ड की बैठक 14 दिसंबर को</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-market-recovery-2026-outlook-4881/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:05:05.210Z</news:publication_date>
-      <news:title>Nifty 50 का शानदार कमबैक: क्या 2026 में लगातार 11वें साल भी मुनाफे में बंद होगा बाजार?</news:title>
     </news:news>
   </url>
 </urlset>
