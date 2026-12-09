@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796835337246-oj4p",
+    "slug": "us-fed-rate-decision-impact-india-9825",
+    "url": "/news/us-fed-rate-decision-impact-india-9825/",
+    "title": "US Fed Rate Decision: क्या ब्याज दरों में होगा बदलाव? भारतीय बाज़ार पर असर",
+    "subtitle": "अमेरिकी फेडरल रिजर्व के फैसले से तय होगी वैश्विक बाज़ार की दिशा, जानिए भारतीय निवेशकों के लिए क्यों अहम है यह घोषणा।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-rate-decision-impact-india-9825.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T16:55:37.244Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796835322029-pzt0",
+    "slug": "rbi-new-loan-interest-disclosure-rules-5989",
+    "url": "/news/rbi-new-loan-interest-disclosure-rules-5989/",
+    "title": "लोन लेने वालों के लिए खुशखबरी: अप्रैल 2027 से बदलेंगे बैंक ब्याज के नियम",
+    "subtitle": "RBI ने बैंकों के लिए नए दिशा-निर्देश जारी किए हैं, जिससे अब लोन के ब्याज और छिपे हुए चार्जेस को समझना होगा बेहद आसान।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-new-loan-interest-disclosure-rules-5989.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-09T16:55:22.029Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796835034118-jup0",
     "slug": "stock-market-expert-recommendations-raymond-airtel-rvnl-5229",
     "url": "/news/stock-market-expert-recommendations-raymond-airtel-rvnl-5229/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795672841590-0nnz",
-    "slug": "gold-silver-price-rally-india-market-update-5858",
-    "url": "/news/gold-silver-price-rally-india-market-update-5858/",
-    "title": "सोने-चांदी की कीमतों में जोरदार उछाल: क्या खरीदारी का सही समय आ गया है?",
-    "subtitle": "लगातार गिरावट के बाद सर्राफा बाजार में लौटी चमक, जानिए आज के लेटेस्ट रेट्स और निवेश का गणित।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-silver-price-rally-india-market-update-5858.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T06:00:41.590Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795672527755-2352",
-    "slug": "impact-of-26-11-attacks-on-indian-economy-3342",
-    "url": "/news/impact-of-26-11-attacks-on-indian-economy-3342/",
-    "title": "26/11 मुंबई हमले के 18 साल: भारतीय अर्थव्यवस्था पर क्या रहा इस त्रासदी का असर?",
-    "subtitle": "साल 2008 के उस काले दौर ने न केवल सुरक्षा व्यवस्था बदली, बल्कि भारत की आर्थिक विकास की गति और निवेशकों के भरोसे को भी नई दिशा दी।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/impact-of-26-11-attacks-on-indian-economy-3342.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-26T05:55:27.755Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
     ],
     "isLegacyGuide": false
   },
