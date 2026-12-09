@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-expert-recommendations-raymond-airtel-rvnl-5229/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:50:34.114Z</news:publication_date>
+      <news:title>शेयर बाजार में हलचल: रेमंड, एयरटेल और RVNL समेत इन 6 शेयरों पर क्या है एक्सपर्ट्स की राय?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-nifty-investors-2898/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:50:19.327Z</news:publication_date>
+      <news:title>US Fed का फैसला और भारतीय बाजार: क्या फिर गिरेगा Nifty? जानें निवेशकों के लिए असली चुनौती</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/young-trader-loses-money-on-borrowed-loans-9158/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:15:39.519Z</news:publication_date>
       <news:title>अमेरिका में 1.3 मिलियन डॉलर की कमाई, फिर भी भारत वापसी का कन्फ्यूजन: क्या FIRE के लिए यह काफी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-funds-vs-emergency-fund-layoff-risk-3728/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:12:19.218Z</news:publication_date>
-      <news:title>म्यूचुअल फंड में ₹10 लाख, बैंक में सिर्फ ₹30,000: छंटनी से कितना बड़ा खतरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-action-supplements-water-0469/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:11:16.806Z</news:publication_date>
-      <news:title>फर्जी सप्लीमेंट्स और पैकेज्ड वाटर पर महाराष्ट्र FDA का बड़ा शिकंजा</news:title>
     </news:news>
   </url>
 </urlset>
