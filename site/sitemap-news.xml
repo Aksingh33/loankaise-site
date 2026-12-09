@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/paytm-shares-fall-2000-crore-block-deal-4185/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:45:30.489Z</news:publication_date>
+      <news:title>Paytm के शेयरों में क्यों आई बड़ी गिरावट? 2,000 करोड़ के ब्लॉक डील का असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mark-mobius-investment-strategy-india-portfolio-0249/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:45:19.455Z</news:publication_date>
+      <news:title>मार्क मोबियस की निवेश रणनीति: क्या आप भी &apos;इमर्जिंग मार्केट्स किंग&apos; की तरह बना सकते हैं वेल्थ?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-outlook-fed-meeting-1985/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T06:18:04.870Z</news:publication_date>
       <news:title>Kellton Tech: AI इंफ्रास्ट्रक्चर में एंट्री के बाद रॉकेट बना यह स्मॉल-कैप IT शेयर, 19% की आई जबरदस्त तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/idfc-first-vs-federal-bank-q2-analysis-7564/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T04:10:42.467Z</news:publication_date>
-      <news:title>IDFC First Bank बनाम Federal Bank: 197% मुनाफे के बाद भी क्यों है सस्ता?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-investment-strategy-10-lakh-rupees-7650/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T04:10:33.317Z</news:publication_date>
-      <news:title>₹10 लाख के निवेश का सही फॉर्मूला: 2027 के लिए कैसे तैयार करें अपना पोर्टफोलियो?</news:title>
     </news:news>
   </url>
 </urlset>
