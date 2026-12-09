@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-markets-nvidia-fed-impact-analysis-7203/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:25:22.162Z</news:publication_date>
+      <news:title>एशियाई बाजारों में घबराहट: एनवीडिया के शेयरों में गिरावट और फेडरल रिजर्व की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jane-street-sebi-market-manipulation-case-update-8697/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:25:13.081Z</news:publication_date>
+      <news:title>Jane Street vs SEBI: मार्केट मैनिपुलेशन केस में अमेरिकी दिग्गज को बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/arjit-taneja-clarifies-interview-controversy-1040/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T03:15:13.191Z</news:publication_date>
       <news:title>शेयर बाजार में आज इन स्टॉक्स पर रखें नज़र: Adani Power और Aster DM में बड़े बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-fed-rate-impact-3335/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:10:26.805Z</news:publication_date>
-      <news:title>अमेरिकी फेड के फैसले से पहले भारतीय बाज़ार में हलचल, क्या आज संभलेगा निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/british-american-tobacco-profit-growth-slowdown-0709/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:10:16.746Z</news:publication_date>
-      <news:title>British American Tobacco का मुनाफा घटा: क्या सिगरेट कंपनियों के लिए खत्म हो रहा है अच्छा दौर?</news:title>
     </news:news>
   </url>
 </urlset>
