@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/job-loss-loan-emi-management-tips-5682/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:25:29.629Z</news:publication_date>
+      <news:title>नौकरी छूटी तो लोन EMI का क्या होगा? बैंक की कार्रवाई से बचने के 5 स्मार्ट तरीके</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-us-fed-decision-0794/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:25:15.684Z</news:publication_date>
+      <news:title>US Fed की बैठक से पहले सोने-चांदी में उठा-पटक: क्या निवेश करना अभी सही है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-today-fed-impact-8065/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T03:55:12.970Z</news:publication_date>
       <news:title>अमेरिकी फेड के फैसले से पहले डॉलर में तूफानी तेजी, क्या भारतीय बाजारों पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/crude-oil-price-fall-impact-indian-market-8743/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:50:22.235Z</news:publication_date>
-      <news:title>क्रूड ऑयल की कीमतों में गिरावट, क्या अब भारतीय शेयर बाज़ार में दिखेगी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-ai-shares-nasdaq-fall-9994/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:50:14.272Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाजार में एआई शेयरों का दम टूटा, क्या निवेशकों के लिए अब खतरे की घंटी है?</news:title>
     </news:news>
   </url>
 </urlset>
