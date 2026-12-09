@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/iob-fixed-deposit-interest-rate-hike-0801/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:05:24.668Z</news:publication_date>
+      <news:title>IOB का बड़ा तोहफा: 444 दिनों की FD पर अब मिलेगा 7.70% तक का शानदार रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/paytm-stake-sale-saif-elevation-capital-0182/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:05:15.666Z</news:publication_date>
+      <news:title>Paytm में भारी बिकवाली: SAIF और Elevation Capital ने निकाले 2,000 करोड़ रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/quadrant-future-tek-share-price-surge-1864/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T07:15:19.473Z</news:publication_date>
       <news:title>Aurionpro Solutions को मिला 150 करोड़ का बड़ा प्रोजेक्ट, शेयर में 24% की तूफानी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/swiggy-shares-instamart-exit-market-analysis-8542/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:10:32.301Z</news:publication_date>
-      <news:title>Swiggy Share Price: रिकॉर्ड निचले स्तर से स्वगी के शेयरों में 10% की उछाल, क्या है 10 शहरों से बाहर निकलने का सच?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-update-fed-rate-decision-8670/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:10:23.948Z</news:publication_date>
-      <news:title>शेयर बाजार में सुस्ती: फेड के फैसले से पहले निफ्टी 25,900 पर स्थिर, निवेशकों की नजरें</news:title>
     </news:news>
   </url>
 </urlset>
