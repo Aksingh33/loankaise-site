@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:10:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:15:37 GMT</lastBuildDate>
+    <item>
+      <title>बैंकिंग सिस्टम को क्वांटम-रेडी बनाने की तैयारी: RBI की नई गाइडलाइंस के मायने</title>
+      <link>https://loankaise.in/news/rbi-quantum-ready-banking-security-2029-7399/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-quantum-ready-banking-security-2029-7399/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:15:32 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>भारतीय बैंकिंग सेक्टर में साइबर सुरक्षा को अभेद्य बनाने के लिए RBI ने पेश किया नया रोडमैप, 2029 तक होगा बड़ा बदलाव।</description>
+    </item>
+    <item>
+      <title>US Fed के फैसले से पहले गोल्ड-सिल्वर ETF में सुस्ती: क्या निवेशकों को डरना चाहिए?</title>
+      <link>https://loankaise.in/news/us-fed-policy-impact-gold-silver-etf-4784/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/us-fed-policy-impact-gold-silver-etf-4784/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:15:21 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>अमेरिकी फेडरल रिजर्व की मौद्रिक नीति से पहले बुलियन मार्केट में हलचल, जानें आपके निवेश पर क्या होगा असर।</description>
+    </item>
     <item>
       <title>सरकारी बैंकों के निजीकरण से देश की अर्थव्यवस्था को मिलेगी नई रफ्तार?</title>
       <link>https://loankaise.in/news/government-bank-disinvestment-india-economy-4323/</link>
@@ -231,22 +247,6 @@
       <pubDate>Wed, 09 Dec 2026 15:45:39 GMT</pubDate>
       <category>म्यूचुअल फंड &amp; SIP</category>
       <description>इनवेस्को म्यूचुअल फंड के नए एनएफओ के जरिए अब आप निफ्टी आईटी इंडेक्स की कंपनियों में आसानी से निवेश कर सकते हैं।</description>
-    </item>
-    <item>
-      <title>कॉपर की कीमतों में हलचल: क्या फेडरल रिजर्व के फैसले का असर तांबे पर पड़ेगा?</title>
-      <link>https://loankaise.in/news/copper-price-trends-us-fed-impact-7054/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/copper-price-trends-us-fed-impact-7054/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:40:30 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>ग्लोबल मार्केट में कॉपर की कीमतों में आई तेजी के बीच निवेशकों को फेड के रुख का इंतज़ार है।</description>
-    </item>
-    <item>
-      <title>South Indian Bank FD Rates: सीनियर सिटीजन्स को अब 7.70% तक ब्याज, जानें नई दरें</title>
-      <link>https://loankaise.in/news/south-indian-bank-fd-interest-rates-hike-7310/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/south-indian-bank-fd-interest-rates-hike-7310/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:40:22 GMT</pubDate>
-      <category>पर्सनल फाइनेंस</category>
-      <description>साउथ इंडियन बैंक ने अपनी फिक्स्ड डिपॉजिट दरों में बड़ा बदलाव किया है, जिसका सीधा फायदा अब आम ग्राहकों और वरिष्ठ नागरिकों को मिलेगा।</description>
     </item>
   </channel>
 </rss>

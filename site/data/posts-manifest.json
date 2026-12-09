@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796836532059-9mw7",
+    "slug": "rbi-quantum-ready-banking-security-2029-7399",
+    "url": "/news/rbi-quantum-ready-banking-security-2029-7399/",
+    "title": "बैंकिंग सिस्टम को क्वांटम-रेडी बनाने की तैयारी: RBI की नई गाइडलाइंस के मायने",
+    "subtitle": "भारतीय बैंकिंग सेक्टर में साइबर सुरक्षा को अभेद्य बनाने के लिए RBI ने पेश किया नया रोडमैप, 2029 तक होगा बड़ा बदलाव।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-quantum-ready-banking-security-2029-7399.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-09T17:15:32.059Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796836521545-fq4i",
+    "slug": "us-fed-policy-impact-gold-silver-etf-4784",
+    "url": "/news/us-fed-policy-impact-gold-silver-etf-4784/",
+    "title": "US Fed के फैसले से पहले गोल्ड-सिल्वर ETF में सुस्ती: क्या निवेशकों को डरना चाहिए?",
+    "subtitle": "अमेरिकी फेडरल रिजर्व की मौद्रिक नीति से पहले बुलियन मार्केट में हलचल, जानें आपके निवेश पर क्या होगा असर।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-policy-impact-gold-silver-etf-4784.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T17:15:21.544Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796836241353-qt1d",
     "slug": "government-bank-disinvestment-india-economy-4323",
     "url": "/news/government-bank-disinvestment-india-economy-4323/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795673721754-l5cy",
-    "slug": "gold-price-rebound-market-update-6543",
-    "url": "/news/gold-price-rebound-market-update-6543/",
-    "title": "सोने की कीमतों में फिर आई चमक, भारी गिरावट के बाद संभले भाव: चेक करें आज का रेट",
-    "subtitle": "क्या आप सोना खरीदने का मन बना रहे हैं? जानिए बाजार में आई इस नई हलचल का आपकी जेब पर क्या असर पड़ेगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-rebound-market-update-6543.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T06:15:21.754Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795673446759-hzp1",
-    "slug": "pet-insurance-india-coverage-challenges-2146",
-    "url": "/news/pet-insurance-india-coverage-challenges-2146/",
-    "title": "पालतू जानवरों का इलाज हुआ महंगा? पेट इंश्योरेंस लेने से पहले जान लें ये कड़वी सच्चाई",
-    "subtitle": "क्या आपका पेट इंश्योरेंस वाकई इमरजेंसी में काम आएगा या सिर्फ कागजों तक सीमित है? जानिए भारत में पेट हेल्थ कवर का पूरा सच।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/pet-insurance-india-coverage-challenges-2146.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-26T06:10:46.759Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

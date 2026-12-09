@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-quantum-ready-banking-security-2029-7399/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:15:32.059Z</news:publication_date>
+      <news:title>बैंकिंग सिस्टम को क्वांटम-रेडी बनाने की तैयारी: RBI की नई गाइडलाइंस के मायने</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-policy-impact-gold-silver-etf-4784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:15:21.544Z</news:publication_date>
+      <news:title>US Fed के फैसले से पहले गोल्ड-सिल्वर ETF में सुस्ती: क्या निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/government-bank-disinvestment-india-economy-4323/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:35:16.358Z</news:publication_date>
       <news:title>Shukra Medtech में रॉकेट जैसी तेजी: साउथ कोरियाई डील और फंड जुटाने से शेयर में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/medical-loan-zero-interest-emi-guide-6121/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:30:50.340Z</news:publication_date>
-      <news:title>इलाज के लिए नहीं है हेल्थ इंश्योरेंस? 0% ब्याज पर मेडिकल लोन पाने का तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/set-off-capital-loss-shares-property-tax-5445/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:30:20.640Z</news:publication_date>
-      <news:title>शेयर बाज़ार के नुकसान से प्रॉपर्टी का टैक्स कैसे बचाएं? जानें सेट-ऑफ का गणित</news:title>
     </news:news>
   </url>
 </urlset>
