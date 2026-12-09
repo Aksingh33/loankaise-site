@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/lebanon-beirut-protests-security-crisis-5543/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:25:30.261Z</news:publication_date>
+      <news:title>लेबनान में गहराया तनाव: बेरूत एयरपोर्ट के पास प्रदर्शन, 115 से ज्यादा सुरक्षाकर्मी घायल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-consumer-stocks-to-buy-2027-1666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:25:18.580Z</news:publication_date>
+      <news:title>2027 में शेयर बाजार की चाल: मॉर्गन स्टेनली ने बताया किन कंज्यूमर शेयरों पर लगाएं दांव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/lululemon-stock-crash-2027-reset-year-8314/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:55:23.107Z</news:publication_date>
       <news:title>दुनिया के सबसे बड़े गोल्ड रिज़र्व वाले देशों की लिस्ट में चीन का दबदबा, जानिए भारत कहाँ खड़ा है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-defence-stocks-sipri-top-100-analysis-8586/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:50:52.424Z</news:publication_date>
-      <news:title>दुनिया की टॉप 100 रक्षा कंपनियों में शामिल भारत के दिग्गज, HAL-BEL और Mazagon Dock का जलवा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atomberg-ipo-growth-strategy-analysis-7696/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:50:43.157Z</news:publication_date>
-      <news:title>Atomberg IPO: क्या BLDC पंखों वाली कंपनी का दांव निवेशकों को दिलाएगा मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
