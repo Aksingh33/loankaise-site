@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/physicswallah-share-price-surge-analysis-8306/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:30:22.109Z</news:publication_date>
+      <news:title>PhysicsWallah के शेयरों में तूफानी तेजी: 52-वीक हाई के करीब पहुंचा एडटेक स्टॉक, जानें क्या है वजह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-us-fed-impact-9856/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:30:14.418Z</news:publication_date>
+      <news:title>US Fed की बैठक से पहले सोना हुआ सस्ता: क्या अब खरीदारी का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/titan-kalyan-jewellers-gold-investment-analysis-2088/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:06:36.438Z</news:publication_date>
       <news:title>Fibe IPO: चिरैया वेंचर्स और पिरामल फाइनेंस समेत इन निवेशकों को मिलेगा 10 गुना तक बंपर रिटर्न!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/piccadily-agro-stocks-hit-52-week-lows-2067/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:02:15.871Z</news:publication_date>
-      <news:title>शेयर बाज़ार में बड़ी गिरावट: पिकैडिला एग्रो समेत 8 स्टॉक्स 52-वीक लो पर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-decision-gold-price-impact-8475/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:01:33.233Z</news:publication_date>
-      <news:title>US Fed Rate Decision: क्या 9 दिसंबर को महंगे होंगे ब्याज दर, भारत में सोने की कीमतों पर कितना गिरेगी गाज?</news:title>
     </news:news>
   </url>
 </urlset>
