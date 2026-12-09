@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-payments-regulatory-board-meeting-updates-7496/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:25:31.459Z</news:publication_date>
+      <news:title>डिजिटल पेमेंट की सुरक्षा पर RBI का बड़ा एक्शन: मुंबई में हुई PRB की दूसरी अहम बैठक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jane-street-sebi-sat-order-update-0943/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:25:16.525Z</news:publication_date>
+      <news:title>Jane Street बनाम SEBI: SAT का बड़ा फैसला, ट्रेडिंग फर्म को मिलेंगे अहम दस्तावेज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sail-ofs-floor-price-investment-details-0382/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T06:45:13.255Z</news:publication_date>
       <news:title>छोटे शहरों में निवेश की नई क्रांति: 970 करोड़ के बॉन्ड निवेश में टियर-2 और टियर-3 का दबदबा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/veritas-finance-ipo-subscription-details-review-2230/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:40:36.107Z</news:publication_date>
-      <news:title>Veritas Finance IPO: क्या आपको दांव लगाना चाहिए? जानें प्राइस बैंड और पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nri-tax-property-rules-2026-update-2208/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:40:17.167Z</news:publication_date>
-      <news:title>साल 2026 में बदल गए NRI के लिए निवेश और टैक्स नियम: क्या अब प्रॉपर्टी बेचना होगा आसान?</news:title>
     </news:news>
   </url>
 </urlset>

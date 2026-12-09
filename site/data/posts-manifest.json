@@ -1,5 +1,42 @@
 [
   {
+    "id": "lk-1796822731459-4off",
+    "slug": "rbi-payments-regulatory-board-meeting-updates-7496",
+    "url": "/news/rbi-payments-regulatory-board-meeting-updates-7496/",
+    "title": "डिजिटल पेमेंट की सुरक्षा पर RBI का बड़ा एक्शन: मुंबई में हुई PRB की दूसरी अहम बैठक",
+    "subtitle": "पेमेंट्स रेगुलेटरी बोर्ड की बैठक में ऑनलाइन धोखाधड़ी रोकने और पेमेंट सिस्टम को और अधिक सुरक्षित बनाने के लिए नई नीतियों पर हुई चर्चा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-payments-regulatory-board-meeting-updates-7496.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-09T13:25:31.459Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796822716525-lvx8",
+    "slug": "jane-street-sebi-sat-order-update-0943",
+    "url": "/news/jane-street-sebi-sat-order-update-0943/",
+    "title": "Jane Street बनाम SEBI: SAT का बड़ा फैसला, ट्रेडिंग फर्म को मिलेंगे अहम दस्तावेज",
+    "subtitle": "मार्केट रेगुलेटर SEBI और अमेरिकी ट्रेडिंग फर्म जेन स्ट्रीट के बीच चल रहे कानूनी विवाद में SAT ने दी आंशिक राहत, जानें इसका निवेशकों पर क्या असर होगा।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/jane-street-sebi-sat-order-update-0943.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-09T13:25:16.525Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "Livemint Markets",
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796821765668-hcm7",
     "slug": "sail-ofs-floor-price-investment-details-0382",
     "url": "/news/sail-ofs-floor-price-investment-details-0382/",
@@ -26978,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795604566095-cwc1",
-    "slug": "real-estate-vs-gold-investment-strategy-2079",
-    "url": "/news/real-estate-vs-gold-investment-strategy-2079/",
-    "title": "गोल्ड में गिरावट और रियल एस्टेट की चमक: क्या अब निवेश के लिए प्रॉपर्टी बेहतर विकल्प है?",
-    "subtitle": "पिछले एक साल में रियल एस्टेट ने सोने को पीछे छोड़ते हुए 8.5% रिटर्न दिया है, जानें निवेशकों के लिए क्या सही रणनीति है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/real-estate-vs-gold-investment-strategy-2079.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-25T11:02:46.095Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795604553908-5p8d",
-    "slug": "stock-market-rally-sensex-nifty-surge-9867",
-    "url": "/news/stock-market-rally-sensex-nifty-surge-9867/",
-    "title": "शेयर बाजार में तूफानी तेजी: सेंसेक्स 1500 अंक उछला, निफ्टी 25,800 के पार",
-    "subtitle": "आईटी और बैंकिंग शेयरों में जबरदस्त खरीदारी के बीच भारतीय बाजार ने वैश्विक सुस्ती को पीछे छोड़ा, निवेशकों की संपत्ति में भारी इजाफा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/stock-market-rally-sensex-nifty-surge-9867.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-25T11:02:33.908Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
