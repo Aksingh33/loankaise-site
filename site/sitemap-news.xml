@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-fmcg-stocks-rebound-analysis-1785/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:05:25.595Z</news:publication_date>
+      <news:title>FMCG शेयरों में 13.8% की जोरदार रिकवरी: क्या ये तेजी टिकेगी या अभी भी है डर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/global-market-fed-rate-nvidia-impact-2347/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:05:17.095Z</news:publication_date>
+      <news:title>ग्लोबल मार्केट में घबराहट: फेडरल रिजर्व के फैसले और Nvidia की चिंता से शेयर बाजार धड़ाम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/benjamin-graham-value-investing-stocks-india-8555/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:51:55.887Z</news:publication_date>
       <news:title>सोने की कीमतों में भारी गिरावट: क्या लोन के लिए अब गिरवी रखना पड़ेगा सोना?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vascon-engineers-hdfc-bank-orders-share-price-7009/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:44:41.546Z</news:publication_date>
-      <news:title>Vascon Engineers को मिले ₹354 करोड़ के बड़े ऑर्डर, शेयरों में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-bank-senior-citizen-odisha-case-7445/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:40:51.745Z</news:publication_date>
-      <news:title>33 साल पुराना निवेश: बैंक ने दिए सिर्फ 9743 रुपये, फिर ग्राहक ने अदालत में ऐसे जीता हक</news:title>
     </news:news>
   </url>
 </urlset>
