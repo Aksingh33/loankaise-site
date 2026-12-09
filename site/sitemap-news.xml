@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/microsoft-stock-rally-ai-strategy-analysis-0360/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:05:24.632Z</news:publication_date>
+      <news:title>Microsoft के शेयरों में 4% की जोरदार तेजी: AI रणनीति और बड़े निवेशकों का भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bajaj-finance-growth-roadmap-analysis-0024/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:05:15.998Z</news:publication_date>
+      <news:title>Bajaj Finance का 2036 का विजन: क्या ₹48 लाख करोड़ का लक्ष्य निवेशकों के लिए सही है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-quantum-safe-financial-ecosystem-report-2451/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T03:35:14.499Z</news:publication_date>
       <news:title>विदेश में इलाज का खर्च अब नहीं बनेगा सिरदर्द: ग्लोबल हेल्थ इंश्योरेंस के फायदे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/quick-commerce-price-war-easing-analysis-8864/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:30:22.671Z</news:publication_date>
-      <news:title>क्विक कॉमर्स की जंग में नरमी के संकेत: क्या अब Blinkit और Zepto से सस्ता सामान मिलना होगा मुश्किल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/adani-power-share-price-block-deal-analysis-8923/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:30:13.739Z</news:publication_date>
-      <news:title>Adani Power Share: ब्लॉक डील के बाद अडानी पावर में क्यों आई बड़ी गिरावट? जानिए क्या करें निवेशक</news:title>
     </news:news>
   </url>
 </urlset>
