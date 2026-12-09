@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/young-trader-loses-money-on-borrowed-loans-9158/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:45:34.024Z</news:publication_date>
+      <news:title>शेयर बाजार में 10 लाख गंवाकर कर्ज के जाल में फंसे युवा ट्रेडर की दर्दभरी दास्तां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-investors-financial-literacy-wef-report-7770/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:45:23.775Z</news:publication_date>
+      <news:title>शेयर बाजार में निवेश कर रहे हैं? कहीं आप भी &apos;ओवरकॉन्फिडेंस&apos; का शिकार तो नहीं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/banks-revise-fd-interest-rates-december-7115/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:11:16.806Z</news:publication_date>
       <news:title>फर्जी सप्लीमेंट्स और पैकेज्ड वाटर पर महाराष्ट्र FDA का बड़ा शिकंजा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microsoft-stock-rally-ai-strategy-analysis-0360/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:05:24.632Z</news:publication_date>
-      <news:title>Microsoft के शेयरों में 4% की जोरदार तेजी: AI रणनीति और बड़े निवेशकों का भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bajaj-finance-growth-roadmap-analysis-0024/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:05:15.998Z</news:publication_date>
-      <news:title>Bajaj Finance का 2036 का विजन: क्या ₹48 लाख करोड़ का लक्ष्य निवेशकों के लिए सही है?</news:title>
     </news:news>
   </url>
 </urlset>
