@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/patel-engineering-share-target-icici-direct-1041/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:45:58.512Z</news:publication_date>
+      <news:title>पटेल इंजीनियरिंग शेयर पर ICICI Direct बुलिश, मिला 80 रुपये का टार्गेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tata-sons-rbi-listing-plan-update-0336/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T10:06:05.299Z</news:publication_date>
       <news:title>DeepSeek IPO: अक्टूबर में $90 अरब थी कीमत, अब बना रही है $250 अरब के आईपीओ की योजना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-silver-prices-fall-after-fed-rate-decision-7507/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:05:35.347Z</news:publication_date>
-      <news:title>फेडरल रिजर्व के फैसले से गिरे सोना और चांदी के भाव, MCX पर क्या है नया रेट?</news:title>
     </news:news>
   </url>
 </urlset>
