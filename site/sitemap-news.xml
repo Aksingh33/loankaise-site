@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pakistan-demands-netflix-remove-indian-content-3793/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:51:37.930Z</news:publication_date>
+      <news:title>Netflix पर भारतीय फिल्मों और शो के खिलाफ पाकिस्तान का बड़ा कदम, PTA ने भेजा कड़ा नोटिस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bengaluru-real-estate-property-market-slowdown-6000/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:50:51.482Z</news:publication_date>
+      <news:title>बेंगलुरु रियल एस्टेट बाजार में मंदी? कीमतों में छूट और बड़े बिल्डरों के ऑफर्स का सच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-redemptions-hit-record-high-november-0481/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:05:34.473Z</news:publication_date>
       <news:title>बीमा कंपनियों के निवेश का दायरा होगा बड़ा: गोल्ड ETFs और कमोडिटी में लगा सकेंगी पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banks-stop-sms-alerts-january-update-6174/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:05:22.108Z</news:publication_date>
-      <news:title>HDFC, ICICI और Canara Bank के ग्राहक सावधान: 500 रुपये से कम के ट्रांजेक्शन पर बंद होंगे SMS अलर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-analysis-market-trends-6067/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:30.022Z</news:publication_date>
-      <news:title>Bitcoin Price Analysis: क्या $50,000 का स्तर पार कर पाएगी दुनिया की सबसे बड़ी क्रिप्टोकरेंसी?</news:title>
     </news:news>
   </url>
 </urlset>
