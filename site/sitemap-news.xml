@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/share-market-nifty-fall-profit-booking-levels-2180/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:33:16.000Z</news:publication_date>
+      <news:title>शेयर बाज़ार में जोरदार गिरावट: Nifty में मुनाफावसूली जारी, आगे क्या होगी चाल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-birla-sun-life-invest-dcb-bank-4775/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:32:50.391Z</news:publication_date>
+      <news:title>Aditya Birla Sun Life करेगा DCB Bank में 250 करोड़ का बड़ा निवेश, शेयरों के आवंटन को मिली मंज़ूरी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-loan-crisis-rbi-relief-jewellery-auction-5578/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:50:51.482Z</news:publication_date>
       <news:title>बेंगलुरु रियल एस्टेट बाजार में मंदी? कीमतों में छूट और बड़े बिल्डरों के ऑफर्स का सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-redemptions-hit-record-high-november-0481/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:46:04.275Z</news:publication_date>
-      <news:title>नवंबर में म्यूचुअल फंड निवेशकों ने तोड़े सारे रिकॉर्ड, जमकर की प्रॉफिट बुकिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/himatsingka-seide-share-price-surge-textile-stocks-6443/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:45:41.700Z</news:publication_date>
-      <news:title>Himatsingka Seide Share Price: ₹100 से कम के इस टेक्सटाइल स्टॉक में 15% का तूफानी उछाल, जानें क्या है वजह</news:title>
     </news:news>
   </url>
 </urlset>
