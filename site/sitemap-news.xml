@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-etf-record-inflows-november-3267/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:48:47.684Z</news:publication_date>
+      <news:title>नवंबर में गोल्ड और सिल्वर ETF में आया रिकॉर्ड ₹18,355 करोड़ का निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mphasis-shares-fall-blackstone-stake-sale-9226/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:48:14.476Z</news:publication_date>
+      <news:title>ब्लैकस्टोन की बड़ी ब्लॉक डील से एमफेसिस शेयरों में फिसलन, ₹4,150 करोड़ से ज्यादा का दांव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/adb-nabfid-infrastructure-bonds-credit-facility-5797/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:00:31.155Z</news:publication_date>
       <news:title>US Fed के फैसले से बाजार में हलचल, क्या JSW Steel और Maruti में निवेश का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-parent-prism-ipo-investment-analysis-2988/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:00:18.318Z</news:publication_date>
-      <news:title>Oyo का IPO: क्या तीसरी बार में निवेशकों के लिए पैसा बनाने का मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pondicherry-university-campus-death-investigation-8585/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:55:42.459Z</news:publication_date>
-      <news:title>पांडिचेरी यूनिवर्सिटी कैंपस में 9 साल की बच्ची की मौत से हड़कंप, प्रशासन ने जांच में सहयोग का दिया भरोसा</news:title>
     </news:news>
   </url>
 </urlset>
