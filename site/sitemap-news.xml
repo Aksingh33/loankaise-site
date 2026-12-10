@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gauri-khan-torii-restaurant-fda-action-7896/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:31:32.109Z</news:publication_date>
+      <news:title>गौरी खान के रेस्टोरेंट टोरी पर FDA की कार्रवाई, फूड सेफ्टी में मिली बड़ी खामियां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-etf-inflow-november-amfi-data-3098/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:31:08.907Z</news:publication_date>
+      <news:title>शेयर बाजार से निवेशकों का मोह भंग, नवंबर में गोल्ड और सिल्वर ईटीएफ में आया बंपर पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/specialised-investment-funds-assets-growth-2026-6183/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T07:35:51.574Z</news:publication_date>
       <news:title>US Fed के ब्याज दर फैसले से सोने में हलचल: क्या ₹1.30 लाख के लेवल पर खरीदें या करें इंतज़ार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/quick-heal-share-price-rally-analysis-9230/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:35:32.910Z</news:publication_date>
-      <news:title>Quick Heal Share Rally: क्या AI और साइबर हमलों के डर से रॉकेट बने क्विक हील के शेयर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-shares-suspended-bse-trading-impact-0088/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:30:22.125Z</news:publication_date>
-      <news:title>SpiceJet Share Trading Suspended: क्या डूब गया निवेशकों का पैसा? जानें पूरा सच</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796913092111-9tqa",
+    "slug": "gauri-khan-torii-restaurant-fda-action-7896",
+    "url": "/news/gauri-khan-torii-restaurant-fda-action-7896/",
+    "title": "गौरी खान के रेस्टोरेंट टोरी पर FDA की कार्रवाई, फूड सेफ्टी में मिली बड़ी खामियां",
+    "subtitle": "मुंबई में महाराष्ट्र FDA के कड़े अभियान के तहत गौरी खान के आलीशान रेस्टोरेंट टोरी समेत कई नामी प्रतिष्ठानों पर शिकंजा कसा गया है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/gauri-khan-torii-restaurant-fda-action-7896.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-10T14:31:32.109Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796913068909-1fcu",
+    "slug": "gold-silver-etf-inflow-november-amfi-data-3098",
+    "url": "/news/gold-silver-etf-inflow-november-amfi-data-3098/",
+    "title": "शेयर बाजार से निवेशकों का मोह भंग, नवंबर में गोल्ड और सिल्वर ईटीएफ में आया बंपर पैसा",
+    "subtitle": "अक्टूबर के मुकाबले नवंबर में इक्विटी म्यूचुअल फंड्स के निवेश में भारी गिरावट दर्ज की गई, जबकि कीमती धातुओं ने निवेशकों को ज्यादा आकर्षित किया।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/gold-silver-etf-inflow-november-amfi-data-3098.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T14:31:08.907Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796912779847-j1de",
     "slug": "specialised-investment-funds-assets-growth-2026-6183",
     "url": "/news/specialised-investment-funds-assets-growth-2026-6183/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795839649447-8nkk",
-    "slug": "us-market-volatility-impact-indian-investors-4855",
-    "url": "/news/us-market-volatility-impact-indian-investors-4855/",
-    "title": "अमेरिकी जॉब डेटा और AI शेयरों की हलचल: भारतीय निवेशकों के लिए क्या है संकेत?",
-    "subtitle": "वॉल स्ट्रीट की अस्थिरता और फेडरल रिजर्व के फैसलों का भारतीय शेयर बाजार पर होने वाला असर समझें।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-market-volatility-impact-indian-investors-4855.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T04:20:49.447Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795839630263-oi9n",
-    "slug": "european-market-rally-spain-election-impact-4287",
-    "url": "/news/european-market-rally-spain-election-impact-4287/",
-    "title": "यूरोपीय बाजारों में लौटी रौनक: क्या स्पेन चुनाव का असर भारतीय शेयरों पर पड़ेगा?",
-    "subtitle": "STOXX 600 इंडेक्स में उछाल के बीच जानिए वैश्विक हलचल का आपके पोर्टफोलियो पर क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/european-market-rally-spain-election-impact-4287.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T04:20:30.263Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
