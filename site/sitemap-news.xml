@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kec-international-share-price-rally-december-2026-2695/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:09.005Z</news:publication_date>
+      <news:title>KEC International Share: कमजोर बाजार में भी रॉकेट बना यह शेयर, 8% उछला भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-nvidia-warning-fed-rates-8993/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:10:21.882Z</news:publication_date>
       <news:title>बेंगलुरु का सेमीकंडक्टर प्रोजेक्ट अधर में: Lam Research और Embassy के बीच 1607 करोड़ का विवाद</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microfinance-loans-nbfc-mfi-market-share-6002/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:05:29.595Z</news:publication_date>
-      <news:title>माइक्रोफाइनेंस सेक्टर में बड़ा बदलाव: बैंक पीछे हटे, NBFC-MFI का दबदबा बढ़ा</news:title>
     </news:news>
   </url>
 </urlset>
