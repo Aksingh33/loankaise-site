@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/spicejet-shares-suspended-bse-trading-impact-0088/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:30:22.125Z</news:publication_date>
+      <news:title>SpiceJet Share Trading Suspended: क्या डूब गया निवेशकों का पैसा? जानें पूरा सच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-sip-equity-inflow-analysis-7397/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:10:37.125Z</news:publication_date>
       <news:title>अमेरिकी सांसदों की स्टॉक ट्रेडिंग पर लगेगी लगाम? हाउस ने पास किया कड़ा बिल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sagar-cements-share-price-target-analysis-5564/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:10:21.060Z</news:publication_date>
-      <news:title>Sagar Cements Share: 32% तक मिल सकता है रिटर्न, ब्रोकरेज ने दी &apos;Add&apos; रेटिंग; जानें क्या है टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
