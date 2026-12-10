@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-indian-markets-4203/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:30:48.483Z</news:publication_date>
+      <news:title>अमेरिकी फेड के फैसले का भारतीय बाजारों पर असर, क्या आज शेयर बाजार में आएगी गिरावट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sgb-2019-20-series-vii-redemption-returns-3331/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:30:39.423Z</news:publication_date>
+      <news:title>SGB 2019-20 Series VII: गोल्ड बॉन्ड निवेशकों की चांदी, 244% तक का मिला शानदार रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-strength-us-yields-impact-0806/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T12:33:30.301Z</news:publication_date>
       <news:title>EPFO पेंशन फंड निकालने से क्यों मना करता है? जान लें 5 बड़े नुकसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/23-hour-stock-trading-global-impact-1060/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:58:06.649Z</news:publication_date>
-      <news:title>23-Hour Stock Trading: क्या अब कभी नहीं सोएगा शेयर बाज़ार? जानिए कैसे बदल रही है दुनिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/investment-outlook-2027-ai-risk-strategy-1817/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:22:55.260Z</news:publication_date>
-      <news:title>2027 में निवेश का नया मंत्र: AI का जोखिम और पोर्टफोलियो बचाने की पूरी रणनीति</news:title>
     </news:news>
   </url>
 </urlset>
