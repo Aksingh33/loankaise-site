@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/analysts-top-5-stocks-high-upside-potential-6043/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:49.727Z</news:publication_date>
+      <news:title>348% तक रिटर्न! एनालिस्ट्स की पसंद ये 5 शेयर दे सकते हैं बंपर मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sbi-rupay-debit-card-annual-fee-2027-2922/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:28.892Z</news:publication_date>
+      <news:title>SBI के RuPay डेबिट कार्ड पर लगेगा 1200 रुपये तक सालाना चार्ज, जनवरी 2027 से लागू होगा नया नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/atal-pension-yojana-monthly-pension-contribution-2304/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:15:40.960Z</news:publication_date>
       <news:title>FY28 में मालामाल करेंगे ये 11 डिविडेंड स्टॉक्स: कोल इंडिया से विप्रो तक पर दांव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/encube-ethicals-ipo-listing-strategy-2404/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:15:28.892Z</news:publication_date>
-      <news:title>Encube Ethicals Listing: 48% का बंपर रिटर्न, अब शेयर में बने रहें या मुनाफा वसूलें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-loan-transparency-rules-explained-9501/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:10:43.059Z</news:publication_date>
-      <news:title>RBI का नया फरमान: अब लोन लेते समय बैंक नहीं छिपा पाएंगे ब्याज दर का सच</news:title>
     </news:news>
   </url>
 </urlset>
