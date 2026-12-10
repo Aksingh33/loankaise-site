@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/multibagger-stocks-bonus-split-dividend-last-day-4586/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:15:50.377Z</news:publication_date>
+      <news:title>मल्टीबैगर शेयरों में कमाई का मौका! आज है बोनस, स्प्लिट और डिविडेंड का आखिरी दिन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/parag-parikh-flexi-cap-fund-portfolio-update-7013/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:00:37.993Z</news:publication_date>
       <news:title>Data Patterns Share: डिफेंस सेक्टर के इस शेयर में बड़ी तेजी के संकेत, ब्रोकरेज ने दिया 5600 रुपये का टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jewellery-stock-market-update-india-3029/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:28.741Z</news:publication_date>
-      <news:title>ज्वेलरी शेयरों में उतार-चढ़ाव: कल्याण और पीसी ज्वेलर में गिरावट, स्काई गोल्ड ने भरी उड़ान</news:title>
     </news:news>
   </url>
 </urlset>
