@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-recovery-quantum-computing-impact-3302/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:20:27.415Z</news:publication_date>
+      <news:title>बिटकॉइन में फिर लौटी जान: क्या $50,000 का आंकड़ा पार कर पाएगी क्रिप्टो मार्केट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-investor-overconfidence-financial-literacy-risk-9670/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:20:17.734Z</news:publication_date>
+      <news:title>निवेश में अति-आत्मविश्वास कहीं डूबा न दे आपकी जमा-पूंजी? WEF की रिपोर्ट ने दी चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stocks-crossing-above-200-dma-analysis-0982/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:45:19.455Z</news:publication_date>
       <news:title>मार्क मोबियस की निवेश रणनीति: क्या आप भी &apos;इमर्जिंग मार्केट्स किंग&apos; की तरह बना सकते हैं वेल्थ?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-fed-meeting-1985/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:41:17.403Z</news:publication_date>
-      <news:title>सोने-चांदी में हलचल: फेड रिजर्व के फैसले से पहले क्या ₹1.30 लाख तक पहुंचेगा गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jefferies-top-4-stocks-fortis-tata-consumer-0976/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:41:06.661Z</news:publication_date>
-      <news:title>Jefferies के 4 बेहतरीन शेयर: 21% तक रिटर्न की उम्मीद, Fortis पर ₹1,000 का टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
