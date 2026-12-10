@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wipro-q4-results-icici-securities-rating-0661/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:55:21.782Z</news:publication_date>
+      <news:title>Wipro Q4 Results: क्या विप्रो के शेयरों में निवेश का सही समय है? जानें ICICI सिक्योरिटीज की नई रेटिंग</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/trident-share-price-rally-us-patent-0211/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:50:31.814Z</news:publication_date>
       <news:title>Ola Electric में दिग्गज निवेशक मुकुल अग्रवाल की एंट्री, क्या शेयर में आ गया है टर्नअराउंड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sail-ofs-investment-analysis-retail-strategy-1223/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:50:21.933Z</news:publication_date>
-      <news:title>SAIL OFS: क्या 148 रुपये के भाव पर शेयर खरीदना फायदे का सौदा है? एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
