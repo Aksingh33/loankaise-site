@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-salary-cut-stock-rally-7729/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:40:31.396Z</news:publication_date>
+      <news:title>Nvidia का बड़ा दांव: CEO जेनसेन हुआंग की सैलरी घटाकर $1 की, शेयरों में फिर लौटी रौनक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epf-nps-retirement-planning-strategy-5571/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:40:21.900Z</news:publication_date>
+      <news:title>रिटायरमेंट प्लानिंग का नया फॉर्मूला: EPF और NPS को मिलाकर कैसे बनाएं मंथली सैलरी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/global-market-fed-rate-hike-tech-stocks-8890/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:40:19.282Z</news:publication_date>
       <news:title>पुणे के होटल से लेकर Zepto और BigBasket तक पर FDA का कड़ा एक्शन, जानें क्यों हुआ लाइसेंस रद्द</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-ipo-listing-impact-on-stocks-1899/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:35:26.486Z</news:publication_date>
-      <news:title>Tata Sons IPO: टाटा संस की लिस्टिंग की हलचल से इन शेयरों में मचेगी खलबली, जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-ratio-investment-analysis-9999/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:35:16.431Z</news:publication_date>
-      <news:title>Gold-Silver Ratio: क्या चांदी अब सोने से ज्यादा सस्ती हो गई है? जानें निवेश का गणित</news:title>
     </news:news>
   </url>
 </urlset>
