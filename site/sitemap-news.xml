@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hpl-electric-power-share-price-surge-9626/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:00:16.020Z</news:publication_date>
+      <news:title>HPL Electric &amp; Power में 20% का जोरदार अपर सर्किट: क्या ये रैली टिकाऊ है या मुनाफावसूली का समय?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wipro-q4-results-icici-securities-rating-0661/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:55:18.531Z</news:publication_date>
       <news:title>SpiceJet Shares Suspended: BSE पर स्पाइसजेट के शेयरों पर रोक, निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ola-electric-share-price-mukul-agrawal-stake-6980/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:50:31.814Z</news:publication_date>
-      <news:title>Ola Electric में दिग्गज निवेशक मुकुल अग्रवाल की एंट्री, क्या शेयर में आ गया है टर्नअराउंड?</news:title>
     </news:news>
   </url>
 </urlset>
