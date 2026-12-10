@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-sip-inflow-november-data-8167/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:35:41.891Z</news:publication_date>
+      <news:title>म्यूचुअल फंड में निवेश का बदला मिजाज: SIP की रिकॉर्ड रफ़्तार के बीच इक्विटी में क्यों घटी सुस्ती?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fd-interest-rate-inflation-tax-impact-returns-5190/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:35:30.802Z</news:publication_date>
+      <news:title>7.5% एफडी रिटर्न पर महंगाई और टैक्स की मार, क्या वाकई फायदे का सौदा है निवेश?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/spicejet-share-trading-suspension-sat-appeal-7605/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:35:19.004Z</news:publication_date>
       <news:title>बैंक की लापरवाही से गई बीमा राशि, अब विधवा को मिलेगा 2 लाख का हर्जाना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-kumbh-frenzy-investment-strategy-0644/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:31:16.393Z</news:publication_date>
-      <news:title>शेयर बाजार में &apos;कुंभ मेले&apos; जैसी भीड़: रामदेव अग्रवाल ने निवेशकों को दी बड़ी सलाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-asia-market-9167/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:30:28.688Z</news:publication_date>
-      <news:title>US Fed का बड़ा फैसला: ब्याज दरें बढ़ने के बाद भी क्यों जोश में हैं एशियाई बाज़ार?</news:title>
     </news:news>
   </url>
 </urlset>

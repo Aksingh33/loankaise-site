@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796884541891-lkeu",
+    "slug": "mutual-fund-sip-inflow-november-data-8167",
+    "url": "/news/mutual-fund-sip-inflow-november-data-8167/",
+    "title": "म्यूचुअल फंड में निवेश का बदला मिजाज: SIP की रिकॉर्ड रफ़्तार के बीच इक्विटी में क्यों घटी सुस्ती?",
+    "subtitle": "नवंबर में इक्विटी निवेश में बड़ी गिरावट के बावजूद SIP का क्रेज बरकरार, जानिए आपके निवेश पर इसका क्या असर होगा।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/mutual-fund-sip-inflow-november-data-8167.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T06:35:41.891Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796884530802-pi2j",
+    "slug": "fd-interest-rate-inflation-tax-impact-returns-5190",
+    "url": "/news/fd-interest-rate-inflation-tax-impact-returns-5190/",
+    "title": "7.5% एफडी रिटर्न पर महंगाई और टैक्स की मार, क्या वाकई फायदे का सौदा है निवेश?",
+    "subtitle": "बढ़ते ब्याज दरों के माहौल में फिक्स्ड डिपॉजिट पर मिलने वाले 7.5% रिटर्न का गणित समझें, जानिए किस टैक्स स्लैब वाले निवेशकों को होगा फायदा और किसे नुकसान।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/fd-interest-rate-inflation-tax-impact-returns-5190.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-10T06:35:30.802Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796884233794-lfh1",
     "slug": "spicejet-share-trading-suspension-sat-appeal-7605",
     "url": "/news/spicejet-share-trading-suspension-sat-appeal-7605/",
@@ -26978,42 +27014,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795750519275-4pxo",
-    "slug": "nifty-sensex-market-outlook-foreign-inflow-0438",
-    "url": "/news/nifty-sensex-market-outlook-foreign-inflow-0438/",
-    "title": "शेयर बाजार में फिर रौनक: क्या Nifty 26,000 के पार बनाएगा नया रिकॉर्ड?",
-    "subtitle": "विदेशी निवेशकों की जोरदार खरीदारी और ग्लोबल संकेतों के बीच भारतीय बाजार लगातार पांचवें हफ्ते तेजी की ओर बढ़ रहे हैं।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nifty-sensex-market-outlook-foreign-inflow-0438.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-27T03:35:19.272Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795714224988-f0yn",
-    "slug": "us-tariff-hike-impact-fed-interest-rates-0924",
-    "url": "/news/us-tariff-hike-impact-fed-interest-rates-0924/",
-    "title": "US टैरिफ में बदलाव से क्या भारतीय बाज़ार पर पड़ेगा असर? फेडरल रिजर्व के फैसले पर सबकी नज़र",
-    "subtitle": "अमेरिका में नए टैरिफ प्रस्तावों के बाद ब्याज दरों के लंबे समय तक ऊंचे रहने के आसार, भारतीय निवेशकों के लिए क्या हैं संकेत?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-tariff-hike-impact-fed-interest-rates-0924.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T17:30:24.988Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },
