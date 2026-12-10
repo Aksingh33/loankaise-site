@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-on-indian-stock-market-1724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:05:25.148Z</news:publication_date>
+      <news:title>अमेरिकी फेड के फैसले के बाद भारतीय बाजार में हलचल: सेंसेक्स और निफ्टी की चाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bmc-green-bond-mumbai-civic-infrastructure-0463/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:05:16.032Z</news:publication_date>
+      <news:title>BMC का बड़ा दांव: 9,500 करोड़ के ग्रीन बॉन्ड से बदलेगी मुंबई की तस्वीर, क्या आप पर पड़ेगा टैक्स का बोझ?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/data-patterns-share-price-target-analysis-4561/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T17:10:28.367Z</news:publication_date>
       <news:title>Nvidia के शेयरों में 3% की रिकवरी, क्या विवादों के बीच कंपनी संभल पाएगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-5-stocks-with-high-upside-potential-8235/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T17:00:59.054Z</news:publication_date>
-      <news:title>शेयर बाज़ार के 5 मल्टीबैगर स्टॉक्स: इन कंपनियों में दिख रही है 346% तक की बड़ी उछाल!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-general-insurance-growth-target-fy27-7506/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T17:00:37.915Z</news:publication_date>
-      <news:title>SBI General Insurance का बड़ा लक्ष्य: FY27 तक ₹18,000 करोड़ प्रीमियम का टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
