@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ola-electric-share-price-mukul-agrawal-stake-6980/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:50:31.814Z</news:publication_date>
+      <news:title>Ola Electric में दिग्गज निवेशक मुकुल अग्रवाल की एंट्री, क्या शेयर में आ गया है टर्नअराउंड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sail-ofs-investment-analysis-retail-strategy-1223/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:50:21.933Z</news:publication_date>
+      <news:title>SAIL OFS: क्या 148 रुपये के भाव पर शेयर खरीदना फायदे का सौदा है? एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sim-swap-fraud-bank-liability-ruling-4890/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:50:19.327Z</news:publication_date>
       <news:title>US Fed का फैसला और भारतीय बाजार: क्या फिर गिरेगा Nifty? जानें निवेशकों के लिए असली चुनौती</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/young-trader-loses-money-on-borrowed-loans-9158/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:45:34.024Z</news:publication_date>
-      <news:title>शेयर बाजार में 10 लाख गंवाकर कर्ज के जाल में फंसे युवा ट्रेडर की दर्दभरी दास्तां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-investors-financial-literacy-wef-report-7770/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:45:23.775Z</news:publication_date>
-      <news:title>शेयर बाजार में निवेश कर रहे हैं? कहीं आप भी &apos;ओवरकॉन्फिडेंस&apos; का शिकार तो नहीं?</news:title>
     </news:news>
   </url>
 </urlset>
