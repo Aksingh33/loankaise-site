@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/health-insurance-claim-settlement-record-guide-3081/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:07:09.961Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस खरीदने से पहले क्यों जरूरी है क्लेम सेटलमेंट रिकॉर्ड जांचना?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/state-run-lender-dollar-bids-rupee-rbi-5744/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:45:27.203Z</news:publication_date>
       <news:title>फेडरल रिजर्व के 25 बेसिस प्वाइंट रेट हाइक से दलाल स्ट्रीट पर क्यों मचा हड़कंप?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/adobe-stock-sinks-2027-revenue-forecast-9169/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:41:35.083Z</news:publication_date>
-      <news:title>Adobe के शेयरों में भारी गिरावट, 2027 के रेवेन्यू अनुमान ने निवेशकों को किया निराश</news:title>
     </news:news>
   </url>
 </urlset>
