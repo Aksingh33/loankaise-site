@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/spicejet-shares-trading-suspended-bse-update-1504/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:30:55.064Z</news:publication_date>
+      <news:title>SpiceJet के शेयर पर BSE ने लगाई रोक: 4.43 लाख निवेशकों का पैसा अब फंसेगा या निकलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-india-economy-3143/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:30:38.857Z</news:publication_date>
+      <news:title>US Fed का नया प्लान: 2027 तक ब्याज दरों में बढ़ोतरी से भारतीय बाजार पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-pixel-times-credit-card-features-benefits-3564/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:30:39.423Z</news:publication_date>
       <news:title>SGB 2019-20 Series VII: गोल्ड बॉन्ड निवेशकों की चांदी, 244% तक का मिला शानदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strength-us-yields-impact-0806/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:25:55.018Z</news:publication_date>
-      <news:title>रुपये में मजबूती के संकेत: अमेरिकी बॉन्ड यील्ड में गिरावट से भारतीय करेंसी को सहारा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-crash-investigation-analysis-5151/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:25:25.316Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में 39% की बड़ी गिरावट, क्या Jensen Huang की कंपनी मुश्किल में है?</news:title>
     </news:news>
   </url>
 </urlset>

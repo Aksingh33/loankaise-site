@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796880655064-fiw7",
+    "slug": "spicejet-shares-trading-suspended-bse-update-1504",
+    "url": "/news/spicejet-shares-trading-suspended-bse-update-1504/",
+    "title": "SpiceJet के शेयर पर BSE ने लगाई रोक: 4.43 लाख निवेशकों का पैसा अब फंसेगा या निकलेगा?",
+    "subtitle": "बंबई स्टॉक एक्सचेंज के इस कड़े कदम के बाद स्पाइसजेट के शेयरों में ट्रेडिंग पूरी तरह बंद हो गई है, जिसका सीधा असर आम निवेशकों पर पड़ रहा है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/spicejet-shares-trading-suspended-bse-update-1504.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T05:30:55.064Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796880638859-rju1",
+    "slug": "us-fed-rate-hike-impact-india-economy-3143",
+    "url": "/news/us-fed-rate-hike-impact-india-economy-3143/",
+    "title": "US Fed का नया प्लान: 2027 तक ब्याज दरों में बढ़ोतरी से भारतीय बाजार पर क्या होगा असर?",
+    "subtitle": "अमेरिकी फेडरल रिजर्व के नए प्रोजेक्शन से वैश्विक अर्थव्यवस्था में हलचल, जानें भारत के निवेशकों के लिए क्या हैं इसके मायने।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-rate-hike-impact-india-economy-3143.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T05:30:38.857Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Goodreturns Finance & Gold"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796880330954-12cs",
     "slug": "hdfc-pixel-times-credit-card-features-benefits-3564",
     "url": "/news/hdfc-pixel-times-credit-card-features-benefits-3564/",
@@ -26978,42 +27014,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795709636157-fmag",
-    "slug": "motilal-oswal-launches-five-new-etfs-0361",
-    "url": "/news/motilal-oswal-launches-five-new-etfs-0361/",
-    "title": "Motilal Oswal के 5 नए ETFs: बैंकिंग से लेकर रियल एस्टेट तक में निवेश का मौका",
-    "subtitle": "मोतीलाल ओसवाल म्यूचुअल फंड ने NSE पर 5 नए एक्सचेंज ट्रेडेड फंड लिस्ट किए हैं, जो निवेशकों को अलग-अलग सेक्टर्स में दांव लगाने का अवसर देंगे।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/motilal-oswal-launches-five-new-etfs-0361.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T16:13:56.157Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795709200149-2mgx",
-    "slug": "us-fed-meeting-impact-gold-prices-6166",
-    "url": "/news/us-fed-meeting-impact-gold-prices-6166/",
-    "title": "US Fed की दिसंबर बैठक और सोने की चाल: क्या फिर गिरेगा भाव या लौटेगी चमक?",
-    "subtitle": "अमेरिकी फेडरल रिजर्व के आगामी फैसलों का भारतीय सर्राफा बाजार और सोने-चांदी के निवेशकों पर क्या असर पड़ेगा, जानिए पूरी गणित।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-fed-meeting-impact-gold-prices-6166.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T16:06:40.149Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
