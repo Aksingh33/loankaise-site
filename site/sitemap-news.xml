@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/spicejet-share-trading-suspension-sat-appeal-7605/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:30:33.792Z</news:publication_date>
+      <news:title>SpiceJet Share Trading Suspension: SAT में स्पाइसजेट की अपील, क्या अब निवेशकों का पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/max-healthcare-share-price-target-analysis-0411/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:30:16.398Z</news:publication_date>
+      <news:title>Max Healthcare Share: क्या 1350 रुपये तक जाएगा स्टॉक? जानें नई रिपोर्ट का सच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sealsq-shares-surge-texas-instruments-deal-3285/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:30:28.688Z</news:publication_date>
       <news:title>US Fed का बड़ा फैसला: ब्याज दरें बढ़ने के बाद भी क्यों जोश में हैं एशियाई बाज़ार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-update-it-sector-fall-8151/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:25:55.253Z</news:publication_date>
-      <news:title>शेयर बाजार में सुस्त शुरुआत: निफ्टी 25,900 पर टिका, IT सेक्टर में क्यों दिखी घबराहट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-investment-rupee-depreciation-impact-6413/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:25:31.225Z</news:publication_date>
-      <news:title>सोने में निवेश: क्या रुपये की कमजोरी बचाएगी आपका पैसा? जानें गोल्ड का गणित</news:title>
     </news:news>
   </url>
 </urlset>
