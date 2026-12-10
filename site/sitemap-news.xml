@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/debt-mutual-fund-outflow-november-analysis-0955/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:46:00.314Z</news:publication_date>
+      <news:title>म्यूचुअल फंड से निवेशकों ने निकाले 28,000 करोड़ से ज्यादा, डेट फंड्स में क्यों दिखी सुस्ती?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nuvama-top-small-midcap-picks-2027-9743/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:20:23.381Z</news:publication_date>
       <news:title>RBI Repo Rate Hike: क्या महंगे लोन से आपकी जेब पर पड़ेगा असर? SBI चेयरमैन ने दी बड़ी राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/abakkus-dynamic-asset-allocation-fund-nfo-details-7920/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:20:13.088Z</news:publication_date>
-      <news:title>Abakkus Mutual Fund का नया दांव: हाइब्रिड फंड में निवेश का मौका, जानें डीटेल्स</news:title>
     </news:news>
   </url>
 </urlset>
