@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-wall-street-market-update-4471/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:50:57.737Z</news:publication_date>
+      <news:title>US Fed Rate Hike: फेडरल रिजर्व ने ब्याज दरें बढ़ाईं, वॉल स्ट्रीट पर मिला-जुला असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-second-schedule-vtb-bank-name-change-8421/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:50:34.369Z</news:publication_date>
+      <news:title>RBI की दूसरी अनुसूची में VTB Bank का नाम बदला, जानिए पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fed-rate-hike-impact-on-indian-markets-1870/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:41:08.736Z</news:publication_date>
       <news:title>म्यूचुअल फंड में निवेश सुस्त, लेकिन गोल्ड और सिल्वर ETF पर निवेशकों का भरोसा कायम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-stock-market-vs-economic-reality-kedia-kotak-3752/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:40:29.284Z</news:publication_date>
-      <news:title>शेयर बाज़ार की चमक बनाम ज़मीनी हकीकत: उदय कोटक और विजय केडिया के बीच छिड़ी बहस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-sip-inflow-november-data-8167/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:35:41.891Z</news:publication_date>
-      <news:title>म्यूचुअल फंड में निवेश का बदला मिजाज: SIP की रिकॉर्ड रफ़्तार के बीच इक्विटी में क्यों घटी सुस्ती?</news:title>
     </news:news>
   </url>
 </urlset>
