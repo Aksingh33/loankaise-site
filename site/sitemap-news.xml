@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mumbai-aqi-pollution-bmc-mpcb-guidelines-8363/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:56:45.937Z</news:publication_date>
+      <news:title>मुंबई में कागजी हवा साफ, सांसों में प्रदूषण: शिवसेना (UBT) नेता वरुण सरदेसाई का बीएमसी और MPCB पर बड़ा हमला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-wall-street-market-update-4471/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:46:01.286Z</news:publication_date>
       <news:title>पुराने फ्लैट की बिक्री पर भारी टैक्स से कैसे बचें? जानिए सेक्शन 54 का पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-inflow-slump-gold-silver-etf-surge-4639/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:41:08.736Z</news:publication_date>
-      <news:title>म्यूचुअल फंड में निवेश सुस्त, लेकिन गोल्ड और सिल्वर ETF पर निवेशकों का भरोसा कायम</news:title>
     </news:news>
   </url>
 </urlset>
