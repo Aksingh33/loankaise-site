@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:10:25 GMT</lastBuildDate>
+    <item>
+      <title>बेंगलुरु का सेमीकंडक्टर प्रोजेक्ट अधर में: Lam Research और Embassy के बीच 1607 करोड़ का विवाद</title>
+      <link>https://loankaise.in/news/lam-research-embassy-bengaluru-land-dispute-6455/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/lam-research-embassy-bengaluru-land-dispute-6455/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:10:21 GMT</pubDate>
+      <category>बिज़नेस &amp; इकोनॉमी</category>
+      <description>अमेरिकी चिप दिग्गज Lam Research ने एम्बेसी के साथ करार तोड़ा, जानिए क्या है जमीन विवाद का पूरा सच।</description>
+    </item>
     <item>
       <title>माइक्रोफाइनेंस सेक्टर में बड़ा बदलाव: बैंक पीछे हटे, NBFC-MFI का दबदबा बढ़ा</title>
       <link>https://loankaise.in/news/microfinance-loans-nbfc-mfi-market-share-6002/</link>
@@ -239,14 +247,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:16 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>हेल्थकेयर सेक्टर की दिग्गज कंपनी Max Healthcare के विस्तार और भविष्य की संभावनाओं पर ब्रोकरेज फर्म ने जताया बड़ा भरोसा।</description>
-    </item>
-    <item>
-      <title>Texas Instruments के साथ बड़ी डील से SEALSQ के शेयरों में 29% की तूफानी तेजी</title>
-      <link>https://loankaise.in/news/sealsq-shares-surge-texas-instruments-deal-3285/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/sealsq-shares-surge-texas-instruments-deal-3285/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:26:06 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>सेमीकंडक्टर सेक्टर में इस नई साझेदारी से कंपनी को अगले सात वर्षों में 5 करोड़ डॉलर की कमाई की उम्मीद है।</description>
     </item>
   </channel>
 </rss>
