@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nuvama-top-small-midcap-picks-2027-9743/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:40:19.593Z</news:publication_date>
+      <news:title>2027 के लिए NuVama की टॉप पिक्स: इन स्मॉल और मिडकैप शेयरों में छिपा है बड़ा मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-impact-gold-price-3110/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:20:13.088Z</news:publication_date>
       <news:title>Abakkus Mutual Fund का नया दांव: हाइब्रिड फंड में निवेश का मौका, जानें डीटेल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-india-4430/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:15:28.511Z</news:publication_date>
-      <news:title>अमेरिकी फेडरल रिजर्व का बड़ा फैसला: ब्याज दरों में बढ़ोतरी से भारत पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
