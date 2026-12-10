@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-market-impact-stocks-7667/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:31.155Z</news:publication_date>
+      <news:title>US Fed के फैसले से बाजार में हलचल, क्या JSW Steel और Maruti में निवेश का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/oyo-parent-prism-ipo-investment-analysis-2988/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:18.318Z</news:publication_date>
+      <news:title>Oyo का IPO: क्या तीसरी बार में निवेशकों के लिए पैसा बनाने का मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pondicherry-university-campus-death-investigation-8585/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:30:55.064Z</news:publication_date>
       <news:title>SpiceJet के शेयर पर BSE ने लगाई रोक: 4.43 लाख निवेशकों का पैसा अब फंसेगा या निकलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-india-economy-3143/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:30:38.857Z</news:publication_date>
-      <news:title>US Fed का नया प्लान: 2027 तक ब्याज दरों में बढ़ोतरी से भारतीय बाजार पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-pixel-times-credit-card-features-benefits-3564/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:25:30.951Z</news:publication_date>
-      <news:title>HDFC Pixel Times Credit Card: अब अपनी पसंद के अनुसार चुनें रिवॉर्ड्स और डिस्काउंट</news:title>
     </news:news>
   </url>
 </urlset>
