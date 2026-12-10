@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/value-vs-momentum-investing-strategy-india-1959/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:46:20.360Z</news:publication_date>
+      <news:title>Value vs Momentum: क्या शेयर बाजार में वैल्यू स्टॉक्स का सुनहरा दौर खत्म हो गया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/save-ltcg-tax-on-property-sale-2504/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:46:01.286Z</news:publication_date>
+      <news:title>पुराने फ्लैट की बिक्री पर भारी टैक्स से कैसे बचें? जानिए सेक्शन 54 का पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-inflow-slump-gold-silver-etf-surge-4639/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:45:20.018Z</news:publication_date>
       <news:title>छोटे निवेश में बड़ा मुनाफा: ये 3 इंफ्रा स्मॉलकैप स्टॉक्स जिनके ऑर्डर बुक हैं मार्केट कैप से भी ज्यादा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-salary-cut-stock-rally-7729/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:40:31.396Z</news:publication_date>
-      <news:title>Nvidia का बड़ा दांव: CEO जेनसेन हुआंग की सैलरी घटाकर $1 की, शेयरों में फिर लौटी रौनक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-nps-retirement-planning-strategy-5571/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:40:21.900Z</news:publication_date>
-      <news:title>रिटायरमेंट प्लानिंग का नया फॉर्मूला: EPF और NPS को मिलाकर कैसे बनाएं मंथली सैलरी?</news:title>
     </news:news>
   </url>
 </urlset>
