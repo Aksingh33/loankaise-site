@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-inflow-slump-gold-silver-etf-surge-4639/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:41:08.736Z</news:publication_date>
+      <news:title>म्यूचुअल फंड में निवेश सुस्त, लेकिन गोल्ड और सिल्वर ETF पर निवेशकों का भरोसा कायम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-stock-market-vs-economic-reality-kedia-kotak-3752/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:40:29.284Z</news:publication_date>
+      <news:title>शेयर बाज़ार की चमक बनाम ज़मीनी हकीकत: उदय कोटक और विजय केडिया के बीच छिड़ी बहस</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-sip-inflow-november-data-8167/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:40:21.900Z</news:publication_date>
       <news:title>रिटायरमेंट प्लानिंग का नया फॉर्मूला: EPF और NPS को मिलाकर कैसे बनाएं मंथली सैलरी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-market-fed-rate-hike-tech-stocks-8890/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:35:32.119Z</news:publication_date>
-      <news:title>अमेरिकी फेड के नरम रुख से ग्लोबल मार्केट में रौनक, क्या अब टेक शेयरों की बढ़ेगी चमक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-negligence-insurance-claim-compensation-4192/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:35:19.004Z</news:publication_date>
-      <news:title>बैंक की लापरवाही से गई बीमा राशि, अब विधवा को मिलेगा 2 लाख का हर्जाना</news:title>
     </news:news>
   </url>
 </urlset>
