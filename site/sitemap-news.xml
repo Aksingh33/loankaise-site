@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/state-run-lender-dollar-bids-rupee-rbi-5744/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:03:09.692Z</news:publication_date>
+      <news:title>सरकारी बैंकों की भारी डॉलर लिवाली से रुपया फिसला, RBI के दखल पर टिकी निगाहें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-crash-fed-rate-inflation-3902/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:02:09.153Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में भूचाल: फेडरल रिजर्व के रुख और महंगाई से डव जोन्स 450 अंक टूटा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-sip-trends-returns-analysis-3000/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:41:35.083Z</news:publication_date>
       <news:title>Adobe के शेयरों में भारी गिरावट, 2027 के रेवेन्यू अनुमान ने निवेशकों को किया निराश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nse-crosses-6-lakh-crore-market-cap-9551/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:41:05.146Z</news:publication_date>
-      <news:title>NSE बना 6 लाख करोड़ का महारथी, लिस्टिंग के बाद शेयरों में 38% का बंपर उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/textile-stocks-rally-kitex-gokaldas-exports-4535/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:36:28.221Z</news:publication_date>
-      <news:title>टेक्सटाइल शेयरों में आई बंपर तेजी, Kitex और Gokaldas Exports समेत इन शेयरों ने दिया शानदार रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
