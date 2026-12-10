@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-update-it-sector-fall-8151/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:25:55.253Z</news:publication_date>
+      <news:title>शेयर बाजार में सुस्त शुरुआत: निफ्टी 25,900 पर टिका, IT सेक्टर में क्यों दिखी घबराहट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-investment-rupee-depreciation-impact-6413/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:25:31.225Z</news:publication_date>
+      <news:title>सोने में निवेश: क्या रुपये की कमजोरी बचाएगी आपका पैसा? जानें गोल्ड का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fed-rate-hike-impact-on-global-market-5933/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:25:17.839Z</news:publication_date>
       <news:title>Nifty 50 का अगला पड़ाव: 26,000 के रेजिस्टेंस के बीच क्या बाजार में आएगी नई तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-extends-sbu-framework-deadline-merchant-bankers-5423/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:20:44.019Z</news:publication_date>
-      <news:title>मर्चेंट बैंकर्स को बड़ी राहत: SEBI ने SBU फ्रेमवर्क लागू करने की समयसीमा बढ़ाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-stocks-to-buy-today-market-analysis-6705/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:20:22.517Z</news:publication_date>
-      <news:title>शेयर बाजार में आज इन 4 स्टॉक्स में दिख रही तेजी, क्या पोर्टफोलियो में करें शामिल?</news:title>
     </news:news>
   </url>
 </urlset>
