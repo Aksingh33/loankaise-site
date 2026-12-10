@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/best-hybrid-mutual-fund-categories-compared-7607/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:35:42.823Z</news:publication_date>
+      <news:title>सबसे बेहतर हाइब्रिड म्यूचुअल फंड कौन सा है? 7 श्रेणियों का विश्लेषण</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/start-sip-now-or-wait-for-market-correction-2849/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:50:34.538Z</news:publication_date>
       <news:title>बैंक की तकनीकी चूक से ग्राहक को हुआ नुकसान, कंज्यूमर कोर्ट ने दिलाया हर्जाना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/inventiva-stock-crash-mash-trial-update-8659/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:50:15.670Z</news:publication_date>
-      <news:title>Inventiva के शेयरों में 84% की ऐतिहासिक गिरावट: क्या MASH दवा का ट्रायल फेल हो गया?</news:title>
     </news:news>
   </url>
 </urlset>
