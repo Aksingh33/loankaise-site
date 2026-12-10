@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-dip-fed-rate-impact-0705/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:45:44.285Z</news:publication_date>
+      <news:title>सोने की चमक में आई गिरावट: क्या अमेरिकी फेडरल रिजर्व के फैसलों से बदला बाजार का रुख?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-gold-silver-prices-9139/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:45:34.662Z</news:publication_date>
+      <news:title>US Fed के फैसले से क्यों उछला सोना-चांदी? समझिए बाजार की हलचल का पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-impact-global-market-7830/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T14:26:17.714Z</news:publication_date>
       <news:title>PhonePe का बड़ा दांव: Flipkart की लेंडिंग यूनिट को खरीदकर क्या नया गुल खिलाएगी कंपनी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-payments-regulatory-board-meeting-updates-7496/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:25:31.459Z</news:publication_date>
-      <news:title>डिजिटल पेमेंट की सुरक्षा पर RBI का बड़ा एक्शन: मुंबई में हुई PRB की दूसरी अहम बैठक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jane-street-sebi-sat-order-update-0943/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:25:16.525Z</news:publication_date>
-      <news:title>Jane Street बनाम SEBI: SAT का बड़ा फैसला, ट्रेडिंग फर्म को मिलेंगे अहम दस्तावेज</news:title>
     </news:news>
   </url>
 </urlset>
