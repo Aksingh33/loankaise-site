@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:20:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:25:53 GMT</lastBuildDate>
+    <item>
+      <title>दिल्ली हाईकोर्ट का बड़ा फैसला: विदेशी बैंक अकाउंट नोटिस पर करदाता की जीत</title>
+      <link>https://loankaise.in/news/delhi-hc-relief-foreign-bank-tax-notice-2311/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/delhi-hc-relief-foreign-bank-tax-notice-2311/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:25:48 GMT</pubDate>
+      <category>टैक्स &amp; बचत</category>
+      <description>दिल्ली हाईकोर्ट ने इनकम टैक्स डिपार्टमेंट को बड़ा झटका देते हुए स्पष्ट किया है कि सर्च के दौरान मिले सबूतों के बिना धारा 153A का इस्तेमाल नहीं किया जा सकता।</description>
+    </item>
     <item>
       <title>Glass Wall Systems Share: आईपीओ प्राइस से 65% ऊपर भागा शेयर, तिमाही नतीजों ने किया कमाल</title>
       <link>https://loankaise.in/news/glass-wall-systems-share-price-surge-q2-2761/</link>
@@ -239,14 +247,6 @@
       <pubDate>Thu, 10 Dec 2026 06:35:41 GMT</pubDate>
       <category>म्यूचुअल फंड &amp; SIP</category>
       <description>नवंबर में इक्विटी निवेश में बड़ी गिरावट के बावजूद SIP का क्रेज बरकरार, जानिए आपके निवेश पर इसका क्या असर होगा।</description>
-    </item>
-    <item>
-      <title>7.5% एफडी रिटर्न पर महंगाई और टैक्स की मार, क्या वाकई फायदे का सौदा है निवेश?</title>
-      <link>https://loankaise.in/news/fd-interest-rate-inflation-tax-impact-returns-5190/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/fd-interest-rate-inflation-tax-impact-returns-5190/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:35:30 GMT</pubDate>
-      <category>पर्सनल फाइनेंस</category>
-      <description>बढ़ते ब्याज दरों के माहौल में फिक्स्ड डिपॉजिट पर मिलने वाले 7.5% रिटर्न का गणित समझें, जानिए किस टैक्स स्लैब वाले निवेशकों को होगा फायदा और किसे नुकसान।</description>
     </item>
   </channel>
 </rss>

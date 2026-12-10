@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/delhi-hc-relief-foreign-bank-tax-notice-2311/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:25:48.642Z</news:publication_date>
+      <news:title>दिल्ली हाईकोर्ट का बड़ा फैसला: विदेशी बैंक अकाउंट नोटिस पर करदाता की जीत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/glass-wall-systems-share-price-surge-q2-2761/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:45:31.188Z</news:publication_date>
       <news:title>2027 में 10 लाख रुपये का निवेश: शेयर, सोना या फिक्स्ड इनकम, क्या है सही रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pnb-share-price-target-nirmal-bang-analysis-9202/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:45:15.088Z</news:publication_date>
-      <news:title>PNB Share Price: क्या पंजाब नेशनल बैंक के शेयरों में आएगी बड़ी तेजी? जानें ब्रोकरेज का नया टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
