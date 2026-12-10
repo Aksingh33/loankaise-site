@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/it-stocks-decline-profit-booking-fed-impact-4603/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:35:32.696Z</news:publication_date>
+      <news:title>IT शेयरों में क्यों आई अचानक गिरावट? मुनाफावसूली या फेड के फैसलों का असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/incred-holdings-ipo-subscription-analysis-9604/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:35:18.328Z</news:publication_date>
+      <news:title>InCred Holdings IPO: दूसरे दिन की सुस्त रफ्तार के बीच क्या निवेशकों को दांव लगाना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/spicejet-shares-trading-suspended-bse-update-1504/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:35:16.643Z</news:publication_date>
       <news:title>9 दिसंबर के मनी मार्केट डेटा से क्या संकेत मिल रहे हैं? लिक्विडिटी और ब्याज दरों का पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-indian-markets-4203/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:30:48.483Z</news:publication_date>
-      <news:title>अमेरिकी फेड के फैसले का भारतीय बाजारों पर असर, क्या आज शेयर बाजार में आएगी गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sgb-2019-20-series-vii-redemption-returns-3331/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:30:39.423Z</news:publication_date>
-      <news:title>SGB 2019-20 Series VII: गोल्ड बॉन्ड निवेशकों की चांदी, 244% तक का मिला शानदार रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
