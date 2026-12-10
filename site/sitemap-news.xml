@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-analysis-market-trends-6067/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:30.022Z</news:publication_date>
+      <news:title>Bitcoin Price Analysis: क्या $50,000 का स्तर पार कर पाएगी दुनिया की सबसे बड़ी क्रिप्टोकरेंसी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rupee-strength-us-fed-rate-hike-impact-2035/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:17.635Z</news:publication_date>
+      <news:title>रुपये में मजबूती और बॉन्ड बाजार में सुस्ती: अमेरिकी फेड के फैसलों का भारतीय बाजार पर क्या असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-unauthorized-insurance-deduction-consumer-court-1949/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:00:25.059Z</news:publication_date>
       <news:title>सोना-चांदी में सुस्ती: क्या 1.30 लाख के करीब पहुंचेंगे सोने के दाम या आएगी गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/megasoft-sigma-advanced-multibagger-stock-analysis-2686/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:55:37.254Z</news:publication_date>
-      <news:title>Megasoft से Sigma Advanced तक: इस मल्टीबैगर स्टॉक ने 10 महीने में बदला निवेशकों का भाग्य</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hfcl-demerger-share-swap-ratio-details-0184/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:55:17.897Z</news:publication_date>
-      <news:title>HFCL Demerger: टेलीकॉम दिग्गज HFCL के दो टुकड़े, निवेशकों को मिलेगा बड़ा फायदा</news:title>
     </news:news>
   </url>
 </urlset>
