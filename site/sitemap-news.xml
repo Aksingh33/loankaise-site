@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pc-jeweller-share-price-qip-impact-0821/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:20:15.458Z</news:publication_date>
+      <news:title>PC Jeweller के शेयरों में 4% की गिरावट, क्यूआईपी के जरिए जुटाए फंड का क्या है असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/multibagger-stocks-bonus-split-dividend-last-day-4586/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:05:16.032Z</news:publication_date>
       <news:title>BMC का बड़ा दांव: 9,500 करोड़ के ग्रीन बॉन्ड से बदलेगी मुंबई की तस्वीर, क्या आप पर पड़ेगा टैक्स का बोझ?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/data-patterns-share-price-target-analysis-4561/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:37.993Z</news:publication_date>
-      <news:title>Data Patterns Share: डिफेंस सेक्टर के इस शेयर में बड़ी तेजी के संकेत, ब्रोकरेज ने दिया 5600 रुपये का टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
