@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/glass-wall-systems-share-price-surge-q2-2761/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:20:27.810Z</news:publication_date>
+      <news:title>Glass Wall Systems Share: आईपीओ प्राइस से 65% ऊपर भागा शेयर, तिमाही नतीजों ने किया कमाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/capital-market-stocks-return-2026-3713/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:45:15.088Z</news:publication_date>
       <news:title>PNB Share Price: क्या पंजाब नेशनल बैंक के शेयरों में आएगी बड़ी तेजी? जानें ब्रोकरेज का नया टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bond-yield-auction-update-3128/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:40:39.131Z</news:publication_date>
-      <news:title>सरकारी बॉन्ड में सुस्ती: 10 साल के नए बॉन्ड ऑक्शन से पहले निवेशकों की बढ़ी चिंता</news:title>
     </news:news>
   </url>
 </urlset>
