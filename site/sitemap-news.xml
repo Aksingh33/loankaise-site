@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-sip-trends-returns-analysis-3000/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:57:46.806Z</news:publication_date>
+      <news:title>म्यूचुअल फंड निवेशकों के लिए बड़े बदलाव: SIP पर क्यों मिल रहा है कम रिटर्न?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/december-15-advance-tax-deadline-rules-1720/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:57:26.945Z</news:publication_date>
+      <news:title>एडवांस टैक्स भुगतान की 15 दिसंबर डेडलाइन: चूकने पर लगेगा भारी जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-gold-price-forecast-mcx-7114/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:36:28.221Z</news:publication_date>
       <news:title>टेक्सटाइल शेयरों में आई बंपर तेजी, Kitex और Gokaldas Exports समेत इन शेयरों ने दिया शानदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-gold-etf-outlook-2027-1877/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:35:37.667Z</news:publication_date>
-      <news:title>US Fed Rate Hike 2027: क्या सोने के निवेशकों को लगेगा झटका? जानिए एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-silver-price-prediction-2027-8101/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:20:43.300Z</news:publication_date>
-      <news:title>MCX Gold Silver Rate 2027: क्या फेडरल रिजर्व के फैसलों से गिरेगा सोना या आएगी 20% की तेजी?</news:title>
     </news:news>
   </url>
 </urlset>

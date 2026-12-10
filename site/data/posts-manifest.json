@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796918266806-rtgd",
+    "slug": "mutual-fund-sip-trends-returns-analysis-3000",
+    "url": "/news/mutual-fund-sip-trends-returns-analysis-3000/",
+    "title": "म्यूचुअल फंड निवेशकों के लिए बड़े बदलाव: SIP पर क्यों मिल रहा है कम रिटर्न?",
+    "subtitle": "वित्त वर्ष 2026 में SIP का कुल आंकड़ा 3.5 लाख करोड़ रुपये पार कर चुका है, लेकिन पिछले दो साल से बाजार के सुस्त रहने से निवेशकों के रिटर्न पर असर पड़ा है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/mutual-fund-sip-trends-returns-analysis-3000.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:57:46.806Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "ETMoney Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796918246947-2nzz",
+    "slug": "december-15-advance-tax-deadline-rules-1720",
+    "url": "/news/december-15-advance-tax-deadline-rules-1720/",
+    "title": "एडवांस टैक्स भुगतान की 15 दिसंबर डेडलाइन: चूकने पर लगेगा भारी जुर्माना",
+    "subtitle": "अगर आप पर एडवांस टैक्स की देनदारी है, तो 15 दिसंबर से पहले अपनी किस्त जरूर जमा कर लें वरना ब्याज देना पड़ सकता है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/december-15-advance-tax-deadline-rules-1720.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-10T15:57:26.945Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796917920938-hapb",
     "slug": "us-fed-rate-hike-gold-price-forecast-mcx-7114",
     "url": "/news/us-fed-rate-hike-gold-price-forecast-mcx-7114/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795844128409-eoc8",
-    "slug": "budget-2027-real-estate-credai-demands-2983",
-    "url": "/news/budget-2027-real-estate-credai-demands-2983/",
-    "title": "Budget 2027: घर खरीदारों के लिए खुशखबरी, होम लोन और टैक्स पर CREDAI की बड़ी मांगें",
-    "subtitle": "आगामी बजट 2027-28 में रियल एस्टेट सेक्टर को मिल सकती है बड़ी राहत, जानिए आपकी जेब पर क्या असर पड़ेगा।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/budget-2027-real-estate-credai-demands-2983.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-28T05:35:28.409Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795843825714-f92c",
-    "slug": "credit-card-minimum-due-payment-risks-1525",
-    "url": "/news/credit-card-minimum-due-payment-risks-1525/",
-    "title": "क्रेडिट कार्ड का 'मिनिमम ड्यू' भरने की गलती आपको बना सकती है कर्जदार, RBI की चेतावनी",
-    "subtitle": "अगर आप हर महीने सिर्फ न्यूनतम राशि भरकर राहत महसूस करते हैं, तो जान लें कि यह आपकी वित्तीय सेहत के लिए कितना खतरनाक है।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/credit-card-minimum-due-payment-risks-1525.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-28T05:30:25.714Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
