@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fed-rate-hike-impact-on-indian-markets-1870/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:45:27.203Z</news:publication_date>
+      <news:title>फेडरल रिजर्व के 25 बेसिस प्वाइंट रेट हाइक से दलाल स्ट्रीट पर क्यों मचा हड़कंप?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/adobe-stock-sinks-2027-revenue-forecast-9169/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:35:41.891Z</news:publication_date>
       <news:title>म्यूचुअल फंड में निवेश का बदला मिजाज: SIP की रिकॉर्ड रफ़्तार के बीच इक्विटी में क्यों घटी सुस्ती?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fd-interest-rate-inflation-tax-impact-returns-5190/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:35:30.802Z</news:publication_date>
-      <news:title>7.5% एफडी रिटर्न पर महंगाई और टैक्स की मार, क्या वाकई फायदे का सौदा है निवेश?</news:title>
     </news:news>
   </url>
 </urlset>
