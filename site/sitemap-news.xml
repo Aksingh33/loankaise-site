@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/start-sip-now-or-wait-for-market-correction-2849/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:30:31.688Z</news:publication_date>
+      <news:title>क्या बाज़ार की बड़ी गिरावट का इंतज़ार करना चाहिए या अभी शुरू करें SIP?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/delhi-hc-relief-foreign-bank-tax-notice-2311/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:50:15.670Z</news:publication_date>
       <news:title>Inventiva के शेयरों में 84% की ऐतिहासिक गिरावट: क्या MASH दवा का ट्रायल फेल हो गया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-investment-strategy-2027-portfolio-allocation-5296/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:45:31.188Z</news:publication_date>
-      <news:title>2027 में 10 लाख रुपये का निवेश: शेयर, सोना या फिक्स्ड इनकम, क्या है सही रणनीति?</news:title>
     </news:news>
   </url>
 </urlset>
