@@ -1,5 +1,23 @@
 [
   {
+    "id": "lk-1796898038279-gogz",
+    "slug": "eurozone-bond-yields-us-treasury-decline-4393",
+    "url": "/news/eurozone-bond-yields-us-treasury-decline-4393/",
+    "title": "अमेरिकी ट्रेजरी यील्ड में गिरावट का असर, यूरो जोन बॉन्ड यील्ड में आई नरमी",
+    "subtitle": "फेडरल रिजर्व की हालिया ब्याज दर बढ़ोतरी के बाद यूरोपीय बॉन्ड बाजार में आई गिरावट, निवेशकों की बदली रणनीति।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/eurozone-bond-yields-us-treasury-decline-4393.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T10:20:38.274Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796897759263-oc9c",
     "slug": "small-finance-banks-vs-public-sector-banks-fd-rates-2180",
     "url": "/news/small-finance-banks-vs-public-sector-banks-fd-rates-2180/",
@@ -26995,24 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "ETMoney Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795838452013-dyic",
-    "slug": "nvidia-halts-ai-chip-shipments-southeast-asia-7209",
-    "url": "/news/nvidia-halts-ai-chip-shipments-southeast-asia-7209/",
-    "title": "Nvidia का बड़ा फैसला: दक्षिण-पूर्व एशिया में AI चिप्स की सप्लाई पर क्यों लगी रोक?",
-    "subtitle": "अमेरिकी सरकार के नए निर्यात नियमों के चलते Nvidia ने दक्षिण-पूर्व एशियाई देशों में अपनी AI चिप्स की शिपमेंट रोक दी है, जिसका असर ग्लोबल टेक मार्केट पर पड़ सकता है।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/nvidia-halts-ai-chip-shipments-southeast-asia-7209.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-28T04:00:52.013Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },

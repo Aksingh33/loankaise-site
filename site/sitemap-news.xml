@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/eurozone-bond-yields-us-treasury-decline-4393/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:20:38.274Z</news:publication_date>
+      <news:title>अमेरिकी ट्रेजरी यील्ड में गिरावट का असर, यूरो जोन बॉन्ड यील्ड में आई नरमी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/small-finance-banks-vs-public-sector-banks-fd-rates-2180/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T07:10:30.850Z</news:publication_date>
       <news:title>Parag Parikh Flexi Cap Fund का नया पोर्टफोलियो: नवंबर में किन शेयरों पर लगा दांव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atomberg-ipo-valuation-analysis-investor-guide-2699/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:10:20.639Z</news:publication_date>
-      <news:title>Atomberg IPO: ₹7,000 करोड़ का वैल्यूएशन क्या वाकई जायज है? निवेश से पहले जानें ये सच</news:title>
     </news:news>
   </url>
 </urlset>
