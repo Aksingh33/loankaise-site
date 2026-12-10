@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sealsq-shares-surge-texas-instruments-deal-3285/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:26:06.278Z</news:publication_date>
+      <news:title>Texas Instruments के साथ बड़ी डील से SEALSQ के शेयरों में 29% की तूफानी तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/income-tax-changes-prepare-for-2027-7444/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:25:35.345Z</news:publication_date>
+      <news:title>इनकम टैक्स में बड़े बदलाव: 2027 के लिए अभी से तैयार हो जाएं टैक्सपेयर्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-hike-after-us-fed-decision-6736/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:25:31.225Z</news:publication_date>
       <news:title>सोने में निवेश: क्या रुपये की कमजोरी बचाएगी आपका पैसा? जानें गोल्ड का गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fed-rate-hike-impact-on-global-market-5933/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:20:29.379Z</news:publication_date>
-      <news:title>अमेरिकी फेडरल रिजर्व का बड़ा फैसला: ब्याज दरों में बढ़ोतरी से डॉलर में आया उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/karnataka-bike-taxi-new-rules-impact-9231/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:20:14.405Z</news:publication_date>
-      <news:title>बेंगलुरु में बाइक टैक्सी अब होगी महंगी? जानिए नए नियमों का आप पर क्या असर</news:title>
     </news:news>
   </url>
 </urlset>
