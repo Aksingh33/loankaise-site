@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-sons-rbi-listing-plan-update-0336/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:35:57.167Z</news:publication_date>
+      <news:title>टाटा संस का बड़ा कदम: RBI के नियमों पर सहमति, शेयर बाजार में लिस्टिंग को लेकर आया नया अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epf-corpus-monthly-pension-calculator-5230/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T10:05:35.347Z</news:publication_date>
       <news:title>फेडरल रिजर्व के फैसले से गिरे सोना और चांदी के भाव, MCX पर क्या है नया रेट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/zero-forex-markup-credit-cards-india-guide-6345/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:02:01.233Z</news:publication_date>
-      <news:title>विदेशी यात्राओं और शॉपिंग पर कैसे बचाएं फॉरेक्स मार्कअप फीस, जानें ज़ीरो फॉरेक्स क्रेडिट कार्ड का गणित</news:title>
     </news:news>
   </url>
 </urlset>
