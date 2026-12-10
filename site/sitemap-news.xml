@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/insurance-companies-invest-gold-etfs-commodity-0859/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:05:34.473Z</news:publication_date>
+      <news:title>बीमा कंपनियों के निवेश का दायरा होगा बड़ा: गोल्ड ETFs और कमोडिटी में लगा सकेंगी पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banks-stop-sms-alerts-january-update-6174/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:05:22.108Z</news:publication_date>
+      <news:title>HDFC, ICICI और Canara Bank के ग्राहक सावधान: 500 रुपये से कम के ट्रांजेक्शन पर बंद होंगे SMS अलर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-price-analysis-market-trends-6067/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:05:39.996Z</news:publication_date>
       <news:title>Gold-Silver Price Today: US Fed के फैसलों से सोने-चांदी में हलचल, जानें अब क्या करें निवेशक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-fed-impact-1794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:00:56.161Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में बड़ी गिरावट: क्या फेडरल रिजर्व के फैसलों का असर है कारण?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-market-update-dec-2026-8029/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:00:25.059Z</news:publication_date>
-      <news:title>सोना-चांदी में सुस्ती: क्या 1.30 लाख के करीब पहुंचेंगे सोने के दाम या आएगी गिरावट?</news:title>
     </news:news>
   </url>
 </urlset>
