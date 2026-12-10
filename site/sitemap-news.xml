@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/equity-mutual-fund-inflows-fall-november-9137/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:22:34.114Z</news:publication_date>
+      <news:title>नवंबर में इक्विटी म्यूचुअल फंड इनफ्लो 79% लुढ़का, 3.5 साल के निचले स्तर पर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bosch-share-bonus-split-record-date-5142/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:22:00.921Z</news:publication_date>
+      <news:title>Bosch Share Bonus &amp; Split: रेकॉर्ड तारीख नजदीक, क्या आपको शेयरों में दांव लगाना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-giant-warning-label-0284/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:40:30.968Z</news:publication_date>
       <news:title>UPL के नए रिस्ट्रक्चरिंग प्लान से निवेशकों को राहत, लेकिन क्या कमाई पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-hybrid-mutual-fund-categories-compared-7607/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:35:42.823Z</news:publication_date>
-      <news:title>सबसे बेहतर हाइब्रिड म्यूचुअल फंड कौन सा है? 7 श्रेणियों का विश्लेषण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/start-sip-now-or-wait-for-market-correction-2849/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:30:31.688Z</news:publication_date>
-      <news:title>क्या बाज़ार की बड़ी गिरावट का इंतज़ार करना चाहिए या अभी शुरू करें SIP?</news:title>
     </news:news>
   </url>
 </urlset>
