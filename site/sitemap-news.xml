@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-crossing-above-200-dma-analysis-0982/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:15:46.585Z</news:publication_date>
+      <news:title>शेयर बाजार में हलचल: इन 4 शेयरों ने 200 DMA के ऊपर दी क्लोजिंग, क्या है संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fibe-ipo-subscription-analysis-details-0204/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:15:36.360Z</news:publication_date>
+      <news:title>Fibe IPO: क्या फिनटेक कंपनी के शेयर में लगाना चाहिए पैसा? जानें पूरी डिटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-quantum-ready-banking-security-2029-7399/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:41:06.661Z</news:publication_date>
       <news:title>Jefferies के 4 बेहतरीन शेयर: 21% तक रिटर्न की उम्मीद, Fortis पर ₹1,000 का टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ancestral-property-rights-partition-suit-india-9888/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:36:24.916Z</news:publication_date>
-      <news:title>पुश्तैनी संपत्ति में बेटियों और बेटों का कितना है हक? जानिए कानून</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shukra-medtech-share-price-surge-analysis-0794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:35:16.358Z</news:publication_date>
-      <news:title>Shukra Medtech में रॉकेट जैसी तेजी: साउथ कोरियाई डील और फंड जुटाने से शेयर में उछाल</news:title>
     </news:news>
   </url>
 </urlset>
