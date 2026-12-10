@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-proposes-new-esg-rating-framework-5449/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:46:39.408Z</news:publication_date>
+      <news:title>SEBI का बड़ा कदम: ESG रेटिंग नियमों को आसान बनाने का प्रस्ताव, घटेगी एंट्री की बाधाएं</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tata-sons-ipo-rbi-deadline-tata-group-stocks-1928/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:46:07.007Z</news:publication_date>
+      <news:title>Tata Sons IPO Deadline: RBI के नियमों और Tata Trusts के पेंच पर बड़ी अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mehta-hitech-ipo-subscription-status-6496/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:05:29.346Z</news:publication_date>
       <news:title>Stock Market 2027 Outlook: 30000 तक जाएगा निफ्टी? आईसीआईसीआई सिक्योरिटीज की बड़ी भविष्यवाणी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/analysts-top-5-stocks-high-upside-potential-6043/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:49.727Z</news:publication_date>
-      <news:title>348% तक रिटर्न! एनालिस्ट्स की पसंद ये 5 शेयर दे सकते हैं बंपर मुनाफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-rupay-debit-card-annual-fee-2027-2922/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:28.892Z</news:publication_date>
-      <news:title>SBI के RuPay डेबिट कार्ड पर लगेगा 1200 रुपये तक सालाना चार्ज, जनवरी 2027 से लागू होगा नया नियम</news:title>
     </news:news>
   </url>
 </urlset>
