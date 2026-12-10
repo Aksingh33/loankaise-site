@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-sbi-impact-analysis-9493/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:20:23.381Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: क्या महंगे लोन से आपकी जेब पर पड़ेगा असर? SBI चेयरमैन ने दी बड़ी राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/abakkus-dynamic-asset-allocation-fund-nfo-details-7920/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:20:13.088Z</news:publication_date>
+      <news:title>Abakkus Mutual Fund का नया दांव: हाइब्रिड फंड में निवेश का मौका, जानें डीटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-impact-india-4430/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:20:17.734Z</news:publication_date>
       <news:title>निवेश में अति-आत्मविश्वास कहीं डूबा न दे आपकी जमा-पूंजी? WEF की रिपोर्ट ने दी चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-crossing-above-200-dma-analysis-0982/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:15:46.585Z</news:publication_date>
-      <news:title>शेयर बाजार में हलचल: इन 4 शेयरों ने 200 DMA के ऊपर दी क्लोजिंग, क्या है संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fibe-ipo-subscription-analysis-details-0204/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:15:36.360Z</news:publication_date>
-      <news:title>Fibe IPO: क्या फिनटेक कंपनी के शेयर में लगाना चाहिए पैसा? जानें पूरी डिटेल्स</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796880023381-m9qk",
+    "slug": "rbi-repo-rate-hike-sbi-impact-analysis-9493",
+    "url": "/news/rbi-repo-rate-hike-sbi-impact-analysis-9493/",
+    "title": "RBI Repo Rate Hike: क्या महंगे लोन से आपकी जेब पर पड़ेगा असर? SBI चेयरमैन ने दी बड़ी राय",
+    "subtitle": "RBI द्वारा रेपो रेट में 50 आधार अंकों की बढ़ोतरी के बाद SBI चेयरमैन सीएस शेट्टी ने बताया कि इसका असर कंजम्पशन लोन और बिजनेस क्रेडिट पर कैसे पड़ेगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-hike-sbi-impact-analysis-9493.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-10T05:20:23.381Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796880013088-jr2q",
+    "slug": "abakkus-dynamic-asset-allocation-fund-nfo-details-7920",
+    "url": "/news/abakkus-dynamic-asset-allocation-fund-nfo-details-7920/",
+    "title": "Abakkus Mutual Fund का नया दांव: हाइब्रिड फंड में निवेश का मौका, जानें डीटेल्स",
+    "subtitle": "अबाकस म्यूचुअल फंड ने अपना पहला डायनामिक एसेट एलोकेशन फंड लॉन्च किया है, जो बाजार के उतार-चढ़ाव को मैनेज करने में मदद करेगा।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/abakkus-dynamic-asset-allocation-fund-nfo-details-7920.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T05:20:13.088Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796879728511-3g9n",
     "slug": "us-fed-rate-hike-impact-india-4430",
     "url": "/news/us-fed-rate-hike-impact-india-4430/",
@@ -26978,42 +27014,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795694176730-74z6",
-    "slug": "patanjali-foods-second-interim-dividend-details-0625",
-    "url": "/news/patanjali-foods-second-interim-dividend-details-0625/",
-    "title": "Patanjali Foods Dividend: निवेशकों को मिलेगा दूसरी बार डिविडेंड, जानें रिकॉर्ड डेट और पूरी डिटेल",
-    "subtitle": "पतंजलि फूड्स ने वित्त वर्ष 2026-27 के लिए दूसरे अंतरिम डिविडेंड का ऐलान किया है, जिसका सीधा फायदा मौजूदा शेयरधारकों को मिलेगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/patanjali-foods-second-interim-dividend-details-0625.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T11:56:16.730Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795691308402-vx03",
-    "slug": "bombay-coated-special-steels-q2-results-2369",
-    "url": "/news/bombay-coated-special-steels-q2-results-2369/",
-    "title": "₹100 से कम का यह मेटल शेयर दिखा रहा दम, Q2 नतीजों के बाद आई तेज़ी",
-    "subtitle": "बंबई कोटेड एंड स्पेशल स्टील्स के शानदार तिमाही नतीजों ने निवेशकों का ध्यान खींचा है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/bombay-coated-special-steels-q2-results-2369.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-26T11:08:28.402Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
