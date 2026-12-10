@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sim-swap-fraud-bank-liability-ruling-4890/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:45:28.629Z</news:publication_date>
+      <news:title>सिम स्वैप फ्रॉड का शिकार हुए सॉफ्टवेयर इंजीनियर को मिला न्याय, बैंक को चुकाने होंगे 10 लाख से ज्यादा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/smallcap-stocks-high-order-book-analysis-3990/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:45:20.018Z</news:publication_date>
+      <news:title>छोटे निवेश में बड़ा मुनाफा: ये 3 इंफ्रा स्मॉलकैप स्टॉक्स जिनके ऑर्डर बुक हैं मार्केट कैप से भी ज्यादा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-salary-cut-stock-rally-7729/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:45:23.775Z</news:publication_date>
       <news:title>शेयर बाजार में निवेश कर रहे हैं? कहीं आप भी &apos;ओवरकॉन्फिडेंस&apos; का शिकार तो नहीं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banks-revise-fd-interest-rates-december-7115/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:40:53.920Z</news:publication_date>
-      <news:title>FD पर बंपर रिटर्न: RBI के फैसले के बाद इन बैंकों ने बढ़ाई ब्याज दरें, चेक करें नई लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-action-zepto-bigbasket-hotel-license-2711/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:40:19.282Z</news:publication_date>
-      <news:title>पुणे के होटल से लेकर Zepto और BigBasket तक पर FDA का कड़ा एक्शन, जानें क्यों हुआ लाइसेंस रद्द</news:title>
     </news:news>
   </url>
 </urlset>
