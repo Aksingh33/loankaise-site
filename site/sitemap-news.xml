@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/microfinance-loans-nbfc-mfi-market-share-6002/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:05:29.595Z</news:publication_date>
+      <news:title>माइक्रोफाइनेंस सेक्टर में बड़ा बदलाव: बैंक पीछे हटे, NBFC-MFI का दबदबा बढ़ा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/swiggy-instamart-strategy-stock-market-impact-9640/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:05:15.533Z</news:publication_date>
+      <news:title>Swiggy के शेयरों में 6% की उछाल: क्या 10 शहरों से Instamart हटाने का फैसला है गेम चेंजर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-fed-rate-hike-market-impact-stocks-7667/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:35:32.696Z</news:publication_date>
       <news:title>IT शेयरों में क्यों आई अचानक गिरावट? मुनाफावसूली या फेड के फैसलों का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/incred-holdings-ipo-subscription-analysis-9604/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:35:18.328Z</news:publication_date>
-      <news:title>InCred Holdings IPO: दूसरे दिन की सुस्त रफ्तार के बीच क्या निवेशकों को दांव लगाना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-shares-trading-suspended-bse-update-1504/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:30:55.064Z</news:publication_date>
-      <news:title>SpiceJet के शेयर पर BSE ने लगाई रोक: 4.43 लाख निवेशकों का पैसा अब फंसेगा या निकलेगा?</news:title>
     </news:news>
   </url>
 </urlset>
