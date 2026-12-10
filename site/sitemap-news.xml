@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-kumbh-frenzy-investment-strategy-0644/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:31:16.393Z</news:publication_date>
+      <news:title>शेयर बाजार में &apos;कुंभ मेले&apos; जैसी भीड़: रामदेव अग्रवाल ने निवेशकों को दी बड़ी सलाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-asia-market-9167/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:30:28.688Z</news:publication_date>
+      <news:title>US Fed का बड़ा फैसला: ब्याज दरें बढ़ने के बाद भी क्यों जोश में हैं एशियाई बाज़ार?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-sensex-market-update-it-sector-fall-8151/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:30:21.439Z</news:publication_date>
       <news:title>HDFC Bank का नया PIXEL Times क्रेडिट कार्ड: मनोरंजन और रिवॉर्ड्स का मिलेगा डबल डोज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repatriates-gold-reserves-to-india-3108/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:25:27.955Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: विदेशी वॉल्ट से भारत वापस आया 60 टन सोना, अब क्या है रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-market-outlook-resistance-levels-1823/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:25:17.839Z</news:publication_date>
-      <news:title>Nifty 50 का अगला पड़ाव: 26,000 के रेजिस्टेंस के बीच क्या बाजार में आएगी नई तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
