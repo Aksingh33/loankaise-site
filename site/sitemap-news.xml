@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/deepseek-ipo-valuation-shanghai-exchange-7069/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:06:05.299Z</news:publication_date>
+      <news:title>DeepSeek IPO: अक्टूबर में $90 अरब थी कीमत, अब बना रही है $250 अरब के आईपीओ की योजना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-prices-fall-after-fed-rate-decision-7507/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:05:35.347Z</news:publication_date>
+      <news:title>फेडरल रिजर्व के फैसले से गिरे सोना और चांदी के भाव, MCX पर क्या है नया रेट?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/zero-forex-markup-credit-cards-india-guide-6345/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:55:21.782Z</news:publication_date>
       <news:title>Wipro Q4 Results: क्या विप्रो के शेयरों में निवेश का सही समय है? जानें ICICI सिक्योरिटीज की नई रेटिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/trident-share-price-rally-us-patent-0211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:50:43.674Z</news:publication_date>
-      <news:title>Trident Share Price: अमेरिकी पेटेंट की खबर से ट्राइडेंट के शेयरों में तूफानी तेजी, क्या निवेशकों के लिए यह सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dsp-contra-fund-nfo-investment-strategy-0050/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:50:35.543Z</news:publication_date>
-      <news:title>DSP Contra Fund: क्या बाजार में गिरावट के बीच &apos;कॉन्ट्रारियन&apos; दांव से बनेगा बड़ा पैसा?</news:title>
     </news:news>
   </url>
 </urlset>
