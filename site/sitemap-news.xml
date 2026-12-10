@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/trident-share-price-rally-us-patent-0211/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:50:43.674Z</news:publication_date>
+      <news:title>Trident Share Price: अमेरिकी पेटेंट की खबर से ट्राइडेंट के शेयरों में तूफानी तेजी, क्या निवेशकों के लिए यह सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/dsp-contra-fund-nfo-investment-strategy-0050/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:50:35.543Z</news:publication_date>
+      <news:title>DSP Contra Fund: क्या बाजार में गिरावट के बीच &apos;कॉन्ट्रारियन&apos; दांव से बनेगा बड़ा पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/value-vs-momentum-investing-strategy-india-1959/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:50:21.933Z</news:publication_date>
       <news:title>SAIL OFS: क्या 148 रुपये के भाव पर शेयर खरीदना फायदे का सौदा है? एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sim-swap-fraud-bank-liability-ruling-4890/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:45:28.629Z</news:publication_date>
-      <news:title>सिम स्वैप फ्रॉड का शिकार हुए सॉफ्टवेयर इंजीनियर को मिला न्याय, बैंक को चुकाने होंगे 10 लाख से ज्यादा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/smallcap-stocks-high-order-book-analysis-3990/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:45:20.018Z</news:publication_date>
-      <news:title>छोटे निवेश में बड़ा मुनाफा: ये 3 इंफ्रा स्मॉलकैप स्टॉक्स जिनके ऑर्डर बुक हैं मार्केट कैप से भी ज्यादा</news:title>
     </news:news>
   </url>
 </urlset>
