@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/changi-airport-cyber-attack-passport-data-theft-8978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:36:43.690Z</news:publication_date>
+      <news:title>चाangi एयरपोर्ट पर बड़ा साइबर हमला, 17 लाख यात्रियों का पासपोर्ट डेटा चोरी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/motilal-oswal-wealth-creation-study-psu-stocks-7767/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:36:03.753Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार में बड़ा बदलाव: PSU शेयरों ने बनाई रिकॉर्ड संपत्ति, मोतीलाल ओसवाल की रिपोर्ट में खुलासा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gauri-khan-torii-restaurant-fda-action-7896/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T07:46:00.314Z</news:publication_date>
       <news:title>म्यूचुअल फंड से निवेशकों ने निकाले 28,000 करोड़ से ज्यादा, डेट फंड्स में क्यों दिखी सुस्ती?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nuvama-top-small-midcap-picks-2027-9743/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:40:19.593Z</news:publication_date>
-      <news:title>2027 के लिए NuVama की टॉप पिक्स: इन स्मॉल और मिडकैप शेयरों में छिपा है बड़ा मुनाफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-gold-price-3110/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:35:51.574Z</news:publication_date>
-      <news:title>US Fed के ब्याज दर फैसले से सोने में हलचल: क्या ₹1.30 लाख के लेवल पर खरीदें या करें इंतज़ार?</news:title>
     </news:news>
   </url>
 </urlset>
