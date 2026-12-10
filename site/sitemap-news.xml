@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-strength-us-yields-impact-0806/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:25:55.018Z</news:publication_date>
+      <news:title>रुपये में मजबूती के संकेत: अमेरिकी बॉन्ड यील्ड में गिरावट से भारतीय करेंसी को सहारा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-crash-investigation-analysis-5151/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:25:25.316Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में 39% की बड़ी गिरावट, क्या Jensen Huang की कंपनी मुश्किल में है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-price-recovery-quantum-computing-impact-3302/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T09:22:55.260Z</news:publication_date>
       <news:title>2027 में निवेश का नया मंत्र: AI का जोखिम और पोर्टफोलियो बचाने की पूरी रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/paytm-shares-fall-2000-crore-block-deal-4185/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:45:30.489Z</news:publication_date>
-      <news:title>Paytm के शेयरों में क्यों आई बड़ी गिरावट? 2,000 करोड़ के ब्लॉक डील का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mark-mobius-investment-strategy-india-portfolio-0249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:45:19.455Z</news:publication_date>
-      <news:title>मार्क मोबियस की निवेश रणनीति: क्या आप भी &apos;इमर्जिंग मार्केट्स किंग&apos; की तरह बना सकते हैं वेल्थ?</news:title>
     </news:news>
   </url>
 </urlset>
