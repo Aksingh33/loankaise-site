@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jsw-infra-stocks-above-vwap-analysis-4622/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:10:39.423Z</news:publication_date>
+      <news:title>शेयर बाजार में जेडएसडब्ल्यू इंफ्रा समेत इन 5 स्टॉक्स ने दिखाई मजबूती, जानिए क्या है VWAP का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/lithium-nickel-investment-opportunities-india-0364/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:10:27.528Z</news:publication_date>
+      <news:title>Lithium और Nickel में निवेश का मौका: क्या भारत का &apos;ग्रीन एनर्जी&apos; मिशन बनेगा मुनाफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/lalbaba-engineering-ipo-subscription-details-8250/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:05:15.666Z</news:publication_date>
       <news:title>Paytm में भारी बिकवाली: SAIF और Elevation Capital ने निकाले 2,000 करोड़ रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/quadrant-future-tek-share-price-surge-1864/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:00:26.066Z</news:publication_date>
-      <news:title>Quadrant Future Tek Share: जर्मनी से मिली बड़ी कामयाबी, 15% उछला शेयर; जानें निवेशकों के लिए क्या है संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/blackstone-selling-mphasis-shares-stake-sale-1342/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:00:16.882Z</news:publication_date>
-      <news:title>Mphasis में बड़ी हिस्सेदारी बेच रहा है Blackstone, निवेशकों के लिए क्या हैं मायने?</news:title>
     </news:news>
   </url>
 </urlset>
