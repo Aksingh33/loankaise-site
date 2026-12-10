@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mehta-hitech-ipo-subscription-status-6496/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:43:10.873Z</news:publication_date>
+      <news:title>Mehta Hitech IPO: तीसरे दिन मिला जोरदार सब्सक्रिप्शन, शेयरों पर दांव लगाने का आखिरी मौका कल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tata-sons-listing-plan-rbi-deadline-8647/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:42:24.539Z</news:publication_date>
+      <news:title>टाटा संस ने आरबीआई को सौंपा शेयर बाजार में लिस्टिंग का पूरा रोडमैप, सामने आई ये बड़ी शर्तें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/uk-visa-ban-nigel-farage-pakistan-8927/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:00:28.892Z</news:publication_date>
       <news:title>SBI के RuPay डेबिट कार्ड पर लगेगा 1200 रुपये तक सालाना चार्ज, जनवरी 2027 से लागू होगा नया नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atal-pension-yojana-monthly-pension-contribution-2304/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:55:56.321Z</news:publication_date>
-      <news:title>अटल पेंशन योजना: सिर्फ इतने रुपये के निवेश से पाएं 5,000 रुपये तक मासिक पेंशन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-ipo-market-record-fundraising-2027-6084/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:55:32.177Z</news:publication_date>
-      <news:title>भारतीय आईपीओ बाजार में रिकॉर्ड तोड़ तेजी, 2027 तक ऐसा ही रहेगा जलवा</news:title>
     </news:news>
   </url>
 </urlset>
