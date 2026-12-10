@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:35:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:40:45 GMT</lastBuildDate>
+    <item>
+      <title>सरकारी बॉन्ड में सुस्ती: 10 साल के नए बॉन्ड ऑक्शन से पहले निवेशकों की बढ़ी चिंता</title>
+      <link>https://loankaise.in/news/indian-government-bond-yield-auction-update-3128/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/indian-government-bond-yield-auction-update-3128/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:40:39 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>नए सरकारी बॉन्ड की नीलामी और लिक्विडिटी के दबाव के बीच भारतीय बॉन्ड यील्ड में आई हलचल, जानें निवेशकों पर इसका क्या असर होगा।</description>
+    </item>
+    <item>
+      <title>म्यूचुअल फंड निवेशकों ने बदली चाल: इक्विटी में निवेश 79% घटा, गोल्ड-सिल्वर ETFs बने पहली पसंद</title>
+      <link>https://loankaise.in/news/mutual-fund-inflows-drop-november-2026-8824/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/mutual-fund-inflows-drop-november-2026-8824/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:40:27 GMT</pubDate>
+      <category>म्यूचुअल फंड &amp; SIP</category>
+      <description>नवंबर में इक्विटी म्यूचुअल फंड में निवेश की रफ्तार धीमी हुई है, वहीं सुरक्षित निवेश के तौर पर गोल्ड और सिल्वर ETFs की चमक बढ़ गई है।</description>
+    </item>
     <item>
       <title>IT शेयरों में क्यों आई अचानक गिरावट? मुनाफावसूली या फेड के फैसलों का असर</title>
       <link>https://loankaise.in/news/it-stocks-decline-profit-booking-fed-impact-4603/</link>
@@ -231,22 +247,6 @@
       <pubDate>Thu, 10 Dec 2026 04:30:28 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>अमेरिकी फेडरल रिजर्व के दरों में बढ़ोतरी के बाद वैश्विक बाजारों की चाल और भारतीय निवेशकों के लिए इसके मायने समझें।</description>
-    </item>
-    <item>
-      <title>शेयर बाजार में सुस्त शुरुआत: निफ्टी 25,900 पर टिका, IT सेक्टर में क्यों दिखी घबराहट?</title>
-      <link>https://loankaise.in/news/nifty-sensex-market-update-it-sector-fall-8151/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/nifty-sensex-market-update-it-sector-fall-8151/</guid>
-      <pubDate>Thu, 10 Dec 2026 04:25:55 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>बाजार में उतार-चढ़ाव के बीच IT शेयरों में बिकवाली से निवेशकों की चिंता बढ़ी, जानिए आज की बड़ी हलचल।</description>
-    </item>
-    <item>
-      <title>सोने में निवेश: क्या रुपये की कमजोरी बचाएगी आपका पैसा? जानें गोल्ड का गणित</title>
-      <link>https://loankaise.in/news/gold-investment-rupee-depreciation-impact-6413/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/gold-investment-rupee-depreciation-impact-6413/</guid>
-      <pubDate>Thu, 10 Dec 2026 04:25:31 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>सोने की कीमतों में आई गिरावट के बीच, रुपये का गिरना भारतीय निवेशकों के लिए एक &apos;सुरक्षा कवच&apos; कैसे बन सकता है, समझें पूरा गणित।</description>
     </item>
   </channel>
 </rss>

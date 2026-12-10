@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-government-bond-yield-auction-update-3128/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:40:39.131Z</news:publication_date>
+      <news:title>सरकारी बॉन्ड में सुस्ती: 10 साल के नए बॉन्ड ऑक्शन से पहले निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mutual-fund-inflows-drop-november-2026-8824/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:40:27.802Z</news:publication_date>
+      <news:title>म्यूचुअल फंड निवेशकों ने बदली चाल: इक्विटी में निवेश 79% घटा, गोल्ड-सिल्वर ETFs बने पहली पसंद</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/it-stocks-decline-profit-booking-fed-impact-4603/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:40:22.371Z</news:publication_date>
       <news:title>शेयर बाज़ार आज: Power Grid और Coal India समेत इन 10 शेयरों में दिखेगी हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jioblackrock-life-cycle-fund-2056-launch-2112/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:35:26.658Z</news:publication_date>
-      <news:title>JioBlackRock का नया Life Cycle Fund 2056 लॉन्च: रिटायरमेंट प्लानिंग का नया तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-9-money-market-operations-analysis-9594/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:35:16.643Z</news:publication_date>
-      <news:title>9 दिसंबर के मनी मार्केट डेटा से क्या संकेत मिल रहे हैं? लिक्विडिटी और ब्याज दरों का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
