@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-target-30000-icici-securities-outlook-4198/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:05:29.346Z</news:publication_date>
+      <news:title>Stock Market 2027 Outlook: 30000 तक जाएगा निफ्टी? आईसीआईसीआई सिक्योरिटीज की बड़ी भविष्यवाणी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/analysts-top-5-stocks-high-upside-potential-6043/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:20:16.719Z</news:publication_date>
       <news:title>PC Jeweller Share Price: क्या गिरावट में खरीदारी का मौका है? एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-dividend-stocks-fy28-investment-strategy-6550/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:15:40.960Z</news:publication_date>
-      <news:title>FY28 में मालामाल करेंगे ये 11 डिविडेंड स्टॉक्स: कोल इंडिया से विप्रो तक पर दांव</news:title>
     </news:news>
   </url>
 </urlset>
