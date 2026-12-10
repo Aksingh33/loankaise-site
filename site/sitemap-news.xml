@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/global-market-fed-rate-hike-tech-stocks-8890/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:35:32.119Z</news:publication_date>
+      <news:title>अमेरिकी फेड के नरम रुख से ग्लोबल मार्केट में रौनक, क्या अब टेक शेयरों की बढ़ेगी चमक?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-negligence-insurance-claim-compensation-4192/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:35:19.004Z</news:publication_date>
+      <news:title>बैंक की लापरवाही से गई बीमा राशि, अब विधवा को मिलेगा 2 लाख का हर्जाना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-kumbh-frenzy-investment-strategy-0644/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:35:16.431Z</news:publication_date>
       <news:title>Gold-Silver Ratio: क्या चांदी अब सोने से ज्यादा सस्ती हो गई है? जानें निवेश का गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-payments-regulatory-board-digital-fraud-safety-3363/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:30:39.159Z</news:publication_date>
-      <news:title>डिजिटल पेमेंट में धोखाधड़ी पर लगाम: RBI बोर्ड की नई रणनीति से सुरक्षित होगा आपका पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-pixel-times-credit-card-launch-5089/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:30:21.439Z</news:publication_date>
-      <news:title>HDFC Bank का नया PIXEL Times क्रेडिट कार्ड: मनोरंजन और रिवॉर्ड्स का मिलेगा डबल डोज</news:title>
     </news:news>
   </url>
 </urlset>
