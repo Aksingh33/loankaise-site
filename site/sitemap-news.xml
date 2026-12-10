@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-gold-price-3110/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:35:51.574Z</news:publication_date>
+      <news:title>US Fed के ब्याज दर फैसले से सोने में हलचल: क्या ₹1.30 लाख के लेवल पर खरीदें या करें इंतज़ार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/quick-heal-share-price-rally-analysis-9230/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:35:32.910Z</news:publication_date>
+      <news:title>Quick Heal Share Rally: क्या AI और साइबर हमलों के डर से रॉकेट बने क्विक हील के शेयर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/spicejet-shares-suspended-bse-trading-impact-0088/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:15:28.511Z</news:publication_date>
       <news:title>अमेरिकी फेडरल रिजर्व का बड़ा फैसला: ब्याज दरों में बढ़ोतरी से भारत पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hal-share-price-jumps-new-defence-contract-3076/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:15:19.801Z</news:publication_date>
-      <news:title>HAL के शेयर में रॉकेट जैसी तेजी, ₹650 करोड़ के नए डिफेंस कॉन्ट्रैक्ट से बना नया 52-वीक हाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-lawmakers-stock-trading-ban-bill-3317/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:10:37.125Z</news:publication_date>
-      <news:title>अमेरिकी सांसदों की स्टॉक ट्रेडिंग पर लगेगी लगाम? हाउस ने पास किया कड़ा बिल</news:title>
     </news:news>
   </url>
 </urlset>
