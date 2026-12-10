@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kotak-portfolio-rebalancing-hdfc-adani-ports-7037/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:15:40.734Z</news:publication_date>
+      <news:title>कोटक की पोर्टफोलियो रणनीति: HDFC बैंक पर घटी पकड़, इन 3 शेयरों पर बढ़ा भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-fed-interest-rate-hike-4844/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:15:20.603Z</news:publication_date>
+      <news:title>सोने की कीमतों में गिरावट: क्या अमेरिकी फेडरल रिजर्व का फैसला है इसके पीछे?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jsw-infra-stocks-above-vwap-analysis-4622/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:10:15.411Z</news:publication_date>
       <news:title>NSE Social Stock Exchange का बड़ा कमाल: 19 सामाजिक प्रोजेक्ट्स के लिए जुटाए 50 करोड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/iob-fixed-deposit-interest-rate-hike-0801/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:05:24.668Z</news:publication_date>
-      <news:title>IOB का बड़ा तोहफा: 444 दिनों की FD पर अब मिलेगा 7.70% तक का शानदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/paytm-stake-sale-saif-elevation-capital-0182/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:05:15.666Z</news:publication_date>
-      <news:title>Paytm में भारी बिकवाली: SAIF और Elevation Capital ने निकाले 2,000 करोड़ रुपये</news:title>
     </news:news>
   </url>
 </urlset>
