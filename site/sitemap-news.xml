@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-hike-after-us-fed-decision-6736/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:20:30.341Z</news:publication_date>
+      <news:title>Gold Price Hike: क्या अमेरिकी फेड के फैसले से सोने की चमक बढ़ी? जानें आज के लेटेस्ट भाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pc-jeweller-share-price-analysis-outlook-0575/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:20:16.719Z</news:publication_date>
+      <news:title>PC Jeweller Share Price: क्या गिरावट में खरीदारी का मौका है? एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-dividend-stocks-fy28-investment-strategy-6550/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:20:14.405Z</news:publication_date>
       <news:title>बेंगलुरु में बाइक टैक्सी अब होगी महंगी? जानिए नए नियमों का आप पर क्या असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-portfolio-rebalancing-hdfc-adani-ports-7037/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:15:40.734Z</news:publication_date>
-      <news:title>कोटक की पोर्टफोलियो रणनीति: HDFC बैंक पर घटी पकड़, इन 3 शेयरों पर बढ़ा भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-fed-interest-rate-hike-4844/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:15:20.603Z</news:publication_date>
-      <news:title>सोने की कीमतों में गिरावट: क्या अमेरिकी फेडरल रिजर्व का फैसला है इसके पीछे?</news:title>
     </news:news>
   </url>
 </urlset>
