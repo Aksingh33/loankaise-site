@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/atal-pension-yojana-monthly-pension-contribution-2304/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:55:56.321Z</news:publication_date>
+      <news:title>अटल पेंशन योजना: सिर्फ इतने रुपये के निवेश से पाएं 5,000 रुपये तक मासिक पेंशन</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-ipo-market-record-fundraising-2027-6084/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:55:32.177Z</news:publication_date>
+      <news:title>भारतीय आईपीओ बाजार में रिकॉर्ड तोड़ तेजी, 2027 तक ऐसा ही रहेगा जलवा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pakistan-demands-netflix-remove-indian-content-3793/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:10:43.059Z</news:publication_date>
       <news:title>RBI का नया फरमान: अब लोन लेते समय बैंक नहीं छिपा पाएंगे ब्याज दर का सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-investment-trends-december-9427/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:10:26.134Z</news:publication_date>
-      <news:title>म्यूचुअल फंड में निवेश का बदल रहा है ट्रेंड: दिसंबर से दिखेगा बड़ा बदलाव, कहां पैसा लगा रहे निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/insurance-companies-invest-gold-etfs-commodity-0859/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:05:34.473Z</news:publication_date>
-      <news:title>बीमा कंपनियों के निवेश का दायरा होगा बड़ा: गोल्ड ETFs और कमोडिटी में लगा सकेंगी पैसा</news:title>
     </news:news>
   </url>
 </urlset>
