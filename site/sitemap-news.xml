@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/veritas-finance-ipo-price-band-details-6324/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:40:49.963Z</news:publication_date>
+      <news:title>Veritas Finance IPO: ₹1,184 करोड़ के आईपीओ पर दांव लगाने का मौका, जानें प्राइस बैंड और पूरी डिटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upl-new-restructuring-plan-investor-impact-5971/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:40:30.968Z</news:publication_date>
+      <news:title>UPL के नए रिस्ट्रक्चरिंग प्लान से निवेशकों को राहत, लेकिन क्या कमाई पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-hybrid-mutual-fund-categories-compared-7607/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:55:35.910Z</news:publication_date>
       <news:title>बिना साइन किए कट रहे थे बीमा प्रीमियम? बैंक को भरना पड़ा भारी हर्जाना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bfsi-sector-mutual-fund-investment-strategy-5767/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:55:22.553Z</news:publication_date>
-      <news:title>BFSI सेक्टर में निवेश का सही समय: क्या बैंकिंग फंड्स में अभी भी है कमाई का दम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-forex-remittance-delay-consumer-court-0187/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:50:34.538Z</news:publication_date>
-      <news:title>बैंक की तकनीकी चूक से ग्राहक को हुआ नुकसान, कंज्यूमर कोर्ट ने दिलाया हर्जाना</news:title>
     </news:news>
   </url>
 </urlset>
