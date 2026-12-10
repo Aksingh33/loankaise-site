@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-forex-remittance-delay-consumer-court-0187/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:50:34.538Z</news:publication_date>
+      <news:title>बैंक की तकनीकी चूक से ग्राहक को हुआ नुकसान, कंज्यूमर कोर्ट ने दिलाया हर्जाना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/inventiva-stock-crash-mash-trial-update-8659/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:50:15.670Z</news:publication_date>
+      <news:title>Inventiva के शेयरों में 84% की ऐतिहासिक गिरावट: क्या MASH दवा का ट्रायल फेल हो गया?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-investment-strategy-2027-portfolio-allocation-5296/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:50:25.740Z</news:publication_date>
       <news:title>Vande Bharat में अब खाने की मजबूरी खत्म: IRCTC ने यात्रियों को दी &apos;Opt-Out&apos; की सुविधा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-dip-fed-rate-impact-0705/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:45:44.285Z</news:publication_date>
-      <news:title>सोने की चमक में आई गिरावट: क्या अमेरिकी फेडरल रिजर्व के फैसलों से बदला बाजार का रुख?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-gold-silver-prices-9139/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:45:34.662Z</news:publication_date>
-      <news:title>US Fed के फैसले से क्यों उछला सोना-चांदी? समझिए बाजार की हलचल का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
