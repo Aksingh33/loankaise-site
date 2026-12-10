@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796915525361-z9ia",
+    "slug": "indian-government-bonds-yield-10-year-note-auction-1921",
+    "url": "/news/indian-government-bonds-yield-10-year-note-auction-1921/",
+    "title": "सरकारी बॉन्ड बाजार में सुस्ती: नए 10-वर्षीय बॉन्ड की बिक्री से पहले सतर्क हुए ट्रेडर्स",
+    "subtitle": "शुक्रवार को होने वाले 34,000 करोड़ रुपये के नए 10-वर्षीय सरकारी बॉन्ड के ऑक्शन से पहले बॉन्ड यील्ड में हल्की बढ़त दर्ज की गई है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/indian-government-bonds-yield-10-year-note-auction-1921.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:12:05.361Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796915505286-uag4",
+    "slug": "rbi-rural-cooperative-banks-concentration-norms-9238",
+    "url": "/news/rbi-rural-cooperative-banks-concentration-norms-9238/",
+    "title": "RBI का ग्रामीण सहकारी बैंकों पर बड़ा फैसला, हाउसिंग लोन और नियमों में बदलाव",
+    "subtitle": "रिजर्व बैंक ने ग्रामीण सहकारी बैंकों (RCBs) के लिए कंसंट्रेशन रिमार्क और क्रेडिट नियमों से जुड़े फाइनल निर्देश जारी कर दिए हैं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-rural-cooperative-banks-concentration-norms-9238.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-10T15:11:45.284Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796914809005-v0bw",
     "slug": "kec-international-share-price-rally-december-2026-2695",
     "url": "/news/kec-international-share-price-rally-december-2026-2695/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795841418383-n0qw",
-    "slug": "rbi-msme-credit-flow-kolkata-meeting-2622",
-    "url": "/news/rbi-msme-credit-flow-kolkata-meeting-2622/",
-    "title": "MSME लोन को आसान बनाने की तैयारी: RBI ने बैंकों को दिया 'कोलैटरल-फ्री' क्रेडिट का मंत्र",
-    "subtitle": "RBI की हालिया बैठक में छोटे कारोबारियों के लिए आसान लोन और डिजिटल लेंडिंग को बढ़ावा देने पर बनी सहमति।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-msme-credit-flow-kolkata-meeting-2622.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T04:50:18.383Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Reserve Bank of India (RBI)"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795841168695-dcba",
-    "slug": "indian-bond-yield-oil-price-rbi-hike-3763",
-    "url": "/news/indian-bond-yield-oil-price-rbi-hike-3763/",
-    "title": "सरकारी बॉन्ड में भारी गिरावट: क्या कच्चे तेल की बढ़ती कीमतों से RBI बढ़ाएगा ब्याज दरें?",
-    "subtitle": "कच्चे तेल के दाम और अमेरिकी बॉन्ड यील्ड में उछाल से भारतीय बाजार में हलचल, जानें आपके लोन और निवेश पर क्या होगा असर।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/indian-bond-yield-oil-price-rbi-hike-3763.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T04:46:08.695Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
