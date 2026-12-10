@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-stock-giant-warning-label-0284/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:17:34.190Z</news:publication_date>
+      <news:title>Nvidia Stock Warning: क्या एनवीडिया के शेयरों में आने वाली है बड़ी गिरावट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:17:04.912Z</news:publication_date>
+      <news:title>टाटा म्यूचुअल फंड ने लॉन्च किए दो नए इंडेक्स फंड, जानिए क्या है खास</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-government-bonds-yield-10-year-note-auction-1921/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:30:31.688Z</news:publication_date>
       <news:title>क्या बाज़ार की बड़ी गिरावट का इंतज़ार करना चाहिए या अभी शुरू करें SIP?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/delhi-hc-relief-foreign-bank-tax-notice-2311/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:25:48.642Z</news:publication_date>
-      <news:title>दिल्ली हाईकोर्ट का बड़ा फैसला: विदेशी बैंक अकाउंट नोटिस पर करदाता की जीत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/glass-wall-systems-share-price-surge-q2-2761/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:20:27.810Z</news:publication_date>
-      <news:title>Glass Wall Systems Share: आईपीओ प्राइस से 65% ऊपर भागा शेयर, तिमाही नतीजों ने किया कमाल</news:title>
     </news:news>
   </url>
 </urlset>

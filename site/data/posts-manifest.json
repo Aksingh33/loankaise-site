@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796915854190-itjd",
+    "slug": "nvidia-stock-giant-warning-label-0284",
+    "url": "/news/nvidia-stock-giant-warning-label-0284/",
+    "title": "Nvidia Stock Warning: क्या एनवीडिया के शेयरों में आने वाली है बड़ी गिरावट?",
+    "subtitle": "चिपमेकर एनवीडिया ने अपने ही स्टॉक को लेकर एक बड़ा वॉर्निंग लेबल जारी किया है, जिससे निवेशकों की चिंता बढ़ गई है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nvidia-stock-giant-warning-label-0284.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:17:34.190Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796915824914-vw8m",
+    "slug": "tata-mutual-fund-nifty-energy-metal-index-funds-9328",
+    "url": "/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328/",
+    "title": "टाटा म्यूचुअल फंड ने लॉन्च किए दो नए इंडेक्स फंड, जानिए क्या है खास",
+    "subtitle": "टाटा म्यूचुअल फंड ने निवेशकों के लिए एनर्जी और मेटल सेक्टर में निवेश का नया मौका देते हुए दो नए इंडेक्स फंड पेश किए हैं।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:17:04.912Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796915525361-z9ia",
     "slug": "indian-government-bonds-yield-10-year-note-auction-1921",
     "url": "/news/indian-government-bonds-yield-10-year-note-auction-1921/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795841713959-632i",
-    "slug": "india-forex-reserves-drop-gold-losses-7875",
-    "url": "/news/india-forex-reserves-drop-gold-losses-7875/",
-    "title": "भारत के विदेशी मुद्रा भंडार में बड़ी गिरावट, गोल्ड रिजर्व घटने से खजाना हुआ खाली",
-    "subtitle": "विदेशी मुद्रा भंडार में 4.44 अरब डॉलर की कमी से क्या देश की अर्थव्यवस्था पर पड़ेगा कोई असर?",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/india-forex-reserves-drop-gold-losses-7875.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-28T04:55:13.959Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795841427728-e5ow",
-    "slug": "gold-loan-growth-women-tier-3-borrowers-3714",
-    "url": "/news/gold-loan-growth-women-tier-3-borrowers-3714/",
-    "title": "गोल्ड लोन की मांग में 60% का बड़ा उछाल: छोटे शहरों की महिलाएं बनीं नई लीडर",
-    "subtitle": "CRIF की रिपोर्ट के मुताबिक, टियर-3 शहरों और महिला उधारकर्ताओं के बीच सोने के बदले लोन लेने का चलन तेजी से बढ़ा है।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/gold-loan-growth-women-tier-3-borrowers-3714.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T04:50:27.728Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
