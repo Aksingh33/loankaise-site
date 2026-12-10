@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/adobe-stock-sinks-2027-revenue-forecast-9169/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:41:35.083Z</news:publication_date>
+      <news:title>Adobe के शेयरों में भारी गिरावट, 2027 के रेवेन्यू अनुमान ने निवेशकों को किया निराश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nse-crosses-6-lakh-crore-market-cap-9551/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:41:05.146Z</news:publication_date>
+      <news:title>NSE बना 6 लाख करोड़ का महारथी, लिस्टिंग के बाद शेयरों में 38% का बंपर उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/textile-stocks-rally-kitex-gokaldas-exports-4535/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:35:30.802Z</news:publication_date>
       <news:title>7.5% एफडी रिटर्न पर महंगाई और टैक्स की मार, क्या वाकई फायदे का सौदा है निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-share-trading-suspension-sat-appeal-7605/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:30:33.792Z</news:publication_date>
-      <news:title>SpiceJet Share Trading Suspension: SAT में स्पाइसजेट की अपील, क्या अब निवेशकों का पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/max-healthcare-share-price-target-analysis-0411/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:30:16.398Z</news:publication_date>
-      <news:title>Max Healthcare Share: क्या 1350 रुपये तक जाएगा स्टॉक? जानें नई रिपोर्ट का सच</news:title>
     </news:news>
   </url>
 </urlset>
