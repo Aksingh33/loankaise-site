@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796917920938-hapb",
+    "slug": "us-fed-rate-hike-gold-price-forecast-mcx-7114",
+    "url": "/news/us-fed-rate-hike-gold-price-forecast-mcx-7114/",
+    "title": "US Fed Rate Hike: क्या सोने की चमक फिर लौटेगी? ₹1.36 लाख तक जा सकते हैं भाव",
+    "subtitle": "यूएस फेडरल रिजर्व के ब्याज दरें बढ़ाने से घरेलू और वैश्विक बाजार में सोने के भावों पर क्या असर पड़ा है, जानें पूरी रिपोर्ट।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-rate-hike-gold-price-forecast-mcx-7114.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:52:00.938Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796917880825-z9t3",
+    "slug": "nifty-target-29000-stock-market-outlook-5581",
+    "url": "/news/nifty-target-29000-stock-market-outlook-5581/",
+    "title": "शेयर बाज़ार में बड़ा उछाल: निफ्टी पहुंचेगा 29,000 के स्तर पर, जानिए एक्सपर्ट की राय",
+    "subtitle": "कोटक नियो के श्रीकांत चौहान के मुताबिक भारतीय शेयर बाज़ार में अगले कुछ सालों में 10 से 15 प्रतिशत तक का शानदार रिटर्न मिल सकता है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-target-29000-stock-market-outlook-5581.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-10T15:51:20.824Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796917599408-qn7l",
     "slug": "sebi-proposes-new-esg-rating-framework-5449",
     "url": "/news/sebi-proposes-new-esg-rating-framework-5449/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795843815348-lojg",
-    "slug": "bank-reward-points-fraud-consumer-court-verdict-9200",
-    "url": "/news/bank-reward-points-fraud-consumer-court-verdict-9200/",
-    "title": "रिवॉर्ड पॉइंट्स के लालच में कटे 72,500 रुपये, बैंक को देना पड़ा भारी हर्जाना",
-    "subtitle": "एक गलत लिंक पर क्लिक करना महिला को पड़ा महंगा, लेकिन कंज्यूमर कोर्ट ने बैंक को लगाई फटकार और दिलाया पूरा मुआवजा।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-reward-points-fraud-consumer-court-verdict-9200.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T05:30:15.348Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795843532381-frri",
-    "slug": "south-korea-stock-market-crash-anchor-emotional-6523",
-    "url": "/news/south-korea-stock-market-crash-anchor-emotional-6523/",
-    "title": "शेयर बाजार की गिरावट से लाइव टीवी पर रो पड़ीं एंकर, निवेशकों के दर्द को बयां कर वायरल हुआ वीडियो",
-    "subtitle": "दक्षिण कोरियाई शेयर बाजार में आई भारी गिरावट का असर आम निवेशकों से लेकर टीवी स्क्रीन तक दिखने लगा है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/south-korea-stock-market-crash-anchor-emotional-6523.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T05:25:32.381Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
     ],
     "isLegacyGuide": false
   },
