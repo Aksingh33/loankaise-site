@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/navneet-education-stock-buy-target-price-7978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:26:04.540Z</news:publication_date>
+      <news:title>Navneet Education Share: क्या ₹182 का टारगेट हासिल कर पाएगा यह स्टॉक? जानें एक्सपर्ट की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mint-money-festival-2026-investment-tips-5232/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:12:05.361Z</news:publication_date>
       <news:title>सरकारी बॉन्ड बाजार में सुस्ती: नए 10-वर्षीय बॉन्ड की बिक्री से पहले सतर्क हुए ट्रेडर्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-rural-cooperative-banks-concentration-norms-9238/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:11:45.284Z</news:publication_date>
-      <news:title>RBI का ग्रामीण सहकारी बैंकों पर बड़ा फैसला, हाउसिंग लोन और नियमों में बदलाव</news:title>
     </news:news>
   </url>
 </urlset>
