@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indigo-shares-rally-spicejet-crisis-impact-2831/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:40:56.177Z</news:publication_date>
+      <news:title>IndiGo के शेयरों में क्यों दिख रही है तेजी? स्पाइसजेट संकट और एयरबस ऑर्डर का असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hpl-electric-power-share-price-surge-analysis-6386/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:40:42.372Z</news:publication_date>
+      <news:title>HPL Electric &amp; Power में 4 दिनों में 38% की तूफानी तेजी: क्या यह रैली टिकेगी या अब मुनाफावसूली का समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oyo-ipo-subscription-analysis-details-9343/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:57:46.806Z</news:publication_date>
       <news:title>म्यूचुअल फंड निवेशकों के लिए बड़े बदलाव: SIP पर क्यों मिल रहा है कम रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/december-15-advance-tax-deadline-rules-1720/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:57:26.945Z</news:publication_date>
-      <news:title>एडवांस टैक्स भुगतान की 15 दिसंबर डेडलाइन: चूकने पर लगेगा भारी जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-gold-price-forecast-mcx-7114/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:52:00.938Z</news:publication_date>
-      <news:title>US Fed Rate Hike: क्या सोने की चमक फिर लौटेगी? ₹1.36 लाख तक जा सकते हैं भाव</news:title>
     </news:news>
   </url>
 </urlset>
