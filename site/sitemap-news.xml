@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/donald-trump-fed-interest-rate-hike-impact-2775/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:55:36.950Z</news:publication_date>
+      <news:title>US Fed Rate Hike: डोनाल्ड ट्रंप का फेड पर बड़ा हमला, बाजार में गिरावट के लिए जिम्मेदार ठहराया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epfo-non-compliance-alert-response-portal-9472/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:55:24.609Z</news:publication_date>
+      <news:title>PF जमा करने में हुई देरी तो अब नहीं होगी परेशानी, EPFO का नया पोर्टल लॉन्च</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oyo-oravel-stays-ipo-subscription-details-6985/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:36:43.690Z</news:publication_date>
       <news:title>चाangi एयरपोर्ट पर बड़ा साइबर हमला, 17 लाख यात्रियों का पासपोर्ट डेटा चोरी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/motilal-oswal-wealth-creation-study-psu-stocks-7767/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:36:03.753Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार में बड़ा बदलाव: PSU शेयरों ने बनाई रिकॉर्ड संपत्ति, मोतीलाल ओसवाल की रिपोर्ट में खुलासा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gauri-khan-torii-restaurant-fda-action-7896/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:31:32.109Z</news:publication_date>
-      <news:title>गौरी खान के रेस्टोरेंट टोरी पर FDA की कार्रवाई, फूड सेफ्टी में मिली बड़ी खामियां</news:title>
     </news:news>
   </url>
 </urlset>
