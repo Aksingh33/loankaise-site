@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ppf-sukanya-samriddhi-data-sharing-cbd-dea-4792/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:30:28.348Z</news:publication_date>
+      <news:title>PPF और सुकन्या समृद्धि योजना के निवेशकों की बढ़ेगी निगरानी? सरकार ने लिया बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-holidays-december-2026-list-9064/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:30:14.569Z</news:publication_date>
+      <news:title>बैंक में जरूरी काम है? दिसंबर में 17 दिन बंद रहेंगे बैंक, चेक करें छुट्टियों की लिस्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/milestone-gears-ipo-subscription-allotment-date-9278/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T10:30:41.169Z</news:publication_date>
       <news:title>इक्विटी म्यूचुअल फंड और गोल्ड में कहां लगाएं पैसा, एक्सपर्ट्स की क्या है राय?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/eurozone-bond-yields-us-treasury-decline-4393/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:20:38.274Z</news:publication_date>
-      <news:title>अमेरिकी ट्रेजरी यील्ड में गिरावट का असर, यूरो जोन बॉन्ड यील्ड में आई नरमी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/small-finance-banks-vs-public-sector-banks-fd-rates-2180/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:15:59.261Z</news:publication_date>
-      <news:title>स्मॉल फाइनेंस बैंक दे रहे हैं एफडी पर 8.25% तक रिटर्न, जानिए सरकारी बैंकों से कितना है अंतर</news:title>
     </news:news>
   </url>
 </urlset>
