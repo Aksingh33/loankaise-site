@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/reliance-sbi-life-stocks-technical-weakness-0816/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:05:43.974Z</news:publication_date>
+      <news:title>Reliance और SBI Life समेत 5 दिग्गज शेयरों में बड़ी गिरावट, क्या है 200-DMA का संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-holiday-december-11-status-check-8590/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:05:35.449Z</news:publication_date>
+      <news:title>11 दिसंबर को क्या बैंक बंद रहेंगे? घर से निकलने से पहले जानें बैंक की छुट्टियों का पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-recession-risk-bill-ackman-fed-warning-0462/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:37:52.860Z</news:publication_date>
       <news:title>UK वीज़ा बैन: नाइजेल फराज ने एरिट्रिया के बाद पाकिस्तान पर प्रतिबंध लगाने की उठाई मांग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/scss-vs-icici-senior-citizen-fd-returns-0255/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:36:05.734Z</news:publication_date>
-      <news:title>रिटायर्ड लोगों के लिए SCSS बनाम ICICI बैंक सीनियर सिटीजन FD: ₹10 लाख से ₹30 लाख तक कहां मिलेगा सबसे ज्यादा ब्याज?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/share-market-nifty-fall-profit-booking-levels-2180/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:33:16.000Z</news:publication_date>
-      <news:title>शेयर बाज़ार में जोरदार गिरावट: Nifty में मुनाफावसूली जारी, आगे क्या होगी चाल?</news:title>
     </news:news>
   </url>
 </urlset>

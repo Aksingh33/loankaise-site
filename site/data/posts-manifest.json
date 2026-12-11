@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1796961943974-l4zi",
+    "slug": "reliance-sbi-life-stocks-technical-weakness-0816",
+    "url": "/news/reliance-sbi-life-stocks-technical-weakness-0816/",
+    "title": "Reliance और SBI Life समेत 5 दिग्गज शेयरों में बड़ी गिरावट, क्या है 200-DMA का संकेत?",
+    "subtitle": "शेयर बाजार में तकनीकी कमजोरी के बीच इन 5 बड़े शेयरों का अपने 200-दिवसीय मूविंग एवरेज के नीचे बंद होना निवेशकों के लिए चिंता का सबब बन सकता है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/reliance-sbi-life-stocks-technical-weakness-0816.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-11T04:05:43.974Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1796961935451-3ri9",
+    "slug": "bank-holiday-december-11-status-check-8590",
+    "url": "/news/bank-holiday-december-11-status-check-8590/",
+    "title": "11 दिसंबर को क्या बैंक बंद रहेंगे? घर से निकलने से पहले जानें बैंक की छुट्टियों का पूरा गणित",
+    "subtitle": "अगर आपको कल बैंक में कोई जरूरी काम निपटाना है, तो घर से निकलने से पहले यह जान लेना बेहद जरूरी है कि क्या आपके शहर में बैंक खुले हैं या नहीं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-holiday-december-11-status-check-8590.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-11T04:05:35.449Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Goodreturns Finance & Gold"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1796961647323-8eav",
     "slug": "us-recession-risk-bill-ackman-fed-warning-0462",
     "url": "/news/us-recession-risk-bill-ackman-fed-warning-0462/",
@@ -26976,42 +27012,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795851925358-ki8i",
-    "slug": "trading-debt-trap-case-study-0533",
-    "url": "/news/trading-debt-trap-case-study-0533/",
-    "title": "शेयर बाजार में ट्रेडिंग का जुनून: 23 साल के युवा पर 68 लाख का कर्ज और 1.8 लाख की EMI",
-    "subtitle": "मुनाफे के लालच में कैसे एक युवा कर्ज के दलदल में फंस गया, जानिए इस केस स्टडी से सबक।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/trading-debt-trap-case-study-0533.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-28T07:45:25.358Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795851916387-7nbb",
-    "slug": "share-market-live-updates-today-8339",
-    "url": "/news/share-market-live-updates-today-8339/",
-    "title": "शेयर बाजार में आज की हलचल: निवेश से पहले जानें मार्केट के लेटेस्ट अपडेट्स",
-    "subtitle": "बाजार के उतार-चढ़ाव और ग्लोबल संकेतों के बीच आज निवेशकों को किन बातों का रखना है ध्यान, जानिए पूरी रिपोर्ट।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/share-market-live-updates-today-8339.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T07:45:16.387Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },
