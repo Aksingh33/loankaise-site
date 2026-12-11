@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/agrum-foods-ipo-fund-raise-plans-1959/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:45:57.566Z</news:publication_date>
+      <news:title>Agrum Foods IPO: पंजाब की इस एग्री-टेक कंपनी का शेयर बाजार में आने का प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-market-outlook-december-trends-0063/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:45:35.630Z</news:publication_date>
+      <news:title>शेयर बाज़ार का साप्ताहिक हाल: क्या 26,000 का आंकड़ा पार कर पाएगा निफ्टी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/forward-deployed-engineer-ai-job-demand-4416/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T03:55:22.464Z</news:publication_date>
       <news:title>वर्ष 2027 में कर्ज का महा-विस्फोट: क्या निवेशकों के लिए बढ़ जाएगी रिस्क?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/whatsapp-telegram-sim-binding-rules-update-5534/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:50:32.132Z</news:publication_date>
-      <news:title>WhatsApp और Telegram यूज़र्स के लिए बड़ी राहत, सरकार ने सिम बाइंडिंग नियमों में दी ढील</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/canara-robeco-infrastructure-fund-sip-returns-9456/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:50:20.619Z</news:publication_date>
-      <news:title>13 साल में 16 लाख का निवेश कैसे बना 59 लाख? इंफ्रास्ट्रक्चर फंड का कमाल</news:title>
     </news:news>
   </url>
 </urlset>
