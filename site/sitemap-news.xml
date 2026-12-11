@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/defence-stocks-to-buy-hal-bel-growth-potential-3583/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:15:33.588Z</news:publication_date>
+      <news:title>डिफेंस शेयरों में बहार: HAL और BEL समेत इन 4 स्टॉक्स में 42% तक की कमाई का मौका</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/alchemy-capital-new-aif-fund-launch-0012/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:15:17.785Z</news:publication_date>
+      <news:title>Alchemy Capital का नया दांव: स्मॉल और मिड-कैप शेयरों में निवेश का बड़ा मौका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/navin-fluorine-stock-split-details-8702/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:15:21.354Z</news:publication_date>
       <news:title>Debt Mutual Fund: 2027 में बढ़ती ब्याज दरों के बीच कैसे सुरक्षित रखें अपना निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/delhi-excise-policy-liquor-stocks-outlook-3933/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:05:27.533Z</news:publication_date>
-      <news:title>दिल्ली की नई एक्साइज पॉलिसी से इन 3 शराब कंपनियों की चमकेगी किस्मत, जानिए क्या है जेफरीज का अनुमान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-overseas-federal-bank-fd-rates-hike-2309/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:05:17.703Z</news:publication_date>
-      <news:title>FD में निवेश करने वालों की बल्ले-बल्ले: इन दो प्रमुख बैंकों ने बढ़ाई ब्याज दरें</news:title>
     </news:news>
   </url>
 </urlset>
