@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tata-elxsi-stock-analysis-growth-outlook-6907/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:15:40.261Z</news:publication_date>
+      <news:title>Tata Elxsi के शेयरों में 23% की गिरावट: क्या अगले 5 साल में होगी वापसी या जोखिम बरकरार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-dollar-surge-global-market-impact-5469/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:15:30.707Z</news:publication_date>
+      <news:title>डॉलर की रिकॉर्ड मजबूती से क्यों सहम गए ग्लोबल मार्केट? निवेशकों के लिए क्या हैं संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-fall-fed-rate-hike-3837/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:51:44.553Z</news:publication_date>
       <news:title>अमेरिकी शेयर बाज़ार में क्यों मचा हड़कंप? एनवीडिया की चेतावनी और फेडरल रिजर्व के रुख से डरे निवेशक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hmpl-shares-nhai-toll-contract-tamil-nadu-3276/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:50:30.375Z</news:publication_date>
-      <news:title>₹14 के इस पेनी स्टॉक को मिला 132 करोड़ का NHAI टोल कॉन्ट्रैक्ट, शेयरों में तूफानी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-etf-record-inflows-november-3267/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:48:47.684Z</news:publication_date>
-      <news:title>नवंबर में गोल्ड और सिल्वर ETF में आया रिकॉर्ड ₹18,355 करोड़ का निवेश</news:title>
     </news:news>
   </url>
 </urlset>
