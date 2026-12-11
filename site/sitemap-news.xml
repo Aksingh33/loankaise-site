@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/oyo-ipo-subscription-analysis-details-9343/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:35:45.265Z</news:publication_date>
+      <news:title>OYO IPO: क्या 13 रुपये के शेयर में लगाना चाहिए दांव? जानिए पहले दिन का हाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-drop-today-latest-rates-5733/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:35:22.171Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी गिरावट: 24 कैरेट गोल्ड हुआ सस्ता, चेक करें आज के रेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/atomberg-technologies-ipo-analysis-subscription-5926/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:52:00.938Z</news:publication_date>
       <news:title>US Fed Rate Hike: क्या सोने की चमक फिर लौटेगी? ₹1.36 लाख तक जा सकते हैं भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-target-29000-stock-market-outlook-5581/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:51:20.824Z</news:publication_date>
-      <news:title>शेयर बाज़ार में बड़ा उछाल: निफ्टी पहुंचेगा 29,000 के स्तर पर, जानिए एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-proposes-new-esg-rating-framework-5449/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:46:39.408Z</news:publication_date>
-      <news:title>SEBI का बड़ा कदम: ESG रेटिंग नियमों को आसान बनाने का प्रस्ताव, घटेगी एंट्री की बाधाएं</news:title>
     </news:news>
   </url>
 </urlset>
