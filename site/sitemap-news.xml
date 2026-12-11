@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/delhi-betting-racket-busted-police-raid-6047/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:30:30.364Z</news:publication_date>
+      <news:title>दिल्ली में सट्टेबाजी का बड़ा रैकेट भंडाफोड़: पुलिस ने 21 लोगों को पकड़ा, बरामद हुआ लाखों का कैश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vedanta-iron-steel-subsidiaries-merger-shareholders-4102/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:30:19.574Z</news:publication_date>
+      <news:title>Vedanta Iron and Steel का बड़ा ऐलान: तीन कंपनियों के विलय से निवेशकों को क्या मिलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/8th-pay-commission-government-salary-hike-impact-2130/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:55:59.265Z</news:publication_date>
       <news:title>8वें वेतन आयोग से क्या भारत में बढ़ेगी महंगाई? जानिए ICRA रिपोर्ट की खास बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bonds-rally-treasury-yields-4683/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:51:19.087Z</news:publication_date>
-      <news:title>US ट्रेजरी रैली का असर: भारतीय सरकारी बॉन्ड में तेजी, 10-سالہ यील्ड में गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-market-resilience-ai-financing-fii-7108/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:50:25.007Z</news:publication_date>
-      <news:title>एशियाई बाज़ारों में AI फाइनेंसिंग की हलचल के बीच भारतीय शेयर बाज़ार क्यों रहा मज़बूत?</news:title>
     </news:news>
   </url>
 </urlset>
