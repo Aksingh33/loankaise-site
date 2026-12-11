@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-new-guidelines-bank-complaint-resolution-9575/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:35:35.794Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: अब बैंक को 30 दिन में सुलझाना होगा आपकी शिकायत, जानें नए नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-clarifies-viral-currency-notes-rumors-8359/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:35:24.972Z</news:publication_date>
+      <news:title>क्या 10, 100 और 500 के नए नोटों पर छपेंगे स्वतंत्रता सेनानी? RBI ने दी सफाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-nasdaq-6406/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T03:40:40.376Z</news:publication_date>
       <news:title>गोल्ड लोन की बढ़ती चमक क्या फीकी पड़ रही है? छोटे कर्जदारों के लिए बढ़ सकती हैं मुश्किलें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/navneet-education-stock-buy-target-price-7978/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:26:04.540Z</news:publication_date>
-      <news:title>Navneet Education Share: क्या ₹182 का टारगेट हासिल कर पाएगा यह स्टॉक? जानें एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mint-money-festival-2026-investment-tips-5232/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:20:38.853Z</news:publication_date>
-      <news:title>Mint Money Festival 2026: दिग्गज फंड मैनेजरों ने शेयर बाजार निवेश के खोले राज</news:title>
     </news:news>
   </url>
 </urlset>

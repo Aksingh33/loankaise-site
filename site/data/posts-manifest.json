@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797006935794-lsml",
+    "slug": "rbi-new-guidelines-bank-complaint-resolution-9575",
+    "url": "/news/rbi-new-guidelines-bank-complaint-resolution-9575/",
+    "title": "RBI का बड़ा कदम: अब बैंक को 30 दिन में सुलझाना होगा आपकी शिकायत, जानें नए नियम",
+    "subtitle": "भारतीय रिज़र्व बैंक की नई गाइडलाइंस से बैंकिंग सेवाओं में पारदर्शिता बढ़ेगी और ग्राहकों की सुनवाई आसान होगी।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-new-guidelines-bank-complaint-resolution-9575.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-11T16:35:35.794Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797006924972-rvlk",
+    "slug": "rbi-clarifies-viral-currency-notes-rumors-8359",
+    "url": "/news/rbi-clarifies-viral-currency-notes-rumors-8359/",
+    "title": "क्या 10, 100 और 500 के नए नोटों पर छपेंगे स्वतंत्रता सेनानी? RBI ने दी सफाई",
+    "subtitle": "सोशल मीडिया पर वायरल हो रहे दावों की सच्चाई जानें, क्या वाकई भारतीय मुद्रा का स्वरूप बदलने वाला है?",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-clarifies-viral-currency-notes-rumors-8359.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-11T16:35:24.972Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Goodreturns Finance & Gold"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797006683132-70zz",
     "slug": "wall-street-ai-stocks-rally-nasdaq-6406",
     "url": "/news/wall-street-ai-stocks-rally-nasdaq-6406/",
@@ -26977,42 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795866315664-qtpv",
-    "slug": "ssb-man-investment-fraud-ed-raids-0354",
-    "url": "/news/ssb-man-investment-fraud-ed-raids-0354/",
-    "title": "SSB के पूर्व जवान का 'सेफ इन्वेस्टमेंट प्लान' बना निवेशकों के लिए मुसीबत, 70 करोड़ की धोखाधड़ी पर ED की बड़ी कार्रवाई",
-    "subtitle": "रिटायर्ड और सर्विंग SSB जवानों को ठगने वाले गिरोह पर प्रवर्तन निदेशालय (ED) ने कसा शिकंजा, जानिए क्या है पूरा मामला।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/ssb-man-investment-fraud-ed-raids-0354.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-28T11:45:15.662Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795866048510-hugy",
-    "slug": "bpcl-1-27-lakh-crore-refinery-project-andhra-4274",
-    "url": "/news/bpcl-1-27-lakh-crore-refinery-project-andhra-4274/",
-    "title": "BPCL का बड़ा दांव: आंध्र प्रदेश में 1.27 लाख करोड़ से बनेगा मेगा रिफाइनरी प्रोजेक्ट",
-    "subtitle": "भारत की दिग्गज ऑयल मार्केटिंग कंपनी बीपीसीएल अब पेट्रोकेमिकल सेक्टर में अपनी पकड़ मजबूत करने की तैयारी में है, जिसका असर शेयरधारकों पर दिख सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/bpcl-1-27-lakh-crore-refinery-project-andhra-4274.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T11:40:48.510Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
