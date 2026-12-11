@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797008132874-99a0",
+    "slug": "bank-credit-growth-outpaces-deposits-impact-3909",
+    "url": "/news/bank-credit-growth-outpaces-deposits-impact-3909/",
+    "title": "बैंकों में लोन की मांग में भारी उछाल, डिपॉजिट से कहीं आगे निकली क्रेडिट ग्रोथ",
+    "subtitle": "देश के बैंकिंग सिस्टम में क्रेडिट-डिपॉजिट का अंतर बढ़ा, जानिए आपकी जेब और निवेश पर इसका क्या असर होगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-credit-growth-outpaces-deposits-impact-3909.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-11T16:55:32.870Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797008117705-4ku5",
+    "slug": "us-market-ai-chip-recovery-update-9752",
+    "url": "/news/us-market-ai-chip-recovery-update-9752/",
+    "title": "अमेरिकी बाज़ार में AI शेयरों की वापसी: क्या निवेशकों के लिए फिर खुले मौके?",
+    "subtitle": "चिप सेक्टर में रिकवरी और ब्याज दरों की अनिश्चितता के बीच अमेरिकी बाज़ार की नई चाल को समझें।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-market-ai-chip-recovery-update-9752.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-11T16:55:17.704Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797007838482-le3r",
     "slug": "gold-etf-sip-investment-trends-2026-4215",
     "url": "/news/gold-etf-sip-investment-trends-2026-4215/",
@@ -26977,42 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795869050277-dpqt",
-    "slug": "gold-loan-lenders-collateral-pressure-5054",
-    "url": "/news/gold-loan-lenders-collateral-pressure-5054/",
-    "title": "गोल्ड लोन देने वाले बैंकों और NBFC पर क्यों बढ़ा दबाव? जानिए बड़ी वजह",
-    "subtitle": "पीले धातु की कीमतों में गिरावट आने से गोल्ड लोन पोर्टफोलियो पर कोलैटरल का दबाव गहराने लगा है।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/gold-loan-lenders-collateral-pressure-5054.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T12:30:50.276Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795868729003-065f",
-    "slug": "hdfc-bank-upi-sms-alert-rule-change-4652",
-    "url": "/news/hdfc-bank-upi-sms-alert-rule-change-4652/",
-    "title": "UPI ट्रांजेक्शन करने वालों के लिए बड़ा बदलाव: 1 जनवरी से HDFC बैंक के इन ग्राहकों को नहीं आएगा SMS",
-    "subtitle": "अगर आप भी 500 रुपये से कम का UPI पेमेंट करते हैं, तो HDFC बैंक के इस नए नियम को जान लेना आपके लिए ज़रूरी है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/hdfc-bank-upi-sms-alert-rule-change-4652.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-28T12:25:29.003Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },

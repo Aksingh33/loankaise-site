@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-credit-growth-outpaces-deposits-impact-3909/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:55:32.870Z</news:publication_date>
+      <news:title>बैंकों में लोन की मांग में भारी उछाल, डिपॉजिट से कहीं आगे निकली क्रेडिट ग्रोथ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-ai-chip-recovery-update-9752/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:55:17.704Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में AI शेयरों की वापसी: क्या निवेशकों के लिए फिर खुले मौके?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-etf-sip-investment-trends-2026-4215/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T04:05:35.449Z</news:publication_date>
       <news:title>11 दिसंबर को क्या बैंक बंद रहेंगे? घर से निकलने से पहले जानें बैंक की छुट्टियों का पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-recession-risk-bill-ackman-fed-warning-0462/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:00:47.321Z</news:publication_date>
-      <news:title>क्या अमेरिका में मंदी का खतरा फिर गहराया? बिल एकमैन की चेतावनी ने बढ़ाई चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mazagon-dock-share-price-correction-analysis-6500/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:00:24.993Z</news:publication_date>
-      <news:title>Mazagon Dock: क्या 4609% की शानदार रैली के बाद अब डिफेंस शेयर में है खतरे की घंटी?</news:title>
     </news:news>
   </url>
 </urlset>
