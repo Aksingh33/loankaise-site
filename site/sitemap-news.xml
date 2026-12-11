@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cupid-limited-share-price-growth-analysis-4715/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:35:38.113Z</news:publication_date>
+      <news:title>Cupid Limited: 5 साल में 21,000% रिटर्न देने वाला शेयर, क्या अभी भी है पैसा कमाने का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-h1b-visa-wage-rule-impact-indian-it-5097/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:35:19.697Z</news:publication_date>
+      <news:title>US H-1B Visa: नए वेज नियमों का TCS, Infosys और Wipro पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ppf-sukanya-samriddhi-data-sharing-cbd-dea-4792/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:40:32.318Z</news:publication_date>
       <news:title>हेल्थ इंश्योरेंस प्रीमियम में भारी बढ़ोतरी? पॉलिसी पोर्ट करने से पहले जान लें 5 ज़रूरी बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/home-loan-prepayment-vs-sip-investment-guide-3579/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:40:11.020Z</news:publication_date>
-      <news:title>होम लोन प्रीपेमेंट करें या एसआईपी में निवेश? ₹5 लाख के बोनस पर समझें गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/equity-mutual-funds-vs-gold-investment-strategy-3337/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:30:41.169Z</news:publication_date>
-      <news:title>इक्विटी म्यूचुअल फंड और गोल्ड में कहां लगाएं पैसा, एक्सपर्ट्स की क्या है राय?</news:title>
     </news:news>
   </url>
 </urlset>
