@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sip-vs-ppf-investment-returns-comparison-2917/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:27.427Z</news:publication_date>
+      <news:title>SIP बनाम PPF: सालाना 1 लाख के निवेश से 15 साल में कौन बनाएगा ज्यादा पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tata-sons-ipo-rbi-listing-controversy-explained-9656/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:16.387Z</news:publication_date>
+      <news:title>Tata Sons IPO: क्या टाटा संस की लिस्टिंग वाकई किसी दबाव में हो रही है? समझिए पूरा विवाद</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-credit-growth-outpaces-deposits-impact-3909/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T04:10:21.539Z</news:publication_date>
       <news:title>सोने की कीमतों में बड़ी गिरावट: क्या अब खरीदारी का सही मौका है? जानें ताजा भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reliance-sbi-life-stocks-technical-weakness-0816/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:05:43.974Z</news:publication_date>
-      <news:title>Reliance और SBI Life समेत 5 दिग्गज शेयरों में बड़ी गिरावट, क्या है 200-DMA का संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holiday-december-11-status-check-8590/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:05:35.449Z</news:publication_date>
-      <news:title>11 दिसंबर को क्या बैंक बंद रहेंगे? घर से निकलने से पहले जानें बैंक की छुट्टियों का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
