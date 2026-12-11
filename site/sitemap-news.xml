@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-stock-crash-ai-market-analysis-8228/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:55:37.930Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में 48% की भारी गिरावट: क्या AI सेक्टर का बुलबुला फूट रहा है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/global-debt-market-outlook-2027-1486/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:55:22.464Z</news:publication_date>
+      <news:title>वर्ष 2027 में कर्ज का महा-विस्फोट: क्या निवेशकों के लिए बढ़ जाएगी रिस्क?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/whatsapp-telegram-sim-binding-rules-update-5534/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:26:09.734Z</news:publication_date>
       <news:title>गोल्ड लोन संकट: 5.6 करोड़ परिवारों पर लटकी तलवार, RBI से बड़ी राहत की मांग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-proposes-standalone-rules-esg-rating-providers-3629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:25:39.803Z</news:publication_date>
-      <news:title>ESG रेटिंग्स के लिए SEBI का बड़ा कदम, नए नियमों से कंपनियों को मिलेगी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/equity-mutual-fund-inflows-fall-november-9137/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:22:34.114Z</news:publication_date>
-      <news:title>नवंबर में इक्विटी म्यूचुअल फंड इनफ्लो 79% लुढ़का, 3.5 साल के निचले स्तर पर</news:title>
     </news:news>
   </url>
 </urlset>
