@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-government-salary-hike-impact-2130/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:25:27.621Z</news:publication_date>
+      <news:title>8th Pay Commission: सरकारी कर्मचारियों की सैलरी में कितना होगा इजाफा? सरकार पर पड़ेगा लाखों करोड़ का बोझ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/spicejet-share-trading-suspension-investor-impact-1170/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:25:17.383Z</news:publication_date>
+      <news:title>SpiceJet के शेयर ट्रेडिंग पर BSE की रोक: 4.3 लाख निवेशकों के लिए अब आगे क्या?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pm-vbry-epfo-incentive-lock-in-rules-3547/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:50:25.007Z</news:publication_date>
       <news:title>एशियाई बाज़ारों में AI फाइनेंसिंग की हलचल के बीच भारतीय शेयर बाज़ार क्यों रहा मज़बूत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-investment-strategy-tips-5854/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:45:49.591Z</news:publication_date>
-      <news:title>शेयर बाजार की गिरावट में घबराकर पैसा निकालना पड़ सकता है भारी, क्या है सही रणनीति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-listing-tmc-transformers-travelstack-integris-analysis-4286/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:45:40.201Z</news:publication_date>
-      <news:title>IPO Listing Day: TMC Transformers ने मचाया धमाल, Travelstack Tech ने किया निराश</news:title>
     </news:news>
   </url>
 </urlset>
