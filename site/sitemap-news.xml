@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fda-action-gauri-khan-torri-restaurant-controversy-0211/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:25:37.451Z</news:publication_date>
+      <news:title>गौरी खान के रेस्टोरेंट पर FDA की कार्रवाई: क्या सेलिब्रिटी टारगेट बन रहे हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-performing-ipo-stocks-2026-returns-7295/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:25:23.835Z</news:publication_date>
+      <news:title>2026 के IPO धमाके: इन 5 स्टॉक्स ने निवेशकों को मालामाल कर दिया 465% तक रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-50-26000-resistance-market-outlook-7114/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T03:15:40.261Z</news:publication_date>
       <news:title>Tata Elxsi के शेयरों में 23% की गिरावट: क्या अगले 5 साल में होगी वापसी या जोखिम बरकरार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-surge-global-market-impact-5469/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:15:30.707Z</news:publication_date>
-      <news:title>डॉलर की रिकॉर्ड मजबूती से क्यों सहम गए ग्लोबल मार्केट? निवेशकों के लिए क्या हैं संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-fed-rate-hike-3837/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:11:08.421Z</news:publication_date>
-      <news:title>Fed के कड़े रुख से सोना-चांदी में बड़ी गिरावट: क्या अभी निवेश करना सही है?</news:title>
     </news:news>
   </url>
 </urlset>
