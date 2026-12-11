@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/forward-deployed-engineer-ai-job-demand-4416/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:40:28.961Z</news:publication_date>
+      <news:title>AI की दुनिया में सबसे डिमांडिंग जॉब: फॉरवर्ड डिप्लॉयड इंजीनियर्स की सैलरी जानकर दंग रह जाएंगे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/geminid-meteor-shower-december-sky-events-1033/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:40:16.496Z</news:publication_date>
+      <news:title>दिसंबर 2026 में आसमान में दिखेगा अद्भुत नज़ारा, जेमिनिड्स उल्कापिंड की बारिश का लुत्फ उठाएं</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-guidelines-bank-complaint-resolution-9575/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T03:50:20.619Z</news:publication_date>
       <news:title>13 साल में 16 लाख का निवेश कैसे बना 59 लाख? इंफ्रास्ट्रक्चर फंड का कमाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-crash-impact-investors-4784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:40:48.417Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाजार में हाहाकार: 2.3 ट्रिलियन डॉलर डूबे, क्या भारतीय निवेशकों को डरना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-market-slowdown-impact-borrowers-3418/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:40:40.376Z</news:publication_date>
-      <news:title>गोल्ड लोन की बढ़ती चमक क्या फीकी पड़ रही है? छोटे कर्जदारों के लिए बढ़ सकती हैं मुश्किलें</news:title>
     </news:news>
   </url>
 </urlset>
