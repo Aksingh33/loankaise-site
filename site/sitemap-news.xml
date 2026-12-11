@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/oyo-oravel-stays-ipo-subscription-details-6985/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:51:00.897Z</news:publication_date>
+      <news:title>OYO का IPO हुआ ओपन: 13 रुपये के शेयर पर दांव लगाने से पहले जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-drop-fed-rate-hike-impact-2480/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:50:27.643Z</news:publication_date>
+      <news:title>सोने की चमक क्यों हुई फीकी? फेडरल रिजर्व के फैसलों का भारतीय बाजार पर क्या असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dixon-technologies-stock-outlook-smartphone-demand-0444/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:31:32.109Z</news:publication_date>
       <news:title>गौरी खान के रेस्टोरेंट टोरी पर FDA की कार्रवाई, फूड सेफ्टी में मिली बड़ी खामियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-etf-inflow-november-amfi-data-3098/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:31:08.907Z</news:publication_date>
-      <news:title>शेयर बाजार से निवेशकों का मोह भंग, नवंबर में गोल्ड और सिल्वर ईटीएफ में आया बंपर पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/specialised-investment-funds-assets-growth-2026-6183/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:26:19.846Z</news:publication_date>
-      <news:title>स्पेशलाइज्ड इन्वेस्टमेंट फंड्स (SIFs) में तेजी: एसेट बेस पहुंचा ₹42,670 करोड़</news:title>
     </news:news>
   </url>
 </urlset>
