@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/delhi-excise-policy-liquor-stocks-outlook-3933/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:05:27.533Z</news:publication_date>
+      <news:title>दिल्ली की नई एक्साइज पॉलिसी से इन 3 शराब कंपनियों की चमकेगी किस्मत, जानिए क्या है जेफरीज का अनुमान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-overseas-federal-bank-fd-rates-hike-2309/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:05:17.703Z</news:publication_date>
+      <news:title>FD में निवेश करने वालों की बल्ले-बल्ले: इन दो प्रमुख बैंकों ने बढ़ाई ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/government-stock-auction-results-update-4995/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T02:55:36.950Z</news:publication_date>
       <news:title>US Fed Rate Hike: डोनाल्ड ट्रंप का फेड पर बड़ा हमला, बाजार में गिरावट के लिए जिम्मेदार ठहराया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-non-compliance-alert-response-portal-9472/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:55:24.609Z</news:publication_date>
-      <news:title>PF जमा करने में हुई देरी तो अब नहीं होगी परेशानी, EPFO का नया पोर्टल लॉन्च</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-oravel-stays-ipo-subscription-details-6985/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:51:00.897Z</news:publication_date>
-      <news:title>OYO का IPO हुआ ओपन: 13 रुपये के शेयर पर दांव लगाने से पहले जानें पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
