@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/dixon-technologies-stock-outlook-smartphone-demand-0444/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:46:07.747Z</news:publication_date>
+      <news:title>Dixon Technologies पर क्यों घटी ब्रोकरेज की उम्मीदें? क्या स्मार्टफोन सेक्टर की सुस्ती से निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-stock-market-today-corporate-news-1461/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:45:31.248Z</news:publication_date>
+      <news:title>शेयर बाजार में आज सुस्ती के आसार: Adani Green और AU Small Finance Bank पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cupid-limited-share-price-growth-analysis-4715/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:26:19.846Z</news:publication_date>
       <news:title>स्पेशलाइज्ड इन्वेस्टमेंट फंड्स (SIFs) में तेजी: एसेट बेस पहुंचा ₹42,670 करोड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-online-fraud-bank-liability-refund-6014/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:25:51.476Z</news:publication_date>
-      <news:title>ऑनलाइन या UPI फ्रॉड में डूबे पैसे? जानिए कब बैंक को देने होंगे पूरे पैसे वापस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-premium-hike-portability-guide-8425/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:40:32.318Z</news:publication_date>
-      <news:title>हेल्थ इंश्योरेंस प्रीमियम में भारी बढ़ोतरी? पॉलिसी पोर्ट करने से पहले जान लें 5 ज़रूरी बातें</news:title>
     </news:news>
   </url>
 </urlset>
