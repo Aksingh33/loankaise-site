@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-government-bonds-market-update-0523/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:15:25.446Z</news:publication_date>
+      <news:title>भारतीय सरकारी बॉन्ड में लौटी रौनक: कच्चे तेल की कीमतों में गिरावट से निवेशकों को मिली राहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-forex-reserves-decline-rbi-update-8938/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:15:16.475Z</news:publication_date>
+      <news:title>भारत का विदेशी मुद्रा भंडार लगातार दूसरे हफ्ते घटा, 700 अरब डॉलर के स्तर से नीचे फिसला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-5-stocks-hit-52-week-high-8958/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:40:42.372Z</news:publication_date>
       <news:title>HPL Electric &amp; Power में 4 दिनों में 38% की तूफानी तेजी: क्या यह रैली टिकेगी या अब मुनाफावसूली का समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-ipo-subscription-analysis-details-9343/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:35:45.265Z</news:publication_date>
-      <news:title>OYO IPO: क्या 13 रुपये के शेयर में लगाना चाहिए दांव? जानिए पहले दिन का हाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-drop-today-latest-rates-5733/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:35:22.171Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: 24 कैरेट गोल्ड हुआ सस्ता, चेक करें आज के रेट</news:title>
     </news:news>
   </url>
 </urlset>

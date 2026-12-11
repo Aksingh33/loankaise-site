@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797009325446-uqx3",
+    "slug": "indian-government-bonds-market-update-0523",
+    "url": "/news/indian-government-bonds-market-update-0523/",
+    "title": "भारतीय सरकारी बॉन्ड में लौटी रौनक: कच्चे तेल की कीमतों में गिरावट से निवेशकों को मिली राहत",
+    "subtitle": "पिछले तीन हफ्तों की सुस्ती के बाद भारतीय सरकारी बॉन्ड में तेजी, जानें इसका आपके निवेश पर क्या असर होगा।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/indian-government-bonds-market-update-0523.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-11T17:15:25.446Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797009316475-a7pt",
+    "slug": "india-forex-reserves-decline-rbi-update-8938",
+    "url": "/news/india-forex-reserves-decline-rbi-update-8938/",
+    "title": "भारत का विदेशी मुद्रा भंडार लगातार दूसरे हफ्ते घटा, 700 अरब डॉलर के स्तर से नीचे फिसला",
+    "subtitle": "RBI के ताजा आंकड़ों ने बाजार में हलचल बढ़ाई, जानें क्या है विदेशी मुद्रा भंडार में गिरावट की असली वजह।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/india-forex-reserves-decline-rbi-update-8938.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-11T17:15:16.475Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797009023352-g28r",
     "slug": "top-5-stocks-hit-52-week-high-8958",
     "url": "/news/top-5-stocks-hit-52-week-high-8958/",
@@ -26977,42 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795872040030-n2ej",
-    "slug": "us-fed-interest-rate-hike-impact-india-6462",
-    "url": "/news/us-fed-interest-rate-hike-impact-india-6462/",
-    "title": "US Fed की बदलती चाल: क्या फिर बढ़ने वाली हैं ब्याज दरें? भारतीय बाज़ार पर असर",
-    "subtitle": "अमेरिकी फेडरल रिजर्व के हालिया रुख से दुनिया भर के निवेशकों की चिंताएं बढ़ गई हैं, जानें इसका भारतीय अर्थव्यवस्था पर क्या प्रभाव पड़ेगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-fed-interest-rate-hike-impact-india-6462.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-28T13:20:40.030Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795872022730-hdsg",
-    "slug": "epfo-amnesty-scheme-2026-pf-trust-regularization-8338",
-    "url": "/news/epfo-amnesty-scheme-2026-pf-trust-regularization-8338/",
-    "title": "EPFO Amnesty Scheme 2026: पीएफ ट्रस्ट के नियमों में चूक हुई तो अब सुधारें, 28 दिसंबर है आखिरी मौका",
-    "subtitle": "अगर आपकी कंपनी का पीएफ ट्रस्ट बिना सरकारी छूट के चल रहा है, तो EPFO की इस नई स्कीम से कानूनी कार्रवाई से बच सकते हैं।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/epfo-amnesty-scheme-2026-pf-trust-regularization-8338.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-28T13:20:22.729Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
