@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/government-stock-auction-results-update-4995/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:02:19.486Z</news:publication_date>
+      <news:title>सरकार ने जारी किए नए सरकारी बॉन्ड, निवेशकों के लिए क्या है खास?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/kwality-wall-go-zero-acquisition-news-9308/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:01:25.723Z</news:publication_date>
+      <news:title>Kwality Wall के शेयरों में 6% की उछाल: क्या &apos;Go Zero&apos; को खरीदने की तैयारी में है कंपनी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-stocks-to-buy-motilal-oswal-recommendation-1529/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T02:51:00.897Z</news:publication_date>
       <news:title>OYO का IPO हुआ ओपन: 13 रुपये के शेयर पर दांव लगाने से पहले जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-drop-fed-rate-hike-impact-2480/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:50:27.643Z</news:publication_date>
-      <news:title>सोने की चमक क्यों हुई फीकी? फेडरल रिजर्व के फैसलों का भारतीय बाजार पर क्या असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dixon-technologies-stock-outlook-smartphone-demand-0444/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T02:46:07.747Z</news:publication_date>
-      <news:title>Dixon Technologies पर क्यों घटी ब्रोकरेज की उम्मीदें? क्या स्मार्टफोन सेक्टर की सुस्ती से निवेशकों को डरना चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
