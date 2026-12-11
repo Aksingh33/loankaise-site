@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-slips-below-46000-ai-fears-3454/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:06:37.365Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में बड़ी गिरावट: बिटकॉइन फिसला 46,000 डॉलर के नीचे, AI और यूएस फेड का डर हावी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-crash-titan-kalyan-jewellery-stocks-2177/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:05:57.694Z</news:publication_date>
+      <news:title>सोना-चांदी में भारी गिरावट से टाइटन और कल्याण ज्वैलर्स के शेयरों में भूचाल, क्या करें निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/carborundum-universal-infineon-semiconductor-deal-1443/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T16:45:58.512Z</news:publication_date>
       <news:title>पटेल इंजीनियरिंग शेयर पर ICICI Direct बुलिश, मिला 80 रुपये का टार्गेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-sons-rbi-listing-plan-update-0336/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:35:57.167Z</news:publication_date>
-      <news:title>टाटा संस का बड़ा कदम: RBI के नियमों पर सहमति, शेयर बाजार में लिस्टिंग को लेकर आया नया अपडेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-corpus-monthly-pension-calculator-5230/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:26:08.858Z</news:publication_date>
-      <news:title>EPF कॉर्पस से हर महीने होगी तगड़ी कमाई, जानिए 25 लाख से 1 करोड़ पर कितनी पेंशन?</news:title>
     </news:news>
   </url>
 </urlset>
