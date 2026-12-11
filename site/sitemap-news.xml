@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-crash-impact-investors-4784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:40:48.417Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाजार में हाहाकार: 2.3 ट्रिलियन डॉलर डूबे, क्या भारतीय निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-market-slowdown-impact-borrowers-3418/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:40:40.376Z</news:publication_date>
+      <news:title>गोल्ड लोन की बढ़ती चमक क्या फीकी पड़ रही है? छोटे कर्जदारों के लिए बढ़ सकती हैं मुश्किलें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/navneet-education-stock-buy-target-price-7978/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T15:17:34.190Z</news:publication_date>
       <news:title>Nvidia Stock Warning: क्या एनवीडिया के शेयरों में आने वाली है बड़ी गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:17:04.912Z</news:publication_date>
-      <news:title>टाटा म्यूचुअल फंड ने लॉन्च किए दो नए इंडेक्स फंड, जानिए क्या है खास</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bonds-yield-10-year-note-auction-1921/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:12:05.361Z</news:publication_date>
-      <news:title>सरकारी बॉन्ड बाजार में सुस्ती: नए 10-वर्षीय बॉन्ड की बिक्री से पहले सतर्क हुए ट्रेडर्स</news:title>
     </news:news>
   </url>
 </urlset>
