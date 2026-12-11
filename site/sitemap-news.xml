@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-investment-strategy-tips-5854/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:45:49.591Z</news:publication_date>
+      <news:title>शेयर बाजार की गिरावट में घबराकर पैसा निकालना पड़ सकता है भारी, क्या है सही रणनीति?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ipo-listing-tmc-transformers-travelstack-integris-analysis-4286/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:45:40.201Z</news:publication_date>
+      <news:title>IPO Listing Day: TMC Transformers ने मचाया धमाल, Travelstack Tech ने किया निराश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indigo-shares-rally-spicejet-crisis-impact-2831/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T16:03:09.692Z</news:publication_date>
       <news:title>सरकारी बैंकों की भारी डॉलर लिवाली से रुपया फिसला, RBI के दखल पर टिकी निगाहें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-crash-fed-rate-inflation-3902/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:02:09.153Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाज़ार में भूचाल: फेडरल रिजर्व के रुख और महंगाई से डव जोन्स 450 अंक टूटा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-sip-trends-returns-analysis-3000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:57:46.806Z</news:publication_date>
-      <news:title>म्यूचुअल फंड निवेशकों के लिए बड़े बदलाव: SIP पर क्यों मिल रहा है कम रिटर्न?</news:title>
     </news:news>
   </url>
 </urlset>
