@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-5-stocks-hit-52-week-high-8958/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:10:23.352Z</news:publication_date>
+      <news:title>शेयर बाजार में रौनक: ये 5 दिग्गज कंपनियां पहुंचीं 52-हफ्तों के शिखर पर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-guidelines-bank-complaint-redressal-9018/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:10:15.228Z</news:publication_date>
+      <news:title>RBI का नया फरमान: बैंक शिकायतों के निपटारे में अब होगी सख्ती, ग्राहकों को मिलेगी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-2027-investment-strategy-9191/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:35:22.171Z</news:publication_date>
       <news:title>सोने की कीमतों में बड़ी गिरावट: 24 कैरेट गोल्ड हुआ सस्ता, चेक करें आज के रेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/atomberg-technologies-ipo-analysis-subscription-5926/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:15:54.911Z</news:publication_date>
-      <news:title>Atomberg Technologies IPO: पंखों की दुनिया बदलने वाली कंपनी का मार्केट में धमाका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sensex-nifty-market-update-it-metal-stocks-0577/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:15:21.425Z</news:publication_date>
-      <news:title>शेयर बाजार में फिर दिखी सुस्ती: सेंसेक्स और निफ्टी पर दबाव, IT और मेटल शेयरों ने बढ़ाई चिंता</news:title>
     </news:news>
   </url>
 </urlset>
