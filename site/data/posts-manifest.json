@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797092428802-fkdn",
+    "slug": "hdfc-bank-duplicate-transaction-alert-update-4537",
+    "url": "/news/hdfc-bank-duplicate-transaction-alert-update-4537/",
+    "title": "HDFC Bank के ग्राहकों को मिले डुप्लीकेट ट्रांजेक्शन अलर्ट, क्या आपका पैसा सुरक्षित है?",
+    "subtitle": "अगर आपको भी बैंक से पुराने लेनदेन के बार-बार नोटिफिकेशन मिल रहे हैं, तो घबराएं नहीं, बैंक ने दी सफाई।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/hdfc-bank-duplicate-transaction-alert-update-4537.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-12T16:20:28.801Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797092419490-w3ft",
+    "slug": "ipo-stocks-recovery-multibagger-returns-1629",
+    "url": "/news/ipo-stocks-recovery-multibagger-returns-1629/",
+    "title": "IPO के बाद सुस्त पड़े ये 4 स्टॉक्स अब भर रहे हैं उड़ान, निवेशकों को मिला 187% तक का बंपर रिटर्न",
+    "subtitle": "शेयर बाजार में कमजोर शुरुआत के बावजूद इन कंपनियों ने निवेशकों की झोली भर दी है, जानिए क्या है इन शेयरों का हाल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/ipo-stocks-recovery-multibagger-returns-1629.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-12T16:20:19.490Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797092126151-zimw",
     "slug": "top-dividend-paying-stocks-india-2026-2321",
     "url": "/news/top-dividend-paying-stocks-india-2026-2321/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795949124690-cvxq",
-    "slug": "gold-price-outlook-fed-meeting-impact-0668",
-    "url": "/news/gold-price-outlook-fed-meeting-impact-0668/",
-    "title": "सोने की कीमतों में बड़ी हलचल: क्या फेड की बैठक के बाद और गिरेगा भाव या आएगी नई तेजी?",
-    "subtitle": "नवंबर में सोने के उतार-चढ़ाव के बाद अब निवेशकों की नजरें अमेरिकी फेडरल रिजर्व के आगामी फैसलों पर टिकी हैं।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-outlook-fed-meeting-impact-0668.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-29T10:45:24.690Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795949114602-cmea",
-    "slug": "axis-bank-wrong-credit-card-linking-case-9238",
-    "url": "/news/axis-bank-wrong-credit-card-linking-case-9238/",
-    "title": "Axis Bank को लगा बड़ा झटका: गलत क्रेडिट कार्ड लिंक करने पर भरना होगा हर्जाना",
-    "subtitle": "गाजियाबाद के एक ग्राहक के खाते को बैंक ने बिना वजह फ्रीज कर दिया था, अब कंज्यूमर कमीशन ने सुनाया फैसला।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/axis-bank-wrong-credit-card-linking-case-9238.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-29T10:45:14.602Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

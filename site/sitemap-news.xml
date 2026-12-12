@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-alert-update-4537/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:20:28.801Z</news:publication_date>
+      <news:title>HDFC Bank के ग्राहकों को मिले डुप्लीकेट ट्रांजेक्शन अलर्ट, क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ipo-stocks-recovery-multibagger-returns-1629/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:20:19.490Z</news:publication_date>
+      <news:title>IPO के बाद सुस्त पड़े ये 4 स्टॉक्स अब भर रहे हैं उड़ान, निवेशकों को मिला 187% तक का बंपर रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-dividend-paying-stocks-india-2026-2321/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T18:15:17.785Z</news:publication_date>
       <news:title>Alchemy Capital का नया दांव: स्मॉल और मिड-कैप शेयरों में निवेश का बड़ा मौका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/navin-fluorine-stock-split-details-8702/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:10:22.559Z</news:publication_date>
-      <news:title>Navin Fluorine Stock Split: निवेशकों के लिए बड़ा ऐलान, जानिए क्या होगा शेयर पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/silver-price-crash-market-outlook-2026-9262/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:10:14.768Z</news:publication_date>
-      <news:title>चांदी में भारी गिरावट: क्या 1981 के बाद यह साल साबित होगा सबसे बुरा? जानें पूरी सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
