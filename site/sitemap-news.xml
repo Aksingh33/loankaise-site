@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/european-markets-stoxx-600-weekly-decline-9600/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:35:43.937Z</news:publication_date>
+      <news:title>यूरोपीय बाजारों में बड़ी गिरावट: स्टॉक्स 600 इंडेक्स दो हफ्ते के निचले स्तर पर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-vs-bitcoin-investment-outlook-2026-8736/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:35:35.354Z</news:publication_date>
+      <news:title>Gold vs Bitcoin: क्या सोने में निवेश का सही समय आ गया है? जेफरीज की बड़ी रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wall-street-earnings-oracle-micron-outlook-4757/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:30:36.821Z</news:publication_date>
       <news:title>क्रेडिट कार्ड के भारी-भरकम ब्याज से हैं परेशान? EMI में बदलकर बचाएं अपनी मेहनत की कमाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fda-action-gauri-khan-torri-restaurant-controversy-0211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:25:37.451Z</news:publication_date>
-      <news:title>गौरी खान के रेस्टोरेंट पर FDA की कार्रवाई: क्या सेलिब्रिटी टारगेट बन रहे हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-performing-ipo-stocks-2026-returns-7295/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:25:23.835Z</news:publication_date>
-      <news:title>2026 के IPO धमाके: इन 5 स्टॉक्स ने निवेशकों को मालामाल कर दिया 465% तक रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
