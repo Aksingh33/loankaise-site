@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wall-street-earnings-oracle-micron-outlook-4757/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:30:40.859Z</news:publication_date>
+      <news:title>Wall Street की मायूसी के बीच Oracle और Micron के नतीजों पर टिकी निवेशकों की नज़रें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-performing-assets-2026-investments-7947/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:30:29.119Z</news:publication_date>
+      <news:title>2026 में निवेश का गणित: स्मॉल-कैप ने मारी बाजी, सोना-चांदी क्यों हुए फुस्स?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/credit-card-travel-benefits-holiday-savings-8049/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:25:23.835Z</news:publication_date>
       <news:title>2026 के IPO धमाके: इन 5 स्टॉक्स ने निवेशकों को मालामाल कर दिया 465% तक रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-26000-resistance-market-outlook-7114/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:20:30.857Z</news:publication_date>
-      <news:title>Nifty 26,000 का स्तर पार करने में क्यों जूझ रहा है? जानिए क्या कहते हैं एक्सपर्ट्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irfc-gets-maharatna-status-stock-impact-6499/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:20:21.790Z</news:publication_date>
-      <news:title>IRFC को मिला &apos;महारत्न&apos; का दर्जा: रेलवे की इस सरकारी कंपनी के लिए क्या बदलेगा?</news:title>
     </news:news>
   </url>
 </urlset>
