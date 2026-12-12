@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-loan-nbfc-risk-moodys-report-9282/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:50:49.086Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों की बढ़ सकती है मुश्किलें? गिरते सोने के दाम और NBFCs पर Moody’s की चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/new-age-stocks-ipo-performance-analysis-1132/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:50:32.630Z</news:publication_date>
+      <news:title>IPO के बाद की हकीकत: Zomato से Paytm तक, किन न्यू-एज शेयरों ने बनाया पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/avengers-doomsday-sip-investment-strategy-7023/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:45:14.959Z</news:publication_date>
       <news:title>48 साल पुरानी पेंशन की गलती: एयरफोर्स वेटरन को मिली बड़ी जीत, अब बढ़ेगी पेंशन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-visa-wage-rule-february-2027-impact-0623/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:40:25.262Z</news:publication_date>
-      <news:title>US Visa Wage Rule: 9 फरवरी 2027 से बदलेंगे नियम, H-1B और EB-2 आवेदकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-government-shutdown-threat-market-impact-9885/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:40:16.164Z</news:publication_date>
-      <news:title>US Government Shutdown का खतरा टला? जानिए वैश्विक बाजारों पर इसका क्या असर होगा</news:title>
     </news:news>
   </url>
 </urlset>
