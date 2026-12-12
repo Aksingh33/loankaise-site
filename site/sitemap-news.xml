@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/november-inflation-cpi-data-impact-2809/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:30:26.170Z</news:publication_date>
+      <news:title>नवंबर की महंगाई ने बढ़ाई चिंता: गैस हुई सस्ती, लेकिन खाने-पीने की चीजों के दाम बेकाबू</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/yes-bank-crisis-tamal-bandyopadhyay-book-2326/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:30:17.206Z</news:publication_date>
+      <news:title>यस बैंक का वो &apos;डार्क सीक्रेट&apos; जो तमल बंद्योपाध्याय की नई किताब में हुआ बेनकाब</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-uk-fintech-ai-strategic-partnership-7638/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:30:28.230Z</news:publication_date>
       <news:title>बैंक पेंशनर्स के लिए बड़ी जीत: सुप्रीम कोर्ट ने RBI फॉर्मूले से पेंशन अपडेट करने का दिया आदेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/small-cap-mutual-fund-performance-analysis-8112/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:25:43.222Z</news:publication_date>
-      <news:title>Small Cap Fund: क्या बड़े फंड साइज के मुकाबले छोटे फंड दे रहे हैं बेहतर रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-outlook-sbi-research-report-3114/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:25:29.011Z</news:publication_date>
-      <news:title>RBI Repo Rate: क्या इस वित्त वर्ष अब नहीं बढ़ेंगी दरें? SBI रिसर्च ने जारी किया नया आउटलुक</news:title>
     </news:news>
   </url>
 </urlset>
