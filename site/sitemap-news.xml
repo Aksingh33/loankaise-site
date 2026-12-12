@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fed-rate-hike-impact-ai-stocks-market-0761/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:55:34.818Z</news:publication_date>
+      <news:title>AI शेयरों में निवेश करने वालों के लिए बड़ा झटका? फेड रेट हाइक ने बढ़ाई निवेशकों की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-gold-crypto-sip-performance-2026-6789/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:55:26.067Z</news:publication_date>
+      <news:title>2026 में निवेश का हाल: Nifty, गोल्ड या क्रिप्टो, SIP के लिए सबसे सुरक्षित विकल्प कौन सा रहा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-banking-sector-bear-market-crash-1734/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T04:55:16.103Z</news:publication_date>
       <news:title>साउथ इंडिया में सोने की कीमतों में बड़ी गिरावट: आज चेक करें अपने शहर का भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/smart-investment-strategy-for-75-lakh-retirement-corpus-2664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:50:48.689Z</news:publication_date>
-      <news:title>रिटायरमेंट के 75 लाख को कैसे करें निवेश? सुरक्षित मंथली इनकम के लिए अपनाएं यह स्मार्ट स्ट्रेटजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-default-auction-risk-alert-0065/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:50:37.970Z</news:publication_date>
-      <news:title>गोल्ड लोन डिफॉल्ट: क्या अब आपकी गिरवी रखी ज्वेलरी भी नीलाम हो सकती है?</news:title>
     </news:news>
   </url>
 </urlset>
