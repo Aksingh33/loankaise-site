@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-dsib-list-sbi-hdfc-icici-impact-1443/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:20:25.018Z</news:publication_date>
+      <news:title>SBI, HDFC और ICICI बैंक फिर बने D-SIBs: क्या है RBI का ये खास &apos;Too Big to Fail&apos; टैग?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-draft-digital-payment-security-0402/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:20:15.797Z</news:publication_date>
+      <news:title>डिजिटल पेमेंट में अब ग्राहकों की चलेगी मर्जी: RBI का नया ड्राफ्ट, फ्रॉड पर लगाम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-securitisation-transactions-amendment-directions-2026-7641/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:05:50.002Z</news:publication_date>
       <news:title>Augmont Buyback: फिजिकल सिल्वर कॉइन पर &apos;लाइफटाइम गारंटी&apos; का क्या है सच?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-trading-strategy-fed-inflation-data-9910/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:05:26.604Z</news:publication_date>
-      <news:title>गोल्ड ट्रेडिंग की रिस्की चाल: 5 मिनट के ट्रेड से ट्रेडर ने कमाए 88,000 रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bse-500-stocks-winning-streak-december-5889/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:00:53.774Z</news:publication_date>
-      <news:title>शेयर बाजार में चमक रहे ये 7 स्टॉक्स: लगातार 5 दिनों से दे रहे शानदार रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
