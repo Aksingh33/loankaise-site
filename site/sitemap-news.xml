@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-securitisation-transactions-amendment-directions-2026-7641/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:10:33.175Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: बैंकों और NBFCs के लिए सिक्युरिटाइजेशन नियमों में हुआ बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/income-tax-act-2025-document-checklist-9647/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:10:15.774Z</news:publication_date>
+      <news:title>Income-tax Act 2025: टैक्स फाइलिंग के लिए अब ये दस्तावेज संभालना है अनिवार्य</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-crash-loan-auction-risk-3545/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:00:53.774Z</news:publication_date>
       <news:title>शेयर बाजार में चमक रहे ये 7 स्टॉक्स: लगातार 5 दिनों से दे रहे शानदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-repo-rate-outlook-sbi-research-1541/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:00:38.650Z</news:publication_date>
-      <news:title>RBI Repo Rate पर SBI की बड़ी भविष्यवाणी: क्या अब EMI में मिलेगी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/chris-wood-gold-bitcoin-india-market-outlook-7264/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:57:49.697Z</news:publication_date>
-      <news:title>क्रिस वुड का बड़ा दांव: बिटकॉइन में बॉटम आउट के संकेत, भारत पर क्यों है भरोसा?</news:title>
     </news:news>
   </url>
 </urlset>
