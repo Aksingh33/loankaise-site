@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bse-500-stocks-winning-streak-december-5889/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:00:53.774Z</news:publication_date>
+      <news:title>शेयर बाजार में चमक रहे ये 7 स्टॉक्स: लगातार 5 दिनों से दे रहे शानदार रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-outlook-sbi-research-1541/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:00:38.650Z</news:publication_date>
+      <news:title>RBI Repo Rate पर SBI की बड़ी भविष्यवाणी: क्या अब EMI में मिलेगी राहत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/chris-wood-gold-bitcoin-india-market-outlook-7264/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:55:15.156Z</news:publication_date>
       <news:title>DeepSeek IPO: क्या 250 अरब डॉलर की वैल्यूएशन के साथ इतिहास रचेगी यह चीनी AI कंपनी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/office-vs-personal-health-insurance-guide-6664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:50:35.234Z</news:publication_date>
-      <news:title>ऑफिस की हेल्थ इंश्योरेंस पॉलिसी काफी है या अलग से कवर लेना ज़रूरी? समझें सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fed-reserve-market-warning-2027-outlook-1284/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:50:22.106Z</news:publication_date>
-      <news:title>साल 2027 में शेयर बाजार में आ सकता है बड़ा भूचाल? फेड रिजर्व की नई चेतावनी से निवेशक सहमे</news:title>
     </news:news>
   </url>
 </urlset>
