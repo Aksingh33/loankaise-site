@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-crash-loan-auction-risk-3545/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:18.840Z</news:publication_date>
+      <news:title>सोने के दाम गिरने से बढ़ी मुसीबत: कहीं आपकी गिरवी ज्वेलरी भी तो नहीं होगी नीलाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/share-market-today-sensex-nifty-update-1692/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:57:49.697Z</news:publication_date>
       <news:title>क्रिस वुड का बड़ा दांव: बिटकॉइन में बॉटम आउट के संकेत, भारत पर क्यों है भरोसा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-direct-top-9-stock-picks-nifty-outlook-3863/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:57:27.666Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी तेजी की तैयारी! ICICI Direct ने चुने ये 9 दमदार स्टॉक्स</news:title>
     </news:news>
   </url>
 </urlset>
