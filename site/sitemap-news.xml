@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-rebound-fed-rate-hike-impact-7589/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:40:34.129Z</news:publication_date>
+      <news:title>सोने की कीमतों में रिकवरी: क्या फेडरल रिजर्व के फैसलों के बाद अब खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sail-ofs-retail-investor-response-analysis-2095/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:40:20.076Z</news:publication_date>
+      <news:title>SAIL OFS का सुस्त रिस्पॉन्स: रिटेल निवेशकों ने क्यों दिखाई दूरी, सरकारी दांव का क्या हुआ?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/european-markets-stoxx-600-weekly-decline-9600/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:35:24.972Z</news:publication_date>
       <news:title>क्या 10, 100 और 500 के नए नोटों पर छपेंगे स्वतंत्रता सेनानी? RBI ने दी सफाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-nasdaq-6406/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:31:23.130Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट में AI शेयरों की वापसी से तेजी, नैस्डैक और डॉव जोन्स में उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/convert-credit-card-outstanding-to-emi-6601/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:30:36.821Z</news:publication_date>
-      <news:title>क्रेडिट कार्ड के भारी-भरकम ब्याज से हैं परेशान? EMI में बदलकर बचाएं अपनी मेहनत की कमाई</news:title>
     </news:news>
   </url>
 </urlset>
