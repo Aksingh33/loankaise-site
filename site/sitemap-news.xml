@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-update-reliance-adani-deal-8135/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:45:36.156Z</news:publication_date>
+      <news:title>शेयर बाजार में उतार-चढ़ाव: सेंसेक्स-निफ्टी की सुस्त चाल और रिलायंस-अडानी की बड़ी डील</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/government-plans-gst-tax-administration-overhaul-9899/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:45:22.407Z</news:publication_date>
+      <news:title>GST लागू करने के लिए टैक्स सिस्टम में बड़े बदलाव की तैयारी, CBEC का होगा कायापलट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sip-investment-negative-returns-strategy-8787/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:45:20.302Z</news:publication_date>
       <news:title>म्यूचुअल फंड के वो 5 &apos;छुपे रुस्तम&apos; शेयर, जिन्होंने निवेशकों को दिया बंपर रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/keralam-gramin-bank-upi-failed-transaction-case-3955/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:40:37.749Z</news:publication_date>
-      <news:title>UPI फेल ट्रांजैक्शन पर केरलम ग्रामीण बैंक को लगा झटका, ग्राहक को मिलेंगे 75,000 रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-10-consistent-wealth-creator-stocks-4405/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:40:21.635Z</news:publication_date>
-      <news:title>शेयर बाजार के 10 सुपरस्टॉक्स: जिन्होंने 5 साल में निवेशकों को किया मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
