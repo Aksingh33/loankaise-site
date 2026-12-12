@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/share-market-today-sensex-nifty-update-1692/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:55:25.241Z</news:publication_date>
+      <news:title>शेयर बाजार में आज की हलचल: Sensex और Nifty की चाल पर निवेशकों की पैनी नजर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/automation-risk-india-jobs-world-bank-1087/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:55:16.896Z</news:publication_date>
+      <news:title>क्या ऑटोमेशन छीन लेगा 69% नौकरियां? वर्ल्ड बैंक की रिपोर्ट ने बढ़ाई चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/endurance-technologies-ipo-analysis-investment-guide-8495/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:57:27.666Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी तेजी की तैयारी! ICICI Direct ने चुने ये 9 दमदार स्टॉक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-nbfc-risk-moodys-report-9282/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:50:49.086Z</news:publication_date>
-      <news:title>गोल्ड लोन लेने वालों की बढ़ सकती है मुश्किलें? गिरते सोने के दाम और NBFCs पर Moody’s की चेतावनी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/new-age-stocks-ipo-performance-analysis-1132/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:50:32.630Z</news:publication_date>
-      <news:title>IPO के बाद की हकीकत: Zomato से Paytm तक, किन न्यू-एज शेयरों ने बनाया पैसा?</news:title>
     </news:news>
   </url>
 </urlset>
