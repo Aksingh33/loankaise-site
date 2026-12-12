@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shriram-finance-mufg-stake-r-thyagarajan-9903/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:20:23.476Z</news:publication_date>
+      <news:title>Shriram Finance में हिस्सेदारी बढ़ाने को लेकर क्या है आर त्यागराजन का रुख?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/health-insurance-claim-rejection-reasons-tips-9481/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:20:15.692Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्ट होने से हैं परेशान? जानिए किन गलतियों से अटकता है आपका पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-forex-reserves-data-analysis-5462/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:20:26.157Z</news:publication_date>
       <news:title>निवेशकों का भारी आत्मविश्वास या जोखिम भरा भ्रम? WEF की रिपोर्ट ने खोली पोल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-loan-default-risk-0605/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:13:34.128Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में गिरावट से लोन धारकों की बढ़ी टेंशन, क्या आपकी ज्वेलरी है खतरे में?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lohia-corp-share-target-motilal-oswal-0818/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:13:13.185Z</news:publication_date>
-      <news:title>Lohia Corp Share: क्या 56% का मुनाफा दे सकता है यह टेक्सटाइल स्टॉक? जानें टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
