@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-uk-fintech-ai-strategic-partnership-7638/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:25:20.813Z</news:publication_date>
+      <news:title>भारत-यूके की नई फिनटेक और एआई पार्टनरशिप: क्या भारतीय स्टार्टअप्स की बल्ले-बल्ले?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-reserve-impact-on-stock-market-9225/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:25:13.653Z</news:publication_date>
+      <news:title>अमेरिकी फेड रिजर्व के फैसलों ने कैसे हिलाया शेयर बाजार? निवेशकों के लिए सबक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shriram-finance-mufg-stake-r-thyagarajan-9903/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:25:29.011Z</news:publication_date>
       <news:title>RBI Repo Rate: क्या इस वित्त वर्ष अब नहीं बढ़ेंगी दरें? SBI रिसर्च ने जारी किया नया आउटलुक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-sms-glitch-2374/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:20:38.606Z</news:publication_date>
-      <news:title>HDFC Bank के पुराने ट्रांजैक्शन मैसेज से मची खलबली, क्या आपका पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-investors-financial-literacy-wef-report-6574/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:20:26.157Z</news:publication_date>
-      <news:title>निवेशकों का भारी आत्मविश्वास या जोखिम भरा भ्रम? WEF की रिपोर्ट ने खोली पोल</news:title>
     </news:news>
   </url>
 </urlset>
