@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bajaj-finance-fd-interest-rate-hike-6950/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:10:45.509Z</news:publication_date>
+      <news:title>Bajaj Finance FD: सीनियर सिटीजन्स को अब 8.60% तक का ब्याज, जानिए नए रेट्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-crash-investment-strategy-2026-6183/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:10:32.506Z</news:publication_date>
+      <news:title>सोने में 31% की बड़ी गिरावट: क्या पीली धातु में निवेश करना अब भी सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/augmont-silver-coin-buyback-policy-truth-3997/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T18:05:18.044Z</news:publication_date>
       <news:title>Nvidia की भारी बिकवाली से वॉल स्ट्रीट में मचा हड़कंप, निवेशकों के डूबे 1.9 ट्रिलियन डॉलर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indians-travel-spending-maldives-tourism-trends-4162/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:00:42.184Z</news:publication_date>
-      <news:title>मालदीव की सैर के लिए भारतीय खर्च कर रहे लाखों, बुकिंग ट्रेंड्स में आया बड़ा बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strength-crude-oil-impact-8929/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:00:19.104Z</news:publication_date>
-      <news:title>रुपये में आई मजबूती: क्रूड ऑयल की कीमतों में गिरावट और विदेशी निवेश से मिली बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>
