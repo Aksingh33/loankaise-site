@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/smart-investment-strategy-for-75-lakh-retirement-corpus-2664/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:50:48.689Z</news:publication_date>
+      <news:title>रिटायरमेंट के 75 लाख को कैसे करें निवेश? सुरक्षित मंथली इनकम के लिए अपनाएं यह स्मार्ट स्ट्रेटजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-default-auction-risk-alert-0065/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:50:37.970Z</news:publication_date>
+      <news:title>गोल्ड लोन डिफॉल्ट: क्या अब आपकी गिरवी रखी ज्वेलरी भी नीलाम हो सकती है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-market-crash-impact-on-indian-investors-0874/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:45:35.630Z</news:publication_date>
       <news:title>शेयर बाज़ार का साप्ताहिक हाल: क्या 26,000 का आंकड़ा पार कर पाएगा निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/forward-deployed-engineer-ai-job-demand-4416/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:40:28.961Z</news:publication_date>
-      <news:title>AI की दुनिया में सबसे डिमांडिंग जॉब: फॉरवर्ड डिप्लॉयड इंजीनियर्स की सैलरी जानकर दंग रह जाएंगे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/geminid-meteor-shower-december-sky-events-1033/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:40:16.496Z</news:publication_date>
-      <news:title>दिसंबर 2026 में आसमान में दिखेगा अद्भुत नज़ारा, जेमिनिड्स उल्कापिंड की बारिश का लुत्फ उठाएं</news:title>
     </news:news>
   </url>
 </urlset>
