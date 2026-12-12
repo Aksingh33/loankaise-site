@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797089143224-g35v",
+    "slug": "small-cap-mutual-fund-performance-analysis-8112",
+    "url": "/news/small-cap-mutual-fund-performance-analysis-8112/",
+    "title": "Small Cap Fund: क्या बड़े फंड साइज के मुकाबले छोटे फंड दे रहे हैं बेहतर रिटर्न?",
+    "subtitle": "बाजार की अस्थिरता के बीच निवेशकों की पसंद बने स्मॉल कैप फंड्स, जानें टॉप 4 स्कीम का प्रदर्शन और पोर्टफोलियो का हाल।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/small-cap-mutual-fund-performance-analysis-8112.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-12T15:25:43.222Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797089129011-8qoi",
+    "slug": "rbi-repo-rate-outlook-sbi-research-report-3114",
+    "url": "/news/rbi-repo-rate-outlook-sbi-research-report-3114/",
+    "title": "RBI Repo Rate: क्या इस वित्त वर्ष अब नहीं बढ़ेंगी दरें? SBI रिसर्च ने जारी किया नया आउटलुक",
+    "subtitle": "SBI रिसर्च की रिपोर्ट के अनुसार, महंगाई और वैश्विक हालातों के बीच RBI अपनी मौजूदा पॉलिसी पर कायम रह सकता है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-repo-rate-outlook-sbi-research-report-3114.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-12T15:25:29.011Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797088838609-rplb",
     "slug": "hdfc-bank-duplicate-transaction-sms-glitch-2374",
     "url": "/news/hdfc-bank-duplicate-transaction-sms-glitch-2374/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795929019085-sox0",
-    "slug": "binance-expands-into-traditional-stock-trading-3586",
-    "url": "/news/binance-expands-into-traditional-stock-trading-3586/",
-    "title": "Binance का बड़ा दांव: अब क्रिप्टो एक्सचेंज पर खरीद सकेंगे हांगकांग के 1000 से ज्यादा स्टॉक्स",
-    "subtitle": "दुनिया का सबसे बड़ा क्रिप्टो एक्सचेंज Binance अब पारंपरिक फाइनेंस मार्केट में कदम रख रहा है, जिससे निवेशकों को क्रिप्टो के साथ स्टॉक्स ट्रेडिंग की सुविधा मिलेगी।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/binance-expands-into-traditional-stock-trading-3586.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-29T05:10:19.085Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795928146841-1soc",
-    "slug": "emi-salary-ratio-financial-planning-tips-2518",
-    "url": "/news/emi-salary-ratio-financial-planning-tips-2518/",
-    "title": "लोन की EMI आपकी सैलरी का कितना हिस्सा होनी चाहिए? एक्सपर्ट्स ने दिया फॉर्मूला",
-    "subtitle": "अगर आप भी लोन लेने की सोच रहे हैं, तो CRIF इंडिया के एक्सपर्ट्स की इन बातों को गांठ बांध लें, वरना कर्ज के जाल में फंस सकते हैं।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/emi-salary-ratio-financial-planning-tips-2518.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-29T04:55:46.841Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

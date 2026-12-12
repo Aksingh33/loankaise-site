@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/small-cap-mutual-fund-performance-analysis-8112/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:25:43.222Z</news:publication_date>
+      <news:title>Small Cap Fund: क्या बड़े फंड साइज के मुकाबले छोटे फंड दे रहे हैं बेहतर रिटर्न?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-outlook-sbi-research-report-3114/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:25:29.011Z</news:publication_date>
+      <news:title>RBI Repo Rate: क्या इस वित्त वर्ष अब नहीं बढ़ेंगी दरें? SBI रिसर्च ने जारी किया नया आउटलुक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-sms-glitch-2374/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:20:18.654Z</news:publication_date>
       <news:title>Swiggy Shares: 21% की तूफानी तेजी के पीछे क्या है असली वजह? जानिए क्या है एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bonds-market-update-0523/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:15:25.446Z</news:publication_date>
-      <news:title>भारतीय सरकारी बॉन्ड में लौटी रौनक: कच्चे तेल की कीमतों में गिरावट से निवेशकों को मिली राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-forex-reserves-decline-rbi-update-8938/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:15:16.475Z</news:publication_date>
-      <news:title>भारत का विदेशी मुद्रा भंडार लगातार दूसरे हफ्ते घटा, 700 अरब डॉलर के स्तर से नीचे फिसला</news:title>
     </news:news>
   </url>
 </urlset>
