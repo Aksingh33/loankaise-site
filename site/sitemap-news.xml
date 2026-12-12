@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-10-wealth-creator-stocks-india-0590/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:35:36.368Z</news:publication_date>
+      <news:title>शेयर बाजार के टॉप 10 वेल्थ क्रिएटर्स: भारती एयरटेल और SBI ने निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pi-industries-share-price-bofa-downgrade-4547/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:35:22.375Z</news:publication_date>
+      <news:title>PI Industries के शेयरों में 58% की भारी गिरावट: क्या अब और गिरेगा भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-copper-price-outlook-2027-4218/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:30:19.574Z</news:publication_date>
       <news:title>Vedanta Iron and Steel का बड़ा ऐलान: तीन कंपनियों के विलय से निवेशकों को क्या मिलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-government-salary-hike-impact-2130/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:25:27.621Z</news:publication_date>
-      <news:title>8th Pay Commission: सरकारी कर्मचारियों की सैलरी में कितना होगा इजाफा? सरकार पर पड़ेगा लाखों करोड़ का बोझ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-share-trading-suspension-investor-impact-1170/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:25:17.383Z</news:publication_date>
-      <news:title>SpiceJet के शेयर ट्रेडिंग पर BSE की रोक: 4.3 लाख निवेशकों के लिए अब आगे क्या?</news:title>
     </news:news>
   </url>
 </urlset>
