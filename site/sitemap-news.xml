@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-imposes-penalty-on-globe-fincap-5875/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:05:29.884Z</news:publication_date>
+      <news:title>RBI की सख्त कार्रवाई: Globe Fincap पर लगा लाखों का जुर्माना, जानें क्या है वजह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-cancels-nbfc-registration-license-list-1860/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:05:19.062Z</news:publication_date>
+      <news:title>RBI का बड़ा एक्शन: इन 36 NBFCs का लाइसेंस रद्द, कहीं आपका पैसा तो नहीं फंसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/investment-strategy-gold-silver-stocks-uncertainty-7151/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T13:50:38.406Z</news:publication_date>
       <news:title>30 साल का होम लोन 3 साल में चुकाने का फैसला: छंटनी के बाद इस शख्स ने क्यों कहा- &apos;मैं सही था&apos;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-scores-investor-complaints-november-report-9437/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:59:28.794Z</news:publication_date>
-      <news:title>SEBI SCORES का नवंबर रिपोर्ट कार्ड: क्या आपकी शिकायत का हुआ समाधान?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-parent-prism-ipo-investor-details-6060/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:58:07.984Z</news:publication_date>
-      <news:title>OYO IPO: क्या शाहरुख खान की पत्नी गौरी और सिद्धार्थ मल्होत्रा जैसे दिग्गजों का दांव देगा मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
