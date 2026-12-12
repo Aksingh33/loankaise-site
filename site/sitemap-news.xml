@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-market-crash-impact-on-indian-investors-0874/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:45:25.726Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ारों में हाहाकार: डाओ जोंस में भारी गिरावट, क्या भारतीय निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-tips-nifty-outlook-stocks-0516/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:45:16.186Z</news:publication_date>
+      <news:title>शेयर बाजार में तेजी के संकेत: दिग्गज एक्सपर्ट ने इन 3 शेयरों पर जताया भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-rebound-fed-rate-hike-impact-7589/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:40:16.496Z</news:publication_date>
       <news:title>दिसंबर 2026 में आसमान में दिखेगा अद्भुत नज़ारा, जेमिनिड्स उल्कापिंड की बारिश का लुत्फ उठाएं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-guidelines-bank-complaint-resolution-9575/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:35:35.794Z</news:publication_date>
-      <news:title>RBI का बड़ा कदम: अब बैंक को 30 दिन में सुलझाना होगा आपकी शिकायत, जानें नए नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-clarifies-viral-currency-notes-rumors-8359/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:35:24.972Z</news:publication_date>
-      <news:title>क्या 10, 100 और 500 के नए नोटों पर छपेंगे स्वतंत्रता सेनानी? RBI ने दी सफाई</news:title>
     </news:news>
   </url>
 </urlset>
