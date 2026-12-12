@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/investment-strategy-gold-silver-stocks-uncertainty-7151/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:32.569Z</news:publication_date>
+      <news:title>बाजार में अनिश्चितता का दौर: गोल्ड, सिल्वर या शेयर, निवेश के लिए क्या है बेस्ट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/trump-blames-fed-market-selloff-policy-4701/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:21.763Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाजार में भारी गिरावट पर ट्रंप का बड़ा हमला, फेड की नीतियों को बताया &apos;पागलपन&apos;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fed-rate-hike-impact-ai-stocks-market-0761/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:58:07.984Z</news:publication_date>
       <news:title>OYO IPO: क्या शाहरुख खान की पत्नी गौरी और सिद्धार्थ मल्होत्रा जैसे दिग्गजों का दांव देगा मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-timeline-0544/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:55:24.388Z</news:publication_date>
-      <news:title>8वां वेतन आयोग: केंद्रीय कर्मचारियों की सैलरी में कब होगा बड़ा बदलाव? जानें पूरी डिटेल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-south-india-update-0348/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:55:16.103Z</news:publication_date>
-      <news:title>साउथ इंडिया में सोने की कीमतों में बड़ी गिरावट: आज चेक करें अपने शहर का भाव</news:title>
     </news:news>
   </url>
 </urlset>
