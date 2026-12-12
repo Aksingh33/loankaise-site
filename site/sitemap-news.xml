@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-inc-corporate-exits-2026-analysis-0977/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:30:41.077Z</news:publication_date>
+      <news:title>2026 में भारत के बड़े कॉर्पोरेट बदलाव: HDFC, टाटा और फ्लिपकार्ट में क्या बदल रहा है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-20-multibagger-stocks-2026-performance-8923/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:30:25.216Z</news:publication_date>
+      <news:title>शेयर बाज़ार के 20 मल्टीबैगर: 410% तक का रिटर्न देने वाले ये स्टॉक्स क्या आपके पोर्टफोलियो में हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holidays-december-2026-list-6331/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T04:30:29.119Z</news:publication_date>
       <news:title>2026 में निवेश का गणित: स्मॉल-कैप ने मारी बाजी, सोना-चांदी क्यों हुए फुस्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/credit-card-travel-benefits-holiday-savings-8049/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:20:33.843Z</news:publication_date>
-      <news:title>सर्दियों की छुट्टियों में बचाएं हज़ारों रुपये: क्रेडिट कार्ड के इन ट्रैवल बेनिफिट्स का उठाएं फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-top-laggard-stocks-2026-analysis-4324/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:20:22.459Z</news:publication_date>
-      <news:title>साल 2026 में निफ्टी के इन 10 दिग्गज शेयरों ने निवेशकों को किया मायूस, पोर्टफोलियो पर असर</news:title>
     </news:news>
   </url>
 </urlset>
