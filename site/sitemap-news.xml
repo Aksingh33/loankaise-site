@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-forex-reserves-data-analysis-5462/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:15:28.814Z</news:publication_date>
+      <news:title>RBI का लेटेस्ट डेटा: विदेशी मुद्रा भंडार में आई मामूली गिरावट, जानिए क्या है स्थिति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-treasury-bills-auction-december-2026-5033/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:15:20.688Z</news:publication_date>
+      <news:title>RBI का बड़ा ऐलान: सरकारी ट्रेजरी बिल नीलामी से जुटाए जाएंगे 23,000 करोड़ रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-private-banks-investment-outlook-morgan-stanley-4895/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T15:13:13.185Z</news:publication_date>
       <news:title>Lohia Corp Share: क्या 56% का मुनाफा दे सकता है यह टेक्सटाइल स्टॉक? जानें टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bajaj-finance-fd-interest-rate-hike-6375/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:20:32.898Z</news:publication_date>
-      <news:title>Bajaj Finance FD Rates Hike: सीनियर सिटीजन्स को अब 8.60% तक का ब्याज, जानें नई दरें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cmr-green-technologies-share-price-target-buy-1099/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:20:21.528Z</news:publication_date>
-      <news:title>CMR Green Technologies: क्या 39% तक बढ़ सकता है शेयर? ब्रोकरेज ने दिया &apos;Buy&apos; रेटिंग</news:title>
     </news:news>
   </url>
 </urlset>
