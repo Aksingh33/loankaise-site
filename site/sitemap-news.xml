@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-loan-default-risk-0605/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:13:34.128Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में गिरावट से लोन धारकों की बढ़ी टेंशन, क्या आपकी ज्वेलरी है खतरे में?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/lohia-corp-share-target-motilal-oswal-0818/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:13:13.185Z</news:publication_date>
+      <news:title>Lohia Corp Share: क्या 56% का मुनाफा दे सकता है यह टेक्सटाइल स्टॉक? जानें टारगेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bajaj-finance-fd-interest-rate-hike-6375/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:10:15.228Z</news:publication_date>
       <news:title>RBI का नया फरमान: बैंक शिकायतों के निपटारे में अब होगी सख्ती, ग्राहकों को मिलेगी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-2027-investment-strategy-9191/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:05:23.441Z</news:publication_date>
-      <news:title>Gold Outlook 2027: क्या सोने में निवेश का सही समय है? जानिए वर्ल्ड गोल्ड काउंसिल की भविष्यवाणी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-bank-fd-interest-rates-update-8608/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:05:15.450Z</news:publication_date>
-      <news:title>FD में पैसा लगाने का सही समय: ये 15 बैंक दे रहे हैं 8.25% तक का तगड़ा ब्याज</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797088414138-gb6e",
+    "slug": "gold-silver-price-fall-loan-default-risk-0605",
+    "url": "/news/gold-silver-price-fall-loan-default-risk-0605/",
+    "title": "सोने-चांदी की कीमतों में गिरावट से लोन धारकों की बढ़ी टेंशन, क्या आपकी ज्वेलरी है खतरे में?",
+    "subtitle": "कीमतों में लगातार दूसरे दिन गिरावट से गोल्ड लोन डिफॉल्ट के मामले बढ़े, जानें क्या है निवेशकों के लिए सही रणनीति।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/gold-silver-price-fall-loan-default-risk-0605.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-12T15:13:34.128Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797088393204-wprp",
+    "slug": "lohia-corp-share-target-motilal-oswal-0818",
+    "url": "/news/lohia-corp-share-target-motilal-oswal-0818/",
+    "title": "Lohia Corp Share: क्या 56% का मुनाफा दे सकता है यह टेक्सटाइल स्टॉक? जानें टारगेट",
+    "subtitle": "मोतीलाल ओसवाल की नई रिपोर्ट में इस टेक्निकल टेक्सटाइल कंपनी पर बड़ा दांव, जानिए निवेश के लिए यह सही समय है या नहीं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/lohia-corp-share-target-motilal-oswal-0818.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-12T15:13:13.185Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797085232898-xk7y",
     "slug": "bajaj-finance-fd-interest-rate-hike-6375",
     "url": "/news/bajaj-finance-fd-interest-rate-hike-6375/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795927224431-wqay",
-    "slug": "wall-street-banks-municipal-bond-lawsuit-settlement-8180",
-    "url": "/news/wall-street-banks-municipal-bond-lawsuit-settlement-8180/",
-    "title": "वॉल स्ट्रीट के बड़े बैंकों पर लगा करोड़ों डॉलर का जुर्माना, म्यूनिसिपल बॉन्ड मार्केट में हेरफेर का आरोप",
-    "subtitle": "अमेरिका में म्यूनिसिपल बॉन्ड की कीमतों में धांधली को लेकर चल रहे कानूनी विवाद में बैंकों ने 400 मिलियन डॉलर से अधिक के सेटलमेंट की तैयारी की है।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/wall-street-banks-municipal-bond-lawsuit-settlement-8180.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-11-29T04:40:24.431Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795926697163-6vsc",
-    "slug": "term-insurance-cover-adequacy-review-2088",
-    "url": "/news/term-insurance-cover-adequacy-review-2088/",
-    "title": "30 की उम्र में लिया 1 करोड़ का टर्म इंश्योरेंस क्या 45 में काफी है? जानिए सच्चाई",
-    "subtitle": "महंगाई और बदलती लाइफस्टाइल के बीच क्या आपका पुराना इंश्योरेंस कवर परिवार की जरूरतों के लिए पर्याप्त है? समझें सही गणित।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/term-insurance-cover-adequacy-review-2088.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-29T04:31:37.162Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
