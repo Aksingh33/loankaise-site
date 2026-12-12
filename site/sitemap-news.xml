@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-credit-growth-hits-three-year-high-5799/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:45:32.095Z</news:publication_date>
+      <news:title>बैंक कर्ज में 20% की तूफानी तेजी: पिछले 3 सालों का रिकॉर्ड टूटा, जानिए आपकी जेब पर क्या असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-rebound-chip-sector-analysis-4499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:45:21.724Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में फिर लौटी जान: चिप सेक्टर की रिकवरी से निवेशकों में खुशी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/principal-financial-group-technical-outage-safety-4008/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T04:45:16.186Z</news:publication_date>
       <news:title>शेयर बाजार में तेजी के संकेत: दिग्गज एक्सपर्ट ने इन 3 शेयरों पर जताया भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-rebound-fed-rate-hike-impact-7589/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:40:34.129Z</news:publication_date>
-      <news:title>सोने की कीमतों में रिकवरी: क्या फेडरल रिजर्व के फैसलों के बाद अब खरीदारी का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sail-ofs-retail-investor-response-analysis-2095/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:40:20.076Z</news:publication_date>
-      <news:title>SAIL OFS का सुस्त रिस्पॉन्स: रिटेल निवेशकों ने क्यों दिखाई दूरी, सरकारी दांव का क्या हुआ?</news:title>
     </news:news>
   </url>
 </urlset>

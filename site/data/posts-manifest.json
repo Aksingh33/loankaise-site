@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797093932097-yooc",
+    "slug": "bank-credit-growth-hits-three-year-high-5799",
+    "url": "/news/bank-credit-growth-hits-three-year-high-5799/",
+    "title": "बैंक कर्ज में 20% की तूफानी तेजी: पिछले 3 सालों का रिकॉर्ड टूटा, जानिए आपकी जेब पर क्या असर",
+    "subtitle": "भारतीय बैंकों के क्रेडिट ग्रोथ में आई इस बड़ी उछाल के पीछे की असली वजह और आम ग्राहकों के लिए इसके मायने समझें।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-credit-growth-hits-three-year-high-5799.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-12T16:45:32.095Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797093921726-qao5",
+    "slug": "nvidia-stock-rebound-chip-sector-analysis-4499",
+    "url": "/news/nvidia-stock-rebound-chip-sector-analysis-4499/",
+    "title": "Nvidia के शेयरों में फिर लौटी जान: चिप सेक्टर की रिकवरी से निवेशकों में खुशी",
+    "subtitle": "टेक दिग्गज Nvidia के शेयरों में आई तेजी से ग्लोबल मार्केट में चिप कंपनियों के लिए उम्मीदें जगी हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nvidia-stock-rebound-chip-sector-analysis-4499.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-12T16:45:21.724Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797093643238-dg6j",
     "slug": "principal-financial-group-technical-outage-safety-4008",
     "url": "/news/principal-financial-group-technical-outage-safety-4008/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795953013309-7dps",
-    "slug": "bank-of-baroda-fd-deduction-bombay-high-court-8952",
-    "url": "/news/bank-of-baroda-fd-deduction-bombay-high-court-8952/",
-    "title": "बैंक ऑफ बड़ौदा ने बुजुर्ग की FD से काटे 1.2 करोड़, बॉम्बे हाई कोर्ट की सख्ती के बाद लौटी रकम",
-    "subtitle": "80 साल के रिटायर्ड बैंक कर्मचारी की लड़ाई में हाई कोर्ट ने मानवीय दृष्टिकोण अपनाते हुए न्याय दिलाया।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-of-baroda-fd-deduction-bombay-high-court-8952.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-11-29T11:50:13.309Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795952413481-hhzh",
-    "slug": "us-stock-market-23-hour-trading-impact-9278",
-    "url": "/news/us-stock-market-23-hour-trading-impact-9278/",
-    "title": "US Share Market News: अब 23 घंटे खुलेगा अमेरिकी बाज़ार, भारतीय निवेशकों पर क्या होगा असर?",
-    "subtitle": "Nasdaq और NYSE के इस बड़े बदलाव से ग्लोबल ट्रेडिंग का तरीका पूरी तरह बदलने वाला है, जानें क्या है पूरी योजना।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-stock-market-23-hour-trading-impact-9278.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-29T11:40:13.481Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
