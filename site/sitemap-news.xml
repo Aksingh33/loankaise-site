@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/augmont-silver-coin-buyback-policy-truth-3997/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:05:50.002Z</news:publication_date>
+      <news:title>Augmont Buyback: फिजिकल सिल्वर कॉइन पर &apos;लाइफटाइम गारंटी&apos; का क्या है सच?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-trading-strategy-fed-inflation-data-9910/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:05:26.604Z</news:publication_date>
+      <news:title>गोल्ड ट्रेडिंग की रिस्की चाल: 5 मिनट के ट्रेड से ट्रेडर ने कमाए 88,000 रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bse-500-stocks-winning-streak-december-5889/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T18:00:19.104Z</news:publication_date>
       <news:title>रुपये में आई मजबूती: क्रूड ऑयल की कीमतों में गिरावट और विदेशी निवेश से मिली बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-stocks-crash-data-center-power-crisis-0504/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:55:25.342Z</news:publication_date>
-      <news:title>AI शेयरों में आई बड़ी गिरावट: डेटा सेंटर की देरी और बिजली संकट से सहमे निवेशक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/deepseek-ipo-china-ai-valuation-news-9535/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:55:15.156Z</news:publication_date>
-      <news:title>DeepSeek IPO: क्या 250 अरब डॉलर की वैल्यूएशन के साथ इतिहास रचेगी यह चीनी AI कंपनी?</news:title>
     </news:news>
   </url>
 </urlset>
