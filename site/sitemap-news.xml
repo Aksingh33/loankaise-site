@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-timeline-0544/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:55:24.388Z</news:publication_date>
+      <news:title>8वां वेतन आयोग: केंद्रीय कर्मचारियों की सैलरी में कब होगा बड़ा बदलाव? जानें पूरी डिटेल्स</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-south-india-update-0348/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:55:16.103Z</news:publication_date>
+      <news:title>साउथ इंडिया में सोने की कीमतों में बड़ी गिरावट: आज चेक करें अपने शहर का भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/smart-investment-strategy-for-75-lakh-retirement-corpus-2664/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:50:19.763Z</news:publication_date>
       <news:title>FD ऑटो-रिन्यूअल का है विकल्प? RBI के रेपो रेट बढ़ने के बाद आपकी कमाई पर क्या असर होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/agrum-foods-ipo-fund-raise-plans-1959/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:45:57.566Z</news:publication_date>
-      <news:title>Agrum Foods IPO: पंजाब की इस एग्री-टेक कंपनी का शेयर बाजार में आने का प्लान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-market-outlook-december-trends-0063/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:45:35.630Z</news:publication_date>
-      <news:title>शेयर बाज़ार का साप्ताहिक हाल: क्या 26,000 का आंकड़ा पार कर पाएगा निफ्टी?</news:title>
     </news:news>
   </url>
 </urlset>
