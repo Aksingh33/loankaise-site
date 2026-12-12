@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797088838609-rplb",
+    "slug": "hdfc-bank-duplicate-transaction-sms-glitch-2374",
+    "url": "/news/hdfc-bank-duplicate-transaction-sms-glitch-2374/",
+    "title": "HDFC Bank के पुराने ट्रांजैक्शन मैसेज से मची खलबली, क्या आपका पैसा सुरक्षित है?",
+    "subtitle": "अगर आपको भी बैंक से अचानक आधी रात को पुराने खर्चों के मैसेज आए हैं, तो घबराएं नहीं, जानिए इसके पीछे की सच्चाई।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/hdfc-bank-duplicate-transaction-sms-glitch-2374.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-12T15:20:38.606Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797088826160-hqd2",
+    "slug": "indian-investors-financial-literacy-wef-report-6574",
+    "url": "/news/indian-investors-financial-literacy-wef-report-6574/",
+    "title": "निवेशकों का भारी आत्मविश्वास या जोखिम भरा भ्रम? WEF की रिपोर्ट ने खोली पोल",
+    "subtitle": "क्या आप भी निवेश को लेकर ओवरकॉन्फिडेंट हैं? जानिए क्यों 83% भारतीय निवेशक असल में वित्तीय साक्षरता के टेस्ट में पिछड़ रहे हैं।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/indian-investors-financial-literacy-wef-report-6574.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-12T15:20:26.157Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797088414138-gb6e",
     "slug": "gold-silver-price-fall-loan-default-risk-0605",
     "url": "/news/gold-silver-price-fall-loan-default-risk-0605/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795928136058-76at",
-    "slug": "sebi-approves-8-ipo-plans-market-update-0182",
-    "url": "/news/sebi-approves-8-ipo-plans-market-update-0182/",
-    "title": "IPO मार्केट में हलचल: SEBI की हरी झंडी के बाद 8 कंपनियों के शेयर आने को तैयार",
-    "subtitle": "वेदांता ग्रुप की स्टरलाइट इलेक्ट्रिक और अनन्या बिड़ला की स्वतंत्र माइक्रोफिन समेत 8 कंपनियों को IPO के लिए SEBI की मंजूरी मिल गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sebi-approves-8-ipo-plans-market-update-0182.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-11-29T04:55:36.058Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1795927255667-ilsi",
-    "slug": "it-notice-after-hr-tax-proof-submission-1141",
-    "url": "/news/it-notice-after-hr-tax-proof-submission-1141/",
-    "title": "HR को टैक्स प्रूफ देने के बाद भी आ सकता है इनकम टैक्स का नोटिस, जानें असली वजह",
-    "subtitle": "अगर आप भी यह सोचकर निश्चिंत हैं कि HR को निवेश के सबूत देने के बाद आपकी जिम्मेदारी खत्म हो गई है, तो यह खबर आपके लिए है।",
-    "category": "tax-saving",
-    "categoryLabel": "टैक्स & बचत",
-    "featuredImage": "/uploads/news/it-notice-after-hr-tax-proof-submission-1141.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-11-29T04:40:55.667Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
     ],
     "isLegacyGuide": false
   },

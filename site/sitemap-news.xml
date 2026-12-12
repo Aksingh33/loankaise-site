@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-sms-glitch-2374/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:20:38.606Z</news:publication_date>
+      <news:title>HDFC Bank के पुराने ट्रांजैक्शन मैसेज से मची खलबली, क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-investors-financial-literacy-wef-report-6574/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:20:26.157Z</news:publication_date>
+      <news:title>निवेशकों का भारी आत्मविश्वास या जोखिम भरा भ्रम? WEF की रिपोर्ट ने खोली पोल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-fall-loan-default-risk-0605/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:15:16.475Z</news:publication_date>
       <news:title>भारत का विदेशी मुद्रा भंडार लगातार दूसरे हफ्ते घटा, 700 अरब डॉलर के स्तर से नीचे फिसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-5-stocks-hit-52-week-high-8958/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:10:23.352Z</news:publication_date>
-      <news:title>शेयर बाजार में रौनक: ये 5 दिग्गज कंपनियां पहुंचीं 52-हफ्तों के शिखर पर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-guidelines-bank-complaint-redressal-9018/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:10:15.228Z</news:publication_date>
-      <news:title>RBI का नया फरमान: बैंक शिकायतों के निपटारे में अब होगी सख्ती, ग्राहकों को मिलेगी राहत</news:title>
     </news:news>
   </url>
 </urlset>
