@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-governor-sanjay-malhotra-rupee-performance-4564/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:18.990Z</news:publication_date>
+      <news:title>संजय मल्होत्रा के 2 साल: रुपये की गिरती चाल को थामने के लिए RBI ने क्या किया?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-10-year-g-sec-yield-outlook-sbi-report-5775/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T03:20:20.239Z</news:publication_date>
       <news:title>इमरजेंसी फंड या हेल्थ इंश्योरेंस: पहली सैलरी से क्या खरीदना है ज्यादा ज़रूरी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-dsib-list-sbi-hdfc-icici-impact-1443/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:20:25.018Z</news:publication_date>
-      <news:title>SBI, HDFC और ICICI बैंक फिर बने D-SIBs: क्या है RBI का ये खास &apos;Too Big to Fail&apos; टैग?</news:title>
     </news:news>
   </url>
 </urlset>
