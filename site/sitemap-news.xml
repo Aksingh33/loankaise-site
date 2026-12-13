@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-canada-trade-deal-impact-stocks-9578/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:55:23.570Z</news:publication_date>
+      <news:title>भारत-कनाडा के बीच 50 अरब डॉलर का ऐतिहासिक ट्रेड डील: इन 6 सेक्टरों में आएगी बहार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-2027-market-analysis-9367/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:55:14.848Z</news:publication_date>
+      <news:title>क्या सोने की कीमतों ने बना लिया है बॉटम? 2027 में 5,000 डॉलर तक के सफर का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-stock-market-winning-streak-2027-2303/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T07:35:35.811Z</news:publication_date>
       <news:title>शेयर बाजार के 10 दिग्गज: इन स्टॉक्स ने 5 साल में निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-correction-outlook-2027-0040/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T07:35:26.554Z</news:publication_date>
-      <news:title>सोने में भारी गिरावट: क्या 15% और टूटेगा भाव? जानें निवेशकों के लिए रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/msedcl-ipo-impact-on-power-sector-6801/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:35:31.929Z</news:publication_date>
-      <news:title>MSEDCL IPO: क्या सरकारी बिजली कंपनियों के लिए खुलेगा शेयर बाजार का रास्ता?</news:title>
     </news:news>
   </url>
 </urlset>
