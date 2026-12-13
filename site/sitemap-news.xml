@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-bear-market-portfolio-strategy-0942/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:20:25.277Z</news:publication_date>
+      <news:title>शेयर बाजार में मंदी का डर: पोर्टफोलियो बचाने के लिए दिग्गज निवेशकों का यह कदम है जरूरी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/muthoot-fincorp-ipo-expansion-strategy-9978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:20:15.752Z</news:publication_date>
+      <news:title>Muthoot FinCorp IPO: 3000 करोड़ जुटाने की तैयारी में मुथूट फिनकॉर्प, जानिए क्या है कंपनी की नई रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-wealth-creating-stocks-india-2026-0292/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T03:30:48.962Z</news:publication_date>
       <news:title>साल 2027 में शेयर बाजार के लिए ये 2 बड़े खतरे बन सकते हैं मुसीबत, अभी से हो जाएं सावधान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banking-stocks-crash-market-impact-analysis-1086/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:30:17.144Z</news:publication_date>
-      <news:title>शेयर बाजार में बैंकिंग शेयरों की भारी गिरावट, क्या ये अर्थव्यवस्था के लिए खतरे की घंटी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-leveraged-etf-crash-investor-lesson-0287/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:25:15.386Z</news:publication_date>
-      <news:title>AI शेयर का सबसे बड़ा दांव कैसे बना निवेशकों के लिए जाल? जानें 1300% रिटर्न का सच</news:title>
     </news:news>
   </url>
 </urlset>
