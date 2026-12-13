@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tvs-motor-flex-fuel-bikes-strategy-3721/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:25:19.152Z</news:publication_date>
+      <news:title>TVS Motor का बड़ा दांव: FY28 से सड़कों पर दौड़ेंगी फ्लेक्स-फ्यूल बाइक, ग्लोबल मार्केट पर नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/home-loan-tenure-vs-emi-interest-burden-1631/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:05:22.048Z</news:publication_date>
       <news:title>यूरोप का ऊर्जा संकट: क्या सर्दियों में बिजली की भारी किल्लत मचाएगी हाहाकार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-arrears-salary-hike-icra-7276/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:05:13.181Z</news:publication_date>
-      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की बल्ले-बल्ले, क्या 18 महीने के एरियर का मिलेगा तोहफा?</news:title>
     </news:news>
   </url>
 </urlset>
