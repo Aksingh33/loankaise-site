@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-crash-analysis-investment-strategy-0280/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:50:21.464Z</news:publication_date>
+      <news:title>सोने की कीमतों में 29% की बड़ी गिरावट: क्या 1.27 लाख का भाव खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ppf-sukanya-samriddhi-yojana-government-review-4747/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:35:28.864Z</news:publication_date>
       <news:title>सोने की कीमतों में फिर आया उछाल: क्या निवेश के लिए सही है यह समय?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-inc-corporate-exits-2026-analysis-0977/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:30:41.077Z</news:publication_date>
-      <news:title>2026 में भारत के बड़े कॉर्पोरेट बदलाव: HDFC, टाटा और फ्लिपकार्ट में क्या बदल रहा है?</news:title>
     </news:news>
   </url>
 </urlset>
