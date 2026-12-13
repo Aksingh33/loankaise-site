@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/early-retirement-planning-50-lakh-corpus-1361/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:05:18.843Z</news:publication_date>
+      <news:title>33 की उम्र में 50 लाख का फंड: क्या आप 45 में ले सकते हैं अर्ली रिटायरमेंट (FIRE)?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-governor-sanjay-malhotra-rupee-performance-4564/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T03:20:31.937Z</news:publication_date>
       <news:title>23 घंटे शेयर बाज़ार: क्या चौबीसों घंटे ट्रेडिंग की सुविधा आपकी जेब पर भारी पड़ेगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/emergency-fund-vs-health-insurance-priority-1967/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:20:20.239Z</news:publication_date>
-      <news:title>इमरजेंसी फंड या हेल्थ इंश्योरेंस: पहली सैलरी से क्या खरीदना है ज्यादा ज़रूरी?</news:title>
     </news:news>
   </url>
 </urlset>
