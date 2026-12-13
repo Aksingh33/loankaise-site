@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/home-loan-tenure-vs-emi-interest-burden-1631/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:15:16.930Z</news:publication_date>
+      <news:title>होम लोन की अवधि बढ़ाना पड़ सकता है भारी: ब्याज के बोझ से बचने के लिए क्या करें?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/lic-increases-stake-in-tata-power-analysis-1780/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:05:13.181Z</news:publication_date>
       <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की बल्ले-बल्ले, क्या 18 महीने के एरियर का मिलेगा तोहफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itat-ruling-itr-penalty-relief-0724/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:00:24.852Z</news:publication_date>
-      <news:title>ITR में आय छूट गई तो क्या लगेगा भारी जुर्माना? ITAT के इस फैसले से मिली बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>

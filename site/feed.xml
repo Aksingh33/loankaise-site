@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:10:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:15:20 GMT</lastBuildDate>
+    <item>
+      <title>होम लोन की अवधि बढ़ाना पड़ सकता है भारी: ब्याज के बोझ से बचने के लिए क्या करें?</title>
+      <link>https://loankaise.in/news/home-loan-tenure-vs-emi-interest-burden-1631/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/home-loan-tenure-vs-emi-interest-burden-1631/</guid>
+      <pubDate>Sun, 13 Dec 2026 15:15:16 GMT</pubDate>
+      <category>लोन &amp; EMI</category>
+      <description>ब्याज दरें बढ़ने पर बैंक अक्सर EMI के बजाय लोन का टेन्योर बढ़ा देते हैं, जानें इससे आपकी जेब पर कितना बड़ा असर पड़ेगा।</description>
+    </item>
     <item>
       <title>Tata Power में LIC का बड़ा दांव: 3 साल से सुस्त पड़े शेयर में क्यों बढ़ाई हिस्सेदारी?</title>
       <link>https://loankaise.in/news/lic-increases-stake-in-tata-power-analysis-1780/</link>
@@ -239,14 +247,6 @@
       <pubDate>Sun, 13 Dec 2026 10:55:20 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>सरकारी बॉन्ड यील्ड में संभावित गिरावट का असर सीधे तौर पर आपके लोन और निवेश पर पड़ सकता है, जानिए क्या हैं मायने।</description>
-    </item>
-    <item>
-      <title>Nifty 29,000 का लक्ष्य: क्या भारतीय शेयर बाज़ार में अभी और तेज़ी बाकी है?</title>
-      <link>https://loankaise.in/news/nifty-target-29000-macquarie-market-outlook-1329/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/nifty-target-29000-macquarie-market-outlook-1329/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:50:25 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>ग्लोबल ब्रोकरेज फर्म मैक्वेरी ने भारतीय बाज़ार पर जताया भरोसा, जानिए किन सेक्टरों में है कमाई का बड़ा मौका।</description>
     </item>
   </channel>
 </rss>
