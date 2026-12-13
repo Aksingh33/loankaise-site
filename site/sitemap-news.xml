@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/lic-increases-stake-in-tata-power-analysis-1780/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:10:25.809Z</news:publication_date>
+      <news:title>Tata Power में LIC का बड़ा दांव: 3 साल से सुस्त पड़े शेयर में क्यों बढ़ाई हिस्सेदारी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-alert-glitch-1798/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:10:17.354Z</news:publication_date>
+      <news:title>HDFC Bank के पुराने ट्रांजेक्शन अलर्ट से मची खलबली: क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-50-record-winning-streak-analysis-9076/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:00:24.852Z</news:publication_date>
       <news:title>ITR में आय छूट गई तो क्या लगेगा भारी जुर्माना? ITAT के इस फैसले से मिली बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/electromech-ipo-data-centre-business-analysis-9425/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:00:14.874Z</news:publication_date>
-      <news:title>Electromech IPO: डेटा सेंटर के भरोसे लिस्टिंग की तैयारी, क्या क्लाइंट रिस्क बनेगा बाधा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shriram-finance-fd-interest-rate-hike-6575/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:55:31.796Z</news:publication_date>
-      <news:title>Shriram Finance FD Rates: श्रीराम फाइनेंस ने बढ़ाई ब्याज दरें, सीनियर सिटीजन और महिलाओं को होगा फायदा</news:title>
     </news:news>
   </url>
 </urlset>
