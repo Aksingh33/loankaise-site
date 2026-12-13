@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-india-today-update-9214/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:40:14.010Z</news:publication_date>
+      <news:title>सोना-चांदी खरीदने का है प्लान? 13 दिसंबर को दिल्ली से चेन्नई तक ये हैं लेटेस्ट रेट्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/penny-stocks-crash-investor-alert-8903/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:45:21.724Z</news:publication_date>
       <news:title>Nvidia के शेयरों में फिर लौटी जान: चिप सेक्टर की रिकवरी से निवेशकों में खुशी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/principal-financial-group-technical-outage-safety-4008/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:40:43.227Z</news:publication_date>
-      <news:title>प्रिंसिपल फाइनेंशियल ग्रुप की तकनीकी समस्या: क्या आपका रिटायरमेंट फंड सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
