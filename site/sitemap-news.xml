@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shriram-finance-fd-interest-rate-hike-0661/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:45:24.664Z</news:publication_date>
+      <news:title>Shriram Finance FD Rates Hike: सीनियर सिटीजन्स को अब मिलेगा 8.75% तक ब्याज, जानें नई दरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-wilful-defaulter-rule-change-explained-9651/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:45:15.761Z</news:publication_date>
+      <news:title>RBI का बड़ा ऐलान: अब नौकरी जाने पर नहीं होंगे &apos;विलफुल डिफॉल्टर&apos;, बदल गए लोन के नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/new-insurance-rules-india-2026-1738/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T06:15:14.477Z</news:publication_date>
       <news:title>Sovereign Gold Bond: SGB 2021-22 सीरीज-I के निवेशकों के लिए रिडेम्पशन की नई दरें घोषित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/carlsberg-india-ipo-subscription-details-5456/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:11:40.151Z</news:publication_date>
-      <news:title>Carlsberg India IPO: टर्बोर्ग बनाने वाली कंपनी का आईपीओ अगले हफ्ते, जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-today-13-december-update-3930/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:11:31.114Z</news:publication_date>
-      <news:title>Gold Price Today: सोने की कीमतों में आया ठहराव, जानें 13 दिसंबर को क्या है भाव</news:title>
     </news:news>
   </url>
 </urlset>
