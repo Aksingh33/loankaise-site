@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bajaj-shriram-finance-fd-interest-rate-hike-8999/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:40:13.579Z</news:publication_date>
+      <news:title>FD में निवेश का मौका: बजाज फाइनेंस और श्रीराम फाइनेंस ने बढ़ाईं ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tvs-motor-flex-fuel-bikes-strategy-3721/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:10:15.261Z</news:publication_date>
       <news:title>PhonePe का IPO और Paytm की मुश्किलें: क्या वैल्यूएशन में आएगी बड़ी गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/europe-energy-crisis-winter-power-prices-7795/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:05:22.048Z</news:publication_date>
-      <news:title>यूरोप का ऊर्जा संकट: क्या सर्दियों में बिजली की भारी किल्लत मचाएगी हाहाकार?</news:title>
     </news:news>
   </url>
 </urlset>
