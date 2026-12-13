@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ai-leveraged-etf-crash-investor-lesson-0287/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:25:15.386Z</news:publication_date>
+      <news:title>AI शेयर का सबसे बड़ा दांव कैसे बना निवेशकों के लिए जाल? जानें 1300% रिटर्न का सच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-risks-5593/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:15:17.845Z</news:publication_date>
       <news:title>Christmas 2026: क्या 24 और 25 दिसंबर को बंद रहेगा शेयर बाज़ार? जानें ट्रेडिंग शेड्यूल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bajaj-finance-fd-interest-rate-hike-6950/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:10:45.509Z</news:publication_date>
-      <news:title>Bajaj Finance FD: सीनियर सिटीजन्स को अब 8.60% तक का ब्याज, जानिए नए रेट्स</news:title>
     </news:news>
   </url>
 </urlset>
