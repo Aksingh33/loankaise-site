@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-10-fastest-wealth-creator-stocks-india-2483/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:35:35.811Z</news:publication_date>
+      <news:title>शेयर बाजार के 10 दिग्गज: इन स्टॉक्स ने 5 साल में निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-correction-outlook-2027-0040/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:35:26.554Z</news:publication_date>
+      <news:title>सोने में भारी गिरावट: क्या 15% और टूटेगा भाव? जानें निवेशकों के लिए रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/msedcl-ipo-impact-on-power-sector-6801/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:00:32.569Z</news:publication_date>
       <news:title>बाजार में अनिश्चितता का दौर: गोल्ड, सिल्वर या शेयर, निवेश के लिए क्या है बेस्ट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/trump-blames-fed-market-selloff-policy-4701/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:21.763Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाजार में भारी गिरावट पर ट्रंप का बड़ा हमला, फेड की नीतियों को बताया &apos;पागलपन&apos;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fed-rate-hike-impact-ai-stocks-market-0761/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:34.818Z</news:publication_date>
-      <news:title>AI शेयरों में निवेश करने वालों के लिए बड़ा झटका? फेड रेट हाइक ने बढ़ाई निवेशकों की चिंता</news:title>
     </news:news>
   </url>
 </urlset>
