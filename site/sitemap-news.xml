@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-investor-confidence-warning-9433/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:45:15.097Z</news:publication_date>
+      <news:title>शेयर बाज़ार से गायब हो रहा है सबसे बड़ा भरोसा? निवेशकों के लिए खतरे की घंटी!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-risks-outlook-2027-5004/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:20:28.801Z</news:publication_date>
       <news:title>HDFC Bank के ग्राहकों को मिले डुप्लीकेट ट्रांजेक्शन अलर्ट, क्या आपका पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-stocks-recovery-multibagger-returns-1629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:20:19.490Z</news:publication_date>
-      <news:title>IPO के बाद सुस्त पड़े ये 4 स्टॉक्स अब भर रहे हैं उड़ान, निवेशकों को मिला 187% तक का बंपर रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
