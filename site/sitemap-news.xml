@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/itat-ruling-itr-penalty-relief-0724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:24.852Z</news:publication_date>
+      <news:title>ITR में आय छूट गई तो क्या लगेगा भारी जुर्माना? ITAT के इस फैसले से मिली बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/electromech-ipo-data-centre-business-analysis-9425/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:14.874Z</news:publication_date>
+      <news:title>Electromech IPO: डेटा सेंटर के भरोसे लिस्टिंग की तैयारी, क्या क्लाइंट रिस्क बनेगा बाधा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shriram-finance-fd-interest-rate-hike-6575/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:15:28.814Z</news:publication_date>
       <news:title>RBI का लेटेस्ट डेटा: विदेशी मुद्रा भंडार में आई मामूली गिरावट, जानिए क्या है स्थिति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-treasury-bills-auction-december-2026-5033/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:15:20.688Z</news:publication_date>
-      <news:title>RBI का बड़ा ऐलान: सरकारी ट्रेजरी बिल नीलामी से जुटाए जाएंगे 23,000 करोड़ रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-private-banks-investment-outlook-morgan-stanley-4895/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:10:28.415Z</news:publication_date>
-      <news:title>HDFC, ICICI और Axis Bank में निवेश का मौका? मॉर्गन स्टेनली की नई रिपोर्ट ने जगाई उम्मीद</news:title>
     </news:news>
   </url>
 </urlset>
