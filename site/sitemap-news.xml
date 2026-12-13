@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fpi-investment-india-stock-market-outlook-4693/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:30:28.747Z</news:publication_date>
+      <news:title>दिसंबर में भी जारी है विदेशी निवेशकों का जलवा, क्या भारतीय बाज़ार में बनी रहेगी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pnb-housing-finance-share-price-target-0521/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:30:17.461Z</news:publication_date>
+      <news:title>PNB Housing Finance: क्या 1500 रुपये के लक्ष्य तक पहुंचेगा शेयर? जानें एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/lic-death-claim-rejection-consumer-court-ruling-0909/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:45:36.156Z</news:publication_date>
       <news:title>शेयर बाजार में उतार-चढ़ाव: सेंसेक्स-निफ्टी की सुस्त चाल और रिलायंस-अडानी की बड़ी डील</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/government-plans-gst-tax-administration-overhaul-9899/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:45:22.407Z</news:publication_date>
-      <news:title>GST लागू करने के लिए टैक्स सिस्टम में बड़े बदलाव की तैयारी, CBEC का होगा कायापलट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sip-investment-negative-returns-strategy-8787/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:40:22.384Z</news:publication_date>
-      <news:title>SIP में दिख रहा है लाल निशान? घबराकर निवेश रोकने से पहले यह डेटा जरूर देखें</news:title>
     </news:news>
   </url>
 </urlset>
