@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-repo-rate-hike-inflation-impact-9110/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:20:32.904Z</news:publication_date>
+      <news:title>RBI Repo Rate Hike: क्या 6.25% तक बढ़ सकती है ब्याज दरें? जानिए आपके लोन पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pnb-annuity-deposit-scheme-monthly-income-0783/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:20:16.446Z</news:publication_date>
+      <news:title>PNB की नई स्कीम: ₹1 लाख के निवेश पर हर महीने पाएं निश्चित कमाई, जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-wealth-creating-stocks-india-2021-2026-8043/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:35:22.334Z</news:publication_date>
       <news:title>Jio Platforms IPO: क्या रिलायंस की यह बड़ी लिस्टिंग निवेशकों का पैसा बनाएगी या डूबाएगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-sip-market-volatility-strategy-9035/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:35:13.631Z</news:publication_date>
-      <news:title>SIP की बढ़ती लोकप्रियता के बीच क्या वाकई सुरक्षित है आपका निवेश? समझें बाजार की सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/november-inflation-cpi-data-impact-2809/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:30:26.170Z</news:publication_date>
-      <news:title>नवंबर की महंगाई ने बढ़ाई चिंता: गैस हुई सस्ती, लेकिन खाने-पीने की चीजों के दाम बेकाबू</news:title>
     </news:news>
   </url>
 </urlset>
