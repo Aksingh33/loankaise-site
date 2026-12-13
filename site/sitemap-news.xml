@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nmdc-pfc-rec-dividend-yield-growth-3433/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:35:27.386Z</news:publication_date>
+      <news:title>NMDC, PFC या REC: डिविडेंड के मामले में कौन सा PSU शेयर है सबसे दमदार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loans-become-indias-second-largest-credit-1207/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:35:18.310Z</news:publication_date>
+      <news:title>गोल्ड लोन बना भारतीयों की नई पसंद: होम लोन के बाद अब यह है दूसरा सबसे बड़ा कर्ज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fpi-investment-india-stock-market-outlook-4693/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:50:21.888Z</news:publication_date>
       <news:title>Endurance Technologies IPO: क्या ऑटो कंपोनेंट दिग्गज में पैसा लगाना होगा फायदेमंद?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-bear-warning-bofa-report-7936/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:50:13.330Z</news:publication_date>
-      <news:title>शेयर बाजार में मंदी का खतरा? बैंक ऑफ अमेरिका की चेतावनी ने बढ़ाई निवेशकों की धड़कन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-update-reliance-adani-deal-8135/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:45:36.156Z</news:publication_date>
-      <news:title>शेयर बाजार में उतार-चढ़ाव: सेंसेक्स-निफ्टी की सुस्त चाल और रिलायंस-अडानी की बड़ी डील</news:title>
     </news:news>
   </url>
 </urlset>
