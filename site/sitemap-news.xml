@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-50-outlook-26000-resistance-analysis-1469/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:35:25.569Z</news:publication_date>
+      <news:title>Nifty 50 का 26,000 के पार जाने का मिशन: क्या अगले हफ्ते टूटेगा रिकॉर्ड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/emerging-market-bonds-investment-outlook-2027-0203/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:35:16.254Z</news:publication_date>
+      <news:title>इमर्जिंग मार्केट बॉन्ड्स में निवेश का सुनहरा मौका: क्या 2027 में मिलेगा डबल डिजिट रिटर्न?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-outlook-support-levels-0364/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T05:19:14.931Z</news:publication_date>
       <news:title>पेनी स्टॉक्स का खेल: 6 महीने में 73% तक डूबा पैसा, कहीं आपके पोर्टफोलियो में तो नहीं ये शेयर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pepsico-ceo-leadership-change-crisis-9094/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T04:55:32.792Z</news:publication_date>
-      <news:title>पेप्सिको में बड़े बदलाव की तैयारी: क्या सीईओ रमन लागुआर्टा की कुर्सी खतरे में है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-update-december-2026-4620/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T04:55:23.730Z</news:publication_date>
-      <news:title>सोना-चांदी खरीदने की योजना है? चेक करें 13 दिसंबर के लेटेस्ट रेट्स और बाजार का हाल</news:title>
     </news:news>
   </url>
 </urlset>
