@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/msedcl-ipo-impact-on-power-sector-6801/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:35:31.929Z</news:publication_date>
+      <news:title>MSEDCL IPO: क्या सरकारी बिजली कंपनियों के लिए खुलेगा शेयर बाजार का रास्ता?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-large-cap-stocks-investment-outlook-5184/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:35:21.003Z</news:publication_date>
+      <news:title>Nifty में बड़े बदलाव के संकेत: क्या लार्ज-कैप शेयरों में निवेश का यही सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sovereign-gold-bond-redemption-price-update-9211/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:55:34.818Z</news:publication_date>
       <news:title>AI शेयरों में निवेश करने वालों के लिए बड़ा झटका? फेड रेट हाइक ने बढ़ाई निवेशकों की चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-gold-crypto-sip-performance-2026-6789/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:26.067Z</news:publication_date>
-      <news:title>2026 में निवेश का हाल: Nifty, गोल्ड या क्रिप्टो, SIP के लिए सबसे सुरक्षित विकल्प कौन सा रहा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-banking-sector-bear-market-crash-1734/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:50:27.213Z</news:publication_date>
-      <news:title>अमेरिकी बैंकिंग सेक्टर में हाहाकार: 8 बड़े बैंक &apos;बियर मार्केट&apos; की चपेट में, क्या है खतरा?</news:title>
     </news:news>
   </url>
 </urlset>
