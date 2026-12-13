@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-target-29000-macquarie-market-outlook-1329/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:50:25.205Z</news:publication_date>
+      <news:title>Nifty 29,000 का लक्ष्य: क्या भारतीय शेयर बाज़ार में अभी और तेज़ी बाकी है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/early-retirement-planning-fire-corpus-india-9503/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:50:14.948Z</news:publication_date>
+      <news:title>जल्दी रिटायरमेंट का सपना: बच्चों के साथ परिवार को चाहिए 8 करोड़ तक का फंड, जानें पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/prime-focus-bonus-share-announcement-details-0564/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T18:20:15.797Z</news:publication_date>
       <news:title>डिजिटल पेमेंट में अब ग्राहकों की चलेगी मर्जी: RBI का नया ड्राफ्ट, फ्रॉड पर लगाम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-securitisation-transactions-amendment-directions-2026-7641/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:10:33.175Z</news:publication_date>
-      <news:title>RBI का बड़ा फैसला: बैंकों और NBFCs के लिए सिक्युरिटाइजेशन नियमों में हुआ बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/income-tax-act-2025-document-checklist-9647/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:10:15.774Z</news:publication_date>
-      <news:title>Income-tax Act 2025: टैक्स फाइलिंग के लिए अब ये दस्तावेज संभालना है अनिवार्य</news:title>
     </news:news>
   </url>
 </urlset>
