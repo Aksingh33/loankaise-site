@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-10-year-g-sec-yield-outlook-sbi-report-5775/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:55:20.531Z</news:publication_date>
+      <news:title>Bond Yields Outlook: क्या मार्च 2027 तक सस्ता होगा सरकारी कर्ज? जानिए SBI की रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-target-29000-macquarie-market-outlook-1329/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T18:20:25.018Z</news:publication_date>
       <news:title>SBI, HDFC और ICICI बैंक फिर बने D-SIBs: क्या है RBI का ये खास &apos;Too Big to Fail&apos; टैग?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-draft-digital-payment-security-0402/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:20:15.797Z</news:publication_date>
-      <news:title>डिजिटल पेमेंट में अब ग्राहकों की चलेगी मर्जी: RBI का नया ड्राफ्ट, फ्रॉड पर लगाम</news:title>
     </news:news>
   </url>
 </urlset>
