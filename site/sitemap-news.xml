@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/carlsberg-india-ipo-subscription-details-5456/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:11:40.151Z</news:publication_date>
+      <news:title>Carlsberg India IPO: टर्बोर्ग बनाने वाली कंपनी का आईपीओ अगले हफ्ते, जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-today-13-december-update-3930/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:11:31.114Z</news:publication_date>
+      <news:title>Gold Price Today: सोने की कीमतों में आया ठहराव, जानें 13 दिसंबर को क्या है भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-india-today-update-9214/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:50:16.449Z</news:publication_date>
       <news:title>कच्चे तेल की कीमतों में बड़ी गिरावट: क्या ईरान-इजरायल तनाव कम होने से मिलेगी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-credit-growth-hits-three-year-high-5799/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:45:32.095Z</news:publication_date>
-      <news:title>बैंक कर्ज में 20% की तूफानी तेजी: पिछले 3 सालों का रिकॉर्ड टूटा, जानिए आपकी जेब पर क्या असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-rebound-chip-sector-analysis-4499/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:45:21.724Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में फिर लौटी जान: चिप सेक्टर की रिकवरी से निवेशकों में खुशी</news:title>
     </news:news>
   </url>
 </urlset>
