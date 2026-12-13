@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/europe-energy-crisis-winter-power-prices-7795/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:05:22.048Z</news:publication_date>
+      <news:title>यूरोप का ऊर्जा संकट: क्या सर्दियों में बिजली की भारी किल्लत मचाएगी हाहाकार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-arrears-salary-hike-icra-7276/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:05:13.181Z</news:publication_date>
+      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की बल्ले-बल्ले, क्या 18 महीने के एरियर का मिलेगा तोहफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/itat-ruling-itr-penalty-relief-0724/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:20:23.476Z</news:publication_date>
       <news:title>Shriram Finance में हिस्सेदारी बढ़ाने को लेकर क्या है आर त्यागराजन का रुख?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-claim-rejection-reasons-tips-9481/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:20:15.692Z</news:publication_date>
-      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्ट होने से हैं परेशान? जानिए किन गलतियों से अटकता है आपका पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-forex-reserves-data-analysis-5462/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:15:28.814Z</news:publication_date>
-      <news:title>RBI का लेटेस्ट डेटा: विदेशी मुद्रा भंडार में आई मामूली गिरावट, जानिए क्या है स्थिति</news:title>
     </news:news>
   </url>
 </urlset>
