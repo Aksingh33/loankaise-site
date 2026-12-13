@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-crash-market-analysis-8905/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:40:32.698Z</news:publication_date>
+      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन $48,000 के करीब, क्या निवेशकों की उम्मीदें टूटीं?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-outlook-market-trends-analysis-7879/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:40:23.419Z</news:publication_date>
+      <news:title>Nifty का अगला पड़ाव 26,300: क्या इस हफ्ते बाजार में आएगी बड़ी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nmdc-pfc-rec-dividend-yield-growth-3433/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:55:25.241Z</news:publication_date>
       <news:title>शेयर बाजार में आज की हलचल: Sensex और Nifty की चाल पर निवेशकों की पैनी नजर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/automation-risk-india-jobs-world-bank-1087/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:55:16.896Z</news:publication_date>
-      <news:title>क्या ऑटोमेशन छीन लेगा 69% नौकरियां? वर्ल्ड बैंक की रिपोर्ट ने बढ़ाई चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/endurance-technologies-ipo-analysis-investment-guide-8495/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:50:21.888Z</news:publication_date>
-      <news:title>Endurance Technologies IPO: क्या ऑटो कंपोनेंट दिग्गज में पैसा लगाना होगा फायदेमंद?</news:title>
     </news:news>
   </url>
 </urlset>
