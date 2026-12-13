@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:20:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:25:43 GMT</lastBuildDate>
+    <item>
+      <title>LIC क्लेम रिजेक्शन पर उपभोक्ता आयोग का बड़ा फैसला, क्या प्री-एक्जिस्टिंग बीमारी छिपाना है आधार?</title>
+      <link>https://loankaise.in/news/lic-death-claim-rejection-consumer-court-ruling-0909/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/lic-death-claim-rejection-consumer-court-ruling-0909/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:25:36 GMT</pubDate>
+      <category>पर्सनल फाइनेंस</category>
+      <description>बीमा कंपनी द्वारा मेडिकल आधार पर डेथ क्लेम खारिज करने के मामले में उपभोक्ता आयोग ने दिया बड़ा आदेश, जानें आपके अधिकारों के बारे में।</description>
+    </item>
+    <item>
+      <title>Budget 2027: CII का बड़ा सुझाव, फिस्कल डेफिसिट को 4% पर लाने और कैपेक्स बढ़ाने की तैयारी</title>
+      <link>https://loankaise.in/news/cii-budget-2027-fiscal-deficit-capex-proposals-8764/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/cii-budget-2027-fiscal-deficit-capex-proposals-8764/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:25:24 GMT</pubDate>
+      <category>बिज़नेस &amp; इकोनॉमी</category>
+      <description>भारतीय उद्योग जगत ने आगामी बजट के लिए सरकार को विकास की रफ्तार बरकरार रखने और सरकारी खर्च को व्यवस्थित करने के लिए कई अहम सुझाव दिए हैं।</description>
+    </item>
     <item>
       <title>RBI Repo Rate Hike: क्या 6.25% तक बढ़ सकती है ब्याज दरें? जानिए आपके लोन पर असर</title>
       <link>https://loankaise.in/news/rbi-repo-rate-hike-inflation-impact-9110/</link>
@@ -231,22 +247,6 @@
       <pubDate>Sun, 13 Dec 2026 04:05:13 GMT</pubDate>
       <category>बिज़नेस &amp; इकोनॉमी</category>
       <description>सोशल मीडिया पर फैली भ्रामक खबरों के बीच गृह मंत्रालय ने CRPF के भत्तों को लेकर स्थिति साफ कर दी है।</description>
-    </item>
-    <item>
-      <title>गोल्ड लोन की EMI चूकने पर क्या आपकी ज्वेलरी नीलाम हो जाएगी? जानें बचने का रास्ता</title>
-      <link>https://loankaise.in/news/gold-loan-default-auction-prevention-tips-1340/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/gold-loan-default-auction-prevention-tips-1340/</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:17 GMT</pubDate>
-      <category>लोन &amp; EMI</category>
-      <description>अगर आप गोल्ड लोन की किश्तें समय पर नहीं भर पाए हैं, तो घबराएं नहीं, RBI के नियमों के तहत अपनी संपत्ति वापस पाने का अभी भी मौका है।</description>
-    </item>
-    <item>
-      <title>फेडरल रिजर्व के ब्याज दर फैसले से आपकी शॉपिंग क्यों होगी महंगी?</title>
-      <link>https://loankaise.in/news/fed-rate-hike-expensive-shopping-budget-5330/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/fed-rate-hike-expensive-shopping-budget-5330/</guid>
-      <pubDate>Sun, 13 Dec 2026 03:56:43 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>यूएस फेडरल रिजर्व द्वारा ब्याज दरों में बढ़ोतरी से ग्लोबल मार्केट से लेकर आपकी रोजमर्रा की खरीदारी और बजट पर असर तय है।</description>
     </item>
   </channel>
 </rss>
