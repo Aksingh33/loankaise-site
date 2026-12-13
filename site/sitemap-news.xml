@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-23-hour-trading-risks-5593/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:20:31.937Z</news:publication_date>
+      <news:title>23 घंटे शेयर बाज़ार: क्या चौबीसों घंटे ट्रेडिंग की सुविधा आपकी जेब पर भारी पड़ेगी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/emergency-fund-vs-health-insurance-priority-1967/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:20:20.239Z</news:publication_date>
+      <news:title>इमरजेंसी फंड या हेल्थ इंश्योरेंस: पहली सैलरी से क्या खरीदना है ज्यादा ज़रूरी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-dsib-list-sbi-hdfc-icici-impact-1443/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:10:45.509Z</news:publication_date>
       <news:title>Bajaj Finance FD: सीनियर सिटीजन्स को अब 8.60% तक का ब्याज, जानिए नए रेट्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-crash-investment-strategy-2026-6183/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:10:32.506Z</news:publication_date>
-      <news:title>सोने में 31% की बड़ी गिरावट: क्या पीली धातु में निवेश करना अब भी सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/augmont-silver-coin-buyback-policy-truth-3997/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:05:50.002Z</news:publication_date>
-      <news:title>Augmont Buyback: फिजिकल सिल्वर कॉइन पर &apos;लाइफटाइम गारंटी&apos; का क्या है सच?</news:title>
     </news:news>
   </url>
 </urlset>
