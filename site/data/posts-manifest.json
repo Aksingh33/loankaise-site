@@ -1,5 +1,42 @@
 [
   {
+    "id": "lk-1797218426760-cyho",
+    "slug": "wipro-hcl-tech-cybersecurity-growth-outlook-1875",
+    "url": "/news/wipro-hcl-tech-cybersecurity-growth-outlook-1875/",
+    "title": "साइबर सुरक्षा पर कंपनियों का खर्च बढ़ा: क्या विप्रो और HCL Tech को होगा फायदा?",
+    "subtitle": "बढ़ते साइबर हमलों के बीच IT बजट में सुरक्षा का हिस्सा बढ़ा, भारतीय आईटी कंपनियों के लिए चुनौतियां और मौके दोनों हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/wipro-hcl-tech-cybersecurity-growth-outlook-1875.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-14T03:20:26.760Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797218415711-337t",
+    "slug": "rbi-interest-rate-hike-cycle-traders-view-9812",
+    "url": "/news/rbi-interest-rate-hike-cycle-traders-view-9812/",
+    "title": "RBI की अगली चाल पर ट्रेडर्स का बड़ा दांव: क्या ब्याज दरों में बढ़ोतरी का दौर खत्म?",
+    "subtitle": "स्वैप मार्केट के संकेत बता रहे हैं कि आरबीआई की सख्ती अब अपने अंतिम चरण में हो सकती है, जिसका सीधा असर आपके लोन और निवेश पर पड़ेगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-interest-rate-hike-cycle-traders-view-9812.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-14T03:20:15.710Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "Economic Times Markets",
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797218133620-3i15",
     "slug": "mid-small-cap-stocks-outlook-hsbc-9192",
     "url": "/news/mid-small-cap-stocks-outlook-hsbc-9192/",
@@ -26980,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796090130548-fx33",
-    "slug": "crude-oil-prices-fall-market-surplus-6567",
-    "url": "/news/crude-oil-prices-fall-market-surplus-6567/",
-    "title": "क्रूड ऑयल में बड़ी गिरावट: क्या पेट्रोल-डीजल के दाम होंगे कम या बाजार में है सरप्लस का खतरा?",
-    "subtitle": "अंतरराष्ट्रीय बाजार में कच्चे तेल की कीमतों में आई भारी गिरावट से वैश्विक अर्थव्यवस्था और भारतीय उपभोक्ताओं पर पड़ने वाले असर का पूरा विश्लेषण।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/crude-oil-prices-fall-market-surplus-6567.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T01:55:30.548Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796090120554-u5pn",
-    "slug": "global-market-ai-stocks-impact-india-5578",
-    "url": "/news/global-market-ai-stocks-impact-india-5578/",
-    "title": "ग्लोबल मार्केट में AI शेयरों की धूम: क्या भारतीय निवेशकों को भी मिलेगा फायदा?",
-    "subtitle": "अमेरिकी बाजार में सेमीकंडक्टर स्टॉक्स की तेजी का असर एशियाई बाजारों और भारतीय आईटी कंपनियों पर कैसा दिख रहा है?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/global-market-ai-stocks-impact-india-5578.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T01:55:20.554Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
