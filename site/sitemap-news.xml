@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/glenmark-pharma-isb2001-growth-outlook-1225/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:10:25.554Z</news:publication_date>
+      <news:title>Glenmark Pharma: क्या ISB-2001 बनेगा गेम चेंजर? जानें क्यों ब्रोकरेज फर्म्स हैं बुलिश</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-10-fastest-wealth-creator-stocks-india-9101/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:10:14.456Z</news:publication_date>
+      <news:title>शेयर बाजार के ये 10 मल्टीबैगर स्टॉक्स: 5 साल में निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-outlook-2027-rbi-strategy-7870/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:45:16.474Z</news:publication_date>
       <news:title>मारुति सुजुकी के हरियाणा प्लांट पर संकट: सप्लायर के यहां आग से उत्पादन पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-crash-market-analysis-8905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:40:32.698Z</news:publication_date>
-      <news:title>क्रिप्टो बाजार में हाहाकार: बिटकॉइन $48,000 के करीब, क्या निवेशकों की उम्मीदें टूटीं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-outlook-market-trends-analysis-7879/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:40:23.419Z</news:publication_date>
-      <news:title>Nifty का अगला पड़ाव 26,300: क्या इस हफ्ते बाजार में आएगी बड़ी तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
