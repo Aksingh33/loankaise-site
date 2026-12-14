@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mid-small-cap-stocks-outlook-hsbc-9192/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:15:33.619Z</news:publication_date>
+      <news:title>क्या मिड और स्मॉल-कैप शेयरों में फिर लौटेगी तेजी? HSBC के एक्सपर्ट ने दिया बड़ा संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/foreign-investors-interest-indian-banking-stocks-6553/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:15:24.034Z</news:publication_date>
+      <news:title>HDFC, SBI और ICICI Bank पर क्यों फिदा हुए विदेशी निवेशक? जानिए क्या है बड़ा कारण</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/glenmark-pharma-isb2001-growth-outlook-1225/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:50:14.948Z</news:publication_date>
       <news:title>जल्दी रिटायरमेंट का सपना: बच्चों के साथ परिवार को चाहिए 8 करोड़ तक का फंड, जानें पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/prime-focus-bonus-share-announcement-details-0564/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:45:24.566Z</news:publication_date>
-      <news:title>Prime Focus Bonus Share: रणबीर कपूर की &apos;रामायण&apos; वाली कंपनी का बड़ा ऐलान, निवेशकों को मिलेगा 3:1 का बोनस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maruti-suzuki-haryana-plant-production-impact-0175/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:45:16.474Z</news:publication_date>
-      <news:title>मारुति सुजुकी के हरियाणा प्लांट पर संकट: सप्लायर के यहां आग से उत्पादन पर असर</news:title>
     </news:news>
   </url>
 </urlset>
