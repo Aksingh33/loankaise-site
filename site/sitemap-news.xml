@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ea-india-alternatives-stock-target-price-1308/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:37:35.154Z</news:publication_date>
+      <news:title>EAAA India Alternatives में निवेश का मौका: क्या 35% रिटर्न के लिए यह सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-stock-market-23x5-trading-explained-0147/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:37:26.763Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाजार में 23x5 ट्रेडिंग की शुरुआत: क्या अब भारतीय निवेशक भी दिन-रात कर सकेंगे ट्रेड?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/annapurna-bhandar-yojana-payment-status-check-0885/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:25:15.944Z</news:publication_date>
       <news:title>ताइवान डॉलर में बड़ी गिरावट: क्या AI शेयरों में बिकवाली से कमजोर होगी करेंसी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-rupay-debit-card-annual-charges-update-6757/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:20:20.574Z</news:publication_date>
-      <news:title>SBI RuPay Debit Card: नए साल से बदलेंगे नियम, इन कार्ड्स पर लगेगा 1200 रुपये तक का चार्ज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-nifty-midsmallcap-400-index-fund-launch-8306/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:20:12.275Z</news:publication_date>
-      <news:title>Axis Nifty MidSmallcap 400 Index Fund: क्या छोटे और मझोले शेयरों में निवेश का नया मौका है?</news:title>
     </news:news>
   </url>
 </urlset>
