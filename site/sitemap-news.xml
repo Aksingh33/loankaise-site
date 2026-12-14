@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/disha-patani-koffee-with-karan-rumour-8866/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:35:22.717Z</news:publication_date>
+      <news:title>कॉफी विद करण में दिशा पाटनी का चौंकाने वाला खुलासा, अपने बारे में सुनी सबसे अजीब अफवाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-post-payments-bank-server-down-update-9612/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:35:13.773Z</news:publication_date>
+      <news:title>India Post Payments Bank की सेवाएं ठप: क्या आपका पैसा सुरक्षित है? जानें पूरी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/post-office-vs-bank-savings-account-interest-5006/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T15:10:25.809Z</news:publication_date>
       <news:title>Tata Power में LIC का बड़ा दांव: 3 साल से सुस्त पड़े शेयर में क्यों बढ़ाई हिस्सेदारी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-duplicate-transaction-alert-glitch-1798/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:10:17.354Z</news:publication_date>
-      <news:title>HDFC Bank के पुराने ट्रांजेक्शन अलर्ट से मची खलबली: क्या आपका पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-record-winning-streak-analysis-9076/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:05:22.984Z</news:publication_date>
-      <news:title>क्या भारतीय शेयर बाजार रचने वाला है इतिहास? निफ्टी का 12 साल का विजय रथ</news:title>
     </news:news>
   </url>
 </urlset>
