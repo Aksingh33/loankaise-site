@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kalyani-family-dispute-supreme-court-arbitration-0336/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:40:24.438Z</news:publication_date>
+      <news:title>कल्याणी परिवार का 1 लाख करोड़ का विवाद: सुप्रीम कोर्ट की मध्यस्थता पर बाबा कल्याणी ने क्यों जताई आपत्ति?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/alphabet-vs-meta-ai-stock-investment-2027-9702/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:40:14.526Z</news:publication_date>
+      <news:title>Alphabet बनाम Meta: 2027 के लिए कौन सा AI स्टॉक है पैसा बनाने वाली मशीन?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/disha-patani-koffee-with-karan-rumour-8866/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T15:25:19.152Z</news:publication_date>
       <news:title>TVS Motor का बड़ा दांव: FY28 से सड़कों पर दौड़ेंगी फ्लेक्स-फ्यूल बाइक, ग्लोबल मार्केट पर नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/home-loan-tenure-vs-emi-interest-burden-1631/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:15:16.930Z</news:publication_date>
-      <news:title>होम लोन की अवधि बढ़ाना पड़ सकता है भारी: ब्याज के बोझ से बचने के लिए क्या करें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lic-increases-stake-in-tata-power-analysis-1780/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:10:25.809Z</news:publication_date>
-      <news:title>Tata Power में LIC का बड़ा दांव: 3 साल से सुस्त पड़े शेयर में क्यों बढ़ाई हिस्सेदारी?</news:title>
     </news:news>
   </url>
 </urlset>
