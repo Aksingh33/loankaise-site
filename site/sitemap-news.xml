@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-canada-trade-deal-stock-market-impact-0190/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:05:24.198Z</news:publication_date>
+      <news:title>India-Canada Trade Deal: टेक्सटाइल और ज्वेलरी शेयरों में 15% तक की तूफानी तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/lalbaba-engineering-ipo-subscription-gmp-analysis-9366/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:05:14.470Z</news:publication_date>
+      <news:title>Lalbaba Engineering IPO: क्या आज दांव लगाना होगा फायदे का सौदा? जानें GMP का हाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/european-stock-market-settlement-turf-war-0567/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T03:00:15.592Z</news:publication_date>
       <news:title>शेयर बाजार में आज आएगी तेजी? विप्रो और BHEL समेत इन स्टॉक्स पर रखें नजर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-recovery-fed-rate-impact-8503/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:55:22.797Z</news:publication_date>
-      <news:title>सोने की कीमतों में फिर लौटी चमक: क्या फेड रिजर्व के फैसलों से बढ़ेगा भाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/niit-learning-systems-share-buyback-announcement-8155/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:55:13.944Z</news:publication_date>
-      <news:title>NIIT Learning Systems का बड़ा ऐलान: पहली बार शेयर बायबैक की तैयारी, निवेशकों को होगा मुनाफा</news:title>
     </news:news>
   </url>
 </urlset>
