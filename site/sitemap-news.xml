@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shalimar-paints-share-price-surge-analysis-0116/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:23.549Z</news:publication_date>
+      <news:title>शेयर बाज़ार में सुस्ती के बीच Shalimar Paints का कमाल, 52-हफ्ते के हाई पर पहुंचा स्टॉक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hedge-funds-basis-trade-risk-monitoring-0028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:15.091Z</news:publication_date>
+      <news:title>हेज फंड्स के &apos;बेसिस ट्रेड&apos; पर ग्लोबल वॉचडॉग की नज़र, क्या शेयर बाज़ार में मचेगी हलचल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/annapurna-bhandar-yojana-payment-december-update-9944/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:35:25.569Z</news:publication_date>
       <news:title>Nifty 50 का 26,000 के पार जाने का मिशन: क्या अगले हफ्ते टूटेगा रिकॉर्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/emerging-market-bonds-investment-outlook-2027-0203/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:35:16.254Z</news:publication_date>
-      <news:title>इमर्जिंग मार्केट बॉन्ड्स में निवेश का सुनहरा मौका: क्या 2027 में मिलेगा डबल डिजिट रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-support-levels-0364/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:30:25.287Z</news:publication_date>
-      <news:title>सोने-चांदी में भारी गिरावट के बाद संभलने की कोशिश: क्या आपके निवेश के लिए है बड़ा खतरा?</news:title>
     </news:news>
   </url>
 </urlset>
