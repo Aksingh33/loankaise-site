@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-stock-investing-warning-analysis-0282/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:10:23.949Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में निवेश का क्या सच में &apos;डेंजरस ट्रैप&apos; बन रहा है? समझें पूरा गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/assam-kcc-loan-settlement-scheme-2026-9961/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:10:15.077Z</news:publication_date>
+      <news:title>असम के किसानों के लिए बड़ी राहत: केवल 20% चुकाकर खत्म होगा 1 लाख तक का KCC लोन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-canada-trade-deal-stock-market-impact-0190/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T03:05:20.347Z</news:publication_date>
       <news:title>Patanjali Foods Share Buyback: निवेशकों के लिए बड़ी खबर, 16 दिसंबर को बोर्ड बैठक में क्या होगा फैसला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/emerging-market-bonds-investment-outlook-2027-0676/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:00:25.348Z</news:publication_date>
-      <news:title>इमर्जिंग मार्केट्स के बॉन्ड में निवेश का सुनहरा मौका: 2027 में मिल सकता है 11% तक रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-wipro-bhel-focus-9757/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:00:15.592Z</news:publication_date>
-      <news:title>शेयर बाजार में आज आएगी तेजी? विप्रो और BHEL समेत इन स्टॉक्स पर रखें नजर</news:title>
     </news:news>
   </url>
 </urlset>
