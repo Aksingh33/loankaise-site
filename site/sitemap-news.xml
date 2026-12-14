@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/european-stock-market-settlement-turf-war-0567/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:24.447Z</news:publication_date>
+      <news:title>यूरोपीय शेयर बाज़ार की &apos;पाइपिंग&apos; में छिड़ी जंग: क्या कम होगी निवेशकों की ट्रेडिंग लागत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vedanta-aluminium-share-price-balco-expansion-9530/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:14.564Z</news:publication_date>
+      <news:title>Vedanta Aluminium के शेयरों में 3% की उछाल: क्या BALCO का विस्तार बनेगा गेम चेंजर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-ceo-anup-bagchi-leadership-strategy-6407/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T02:55:13.944Z</news:publication_date>
       <news:title>NIIT Learning Systems का बड़ा ऐलान: पहली बार शेयर बायबैक की तैयारी, निवेशकों को होगा मुनाफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-december-2024-list-7434/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:50:33.190Z</news:publication_date>
-      <news:title>14-20 दिसंबर के बीच बैंक बंद: क्या आपके शहर में भी है छुट्टी? चेक करें पूरी लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-surge-global-market-impact-2884/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:50:20.450Z</news:publication_date>
-      <news:title>डॉलर की रिकॉर्ड मजबूती से ग्लोबल मार्केट में हलचल, क्या आपके निवेश पर पड़ेगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
