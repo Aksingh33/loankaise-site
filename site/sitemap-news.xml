@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/health-insurance-policy-exclusions-tips-4927/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:29:38.714Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्ट होने से बचना है? पॉलिसी खरीदने से पहले इन 5 शर्तों को जरूर समझें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nbfc-fd-interest-rate-hike-offers-5521/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:29:29.799Z</news:publication_date>
+      <news:title>FD पर 9% के करीब रिटर्न: RBI के रेपो रेट फैसले के बाद NBFCs ने बढ़ाई ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nandan-denim-share-price-movement-analysis-2673/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:05:20.058Z</news:publication_date>
       <news:title>Bitcoin Price Analysis: क्या $47,000 के स्तर पर टिका रहेगा बिटकॉइन? जानिए बाजार का हाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shalimar-paints-share-price-surge-analysis-0116/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:00:23.549Z</news:publication_date>
-      <news:title>शेयर बाज़ार में सुस्ती के बीच Shalimar Paints का कमाल, 52-हफ्ते के हाई पर पहुंचा स्टॉक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hedge-funds-basis-trade-risk-monitoring-0028/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:00:15.091Z</news:publication_date>
-      <news:title>हेज फंड्स के &apos;बेसिस ट्रेड&apos; पर ग्लोबल वॉचडॉग की नज़र, क्या शेयर बाज़ार में मचेगी हलचल?</news:title>
     </news:news>
   </url>
 </urlset>
