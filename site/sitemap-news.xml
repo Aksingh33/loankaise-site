@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-outlook-2027-rbi-strategy-7870/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:05:32.185Z</news:publication_date>
+      <news:title>रुपये में आई बड़ी मजबूती क्या टिक पाएगी? 2027 में निवेशकों के लिए चुनौतियां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/patanjali-foods-share-buyback-board-meeting-4444/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:05:20.347Z</news:publication_date>
+      <news:title>Patanjali Foods Share Buyback: निवेशकों के लिए बड़ी खबर, 16 दिसंबर को बोर्ड बैठक में क्या होगा फैसला?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/emerging-market-bonds-investment-outlook-2027-0676/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:40:23.419Z</news:publication_date>
       <news:title>Nifty का अगला पड़ाव 26,300: क्या इस हफ्ते बाजार में आएगी बड़ी तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nmdc-pfc-rec-dividend-yield-growth-3433/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:35:27.386Z</news:publication_date>
-      <news:title>NMDC, PFC या REC: डिविडेंड के मामले में कौन सा PSU शेयर है सबसे दमदार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loans-become-indias-second-largest-credit-1207/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:35:18.310Z</news:publication_date>
-      <news:title>गोल्ड लोन बना भारतीयों की नई पसंद: होम लोन के बाद अब यह है दूसरा सबसे बड़ा कर्ज</news:title>
     </news:news>
   </url>
 </urlset>
