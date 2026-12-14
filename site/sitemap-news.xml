@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/post-office-vs-bank-savings-account-interest-5006/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:30:28.639Z</news:publication_date>
+      <news:title>पोस्ट ऑफिस बनाम बैंक सेविंग्स अकाउंट: कहां पैसा रखना है ज्यादा फायदेमंद?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-update-sensex-nifty-swiggy-fall-1114/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:30:15.031Z</news:publication_date>
+      <news:title>शेयर बाजार में सुस्ती: सेंसेक्स-निफ्टी की चाल ढीली, Swiggy में बड़ी गिरावट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tanla-platforms-share-price-analysis-investment-strategy-1979/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T15:05:22.984Z</news:publication_date>
       <news:title>क्या भारतीय शेयर बाजार रचने वाला है इतिहास? निफ्टी का 12 साल का विजय रथ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/income-tax-act-2026-new-rules-explained-9121/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:05:14.720Z</news:publication_date>
-      <news:title>Income Tax Act 2026: बदल गए टैक्स के नियम, HRA और ITR फाइलिंग में अब क्या होगा नया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aayush-wellness-share-price-upper-circuit-2835/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:00:31.808Z</news:publication_date>
-      <news:title>Aayush Wellness Shares: 20% का अपर सर्किट! क्या निवेशकों के लिए है सही मौका?</news:title>
     </news:news>
   </url>
 </urlset>
