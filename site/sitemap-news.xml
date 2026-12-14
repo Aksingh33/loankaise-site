@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pan-card-misuse-identity-theft-fraud-5438/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:51:50.612Z</news:publication_date>
+      <news:title>PAN कार्ड का दुरुपयोग: फरीदाबाद के बुजुर्ग को मिला 300 करोड़ का IT नोटिस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/icici-bank-credit-card-benefits-changes-1069/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:39:55.880Z</news:publication_date>
+      <news:title>ICICI Bank क्रेडिट कार्ड यूजर्स सावधान: 15 दिसंबर से बंद होने जा रही हैं ये खास सुविधाएं</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tcs-dabur-lt-stocks-to-watch-today-5873/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:45:16.833Z</news:publication_date>
       <news:title>मुंबई के मशहूर रेस्टोरेंट TORII पर FDA की कार्रवाई: गौरी खान ने वापस ली याचिका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kalyani-family-dispute-supreme-court-arbitration-0336/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:40:24.438Z</news:publication_date>
-      <news:title>कल्याणी परिवार का 1 लाख करोड़ का विवाद: सुप्रीम कोर्ट की मध्यस्थता पर बाबा कल्याणी ने क्यों जताई आपत्ति?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/alphabet-vs-meta-ai-stock-investment-2027-9702/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:40:14.526Z</news:publication_date>
-      <news:title>Alphabet बनाम Meta: 2027 के लिए कौन सा AI स्टॉक है पैसा बनाने वाली मशीन?</news:title>
     </news:news>
   </url>
 </urlset>
