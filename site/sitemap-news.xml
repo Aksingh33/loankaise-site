@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nandan-denim-share-price-movement-analysis-2673/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:20:26.633Z</news:publication_date>
+      <news:title>₹5 से कम वाले इस पेनी स्टॉक में अचानक आई 7% की तेजी, क्या फिर से लौटेगा निवेशकों का भरोसा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-outlook-us-inflation-data-1930/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:20:17.168Z</news:publication_date>
+      <news:title>सोने-चांदी में भारी गिरावट के संकेत: क्या अमेरिकी महंगाई डेटा बदल देगा बाजार की चाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wholesale-inflation-india-november-data-analysis-2007/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:00:15.091Z</news:publication_date>
       <news:title>हेज फंड्स के &apos;बेसिस ट्रेड&apos; पर ग्लोबल वॉचडॉग की नज़र, क्या शेयर बाज़ार में मचेगी हलचल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/annapurna-bhandar-yojana-payment-december-update-9944/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:50:23.913Z</news:publication_date>
-      <news:title>अन्नपूर्णा भंडार योजना: 14 दिसंबर से महिलाओं के खाते में आएंगे ₹3,000, जानें पूरी प्रक्रिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/buying-home-at-25-home-loan-risks-0373/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:50:15.236Z</news:publication_date>
-      <news:title>25 की उम्र में होम लोन लेना सही या गलत? घर खरीदने से पहले ये 5 बातें जरूर चेक करें</news:title>
     </news:news>
   </url>
 </urlset>
