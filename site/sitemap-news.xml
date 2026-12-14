@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-ipo-share-market-analysis-2784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:05:26.284Z</news:publication_date>
+      <news:title>Anthropic IPO: क्या AI दिग्गज के शेयरों में निवेश का यह सही समय है? जानिए एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-regulated-pre-ipo-trading-framework-9836/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:05:15.479Z</news:publication_date>
+      <news:title>SEBI का बड़ा कदम: क्या अब ग्रे मार्केट की जगह लेगा रेगुलेटेड प्री-IPO ट्रेडिंग प्लेटफॉर्म?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/health-insurance-policy-exclusions-tips-4927/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:10:24.350Z</news:publication_date>
       <news:title>Endurance Technologies: सरकार के नए ABS नियम से शेयरों में क्यों आया 12% का उछाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-tourism-boom-2025-record-revenue-5161/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:05:29.189Z</news:publication_date>
-      <news:title>पर्यटन जगत में बूम: 2025 में 1.52 अरब पर्यटकों के साथ रिकॉर्ड तोड़ कमाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bitcoin-price-analysis-market-outlook-4648/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:05:20.058Z</news:publication_date>
-      <news:title>Bitcoin Price Analysis: क्या $47,000 के स्तर पर टिका रहेगा बिटकॉइन? जानिए बाजार का हाल</news:title>
     </news:news>
   </url>
 </urlset>
