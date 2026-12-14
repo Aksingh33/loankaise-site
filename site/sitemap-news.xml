@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wholesale-inflation-wpi-eases-november-2900/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:45:26.856Z</news:publication_date>
+      <news:title>WPI महंगाई में राहत: थोक मुद्रास्फीति गिरकर 11.92% पर, आम आदमी को कब मिलेगा फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gauri-khan-torii-restaurant-fda-action-1852/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:45:16.833Z</news:publication_date>
+      <news:title>मुंबई के मशहूर रेस्टोरेंट TORII पर FDA की कार्रवाई: गौरी खान ने वापस ली याचिका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kalyani-family-dispute-supreme-court-arbitration-0336/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T02:40:21.965Z</news:publication_date>
       <news:title>कोटक महिंद्रा बैंक की सेवाएं ठप: UPI और नेट बैंकिंग इस्तेमाल करने वाले ग्राहकों की बढ़ी परेशानी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bajaj-shriram-finance-fd-interest-rate-hike-8999/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:40:13.579Z</news:publication_date>
-      <news:title>FD में निवेश का मौका: बजाज फाइनेंस और श्रीराम फाइनेंस ने बढ़ाईं ब्याज दरें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tvs-motor-flex-fuel-bikes-strategy-3721/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:25:19.152Z</news:publication_date>
-      <news:title>TVS Motor का बड़ा दांव: FY28 से सड़कों पर दौड़ेंगी फ्लेक्स-फ्यूल बाइक, ग्लोबल मार्केट पर नज़र</news:title>
     </news:news>
   </url>
 </urlset>
