@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tcs-dabur-lt-stocks-to-watch-today-5873/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:35:39.531Z</news:publication_date>
+      <news:title>मंगलवार के कारोबार में TCS, Dabur और L&amp;T समेत ये शेयर रहेंगे फोकस में</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/lme-aluminium-market-crisis-explained-0500/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:19:55.670Z</news:publication_date>
+      <news:title>LME में एल्युमीनियम का बड़ा संकट: 40 साल के निचले स्तर पर पहुंची इन्वेंट्री, क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-us-trade-deal-miami-g20-summit-3017/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:40:14.526Z</news:publication_date>
       <news:title>Alphabet बनाम Meta: 2027 के लिए कौन सा AI स्टॉक है पैसा बनाने वाली मशीन?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/disha-patani-koffee-with-karan-rumour-8866/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:35:22.717Z</news:publication_date>
-      <news:title>कॉफी विद करण में दिशा पाटनी का चौंकाने वाला खुलासा, अपने बारे में सुनी सबसे अजीब अफवाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-post-payments-bank-server-down-update-9612/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:35:13.773Z</news:publication_date>
-      <news:title>India Post Payments Bank की सेवाएं ठप: क्या आपका पैसा सुरक्षित है? जानें पूरी सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
