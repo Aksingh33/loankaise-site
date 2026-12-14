@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-recovery-fed-rate-impact-8503/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:55:22.797Z</news:publication_date>
+      <news:title>सोने की कीमतों में फिर लौटी चमक: क्या फेड रिजर्व के फैसलों से बढ़ेगा भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/niit-learning-systems-share-buyback-announcement-8155/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:55:13.944Z</news:publication_date>
+      <news:title>NIIT Learning Systems का बड़ा ऐलान: पहली बार शेयर बायबैक की तैयारी, निवेशकों को होगा मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holidays-december-2024-list-7434/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:30:17.461Z</news:publication_date>
       <news:title>PNB Housing Finance: क्या 1500 रुपये के लक्ष्य तक पहुंचेगा शेयर? जानें एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lic-death-claim-rejection-consumer-court-ruling-0909/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:25:36.217Z</news:publication_date>
-      <news:title>LIC क्लेम रिजेक्शन पर उपभोक्ता आयोग का बड़ा फैसला, क्या प्री-एक्जिस्टिंग बीमारी छिपाना है आधार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cii-budget-2027-fiscal-deficit-capex-proposals-8764/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:25:24.359Z</news:publication_date>
-      <news:title>Budget 2027: CII का बड़ा सुझाव, फिस्कल डेफिसिट को 4% पर लाने और कैपेक्स बढ़ाने की तैयारी</news:title>
     </news:news>
   </url>
 </urlset>
