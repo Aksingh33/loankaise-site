@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/emerging-market-bonds-investment-outlook-2027-0676/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:00:25.348Z</news:publication_date>
+      <news:title>इमर्जिंग मार्केट्स के बॉन्ड में निवेश का सुनहरा मौका: 2027 में मिल सकता है 11% तक रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-wipro-bhel-focus-9757/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:00:15.592Z</news:publication_date>
+      <news:title>शेयर बाजार में आज आएगी तेजी? विप्रो और BHEL समेत इन स्टॉक्स पर रखें नजर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-recovery-fed-rate-impact-8503/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:35:18.310Z</news:publication_date>
       <news:title>गोल्ड लोन बना भारतीयों की नई पसंद: होम लोन के बाद अब यह है दूसरा सबसे बड़ा कर्ज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fpi-investment-india-stock-market-outlook-4693/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:30:28.747Z</news:publication_date>
-      <news:title>दिसंबर में भी जारी है विदेशी निवेशकों का जलवा, क्या भारतीय बाज़ार में बनी रहेगी तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pnb-housing-finance-share-price-target-0521/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:30:17.461Z</news:publication_date>
-      <news:title>PNB Housing Finance: क्या 1500 रुपये के लक्ष्य तक पहुंचेगा शेयर? जानें एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
