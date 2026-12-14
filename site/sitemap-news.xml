@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/whatsapp-instagram-facebook-outage-india-9826/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:35:23.676Z</news:publication_date>
+      <news:title>WhatsApp और Instagram ठप: मेटा के प्लेटफॉर्म्स पर आई बड़ी तकनीकी खराबी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-google-meta-ad-fraud-crackdown-0218/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:35:14.425Z</news:publication_date>
+      <news:title>SEBI का बड़ा एक्शन: Google और Meta के विज्ञापनों पर अब होगी कड़ी निगरानी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kotak-mahindra-bank-digital-services-outage-0784/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T03:30:14.979Z</news:publication_date>
       <news:title>Debt Fund में निवेश का शानदार मौका: क्या अब इक्विटी से ज्यादा सुरक्षित है डेट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-crash-impact-on-loans-2579/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:25:27.785Z</news:publication_date>
-      <news:title>सोने की कीमतों में 28% की गिरावट: क्या आपका गोल्ड लोन सुरक्षित है? जानें रिस्क</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-market-outlook-top-stocks-to-buy-0045/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:25:16.904Z</news:publication_date>
-      <news:title>शेयर बाजार में फिर तेजी की आहट: इन 4 शेयरों पर दांव लगाने की तैयारी, क्या 26500 के पार जाएगा निफ्टी?</news:title>
     </news:news>
   </url>
 </urlset>
