@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-markets-rally-after-wall-street-recovery-1838/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:45:25.327Z</news:publication_date>
+      <news:title>वॉल स्ट्रीट में रिकवरी के बाद एशियाई बाजारों में लौटी रौनक, क्या भारतीय शेयर बाजार में दिखेगी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bond-investment-credit-rating-risk-guide-2471/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:45:17.676Z</news:publication_date>
+      <news:title>बॉन्ड निवेश में क्रेडिट रेटिंग पर आँख मूंदकर भरोसा करना क्यों है खतरनाक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oyo-ipo-subscription-status-retail-investors-0937/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T03:40:15.786Z</news:publication_date>
       <news:title>ग्लोबल मार्केट में लौटी रौनक: क्या Nvidia की वापसी और सेंट्रल बैंकों के फैसले बदलेंगे तस्वीर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-fund-managers-shifting-offshore-tax-concerns-1206/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:35:25.560Z</news:publication_date>
-      <news:title>भारतीय फंड मैनेजर क्यों कर रहे हैं विदेश का रुख? टैक्स नोटिस से बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-stricter-norms-shadow-lenders-impact-0994/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T03:35:16.549Z</news:publication_date>
-      <news:title>RBI के नए नियमों से शैडो लेंडर्स की बढ़ेगी मुश्किलें, टाटा संस जैसे बड़े ग्रुप्स पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>

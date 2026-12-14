@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797237925327-wxq7",
+    "slug": "asian-markets-rally-after-wall-street-recovery-1838",
+    "url": "/news/asian-markets-rally-after-wall-street-recovery-1838/",
+    "title": "वॉल स्ट्रीट में रिकवरी के बाद एशियाई बाजारों में लौटी रौनक, क्या भारतीय शेयर बाजार में दिखेगी तेजी?",
+    "subtitle": "अमेरिकी बाजारों के सकारात्मक संकेतों के बीच एशियाई शेयर बाजारों में आज खरीदारी का माहौल है, जिसका असर भारतीय निवेशकों की धारणा पर भी पड़ सकता है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/asian-markets-rally-after-wall-street-recovery-1838.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-14T08:45:25.327Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797237917676-v2u9",
+    "slug": "bond-investment-credit-rating-risk-guide-2471",
+    "url": "/news/bond-investment-credit-rating-risk-guide-2471/",
+    "title": "बॉन्ड निवेश में क्रेडिट रेटिंग पर आँख मूंदकर भरोसा करना क्यों है खतरनाक?",
+    "subtitle": "क्या आप भी सिर्फ ऊंचे रिटर्न के लालच में बॉन्ड खरीद रहे हैं? जानिए क्रेडिट रेटिंग का असली मतलब और निवेश से पहले जोखिम को समझने का सही तरीका।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/bond-investment-credit-rating-risk-guide-2471.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-14T08:45:17.676Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797237624538-4io9",
     "slug": "oyo-ipo-subscription-status-retail-investors-0937",
     "url": "/news/oyo-ipo-subscription-status-retail-investors-0937/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796110841794-bniz",
-    "slug": "rbi-december-policy-repo-rate-hike-outlook-8268",
-    "url": "/news/rbi-december-policy-repo-rate-hike-outlook-8268/",
-    "title": "दिसंबर में RBI क्या फिर बढ़ाएगा रेपो रेट? जानिए महंगाई और विकास दर का गणित",
-    "subtitle": "बढ़ती महंगाई और सुस्त पड़ती विकास दर के बीच RBI की आगामी मौद्रिक नीति बैठक को लेकर अर्थशास्त्रियों ने जताई बड़ी चिंता।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-december-policy-repo-rate-hike-outlook-8268.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T07:40:41.794Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796110833004-vb7o",
-    "slug": "holiday-home-investment-vs-fd-returns-7895",
-    "url": "/news/holiday-home-investment-vs-fd-returns-7895/",
-    "title": "हॉलिडे होम में निवेश का सच: क्या FD से भी कम मिल रहा है आपको रिटर्न?",
-    "subtitle": "अगर आप वेकेशन रेंटल प्रॉपर्टी में निवेश का मन बना रहे हैं, तो इन आंकड़ों को समझना आपके लिए बेहद जरूरी है।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/holiday-home-investment-vs-fd-returns-7895.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-01T07:40:33.004Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
