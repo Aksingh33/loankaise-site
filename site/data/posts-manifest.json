@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797219924596-78th",
+    "slug": "shriram-finance-hikes-fd-interest-rates-0993",
+    "url": "/news/shriram-finance-hikes-fd-interest-rates-0993/",
+    "title": "Shriram Finance ने FD पर बढ़ाई ब्याज दरें: अब निवेशकों को मिलेगा 40 bps तक का ज्यादा फायदा",
+    "subtitle": "बजाज फाइनेंस के बाद अब श्रीराम फाइनेंस ने फिक्स्ड डिपॉजिट की दरों में इजाफा किया है, जानें अब आपको कितना रिटर्न मिलेगा।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/shriram-finance-hikes-fd-interest-rates-0993.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-14T03:45:24.596Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797219916229-4uku",
+    "slug": "debt-mutual-funds-risks-investor-alert-0876",
+    "url": "/news/debt-mutual-funds-risks-investor-alert-0876/",
+    "title": "डेट म्यूचुअल फंड्स को FD जैसा सुरक्षित समझने की भूल न करें, ये 5 बड़े जोखिम आपकी पूंजी पर डाल सकते हैं भारी डाका",
+    "subtitle": "क्या आप भी डेट फंड्स को एफडी का सुरक्षित विकल्प मानते हैं? निवेश करने से पहले इन छिपे हुए खतरों को जानना आपके लिए बेहद जरूरी है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/debt-mutual-funds-risks-investor-alert-0876.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-14T03:45:16.229Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797219626340-5rol",
     "slug": "bank-of-japan-monetary-policy-impact-0518",
     "url": "/news/bank-of-japan-monetary-policy-impact-0518/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796093440298-kveo",
-    "slug": "rbi-allows-fresh-urban-cooperative-bank-licences-4540",
-    "url": "/news/rbi-allows-fresh-urban-cooperative-bank-licences-4540/",
-    "title": "22 साल बाद RBI का बड़ा फैसला: अब नए अर्बन को-ऑपरेटिव बैंक खोलने का रास्ता साफ",
-    "subtitle": "भारतीय बैंकिंग सेक्टर में प्रतिस्पर्धा बढ़ाने और वित्तीय समावेश को मजबूत करने के लिए केंद्रीय बैंक ने दशकों पुराने नियमों में दी बड़ी ढील।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-allows-fresh-urban-cooperative-bank-licences-4540.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T02:50:40.298Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796092541702-l63f",
-    "slug": "crude-oil-price-hike-impact-india-7600",
-    "url": "/news/crude-oil-price-hike-impact-india-7600/",
-    "title": "क्रूड ऑयल की कीमतों में फिर तेजी: मिडिल ईस्ट तनाव और सप्लाई चेन पर क्या है असर?",
-    "subtitle": "हॉर्मुज जलडमरूमध्य में बढ़ते हमलों के बाद कच्चे तेल के दामों में उछाल, जानिए आपकी जेब पर क्या पड़ेगा असर।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/crude-oil-price-hike-impact-india-7600.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T02:35:41.702Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },

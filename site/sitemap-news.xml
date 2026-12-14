@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shriram-finance-hikes-fd-interest-rates-0993/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:45:24.596Z</news:publication_date>
+      <news:title>Shriram Finance ने FD पर बढ़ाई ब्याज दरें: अब निवेशकों को मिलेगा 40 bps तक का ज्यादा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/debt-mutual-funds-risks-investor-alert-0876/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:45:16.229Z</news:publication_date>
+      <news:title>डेट म्यूचुअल फंड्स को FD जैसा सुरक्षित समझने की भूल न करें, ये 5 बड़े जोखिम आपकी पूंजी पर डाल सकते हैं भारी डाका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-japan-monetary-policy-impact-0518/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:28:28.443Z</news:publication_date>
       <news:title>भारत-कनाडा व्यापार समझौता: दिल्ली के MSMEs और एक्सपोर्टर्स के लिए खुलेंगे नए रास्ते</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-auction-avoidance-tips-2965/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:28:08.731Z</news:publication_date>
-      <news:title>गोल्ड लोन की EMI नहीं भर पा रहे? नीमी से सोना बचाने के लिए अपनाएं ये 7 तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-bitcoin-investment-performance-2026-4645/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:57:59.225Z</news:publication_date>
-      <news:title>सोना या बिटकॉइन: 2026 की भारी गिरावट के बाद निवेशकों के लिए क्या है सही रास्ता?</news:title>
     </news:news>
   </url>
 </urlset>
