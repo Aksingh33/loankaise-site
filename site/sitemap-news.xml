@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/avanti-feeds-share-price-canada-trade-deal-7073/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:50:20.907Z</news:publication_date>
+      <news:title>Avanti Feeds के शेयरों में 13% की तूफानी तेजी: क्या भारत-कनाडा ट्रेड डील बनेगी गेम चेंजर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vedanta-iron-and-steel-subsidiaries-merger-8087/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:50:12.126Z</news:publication_date>
+      <news:title>Vedanta Iron and Steel का बड़ा ऐलान: 3 कंपनियों का होगा विलय, निवेशकों को मिलेगा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/wholesale-inflation-wpi-eases-november-2900/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T02:45:16.811Z</news:publication_date>
       <news:title>Himadri Speciality Chemical: इस केमिकल शेयर में 50% मुनाफे की उम्मीद, ब्रोकरेज ने दिया &apos;बाय&apos; रेटिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lic-share-price-target-nirmal-bang-analysis-7418/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:40:31.279Z</news:publication_date>
-      <news:title>LIC Share Price: क्या LIC के शेयरों में 35% की आएगी बंपर तेजी? जानें ब्रोकरेज की नई रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-mahindra-bank-services-outage-upi-down-6357/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:40:21.965Z</news:publication_date>
-      <news:title>कोटक महिंद्रा बैंक की सेवाएं ठप: UPI और नेट बैंकिंग इस्तेमाल करने वाले ग्राहकों की बढ़ी परेशानी</news:title>
     </news:news>
   </url>
 </urlset>
