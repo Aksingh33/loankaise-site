@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797219626340-5rol",
+    "slug": "bank-of-japan-monetary-policy-impact-0518",
+    "url": "/news/bank-of-japan-monetary-policy-impact-0518/",
+    "title": "क्या बैंक ऑफ जापान की 'जादुई' मार्केट गाइडेंस का दौर खत्म होने वाला है?",
+    "subtitle": "जापानी केंद्रीय बैंक की नीतियों में बदलाव का असर ग्लोबल बाजारों और भारतीय निवेशकों पर कैसे पड़ेगा, जानिए विस्तार से।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bank-of-japan-monetary-policy-impact-0518.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-14T03:40:26.337Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797219615786-25ei",
+    "slug": "global-market-outlook-nvidia-central-banks-9126",
+    "url": "/news/global-market-outlook-nvidia-central-banks-9126/",
+    "title": "ग्लोबल मार्केट में लौटी रौनक: क्या Nvidia की वापसी और सेंट्रल बैंकों के फैसले बदलेंगे तस्वीर?",
+    "subtitle": "एशियाई बाजारों में तेजी के बीच निवेशकों की नजरें अब अमेरिकी केंद्रीय बैंक और बड़ी टेक कंपनियों के नतीजों पर टिकी हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/global-market-outlook-nvidia-central-banks-9126.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-14T03:40:15.786Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797219325560-ox21",
     "slug": "indian-fund-managers-shifting-offshore-tax-concerns-1206",
     "url": "/news/indian-fund-managers-shifting-offshore-tax-concerns-1206/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796092529266-445w",
-    "slug": "axis-bank-share-price-target-citi-analysis-3997",
-    "url": "/news/axis-bank-share-price-target-citi-analysis-3997/",
-    "title": "Axis Bank के शेयरों में अब आएगी तेजी? Citi ने बढ़ाया टारगेट, जानें क्या है खास",
-    "subtitle": "एक्सिस बैंक के मार्जिन में सुधार की उम्मीद के साथ विदेशी ब्रोकरेज फर्मों ने जताई भरोसा, निवेशकों के लिए क्या हैं संकेत?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/axis-bank-share-price-target-citi-analysis-3997.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T02:35:29.266Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796092239381-zcwe",
-    "slug": "india-gdp-growth-rbi-repo-rate-hike-4485",
-    "url": "/news/india-gdp-growth-rbi-repo-rate-hike-4485/",
-    "title": "GDP के शानदार आंकड़ों के बाद क्या RBI दिसंबर में बढ़ाएगा ब्याज दरें? जानें बड़ी रिपोर्ट",
-    "subtitle": "भारत की मजबूत आर्थिक विकास दर अब रिजर्व बैंक पर ब्याज दरों को लेकर बड़ा फैसला लेने का दबाव बना रही है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/india-gdp-growth-rbi-repo-rate-hike-4485.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T02:30:39.381Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-japan-monetary-policy-impact-0518/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:40:26.337Z</news:publication_date>
+      <news:title>क्या बैंक ऑफ जापान की &apos;जादुई&apos; मार्केट गाइडेंस का दौर खत्म होने वाला है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/global-market-outlook-nvidia-central-banks-9126/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:40:15.786Z</news:publication_date>
+      <news:title>ग्लोबल मार्केट में लौटी रौनक: क्या Nvidia की वापसी और सेंट्रल बैंकों के फैसले बदलेंगे तस्वीर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-fund-managers-shifting-offshore-tax-concerns-1206/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T11:57:59.225Z</news:publication_date>
       <news:title>सोना या बिटकॉइन: 2026 की भारी गिरावट के बाद निवेशकों के लिए क्या है सही रास्ता?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/belrise-industries-stock-buy-target-analysis-3261/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:55:58.551Z</news:publication_date>
-      <news:title>Belrise Industries: 45% की रैली के बाद क्या अब भी खरीदने का मौका है? जानें टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/year-end-financial-checklist-december-2026-8687/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:45:15.127Z</news:publication_date>
-      <news:title>31 दिसंबर तक निपटा लें ये 5 जरूरी काम: वरना नए साल में बढ़ेगा टैक्स और जुर्माने का बोझ</news:title>
     </news:news>
   </url>
 </urlset>
