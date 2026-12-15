@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/china-economic-slowdown-impact-global-market-0273/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:10:23.944Z</news:publication_date>
+      <news:title>चीन की सुस्त रफ्तार: क्या ग्लोबल इकोनॉमी और भारतीय बाज़ार पर मंडरा रहा है बड़ा खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-wealth-creating-stocks-india-report-0651/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:10:14.658Z</news:publication_date>
+      <news:title>Wealth Creation 2024: इन 5 दिग्गजों ने निवेशकों को किया मालामाल, लिस्ट में PSU का जलवा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-banking-sector-deposits-growth-analysis-9400/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:10:14.460Z</news:publication_date>
       <news:title>भारत-यूरोपीय संघ ट्रेड डील: निवेश सुरक्षा समझौते पर क्यों फंसी है बात?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oracle-rally-wall-street-market-update-2049/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:05:25.815Z</news:publication_date>
-      <news:title>Oracle की तूफानी तेजी से संभला वॉल स्ट्रीट, क्या Nvidia के शेयरों में निवेश अब जोखिम भरा है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-action-avadhut-sathe-academy-recovery-0514/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:05:15.027Z</news:publication_date>
-      <news:title>SEBI का अवधूत साठे एकेडमी पर बड़ा एक्शन: 10.3 करोड़ की रिकवरी का नोटिस जारी</news:title>
     </news:news>
   </url>
 </urlset>
