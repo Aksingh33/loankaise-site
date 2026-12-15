@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hdfc-bank-appoints-new-independent-directors-5865/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:10:29.580Z</news:publication_date>
+      <news:title>HDFC Bank में बड़े बदलाव: अंशुल कांत समेत 3 नए स्वतंत्र निदेशकों की नियुक्ति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-eu-trade-deal-investment-pact-hurdles-0337/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:10:14.460Z</news:publication_date>
+      <news:title>भारत-यूरोपीय संघ ट्रेड डील: निवेश सुरक्षा समझौते पर क्यों फंसी है बात?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oracle-rally-wall-street-market-update-2049/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T20:35:39.531Z</news:publication_date>
       <news:title>मंगलवार के कारोबार में TCS, Dabur और L&amp;T समेत ये शेयर रहेंगे फोकस में</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lme-aluminium-market-crisis-explained-0500/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:19:55.670Z</news:publication_date>
-      <news:title>LME में एल्युमीनियम का बड़ा संकट: 40 साल के निचले स्तर पर पहुंची इन्वेंट्री, क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-miami-g20-summit-3017/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:25:26.968Z</news:publication_date>
-      <news:title>Miami G20 Summit: मोदी, ट्रंप और शी जिनपिंग की मुलाकात से भारत-अमेरिका ट्रेड डील को बड़ी उम्मीद</news:title>
     </news:news>
   </url>
 </urlset>
