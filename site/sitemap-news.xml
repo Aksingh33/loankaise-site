@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-stock-rise-openai-competition-lockup-release-1264/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:19:05.159Z</news:publication_date>
+      <news:title>Anthropic के शेयरों में तेजी, OpenAI से कड़ी टक्कर के बीच लॉकअप पीरियड खत्म होने की हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/chipotle-removes-non-stick-grills-safety-7998/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:41:22.786Z</news:publication_date>
+      <news:title>चिपोटल ने नॉन-स्टिक ग्रिल हटाने का लिया बड़ा फैसला, कस्टमर्स की सेहत को दी प्राथमिकता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epf-tax-rules-after-resignation-at-52-8719/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:20:14.563Z</news:publication_date>
       <news:title>साल खत्म होने से पहले चेक करें अपनी हेल्थ इंश्योरेंस पॉलिसी, कहीं कम तो नहीं पड़ गया कवर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/12-upcoming-ipos-subscription-details-december-7911/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:15:21.419Z</news:publication_date>
-      <news:title>IPO की आंधी: इस हफ्ते बाजार में दस्तक देंगे 12 बड़े आईपीओ, निवेश से पहले जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/up-cm-kamal-yojana-interest-free-loan-8982/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:15:14.012Z</news:publication_date>
-      <news:title>CM-Kamal Portal: यूपी की महिलाओं को ₹10 लाख का बिना ब्याज लोन, जानिए कैसे करें आवेदन</news:title>
     </news:news>
   </url>
 </urlset>
