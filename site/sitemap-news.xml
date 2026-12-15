@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-ltcg-tax-limit-sip-investors-3374/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:27.262Z</news:publication_date>
+      <news:title>Budget 2027: क्या SIP निवेशकों के लिए बढ़ेगी 1.25 लाख की टैक्स-फ्री लिमिट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-sovereign-gold-bond-redemption-price-update-3475/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:17.688Z</news:publication_date>
+      <news:title>Sovereign Gold Bond में निवेश करने वालों के लिए बड़ी खबर, RBI ने रिडेम्पशन प्राइस किया तय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kotak-neo-gold-price-investment-strategy-4858/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T18:42:33.436Z</news:publication_date>
       <news:title>सोने के दाम में बड़ी गिरावट: क्या अब गोल्ड लोन लेना हो जाएगा महंगा और मुश्किल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lalbaba-engineering-ipo-allotment-status-check-6591/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:42:20.711Z</news:publication_date>
-      <news:title>Lalbaba Engineering IPO: अलॉटमेंट का इंतज़ार खत्म, जानें कब और कैसे चेक करें स्टेटस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ea-india-alternatives-stock-target-price-1308/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:37:35.154Z</news:publication_date>
-      <news:title>EAAA India Alternatives में निवेश का मौका: क्या 35% रिटर्न के लिए यह सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
