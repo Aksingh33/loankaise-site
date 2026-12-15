@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-us-trade-deal-stocks-to-watch-7058/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:37:10.791Z</news:publication_date>
+      <news:title>भारत-अमेरिका ट्रेड डील: किन भारतीय कंपनियों के शेयरों में आएगी बड़ी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/irfc-maharatna-status-share-price-analysis-4839/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:36:59.639Z</news:publication_date>
+      <news:title>IRFC को मिला &apos;महारत्न&apos; का दर्जा: क्या निवेशकों की डूबी पूंजी वापस ला पाएगा ये रेलवे स्टॉक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-crash-december-update-8666/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:05:14.470Z</news:publication_date>
       <news:title>Lalbaba Engineering IPO: क्या आज दांव लगाना होगा फायदे का सौदा? जानें GMP का हाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/european-stock-market-settlement-turf-war-0567/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:24.447Z</news:publication_date>
-      <news:title>यूरोपीय शेयर बाज़ार की &apos;पाइपिंग&apos; में छिड़ी जंग: क्या कम होगी निवेशकों की ट्रेडिंग लागत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vedanta-aluminium-share-price-balco-expansion-9530/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:14.564Z</news:publication_date>
-      <news:title>Vedanta Aluminium के शेयरों में 3% की उछाल: क्या BALCO का विस्तार बनेगा गेम चेंजर?</news:title>
     </news:news>
   </url>
 </urlset>
