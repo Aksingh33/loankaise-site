@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-new-demat-trading-account-rules-5521/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:30:29.308Z</news:publication_date>
+      <news:title>सेबी का बड़ा फैसला: डीमैट और ट्रेडिंग खातों के नियमों में होगा बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ujjivan-sfb-geojit-3-in-1-account-launch-4084/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:30:19.790Z</news:publication_date>
+      <news:title>Ujjivan SFB और Geojit की नई पार्टनरशिप: अब एक ही खाते से बैंक और शेयर बाज़ार का एक्सेस</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/corporate-bond-market-surge-india-0560/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T03:15:04.892Z</news:publication_date>
       <news:title>सोने-चांदी की कीमतों में बड़ी गिरावट: क्या अब खरीदारी का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-market-inflation-impact-6578/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:14:51.682Z</news:publication_date>
-      <news:title>भारत-अमेरिका ट्रेड डील और महंगाई का डबल अटैक: आज शेयर बाजार में क्या होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-impact-market-1315/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:05:25.577Z</news:publication_date>
-      <news:title>भारत-अमेरिका ट्रेड डील: एक्सपोर्टर्स के लिए खुले बड़े रास्ते, क्या शेयर बाज़ार में आएगी तेज़ी?</news:title>
     </news:news>
   </url>
 </urlset>
