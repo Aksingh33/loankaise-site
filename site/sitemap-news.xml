@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-dollar-impact-1317/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:18:25.267Z</news:publication_date>
+      <news:title>सोने-चांदी की चमक क्यों हुई फीकी? डॉलर की मजबूती और फेड के फैसलों का असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/idfc-first-bank-fd-interest-rates-hike-9568/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:18:14.807Z</news:publication_date>
+      <news:title>IDFC FIRST Bank FD Rates: 500 दिनों की एफडी पर अब मिलेगा 7.75% तक का तगड़ा रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pan-card-misuse-identity-theft-fraud-5438/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:50:12.126Z</news:publication_date>
       <news:title>Vedanta Iron and Steel का बड़ा ऐलान: 3 कंपनियों का होगा विलय, निवेशकों को मिलेगा फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wholesale-inflation-wpi-eases-november-2900/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:45:26.856Z</news:publication_date>
-      <news:title>WPI महंगाई में राहत: थोक मुद्रास्फीति गिरकर 11.92% पर, आम आदमी को कब मिलेगा फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gauri-khan-torii-restaurant-fda-action-1852/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T07:45:16.833Z</news:publication_date>
-      <news:title>मुंबई के मशहूर रेस्टोरेंट TORII पर FDA की कार्रवाई: गौरी खान ने वापस ली याचिका</news:title>
     </news:news>
   </url>
 </urlset>
