@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-banking-sector-deposits-growth-analysis-9400/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:05:33.020Z</news:publication_date>
+      <news:title>भारतीय बैंकिंग सेक्टर की ताजा तस्वीर: डिपॉजिट में जबरदस्त उछाल और लिक्विडिटी का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/how-to-use-sip-calculator-for-financial-planning-7102/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:05:22.412Z</news:publication_date>
+      <news:title>SIP Calculator का सही इस्तेमाल: अपने सपनों के लिए कैसे तय करें निवेश का लक्ष्य?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/salary-tds-advance-tax-shortfall-warning-4703/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:05:15.027Z</news:publication_date>
       <news:title>SEBI का अवधूत साठे एकेडमी पर बड़ा एक्शन: 10.3 करोड़ की रिकवरी का नोटिस जारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-ltcg-tax-limit-sip-investors-3374/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:00:27.262Z</news:publication_date>
-      <news:title>Budget 2027: क्या SIP निवेशकों के लिए बढ़ेगी 1.25 लाख की टैक्स-फ्री लिमिट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-sovereign-gold-bond-redemption-price-update-3475/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:00:17.688Z</news:publication_date>
-      <news:title>Sovereign Gold Bond में निवेश करने वालों के लिए बड़ी खबर, RBI ने रिडेम्पशन प्राइस किया तय</news:title>
     </news:news>
   </url>
 </urlset>

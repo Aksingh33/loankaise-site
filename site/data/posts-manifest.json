@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797365133020-ev2v",
+    "slug": "indian-banking-sector-deposits-growth-analysis-9400",
+    "url": "/news/indian-banking-sector-deposits-growth-analysis-9400/",
+    "title": "भारतीय बैंकिंग सेक्टर की ताजा तस्वीर: डिपॉजिट में जबरदस्त उछाल और लिक्विडिटी का गणित",
+    "subtitle": "रिजर्व बैंक के ताजा आंकड़ों से साफ है कि देश में बैंकों के पास जमा पूंजी में बड़ी बढ़ोतरी दर्ज की गई है, जिसका सीधा असर अर्थव्यवस्था की सेहत पर पड़ रहा है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/indian-banking-sector-deposits-growth-analysis-9400.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-15T20:05:33.020Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797365122412-jktg",
+    "slug": "how-to-use-sip-calculator-for-financial-planning-7102",
+    "url": "/news/how-to-use-sip-calculator-for-financial-planning-7102/",
+    "title": "SIP Calculator का सही इस्तेमाल: अपने सपनों के लिए कैसे तय करें निवेश का लक्ष्य?",
+    "subtitle": "म्यूचुअल फंड में निवेश करने से पहले SIP कैलकुलेटर आपको भविष्य के बड़े वित्तीय लक्ष्यों को हासिल करने में कैसे मदद कर सकता है, जानिए पूरी गणित।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/how-to-use-sip-calculator-for-financial-planning-7102.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T20:05:22.412Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Wealth"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797364828288-8hi5",
     "slug": "salary-tds-advance-tax-shortfall-warning-4703",
     "url": "/news/salary-tds-advance-tax-shortfall-warning-4703/",
@@ -26983,42 +27019,6 @@
       "NDTV Profit",
       "Economic Times Markets",
       "Yahoo Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796175937265-gdg5",
-    "slug": "nvidia-ai-rally-impact-indian-stock-market-2956",
-    "url": "/news/nvidia-ai-rally-impact-indian-stock-market-2956/",
-    "title": "Nvidia की नई उड़ान और AI का जलवा: क्या भारतीय शेयर बाज़ार में भी दिखेगा असर?",
-    "subtitle": "जेनसेन हुआंग की वापसी और अमेरिकी सरकार की दिलचस्पी ने टेक शेयरों में फूंकी नई जान, भारतीय निवेशकों के लिए क्या हैं संकेत?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nvidia-ai-rally-impact-indian-stock-market-2956.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-02T01:45:37.264Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796175922512-97g3",
-    "slug": "stock-market-today-recommendations-dec-2-7187",
-    "url": "/news/stock-market-today-recommendations-dec-2-7187/",
-    "title": "शेयर बाज़ार में आज इन स्टॉक्स पर रहेगी निवेशकों की नज़र, ब्रोकरेज की रिपोर्ट से मिला संकेत",
-    "subtitle": "आज के कारोबार में टाटा स्टील और कोल इंडिया समेत कई दिग्गज शेयरों में हलचल की संभावना है, जानिए किन शेयरों पर दांव लगाना फायदेमंद हो सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/stock-market-today-recommendations-dec-2-7187.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-02T01:45:22.511Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
