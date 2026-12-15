@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-fcnr-b-deposit-claim-rules-7863/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:50:41.318Z</news:publication_date>
+      <news:title>FCNR (B) डिपॉजिट पर RBI का बड़ा फैसला: खाताधारक की मृत्यु होने पर अब ऐसे मिलेगा क्लेम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/dhanlaxmi-bank-ceo-ajith-kumar-resignation-update-9011/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:50:33.191Z</news:publication_date>
+      <news:title>धनलक्ष्मी बैंक के CEO का बड़ा फैसला: जून 2027 में पद छोड़ेंगे अजित कुमार, शेयर में दिख रही हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-fd-interest-rate-hike-777-days-0556/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:15:34.573Z</news:publication_date>
       <news:title>Annapurna Scheme: आज से खाते में आएंगे ₹3000, ऐसे चेक करें अपना स्टेटस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-market-trends-2026-analysis-5749/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:15:20.130Z</news:publication_date>
-      <news:title>2026 में क्यों फेल हुए ग्लोबल मार्केट के अनुमान? तेल, सोना और डॉलर की बदली चाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nri-dividend-income-itr-filing-rules-6014/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:10:29.712Z</news:publication_date>
-      <news:title>NRI हैं और भारत में मिलता है डिविडेंड? ITR फाइलिंग से जुड़ी ये छूट जानना है ज़रूरी</news:title>
     </news:news>
   </url>
 </urlset>
