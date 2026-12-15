@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797364828288-8hi5",
+    "slug": "salary-tds-advance-tax-shortfall-warning-4703",
+    "url": "/news/salary-tds-advance-tax-shortfall-warning-4703/",
+    "title": "क्या आपकी सैलरी से कटने वाला TDS टैक्स का पूरा बोझ उठा पा रहा है? ये गलती पड़ सकती है भारी",
+    "subtitle": "अगर आप सैलरी के साथ शेयर बाज़ार या म्यूचुअल फंड से कमाई करते हैं, तो एडवांस टैक्स न भरना आपको महंगा पड़ सकता है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/salary-tds-advance-tax-shortfall-warning-4703.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-15T20:00:28.288Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797364817236-4545",
+    "slug": "bond-market-real-time-sell-pricing-facility-1898",
+    "url": "/news/bond-market-real-time-sell-pricing-facility-1898/",
+    "title": "बॉन्ड मार्केट में बड़ा बदलाव: अब मैच्योरिटी से पहले ही जान सकेंगे अपने निवेश की सही कीमत",
+    "subtitle": "TheFixedIncome ने पेश की भारत की पहली रियल-टाइम बॉन्ड सेल प्राइसिंग सुविधा, जिससे सेकेंडरी मार्केट में निवेश से बाहर निकलना होगा आसान।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bond-market-real-time-sell-pricing-facility-1898.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T20:00:17.235Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797364527280-ab58",
     "slug": "sbi-fd-interest-rate-hike-update-3402",
     "url": "/news/sbi-fd-interest-rate-hike-update-3402/",
@@ -26979,42 +27015,6 @@
     "featuredImage": "/uploads/news/stock-market-today-recommendations-dec-2-7187.webp",
     "authorName": "अमित मिश्रा",
     "publishedAt": "2026-12-02T01:45:22.511Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796141177623-nzke",
-    "slug": "indian-rupee-comeback-against-us-dollar-4147",
-    "url": "/news/indian-rupee-comeback-against-us-dollar-4147/",
-    "title": "भारतीय रुपये ने की शानदार वापसी, अमेरिकी डॉलर के मुकाबले आया सुधरा हुआ भाव",
-    "subtitle": "पिछले सात महीनों में एशियन करेंसी में सबसे बेहतर प्रदर्शन करते हुए भारतीय रुपये ने डॉलर के मुकाबले मजबूत रिकवरी दर्ज की है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/indian-rupee-comeback-against-us-dollar-4147.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T16:06:17.623Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796141142035-edi2",
-    "slug": "crude-oil-prices-israel-iran-tensions-impact-7504",
-    "url": "/news/crude-oil-prices-israel-iran-tensions-impact-7504/",
-    "title": "ईरान-इजराइल तनाव से क्रूड ऑयल में 5% का बड़ा उछाल, भारत में पेट्रोल-डीजल और महंगाई पर पड़ेगा असर",
-    "subtitle": "पश्चिम एशिया में गहराते संकट और ईरान की चेतावनी के बाद कच्चे तेल की कीमतों में भारी तेजी दर्ज की गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/crude-oil-prices-israel-iran-tensions-impact-7504.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T16:05:42.035Z",
     "indexedInGoogle": true,
     "sourcesCount": 1,
     "sourceNames": [

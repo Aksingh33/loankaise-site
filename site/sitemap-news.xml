@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/salary-tds-advance-tax-shortfall-warning-4703/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:28.288Z</news:publication_date>
+      <news:title>क्या आपकी सैलरी से कटने वाला TDS टैक्स का पूरा बोझ उठा पा रहा है? ये गलती पड़ सकती है भारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bond-market-real-time-sell-pricing-facility-1898/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:17.235Z</news:publication_date>
+      <news:title>बॉन्ड मार्केट में बड़ा बदलाव: अब मैच्योरिटी से पहले ही जान सकेंगे अपने निवेश की सही कीमत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-fd-interest-rate-hike-update-3402/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:00:17.688Z</news:publication_date>
       <news:title>Sovereign Gold Bond में निवेश करने वालों के लिए बड़ी खबर, RBI ने रिडेम्पशन प्राइस किया तय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-neo-gold-price-investment-strategy-4858/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:55:28.891Z</news:publication_date>
-      <news:title>सोने में निवेश का सही मौका: कोटक नियो ने बताया खरीदारी के लिए बेस्ट लेवल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oracle-earnings-boost-us-stock-market-3166/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:55:18.012Z</news:publication_date>
-      <news:title>Oracle की शानदार कमाई से संभला वॉल स्ट्रीट, क्या टेक शेयरों में लौटी रौनक?</news:title>
     </news:news>
   </url>
 </urlset>
