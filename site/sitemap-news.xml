@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-2027-investment-strategy-0655/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:42:54.330Z</news:publication_date>
+      <news:title>Gold Price Forecast 2027: क्या सोना $4450 तक पहुंचेगा? निवेशकों के लिए खास रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bima-sugam-launches-bima-vahan-motor-insurance-0119/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:27:35.199Z</news:publication_date>
+      <news:title>बीमा सुगम का बड़ा कदम: अब नई गाड़ियों के लिए सीधे खरीद सकेंगे इंश्योरेंस</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/south-india-monsoon-deficit-water-crisis-2454/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:50:24.608Z</news:publication_date>
       <news:title>रुपये में मजबूती और विदेशी निवेशकों की वापसी: क्या भारतीय बाज़ार ग्लोबल अनिश्चितता से सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mittal-life-style-reverse-stock-split-record-date-0645/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:50:15.333Z</news:publication_date>
-      <news:title>Mittal Life Style के शेयरधारकों के लिए बड़ी खबर: अब 10 शेयर मिलकर बनेगा 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-markets-rally-after-wall-street-recovery-1838/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:45:25.327Z</news:publication_date>
-      <news:title>वॉल स्ट्रीट में रिकवरी के बाद एशियाई बाजारों में लौटी रौनक, क्या भारतीय शेयर बाजार में दिखेगी तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
