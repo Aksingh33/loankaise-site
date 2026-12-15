@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/south-india-monsoon-deficit-water-crisis-2454/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:48:26.449Z</news:publication_date>
+      <news:title>दक्षिण भारत पर सूखे का साया: उत्तर-पूर्वी मानसून में 32% की भारी कमी, किसानों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-new-dormant-demat-account-rules-8919/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:33:16.012Z</news:publication_date>
+      <news:title>Demat Account Rules: क्या 5 साल से इस्तेमाल नहीं किया डीमैट अकाउंट? SEBI का नया प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-gst-hike-unofficial-import-concerns-4582/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:45:25.327Z</news:publication_date>
       <news:title>वॉल स्ट्रीट में रिकवरी के बाद एशियाई बाजारों में लौटी रौनक, क्या भारतीय शेयर बाजार में दिखेगी तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bond-investment-credit-rating-risk-guide-2471/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:45:17.676Z</news:publication_date>
-      <news:title>बॉन्ड निवेश में क्रेडिट रेटिंग पर आँख मूंदकर भरोसा करना क्यों है खतरनाक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-ipo-subscription-status-retail-investors-0937/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:40:24.538Z</news:publication_date>
-      <news:title>OYO IPO: दूसरे दिन की सुस्त रफ्तार के बाद क्या रिटेल निवेशकों को दांव लगाना चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
