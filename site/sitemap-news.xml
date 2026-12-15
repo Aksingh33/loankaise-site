@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mphasis-share-price-analysis-outlook-1746/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:20:25.474Z</news:publication_date>
+      <news:title>Mphasis Share Price: IT सेक्टर के इस मिडकैप स्टॉक में आई बड़ी तेजी, क्या खरीदारी का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-market-outlook-india-us-trade-deal-9650/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:20:15.037Z</news:publication_date>
+      <news:title>शेयर बाजार का हाल: निफ्टी में सुस्ती, क्या भारत-अमेरिका ट्रेड डील से बदलेगी चाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-australia-canada-ai-semiconductor-partnership-0957/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T02:18:25.267Z</news:publication_date>
       <news:title>सोने-चांदी की चमक क्यों हुई फीकी? डॉलर की मजबूती और फेड के फैसलों का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/idfc-first-bank-fd-interest-rates-hike-9568/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:18:14.807Z</news:publication_date>
-      <news:title>IDFC FIRST Bank FD Rates: 500 दिनों की एफडी पर अब मिलेगा 7.75% तक का तगड़ा रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pan-card-misuse-identity-theft-fraud-5438/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:51:50.612Z</news:publication_date>
-      <news:title>PAN कार्ड का दुरुपयोग: फरीदाबाद के बुजुर्ग को मिला 300 करोड़ का IT नोटिस</news:title>
     </news:news>
   </url>
 </urlset>
