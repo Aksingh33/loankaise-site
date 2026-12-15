@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/kotak-mahindra-bank-doubles-cybersecurity-budget-6238/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:40:29.966Z</news:publication_date>
+      <news:title>कोटक महिंद्रा बैंक का बड़ा फैसला: साइबर सुरक्षा बजट को दोगुना करेगी बैंक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ujjivan-sfb-city-union-bank-fd-rates-6039/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:40:21.253Z</news:publication_date>
+      <news:title>FD में निवेश का मौका: Ujjivan SFB और City Union Bank ने बढ़ाईं ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-wholesale-inflation-fed-rate-hike-impact-1788/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T04:16:04.105Z</news:publication_date>
       <news:title>नई मोटर इंश्योरेंस पॉलिसी आज से लागू: कार और बाइक मालिकों को अब क्या मिलेगा फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vodafone-idea-share-price-recovery-analysis-9921/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:15:54.734Z</news:publication_date>
-      <news:title>Vodafone Idea के शेयरों में अचानक आई तेजी के पीछे क्या है असली वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-stocks-to-watch-7058/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:37:10.791Z</news:publication_date>
-      <news:title>भारत-अमेरिका ट्रेड डील: किन भारतीय कंपनियों के शेयरों में आएगी बड़ी तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
