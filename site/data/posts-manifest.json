@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797357925815-52ra",
+    "slug": "oracle-rally-wall-street-market-update-2049",
+    "url": "/news/oracle-rally-wall-street-market-update-2049/",
+    "title": "Oracle की तूफानी तेजी से संभला वॉल स्ट्रीट, क्या Nvidia के शेयरों में निवेश अब जोखिम भरा है?",
+    "subtitle": "अमेरिकी बाजारों में टेक सेक्टर की मिली-जुली चाल ने निवेशकों की चिंता बढ़ाई, जानिए दिग्गज कंपनियों के शेयरों का हाल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/oracle-rally-wall-street-market-update-2049.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T18:05:25.815Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797357915027-a8sr",
+    "slug": "sebi-action-avadhut-sathe-academy-recovery-0514",
+    "url": "/news/sebi-action-avadhut-sathe-academy-recovery-0514/",
+    "title": "SEBI का अवधूत साठे एकेडमी पर बड़ा एक्शन: 10.3 करोड़ की रिकवरी का नोटिस जारी",
+    "subtitle": "बिना रजिस्ट्रेशन निवेश सलाह देने के मामले में SEBI ने सख्त रुख अपनाते हुए अवधूत साठे और उनकी एकेडमी को भुगतान का अल्टीमेटम दिया है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sebi-action-avadhut-sathe-academy-recovery-0514.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T18:05:15.027Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797357627262-7zip",
     "slug": "budget-2027-ltcg-tax-limit-sip-investors-3374",
     "url": "/news/budget-2027-ltcg-tax-limit-sip-investors-3374/",
@@ -26983,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796127613004-kpmk",
-    "slug": "emcure-pharma-promoters-stake-sale-sebi-norms-8738",
-    "url": "/news/emcure-pharma-promoters-stake-sale-sebi-norms-8738/",
-    "title": "Emcure Pharma में प्रमोटर्स बेचेंगे 2.87% हिस्सेदारी: क्या निवेशकों को डरना चाहिए?",
-    "subtitle": "SEBI के नियमों का पालन करने के लिए कंपनी के बड़े प्रमोटर्स बाजार में शेयर बेचेंगे, जानिए इसका आपके पोर्टफोलियो पर क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/emcure-pharma-promoters-stake-sale-sebi-norms-8738.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T12:20:13.004Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796127321862-c4le",
-    "slug": "bank-strike-december-3-impact-services-8408",
-    "url": "/news/bank-strike-december-3-impact-services-8408/",
-    "title": "3 दिसंबर को बैंक हड़ताल का एलान: क्या आपके जरूरी काम और ट्रांजैक्शन अटक जाएंगे?",
-    "subtitle": "IDBI बैंक के निजीकरण के विरोध में लाखों कर्मचारी सड़कों पर, जानें बैंकिंग सेवाओं पर क्या असर पड़ेगा।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-strike-december-3-impact-services-8408.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T12:15:21.862Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
