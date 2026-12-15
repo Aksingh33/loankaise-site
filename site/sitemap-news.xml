@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/epf-tax-rules-after-resignation-at-52-8719/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:18:43.034Z</news:publication_date>
+      <news:title>52 की उम्र में नौकरी छोड़ी? EPF फंड को रिटायरमेंट तक छोड़ने पर क्या होगा टैक्स?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-gold-mining-auction-failure-report-5035/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:18:30.245Z</news:publication_date>
+      <news:title>भारत में सोने की खदानें नीलाम, फिर भी उत्पादन शून्य: क्यों फेल हो रहा है गोल्ड माइनिंग का सपना?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/new-motor-insurance-rules-irdai-impact-0409/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:15:14.012Z</news:publication_date>
       <news:title>CM-Kamal Portal: यूपी की महिलाओं को ₹10 लाख का बिना ब्याज लोन, जानिए कैसे करें आवेदन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-investing-warning-analysis-0282/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:10:23.949Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में निवेश का क्या सच में &apos;डेंजरस ट्रैप&apos; बन रहा है? समझें पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/assam-kcc-loan-settlement-scheme-2026-9961/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:10:15.077Z</news:publication_date>
-      <news:title>असम के किसानों के लिए बड़ी राहत: केवल 20% चुकाकर खत्म होगा 1 लाख तक का KCC लोन</news:title>
     </news:news>
   </url>
 </urlset>
