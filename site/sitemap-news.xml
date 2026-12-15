@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/demonetisation-day-jewellery-sales-tax-ruling-5921/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:20:41.355Z</news:publication_date>
+      <news:title>नोटबंदी के दिन ज्वेलर्स की ₹37 लाख की सेल पर ITAT का बड़ा फैसला, क्यों फंसी कमाई?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-stock-rise-openai-competition-lockup-release-1264/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:20:22.173Z</news:publication_date>
       <news:title>बिटकॉइन की 9 हफ्ते की गिरावट पर लगा ब्रेक, क्या अब क्रिप्टो में निवेश का सही वक्त है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-review-year-end-tips-9161/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:20:14.563Z</news:publication_date>
-      <news:title>साल खत्म होने से पहले चेक करें अपनी हेल्थ इंश्योरेंस पॉलिसी, कहीं कम तो नहीं पड़ गया कवर?</news:title>
     </news:news>
   </url>
 </urlset>
