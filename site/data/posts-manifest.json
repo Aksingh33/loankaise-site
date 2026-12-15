@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797359725967-0bb2",
+    "slug": "us-wholesale-inflation-fed-rate-hike-impact-1788",
+    "url": "/news/us-wholesale-inflation-fed-rate-hike-impact-1788/",
+    "title": "अमेरिका में थोक महंगाई का बढ़ा दबाव: क्या जनवरी में फेड रिजर्व फिर बढ़ाएगा ब्याज दरें?",
+    "subtitle": "अमेरिकी थोक महंगाई के आंकड़े उम्मीद से ज्यादा गर्म, वैश्विक बाजारों के साथ भारतीय निवेशकों की बढ़ी चिंता।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-wholesale-inflation-fed-rate-hike-impact-1788.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T18:35:25.967Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797359716821-symc",
+    "slug": "oracle-earnings-boost-ai-chip-stocks-1794",
+    "url": "/news/oracle-earnings-boost-ai-chip-stocks-1794/",
+    "title": "Oracle के शानदार नतीजों से पलटी AI शेयरों की किस्मत, क्या चिप सेक्टर में फिर लौटेगी रौनक?",
+    "subtitle": "ओरेकल की दमदार कमाई ने बाजार में AI शेयरों को नई उम्मीद दी है, जानिए निवेशकों को अब क्या संकेत मिल रहे हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/oracle-earnings-boost-ai-chip-stocks-1794.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T18:35:16.821Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797359429308-gh24",
     "slug": "sebi-new-demat-trading-account-rules-5521",
     "url": "/news/sebi-new-demat-trading-account-rules-5521/",
@@ -26983,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796134569218-1p5k",
-    "slug": "amazon-kindle-unlimited-shutting-down-india-8783",
-    "url": "/news/amazon-kindle-unlimited-shutting-down-india-8783/",
-    "title": "भारत में बंद होगा Amazon Kindle Unlimited स्टोर, अब नहीं मिलेगा UPI का सपोर्ट",
-    "subtitle": "अमेजन ने भारत में अपने ई-बुक सब्सक्रिप्शन मॉडल को लेकर बड़ा ऐलान किया है, जिससे पाठकों को बड़ा झटका लग सकता है।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/amazon-kindle-unlimited-shutting-down-india-8783.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-12-01T14:16:09.218Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796134323754-t1u5",
-    "slug": "us-market-futures-ai-shares-recovery-9863",
-    "url": "/news/us-market-futures-ai-shares-recovery-9863/",
-    "title": "अमेरिकी शेयर बाज़ार में AI शेयरों की शानदार वापसी, फ्यूचर्स में आई तेजी",
-    "subtitle": "टेक शेयरों में रिकवरी के बाद अमेरिकी बाजार के फ्यूचर्स में बढ़त देखने को मिल रही है, जिससे वैश्विक निवेशकों को राहत मिली है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-market-futures-ai-shares-recovery-9863.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T14:12:03.754Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
