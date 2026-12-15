@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/new-motor-insurance-rules-irdai-impact-0409/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:16:04.105Z</news:publication_date>
+      <news:title>नई मोटर इंश्योरेंस पॉलिसी आज से लागू: कार और बाइक मालिकों को अब क्या मिलेगा फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vodafone-idea-share-price-recovery-analysis-9921/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:15:54.734Z</news:publication_date>
+      <news:title>Vodafone Idea के शेयरों में अचानक आई तेजी के पीछे क्या है असली वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-us-trade-deal-stocks-to-watch-7058/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:10:15.077Z</news:publication_date>
       <news:title>असम के किसानों के लिए बड़ी राहत: केवल 20% चुकाकर खत्म होगा 1 लाख तक का KCC लोन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-canada-trade-deal-stock-market-impact-0190/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:05:24.198Z</news:publication_date>
-      <news:title>India-Canada Trade Deal: टेक्सटाइल और ज्वेलरी शेयरों में 15% तक की तूफानी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lalbaba-engineering-ipo-subscription-gmp-analysis-9366/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:05:14.470Z</news:publication_date>
-      <news:title>Lalbaba Engineering IPO: क्या आज दांव लगाना होगा फायदे का सौदा? जानें GMP का हाल</news:title>
     </news:news>
   </url>
 </urlset>
