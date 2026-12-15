@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-market-ai-stocks-volatility-impact-0987/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:45:44.618Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ारों में AI शेयरों को लेकर घबराहट: क्या भारतीय निवेशकों को होना चाहिए सतर्क?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/au-small-finance-bank-adb-funding-deal-9127/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:45:34.758Z</news:publication_date>
+      <news:title>AU Small Finance Bank और ADB की नई साझेदारी: MSME और सोलर ऊर्जा को मिलेगी बड़ी रफ्तार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kotak-mahindra-bank-doubles-cybersecurity-budget-6238/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T07:18:43.034Z</news:publication_date>
       <news:title>52 की उम्र में नौकरी छोड़ी? EPF फंड को रिटायरमेंट तक छोड़ने पर क्या होगा टैक्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-gold-mining-auction-failure-report-5035/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:18:30.245Z</news:publication_date>
-      <news:title>भारत में सोने की खदानें नीलाम, फिर भी उत्पादन शून्य: क्यों फेल हो रहा है गोल्ड माइनिंग का सपना?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/new-motor-insurance-rules-irdai-impact-0409/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:16:04.105Z</news:publication_date>
-      <news:title>नई मोटर इंश्योरेंस पॉलिसी आज से लागू: कार और बाइक मालिकों को अब क्या मिलेगा फायदा?</news:title>
     </news:news>
   </url>
 </urlset>
