@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797362729010-o4pa",
+    "slug": "jpmorgan-warning-stock-market-crash-risk-5391",
+    "url": "/news/jpmorgan-warning-stock-market-crash-risk-5391/",
+    "title": "शेयर बाजार में 20% की बड़ी गिरावट का खतरा? जेपी मॉर्गन की चेतावनी से निवेशकों में हड़कंप",
+    "subtitle": "अमेरिकी फेडरल रिजर्व की नीतियों के कारण ग्लोबल मार्केट में बड़े करेक्शन की आशंका, जानिए क्या है आपके निवेश के लिए खतरा।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/jpmorgan-warning-stock-market-crash-risk-5391.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T19:25:29.010Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797362720330-ko2a",
+    "slug": "gold-price-hike-market-analysis-investment-4498",
+    "url": "/news/gold-price-hike-market-analysis-investment-4498/",
+    "title": "सोने में फिर से लौकी चमक: क्या बढ़ती महंगाई के बीच निवेश करना है सही फैसला?",
+    "subtitle": "ग्लोबल मार्केट में गोल्ड की कीमतों में आई रिकवरी और अमेरिकी फेडरल रिजर्व के रुख का आप पर क्या असर होगा, जानिए विस्तार से।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/gold-price-hike-market-analysis-investment-4498.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-15T19:25:20.330Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797362434527-j9um",
     "slug": "avengers-doomsday-advance-booking-record-india-7838",
     "url": "/news/avengers-doomsday-advance-booking-record-india-7838/",
@@ -26983,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796137543786-32ze",
-    "slug": "gold-silver-price-recovery-ibja-rates-8741",
-    "url": "/news/gold-silver-price-recovery-ibja-rates-8741/",
-    "title": "सोने-चांदी की कीमतों में जोरदार रिकवरी, IBJA के नए भाव जान चौंक जाएंगे",
-    "subtitle": "दिसंबर के शुरुआती कारोबार में आई बड़ी गिरावट के बाद शाम तक सोने और चांदी के भावों में तेजी लौट आई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-silver-price-recovery-ibja-rates-8741.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T15:05:43.786Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796137273504-65hx",
-    "slug": "fedfina-auction-notices-margin-breaches-9326",
-    "url": "/news/fedfina-auction-notices-margin-breaches-9326/",
-    "title": "Fedfina Auction: मार्जिन ब्रीच के बाद फेडफिना ने जारी किए लोन नीलामी नोटिस",
-    "subtitle": "मार्जिन नियमों के उल्लंघन और तय सीमा टूटने के बाद फेडफिना ने ग्राहकों के लिए नीलामी प्रक्रिया शुरू कर दी है।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/fedfina-auction-notices-margin-breaches-9326.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T15:01:13.504Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
     ],
     "isLegacyGuide": false
   },
