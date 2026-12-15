@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bima-sugam-motor-insurance-platform-launch-8292/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:25:21.763Z</news:publication_date>
+      <news:title>Bima Sugam का आगाज़: अब नई गाड़ी का इंश्योरेंस लेना हुआ बेहद आसान और पारदर्शी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/advance-tax-penalty-salaried-taxpayers-8328/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:25:12.392Z</news:publication_date>
+      <news:title>एडवांस टैक्स में बड़ी चूक: क्या आपकी सैलरी के अलावा होने वाली कमाई पर लग रहा है जुर्माना?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-2027-investment-strategy-0655/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:55:25.642Z</news:publication_date>
       <news:title>नवंबर में थोक महंगाई दर घटकर 11.92% पर आई, क्या आम आदमी को मिलेगी बड़ी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-us-fed-impact-india-1274/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:55:15.328Z</news:publication_date>
-      <news:title>Gold Price Fall: क्या सोना ₹1.26 लाख के नीचे जाएगा? जानिए फेड के फैसले का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strength-foreign-investment-analysis-0807/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:50:24.608Z</news:publication_date>
-      <news:title>रुपये में मजबूती और विदेशी निवेशकों की वापसी: क्या भारतीय बाज़ार ग्लोबल अनिश्चितता से सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
