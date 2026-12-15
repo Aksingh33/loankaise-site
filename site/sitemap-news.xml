@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cloudflare-ai-deal-stock-market-impact-9430/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:05:33.350Z</news:publication_date>
+      <news:title>Cloudflare की ऐतिहासिक उड़ान: $8.6 बिलियन की AI डील ने शेयर बाजार में मचाया तहलका</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-sp500-target-cut-outlook-9402/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:05:24.579Z</news:publication_date>
+      <news:title>US मार्केट में मची हलचल: JP Morgan और Jefferies ने घटाया S&amp;P 500 का टारगेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/home-loan-for-self-employed-individuals-5632/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T13:55:32.834Z</news:publication_date>
       <news:title>FD मैच्योरिटी के बाद भी नहीं मिला पैसा? बेंगलुरु की इस महिला की जीत से सीखें अपना हक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vijay-diwas-2026-history-wishes-messages-1947/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:10:37.747Z</news:publication_date>
-      <news:title>विजय दिवस 2026: 1971 की ऐतिहासिक जीत के 55 साल, अपनों को भेजें देशभक्ति के संदेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shalimar-paints-stock-analysis-buy-rating-1957/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:10:26.829Z</news:publication_date>
-      <news:title>पेंट सेक्टर के इस शेयर में बड़ी तेजी के संकेत, ब्रोकरेज ने दी खरीदारी की सलाह</news:title>
     </news:news>
   </url>
 </urlset>
