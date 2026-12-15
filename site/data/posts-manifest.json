@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797359124021-vnh3",
+    "slug": "corporate-bond-market-surge-india-0560",
+    "url": "/news/corporate-bond-market-surge-india-0560/",
+    "title": "कॉर्पोरेट बॉन्ड मार्केट में आएगी तेजी, कंपनियों के लिए फंड जुटाना होगा सस्ता",
+    "subtitle": "दिसंबर से मार्च के बीच कंपनियों द्वारा बॉन्ड जारी करने का आंकड़ा 1 लाख करोड़ रुपये प्रति माह के पार जाने की उम्मीद है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/corporate-bond-market-surge-india-0560.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-15T18:25:24.021Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797359115433-ce4n",
+    "slug": "rbi-new-branch-authorisation-norms-2027-0662",
+    "url": "/news/rbi-new-branch-authorisation-norms-2027-0662/",
+    "title": "RBI का नया फरमान: अप्रैल 2027 से बदलेंगे बैंक शाखा खोलने के नियम, जानें क्या होगा असर",
+    "subtitle": "रिजर्व बैंक ने कमर्शियल से लेकर पेमेंट बैंकों तक के लिए ब्रांच ऑथराइजेशन नियमों में बड़ा बदलाव किया है, जिसका सीधा असर बैंकिंग नेटवर्क पर पड़ेगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-new-branch-authorisation-norms-2027-0662.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-15T18:25:15.433Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Reserve Bank of India (RBI)"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797358825474-0tn9",
     "slug": "mphasis-share-price-analysis-outlook-1746",
     "url": "/news/mphasis-share-price-analysis-outlook-1746/",
@@ -26983,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796133942863-kvxi",
-    "slug": "bank-strike-december-3-impact-services-6929",
-    "url": "/news/bank-strike-december-3-impact-services-6929/",
-    "title": "3 दिसंबर को बैंक हड़ताल: क्या आपके बैंक की शाखाएं रहेंगी बंद? जानें पूरी सच्चाई",
-    "subtitle": "IDBI बैंक की बिक्री के विरोध में बुलाई गई राष्ट्रव्यापी हड़ताल का असर आपकी बैंकिंग सेवाओं पर पड़ सकता है, जानें क्या करें।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-strike-december-3-impact-services-6929.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-01T14:05:42.861Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796129112793-s7tk",
-    "slug": "eicher-motors-share-price-analysis-investment-8298",
-    "url": "/news/eicher-motors-share-price-analysis-investment-8298/",
-    "title": "Eicher Motors के शेयरों में हलचल: क्या निवेश का सही समय आ गया है?",
-    "subtitle": "रॉयल एनफील्ड की पैरेंट कंपनी Eicher Motors के हालिया प्रदर्शन और मार्केट ट्रेंड्स का पूरा विश्लेषण।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/eicher-motors-share-price-analysis-investment-8298.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-01T12:45:12.793Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
