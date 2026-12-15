@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/millennials-buying-high-value-term-insurance-4712/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:30:38.859Z</news:publication_date>
+      <news:title>10 करोड़ का टर्म इंश्योरेंस: क्या वाकई मिलेनियल्स के बीच बढ़ रहा है बड़ा रिस्क कवर का क्रेज?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/loan-settlement-risks-impact-cibil-score-8121/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:30:23.589Z</news:publication_date>
+      <news:title>लोन सेटलमेंट का फैसला लेने से पहले रुकें: क्या यह आपकी आर्थिक आजादी के लिए खतरा है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jpmorgan-warning-stock-market-crash-risk-5391/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T17:30:18.816Z</news:publication_date>
       <news:title>2027 में सोना खरीदना: फिजिकल गोल्ड या गोल्ड ETF, निवेश के लिए क्या है बेहतर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bima-sugam-motor-insurance-platform-launch-8292/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:25:21.763Z</news:publication_date>
-      <news:title>Bima Sugam का आगाज़: अब नई गाड़ी का इंश्योरेंस लेना हुआ बेहद आसान और पारदर्शी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/advance-tax-penalty-salaried-taxpayers-8328/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:25:12.392Z</news:publication_date>
-      <news:title>एडवांस टैक्स में बड़ी चूक: क्या आपकी सैलरी के अलावा होने वाली कमाई पर लग रहा है जुर्माना?</news:title>
     </news:news>
   </url>
 </urlset>
