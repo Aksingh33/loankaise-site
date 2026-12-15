@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-strengthens-india-us-trade-deal-8280/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:50:32.770Z</news:publication_date>
+      <news:title>रुपये में जोरदार उछाल: भारत-अमेरिका ट्रेड डील के बाद 92 के स्तर पर पहुंची करेंसी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bse-share-price-rally-2027-outlook-0290/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:50:15.111Z</news:publication_date>
+      <news:title>शेयर बाज़ार की सुस्ती में भी BSE ने भरी उड़ान: क्या 2027 में भी जारी रहेगा यह शानदार प्रदर्शन?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-market-ai-stocks-volatility-impact-0987/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T08:19:05.159Z</news:publication_date>
       <news:title>Anthropic के शेयरों में तेजी, OpenAI से कड़ी टक्कर के बीच लॉकअप पीरियड खत्म होने की हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/chipotle-removes-non-stick-grills-safety-7998/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:41:22.786Z</news:publication_date>
-      <news:title>चिपोटल ने नॉन-स्टिक ग्रिल हटाने का लिया बड़ा फैसला, कस्टमर्स की सेहत को दी प्राथमिकता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-tax-rules-after-resignation-at-52-8719/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:18:43.034Z</news:publication_date>
-      <news:title>52 की उम्र में नौकरी छोड़ी? EPF फंड को रिटायरमेंट तक छोड़ने पर क्या होगा टैक्स?</news:title>
     </news:news>
   </url>
 </urlset>
