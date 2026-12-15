@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/infosys-q3-fy27-results-date-announcement-2937/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:55:47.351Z</news:publication_date>
+      <news:title>Infosys Q3 Results 2027: इन्फोसिस के नतीजों का ऐलान कब? निवेशकों की नजरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fixed-deposit-maturity-money-consumer-court-order-4575/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:55:32.834Z</news:publication_date>
+      <news:title>FD मैच्योरिटी के बाद भी नहीं मिला पैसा? बेंगलुरु की इस महिला की जीत से सीखें अपना हक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/vijay-diwas-2026-history-wishes-messages-1947/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:35:23.676Z</news:publication_date>
       <news:title>WhatsApp और Instagram ठप: मेटा के प्लेटफॉर्म्स पर आई बड़ी तकनीकी खराबी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-google-meta-ad-fraud-crackdown-0218/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:35:14.425Z</news:publication_date>
-      <news:title>SEBI का बड़ा एक्शन: Google और Meta के विज्ञापनों पर अब होगी कड़ी निगरानी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-mahindra-bank-digital-services-outage-0784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:30:24.567Z</news:publication_date>
-      <news:title>कोटक महिंद्रा बैंक की डिजिटल सेवाएं ठप: नेट बैंकिंग और UPI यूजर्स परेशान</news:title>
     </news:news>
   </url>
 </urlset>
