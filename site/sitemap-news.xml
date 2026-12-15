@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-fd-interest-rate-hike-777-days-0556/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:45:24.678Z</news:publication_date>
+      <news:title>SBI की नई सौगात: फिक्स्ड डिपॉजिट पर बढ़ाई ब्याज दरें, 777 दिनों की खास स्कीम लॉन्च</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banks-facing-severe-cash-crunch-march-0407/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:45:15.838Z</news:publication_date>
+      <news:title>बैंकों में नकदी का भारी संकट: क्या मार्च तक लोन लेना हो जाएगा महंगा और मुश्किल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-business-correspondent-norms-2027-9565/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:10:29.712Z</news:publication_date>
       <news:title>NRI हैं और भारत में मिलता है डिविडेंड? ITR फाइलिंग से जुड़ी ये छूट जानना है ज़रूरी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-investment-tips-2026-end-9940/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:10:14.724Z</news:publication_date>
-      <news:title>क्या साल 2026 के अंत में सोना-चांदी खरीदना सही है? निवेशकों के लिए खास रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-ipo-share-market-analysis-2784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:05:26.284Z</news:publication_date>
-      <news:title>Anthropic IPO: क्या AI दिग्गज के शेयरों में निवेश का यह सही समय है? जानिए एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
