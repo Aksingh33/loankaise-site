@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/au-small-finance-bank-fd-rate-hike-4819/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:10:28.975Z</news:publication_date>
+      <news:title>AU Small Finance Bank FD Rates Hike: एफडी पर अब मिलेगा 8.10% तक ब्याज, देखें नई दरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/smart-financial-planning-first-international-solo-trip-9856/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:10:15.839Z</news:publication_date>
+      <news:title>पहली बार विदेश यात्रा पर जा रहे हैं? बजट बनाने और खर्चों को मैनेज करने का स्मार्ट तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-new-rules-mutual-fund-manager-salary-disclosure-8799/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T05:50:16.644Z</news:publication_date>
       <news:title>इनकम टैक्स फेसलेस असेसमेंट: सुप्रीम कोर्ट के फैसले से करदाताओं को मिली बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jefferies-india-portfolio-reshuffle-analysis-2852/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:45:26.850Z</news:publication_date>
-      <news:title>Reliance और IT सेक्टर पर Jefferies का बड़ा दांव, पोर्टफोलियो में किए ये बड़े बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/creditaccess-grameen-share-price-target-analysis-2667/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:45:17.949Z</news:publication_date>
-      <news:title>CreditAccess Grameen Share: क्या 1250 रुपये के टारगेट के साथ निवेश का है सही मौका?</news:title>
     </news:news>
   </url>
 </urlset>
