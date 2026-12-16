@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jefferies-india-portfolio-reshuffle-analysis-2852/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:45:26.850Z</news:publication_date>
+      <news:title>Reliance और IT सेक्टर पर Jefferies का बड़ा दांव, पोर्टफोलियो में किए ये बड़े बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/creditaccess-grameen-share-price-target-analysis-2667/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:45:17.949Z</news:publication_date>
+      <news:title>CreditAccess Grameen Share: क्या 1250 रुपये के टारगेट के साथ निवेश का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jewellery-stocks-market-analysis-pc-jeweller-7248/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:30:23.589Z</news:publication_date>
       <news:title>लोन सेटलमेंट का फैसला लेने से पहले रुकें: क्या यह आपकी आर्थिक आजादी के लिए खतरा है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jpmorgan-warning-stock-market-crash-risk-5391/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:25:29.010Z</news:publication_date>
-      <news:title>शेयर बाजार में 20% की बड़ी गिरावट का खतरा? जेपी मॉर्गन की चेतावनी से निवेशकों में हड़कंप</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-hike-market-analysis-investment-4498/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:25:20.330Z</news:publication_date>
-      <news:title>सोने में फिर से लौकी चमक: क्या बढ़ती महंगाई के बीच निवेश करना है सही फैसला?</news:title>
     </news:news>
   </url>
 </urlset>
