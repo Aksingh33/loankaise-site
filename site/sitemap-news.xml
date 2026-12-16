@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-market-chip-stocks-micron-apple-deal-9439/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:15:23.447Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ारों में जोरदार वापसी: माइक्रोन-एप्पल डील से चिप शेयरों में बहार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nexus-select-trust-secures-1080-crore-loan-9149/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:15:15.195Z</news:publication_date>
+      <news:title>Nexus Select Trust ने हासिल किया 1,080 करोड़ का बड़ा कर्ज, REIT सेक्टर के लिए क्या हैं मायने?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/honasa-consumer-mamaearth-block-deal-analysis-8204/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T07:35:13.830Z</news:publication_date>
       <news:title>शेयर बाजार में कमाई का मौका: जेफरीज ने इन 3 दिग्गज शेयरों पर जताया भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/premier-energies-share-price-analysis-buy-rating-4792/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:30:28.428Z</news:publication_date>
-      <news:title>Premier Energies: 6 महीने में 25% टूटा शेयर, क्या अब खरीदारी का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-sapta-nidhi-777-fd-interest-rates-3285/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:30:18.801Z</news:publication_date>
-      <news:title>SBI की नई Sapta Nidhi-777 FD स्कीम: ₹20 लाख के निवेश पर पाएं 3 लाख से ज्यादा का ब्याज</news:title>
     </news:news>
   </url>
 </urlset>

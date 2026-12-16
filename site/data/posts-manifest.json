@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797437723447-ff6i",
+    "slug": "us-market-chip-stocks-micron-apple-deal-9439",
+    "url": "/news/us-market-chip-stocks-micron-apple-deal-9439/",
+    "title": "अमेरिकी बाज़ारों में जोरदार वापसी: माइक्रोन-एप्पल डील से चिप शेयरों में बहार",
+    "subtitle": "माइक्रोन और एप्पल के बीच हुई 8.5 बिलियन डॉलर की डील ने अमेरिकी टेक शेयरों में नई जान फूंक दी है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-market-chip-stocks-micron-apple-deal-9439.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-16T16:15:23.447Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797437715195-xias",
+    "slug": "nexus-select-trust-secures-1080-crore-loan-9149",
+    "url": "/news/nexus-select-trust-secures-1080-crore-loan-9149/",
+    "title": "Nexus Select Trust ने हासिल किया 1,080 करोड़ का बड़ा कर्ज, REIT सेक्टर के लिए क्या हैं मायने?",
+    "subtitle": "भारत के पहले REIT ने RBI के नए फ्रेमवर्क के तहत लंबी अवधि का कर्ज जुटाकर इंडस्ट्री में नई लकीर खींची है।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/nexus-select-trust-secures-1080-crore-loan-9149.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-16T16:15:15.195Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797437381777-tmyl",
     "slug": "honasa-consumer-mamaearth-block-deal-analysis-8204",
     "url": "/news/honasa-consumer-mamaearth-block-deal-analysis-8204/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796193921058-vo4c",
-    "slug": "indian-rupee-depreciation-impact-economy-7436",
-    "url": "/news/indian-rupee-depreciation-impact-economy-7436/",
-    "title": "रुपये में बड़ी गिरावट: क्या डॉलर की मजबूती और RBI के फैसले से बढ़ेगा आपका खर्च?",
-    "subtitle": "विदेशी निवेशकों की निकासी और तेल कंपनियों की मांग से लुढ़का रुपया, जानिए आपकी जेब पर इसका क्या असर होगा।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/indian-rupee-depreciation-impact-economy-7436.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-12-02T06:45:21.058Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796193912855-wery",
-    "slug": "vijay-kedia-investing-rules-gen-z-8832",
-    "url": "/news/vijay-kedia-investing-rules-gen-z-8832/",
-    "title": "विजय केडिया के 10 इन्वेस्टमेंट रूल्स: Gen Z के लिए दौलत बनाने का नया मंत्र",
-    "subtitle": "दिग्गज निवेशक विजय केडिया ने शेयर बाजार में मुनाफा कमाने और अपनी पूंजी को सुरक्षित रखने के लिए युवाओं को दिए खास टिप्स।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/vijay-kedia-investing-rules-gen-z-8832.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-02T06:45:12.855Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
