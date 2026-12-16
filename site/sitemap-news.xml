@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shukra-medtech-bonus-share-dividend-news-1239/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:20:26.144Z</news:publication_date>
+      <news:title>Shukra Medtech का बड़ा ऐलान: बोनस शेयर और डिविडेंड पर 23 दिसंबर को होगा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shukra-medtech-bonus-issue-dividend-announcement-8357/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:20:15.795Z</news:publication_date>
+      <news:title>Shukra Medtech का बड़ा ऐलान: शेयरधारकों को मिलेगा बोनस और डिविडेंड का तोहफा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-shares-crash-analysis-6305/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T05:00:20.816Z</news:publication_date>
       <news:title>शेयर बाजार में क्यों मचा है कोहराम? सेंसेक्स-निफ्टी की गिरावट के 5 बड़े कारण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-hikes-lending-rates-emi-impact-0264/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T04:55:24.536Z</news:publication_date>
-      <news:title>SBI लोन ग्राहकों को बड़ा झटका: EBLR और MCLR दरों में बढ़ोतरी से बढ़ेगी EMI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vedanta-aluminium-metal-shares-growth-analysis-1383/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T04:55:15.528Z</news:publication_date>
-      <news:title>Vedanta Aluminium का दम: अनिल अग्रवाल के ग्रुप में सबसे कीमती कंपनी कैसे बनी VAML?</news:title>
     </news:news>
   </url>
 </urlset>
