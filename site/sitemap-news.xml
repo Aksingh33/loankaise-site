@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-dividend-paying-nifty-500-stocks-5108/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:35:30.649Z</news:publication_date>
+      <news:title>शेयरधारकों की मौज: ये 5 कंपनियां लगातार बढ़ा रही हैं अपना डिविडेंड, चेक करें लिस्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/embassy-developments-stock-rally-analysis-0420/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:35:17.249Z</news:publication_date>
+      <news:title>Embassy Developments: गिरते बाज़ार के बीच 4% उछला यह रियल एस्टेट शेयर, प्रमोटर की खरीदारी से आया जोश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-banking-sector-impact-2816/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:20:17.346Z</news:publication_date>
       <news:title>PPF, NSC या पोस्ट ऑफिस FD: 1 लाख के निवेश पर कहां मिलेगा सबसे ज्यादा मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-sapta-nidhi-777-fd-scheme-details-9722/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:15:23.736Z</news:publication_date>
-      <news:title>SBI की नई &apos;सप्त निधि-777&apos; स्कीम: जानिए 5, 10 और 20 लाख के निवेश पर कितना मिलेगा ब्याज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/au-small-finance-bank-adb-loan-deal-9757/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:15:15.083Z</news:publication_date>
-      <news:title>AU Small Finance Bank को ADB से मिला 200 मिलियन डॉलर का बूस्ट, MSME और सोलर सेक्टर को मिलेगी नई रफ्तार</news:title>
     </news:news>
   </url>
 </urlset>
