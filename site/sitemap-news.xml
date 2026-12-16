@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-fall-analysis-8813/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:15:22.494Z</news:publication_date>
+      <news:title>शेयर बाजार में बड़ी गिरावट: सेंसेक्स 800 अंक टूटा, PSU बैंक और IT शेयरों ने बढ़ाई निवेशकों की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jai-balaji-industries-maharashtra-steel-plant-analysis-8960/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:15:13.353Z</news:publication_date>
+      <news:title>Jai Balaji Industries: 10,000 करोड़ के स्टील प्लांट से शेयर में उछाल, क्या यह सही निवेश का मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-fall-december-2024-4706/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:00:19.193Z</news:publication_date>
       <news:title>Bond Market Update: 10-वर्षीय सरकारी बॉन्ड यील्ड 3 हफ्ते के निचले स्तर पर, निवेशकों के लिए क्या हैं संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aditya-birla-renewables-blackrock-investment-news-0840/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:55:24.569Z</news:publication_date>
-      <news:title>Aditya Birla Renewables में BlackRock का बड़ा दांव, ₹1500 करोड़ का नया निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-impact-on-commodities-1568/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:55:16.397Z</news:publication_date>
-      <news:title>अमेरिकी फेड रिजर्व के फैसले से क्यों सहमे कमोडिटी बाजार? सोने और कच्चे तेल पर पड़ेगा ये असर</news:title>
     </news:news>
   </url>
 </urlset>
