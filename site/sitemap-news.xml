@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-hikes-lending-rates-emi-impact-0264/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:55:24.536Z</news:publication_date>
+      <news:title>SBI लोन ग्राहकों को बड़ा झटका: EBLR और MCLR दरों में बढ़ोतरी से बढ़ेगी EMI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/vedanta-aluminium-metal-shares-growth-analysis-1383/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:55:15.528Z</news:publication_date>
+      <news:title>Vedanta Aluminium का दम: अनिल अग्रवाल के ग्रुप में सबसे कीमती कंपनी कैसे बनी VAML?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cm-kamal-yojana-application-status-check-3194/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:40:21.253Z</news:publication_date>
       <news:title>FD में निवेश का मौका: Ujjivan SFB और City Union Bank ने बढ़ाईं ब्याज दरें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-wholesale-inflation-fed-rate-hike-impact-1788/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:35:25.967Z</news:publication_date>
-      <news:title>अमेरिका में थोक महंगाई का बढ़ा दबाव: क्या जनवरी में फेड रिजर्व फिर बढ़ाएगा ब्याज दरें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oracle-earnings-boost-ai-chip-stocks-1794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:35:16.821Z</news:publication_date>
-      <news:title>Oracle के शानदार नतीजों से पलटी AI शेयरों की किस्मत, क्या चिप सेक्टर में फिर लौटेगी रौनक?</news:title>
     </news:news>
   </url>
 </urlset>
