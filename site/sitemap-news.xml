@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/luxury-stocks-crash-market-outlook-1827/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:25:37.388Z</news:publication_date>
+      <news:title>लक्जरी शेयरों में चार साल की बड़ी गिरावट: क्या 2027 में भी नहीं सुधरेगा बाजार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-stocks-drag-nifty-sensex-down-4491/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:25:22.586Z</news:publication_date>
+      <news:title>शेयर बाजार में क्यों आई बैंक शेयरों की सुनामी? निफ्टी-सेंसेक्स पर दबाव का असली कारण</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/divis-laboratories-share-price-performance-2026-1548/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:45:23.767Z</news:publication_date>
       <news:title>करोड़पति बनने का सपना: फिक्स्ड डिपॉजिट से 1 करोड़ का फंड कैसे जमा करें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-budget-2027-equity-mutual-fund-ltcg-tax-1510/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:40:19.641Z</news:publication_date>
-      <news:title>Union Budget 2027: क्या इक्विटी म्यूचुअल फंड निवेशकों को LTCG टैक्स से मिलेगी बड़ी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-yono-lite-app-discontinued-update-3992/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:40:04.954Z</news:publication_date>
-      <news:title>SBI YONO Lite बंद होने जा रहा है, क्या अब आपकी बैंकिंग सेवाओं पर पड़ेगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
