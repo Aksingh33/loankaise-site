@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/union-budget-2027-equity-mutual-fund-ltcg-tax-1510/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:40:19.641Z</news:publication_date>
+      <news:title>Union Budget 2027: क्या इक्विटी म्यूचुअल फंड निवेशकों को LTCG टैक्स से मिलेगी बड़ी राहत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sbi-yono-lite-app-discontinued-update-3992/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:40:04.954Z</news:publication_date>
+      <news:title>SBI YONO Lite बंद होने जा रहा है, क्या अब आपकी बैंकिंग सेवाओं पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-gold-imports-unofficial-channels-impact-8415/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:05:22.412Z</news:publication_date>
       <news:title>SIP Calculator का सही इस्तेमाल: अपने सपनों के लिए कैसे तय करें निवेश का लक्ष्य?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/salary-tds-advance-tax-shortfall-warning-4703/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:28.288Z</news:publication_date>
-      <news:title>क्या आपकी सैलरी से कटने वाला TDS टैक्स का पूरा बोझ उठा पा रहा है? ये गलती पड़ सकती है भारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bond-market-real-time-sell-pricing-facility-1898/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:17.235Z</news:publication_date>
-      <news:title>बॉन्ड मार्केट में बड़ा बदलाव: अब मैच्योरिटी से पहले ही जान सकेंगे अपने निवेश की सही कीमत</news:title>
     </news:news>
   </url>
 </urlset>

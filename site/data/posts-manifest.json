@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797410419642-tpkc",
+    "slug": "union-budget-2027-equity-mutual-fund-ltcg-tax-1510",
+    "url": "/news/union-budget-2027-equity-mutual-fund-ltcg-tax-1510/",
+    "title": "Union Budget 2027: क्या इक्विटी म्यूचुअल फंड निवेशकों को LTCG टैक्स से मिलेगी बड़ी राहत?",
+    "subtitle": "बजट 2027 में LTCG टैक्स खत्म होने की चर्चा से निवेशकों में उत्साह, जानिए ₹5,000 की SIP पर कितना टैक्स बच सकता है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/union-budget-2027-equity-mutual-fund-ltcg-tax-1510.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-16T08:40:19.641Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797410404996-l8g6",
+    "slug": "sbi-yono-lite-app-discontinued-update-3992",
+    "url": "/news/sbi-yono-lite-app-discontinued-update-3992/",
+    "title": "SBI YONO Lite बंद होने जा रहा है, क्या अब आपकी बैंकिंग सेवाओं पर पड़ेगा असर?",
+    "subtitle": "अगर आप भी YONO Lite का इस्तेमाल करते हैं, तो बिना देरी किए अपने डिजिटल बैंकिंग अनुभव को नए प्लेटफॉर्म पर शिफ्ट करें।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/sbi-yono-lite-app-discontinued-update-3992.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-16T08:40:04.954Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797406522206-f1t2",
     "slug": "india-gold-imports-unofficial-channels-impact-8415",
     "url": "/news/india-gold-imports-unofficial-channels-impact-8415/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796183128324-ytjy",
-    "slug": "property-buying-tips-legal-financial-check-4457",
-    "url": "/news/property-buying-tips-legal-financial-check-4457/",
-    "title": "सपनों का घर या कर्ज का बोझ? प्रॉपर्टी खरीदने से पहले चेक करें ये 7 जरूरी बातें",
-    "subtitle": "जीवनभर की जमा-पूंजी लगाने से पहले इन कानूनी और वित्तीय पहलुओं को जरूर परखें, ताकि बाद में पछताना न पड़े।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/property-buying-tips-legal-financial-check-4457.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-02T03:45:28.324Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796183113944-71m3",
-    "slug": "rbi-liquidity-operation-1-trillion-vrr-9117",
-    "url": "/news/rbi-liquidity-operation-1-trillion-vrr-9117/",
-    "title": "RBI का बड़ा कदम: बैंकिंग सिस्टम में नकदी की कमी दूर करने के लिए 1 लाख करोड़ का ऐलान",
-    "subtitle": "रिजर्व बैंक के इस नए लिक्विडिटी ऑपरेशन से क्या बाजार की ब्याज दरों में आएगी नरमी?",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-liquidity-operation-1-trillion-vrr-9117.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-02T03:45:13.944Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
