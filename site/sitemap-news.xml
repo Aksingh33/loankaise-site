@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cm-kamal-yojana-application-status-check-3194/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:50:26.744Z</news:publication_date>
+      <news:title>CM कमल योजना: क्या आपका 20,000 रुपये का आवेदन अप्रूव हुआ? ऐसे चेक करें स्टेटस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rico-auto-industries-share-price-momentum-2577/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:50:16.697Z</news:publication_date>
+      <news:title>Rico Auto का शेयर क्यों भर रहा है रफ्तार? हफ्ते भर में 16% की उछाल के पीछे की असली कहानी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-crash-impact-indian-investors-3915/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:35:16.821Z</news:publication_date>
       <news:title>Oracle के शानदार नतीजों से पलटी AI शेयरों की किस्मत, क्या चिप सेक्टर में फिर लौटेगी रौनक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-demat-trading-account-rules-5521/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:30:29.308Z</news:publication_date>
-      <news:title>सेबी का बड़ा फैसला: डीमैट और ट्रेडिंग खातों के नियमों में होगा बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ujjivan-sfb-geojit-3-in-1-account-launch-4084/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:30:19.790Z</news:publication_date>
-      <news:title>Ujjivan SFB और Geojit की नई पार्टनरशिप: अब एक ही खाते से बैंक और शेयर बाज़ार का एक्सेस</news:title>
     </news:news>
   </url>
 </urlset>
