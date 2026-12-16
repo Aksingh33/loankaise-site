@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sri-lotus-developers-stock-analysis-buy-target-9398/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:35:41.070Z</news:publication_date>
+      <news:title>Sri Lotus Developers: क्या 50% रिटर्न के बाद भी इस शेयर में है कमाई का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rent-vs-home-loan-emi-calculation-1437/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:35:24.567Z</news:publication_date>
+      <news:title>किराया या होम लोन की EMI: हर मध्यम वर्गीय परिवार के लिए क्या है बेहतर विकल्प?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/motilal-oswal-stock-picks-analysis-9888/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T05:15:13.353Z</news:publication_date>
       <news:title>Jai Balaji Industries: 10,000 करोड़ के स्टील प्लांट से शेयर में उछाल, क्या यह सही निवेश का मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-december-2024-4706/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:10:29.100Z</news:publication_date>
-      <news:title>सोने-चांदी की चमक फीकी: क्या अब निवेश का सही समय है या और गिरेगा भाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bengaluru-gold-price-fall-december-2026-9794/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:10:15.354Z</news:publication_date>
-      <news:title>बेंगलुरु में सोने के दाम में गिरावट: क्या खरीदारी के लिए सही मौका है?</news:title>
     </news:news>
   </url>
 </urlset>
