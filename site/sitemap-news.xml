@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/silverton-industries-ipo-price-band-details-5594/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:50:29.940Z</news:publication_date>
+      <news:title>Silverton Industries IPO: 16 दिसंबर को खुलेगा मौका, ₹72 के प्राइस बैंड पर दांव लगाने की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jefferies-india-portfolio-reshuffle-it-stocks-auto-2257/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:50:18.946Z</news:publication_date>
+      <news:title>Jefferies का पोर्टफोलियो रीशफल: IT शेयरों से किनारा, ऑटो और बैंकों पर बढ़ा भरोसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-stock-crash-drought-relief-impact-9312/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:15:13.723Z</news:publication_date>
       <news:title>वियतनाम में ट्रंप टॉवर प्रोजेक्ट: हितों के टकराव के आरोपों पर डोनाल्ड ट्रंप ने क्या कहा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-economic-slowdown-impact-global-market-0273/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:10:23.944Z</news:publication_date>
-      <news:title>चीन की सुस्त रफ्तार: क्या ग्लोबल इकोनॉमी और भारतीय बाज़ार पर मंडरा रहा है बड़ा खतरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-wealth-creating-stocks-india-report-0651/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:10:14.658Z</news:publication_date>
-      <news:title>Wealth Creation 2024: इन 5 दिग्गजों ने निवेशकों को किया मालामाल, लिस्ट में PSU का जलवा</news:title>
     </news:news>
   </url>
 </urlset>
