@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/vijay-kedia-buys-stake-bajaj-healthcare-shares-8740/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:18:22.159Z</news:publication_date>
+      <news:title>Bajaj Healthcare में दिग्गज निवेशक विजय केडिया की बड़ी हिस्सेदारी, शेयर में रॉकेट जैसी तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-crash-mcx-analysis-9114/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:18:13.104Z</news:publication_date>
+      <news:title>सोने-चांदी में बड़ी गिरावट: MCX पर भाव ₹1,300 से ज्यादा फिसले, जानें वजह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/income-tax-assessment-household-expenses-ruling-2804/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:45:17.011Z</news:publication_date>
       <news:title>म्यूचुअल फंड पोर्टफोलियो में बड़ा बदलाव: नवंबर में इन शेयरों पर दांव लगाकर एक्सपर्ट्स ने चौंकाया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jioblackrock-lifecycle-funds-investment-strategy-6761/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:40:30.560Z</news:publication_date>
-      <news:title>JioBlackRock का बड़ा दांव: लाइफसाइकिल फंड्स से कैसे आसान होगा आपका निवेश?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/australia-central-bank-gold-reserve-sale-2439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:40:18.643Z</news:publication_date>
-      <news:title>ऑस्ट्रेलिया ने क्यों बेचा अपना 36 टन सोना? रिजर्व बैंक के इस फैसले से दुनिया हैरान</news:title>
     </news:news>
   </url>
 </urlset>
