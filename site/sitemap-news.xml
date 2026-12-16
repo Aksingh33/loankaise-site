@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/home-loan-eligibility-salaried-vs-self-employed-9829/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:05:23.696Z</news:publication_date>
+      <news:title>होम लोन की पात्रता: सैलरीड और सेल्फ-एम्प्लॉयड के बीच बैंक कैसे तय करते हैं लोन राशि?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/itc-infotech-happiest-minds-merger-news-9657/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:05:14.593Z</news:publication_date>
+      <news:title>ITC Infotech और Happiest Minds का बड़ा विलय: निवेशकों के लिए क्या हैं मायने?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-update-7535/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:50:15.111Z</news:publication_date>
       <news:title>शेयर बाज़ार की सुस्ती में भी BSE ने भरी उड़ान: क्या 2027 में भी जारी रहेगा यह शानदार प्रदर्शन?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-ai-stocks-volatility-impact-0987/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:45:44.618Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ारों में AI शेयरों को लेकर घबराहट: क्या भारतीय निवेशकों को होना चाहिए सतर्क?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/au-small-finance-bank-adb-funding-deal-9127/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:45:34.758Z</news:publication_date>
-      <news:title>AU Small Finance Bank और ADB की नई साझेदारी: MSME और सोलर ऊर्जा को मिलेगी बड़ी रफ्तार</news:title>
     </news:news>
   </url>
 </urlset>
