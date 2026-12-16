@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-update-7535/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:30.975Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज बड़ी गिरावट: सेंसेक्स 500 अंक फिसला, निफ्टी 25,800 के नीचे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-stock-market-crash-reasons-6920/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:20.816Z</news:publication_date>
+      <news:title>शेयर बाजार में क्यों मचा है कोहराम? सेंसेक्स-निफ्टी की गिरावट के 5 बड़े कारण</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-hikes-lending-rates-emi-impact-0264/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T18:45:34.758Z</news:publication_date>
       <news:title>AU Small Finance Bank और ADB की नई साझेदारी: MSME और सोलर ऊर्जा को मिलेगी बड़ी रफ्तार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kotak-mahindra-bank-doubles-cybersecurity-budget-6238/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:40:29.966Z</news:publication_date>
-      <news:title>कोटक महिंद्रा बैंक का बड़ा फैसला: साइबर सुरक्षा बजट को दोगुना करेगी बैंक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ujjivan-sfb-city-union-bank-fd-rates-6039/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:40:21.253Z</news:publication_date>
-      <news:title>FD में निवेश का मौका: Ujjivan SFB और City Union Bank ने बढ़ाईं ब्याज दरें</news:title>
     </news:news>
   </url>
 </urlset>
