@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/incred-holdings-ipo-listing-analysis-9669/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:25:23.728Z</news:publication_date>
+      <news:title>InCred Holdings की शेयर बाजार में फीकी शुरुआत: क्या निवेशकों को अभी करना चाहिए इंतज़ार?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-10-stocks-buy-recommendations-india-8979/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:25:14.343Z</news:publication_date>
+      <news:title>शेयर बाजार में कमाई का मौका: HDFC बैंक और मारुति समेत इन 10 शेयरों में तेजी के संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bima-sugam-insurance-portal-challenges-explained-9872/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:10:21.313Z</news:publication_date>
       <news:title>Svatantra Microfin IPO: 16 दिसंबर से खुल रहा मौका, जानें प्राइस बैंड और निवेश की पूरी गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cloudflare-ai-deal-stock-market-impact-9430/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:05:33.350Z</news:publication_date>
-      <news:title>Cloudflare की ऐतिहासिक उड़ान: $8.6 बिलियन की AI डील ने शेयर बाजार में मचाया तहलका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-sp500-target-cut-outlook-9402/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:05:24.579Z</news:publication_date>
-      <news:title>US मार्केट में मची हलचल: JP Morgan और Jefferies ने घटाया S&amp;P 500 का टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
