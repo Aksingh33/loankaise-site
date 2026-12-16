@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/divis-laboratories-share-price-performance-2026-1548/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:20:26.295Z</news:publication_date>
+      <news:title>Divi&apos;s Laboratories: साल 2026 में इस फार्मा शेयर ने निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-target-2027-jefferies-market-outlook-0442/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:20:16.188Z</news:publication_date>
+      <news:title>Nifty 29,500 का लक्ष्य: क्या 2027 तक भारतीय शेयर बाजार में आएगी बड़ी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-market-chip-stocks-micron-apple-deal-9439/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:40:04.954Z</news:publication_date>
       <news:title>SBI YONO Lite बंद होने जा रहा है, क्या अब आपकी बैंकिंग सेवाओं पर पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-gold-imports-unofficial-channels-impact-8415/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:35:22.206Z</news:publication_date>
-      <news:title>सोने पर भारी इंपोर्ट ड्यूटी का असर: क्या देश में तस्करी के जरिए आ रहा है गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jefferies-top-stock-picks-long-term-8456/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:35:13.830Z</news:publication_date>
-      <news:title>शेयर बाजार में कमाई का मौका: जेफरीज ने इन 3 दिग्गज शेयरों पर जताया भरोसा</news:title>
     </news:news>
   </url>
 </urlset>
