@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-banking-sector-impact-2816/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:30:26.611Z</news:publication_date>
+      <news:title>शेयर बाज़ार में भारी गिरावट: सेंसेक्स 84,000 के नीचे, बैंकिंग शेयरों में हाहाकार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-shares-fall-ai-chip-concerns-2131/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:30:16.919Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में क्यों आई 3.6% की गिरावट? AI चिप बाजार में बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/incred-holdings-ipo-listing-analysis-9669/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:15:15.083Z</news:publication_date>
       <news:title>AU Small Finance Bank को ADB से मिला 200 मिलियन डॉलर का बूस्ट, MSME और सोलर सेक्टर को मिलेगी नई रफ्तार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-strength-us-trade-deal-0995/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:10:54.936Z</news:publication_date>
-      <news:title>रुपये में मजबूती: अमेरिका के साथ ऐतिहासिक ट्रेड डील और विदेशी निवेश का असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/svatantra-microfin-ipo-subscription-details-6153/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:10:21.313Z</news:publication_date>
-      <news:title>Svatantra Microfin IPO: 16 दिसंबर से खुल रहा मौका, जानें प्राइस बैंड और निवेश की पूरी गणित</news:title>
     </news:news>
   </url>
 </urlset>
