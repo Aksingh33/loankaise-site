@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/am-naik-lt-success-story-career-7692/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:31:51.983Z</news:publication_date>
+      <news:title>7 स्पेलिंग मिस्टेक और रिजेक्शन: कैसे AM Naik ने खड़ा किया 5.9 लाख करोड़ का L&amp;T साम्राज्य</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-chip-theft-case-investigation-1134/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:31:37.309Z</news:publication_date>
+      <news:title>Nvidia Chip Theft: अमेरिका में 1600 करोड़ की चिप चोरी का खुलासा, पकड़े गए दो भारतीय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/luxury-stocks-crash-market-outlook-1827/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:50:18.946Z</news:publication_date>
       <news:title>Jefferies का पोर्टफोलियो रीशफल: IT शेयरों से किनारा, ऑटो और बैंकों पर बढ़ा भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-stock-crash-drought-relief-impact-9312/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:45:34.334Z</news:publication_date>
-      <news:title>Bank of Maharashtra के शेयरों में 12% की भारी गिरावट, क्या है महाराष्ट्र सरकार के राहत पैकेज का कनेक्शन?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/how-to-become-crorepati-using-fixed-deposits-0286/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:45:23.767Z</news:publication_date>
-      <news:title>करोड़पति बनने का सपना: फिक्स्ड डिपॉजिट से 1 करोड़ का फंड कैसे जमा करें?</news:title>
     </news:news>
   </url>
 </urlset>
