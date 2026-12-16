@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/income-tax-assessment-household-expenses-ruling-2804/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:40:26.463Z</news:publication_date>
+      <news:title>इनकम टैक्स का बड़ा झटका: क्या घर के खर्चों को भी माना जा सकता है &apos;अघोषित आय&apos;?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hdfc-amc-cancer-cure-fund-initiative-3837/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:40:17.961Z</news:publication_date>
+      <news:title>HDFC AMC का कैंसर क्योर फंड: कैसे निवेशकों की मदद से बदल रही है 17,000 से ज्यादा मरीजों की जिंदगी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-fall-investment-opportunity-december-0894/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:40:18.643Z</news:publication_date>
       <news:title>ऑस्ट्रेलिया ने क्यों बेचा अपना 36 टन सोना? रिजर्व बैंक के इस फैसले से दुनिया हैरान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/retirement-planning-corpus-calculator-formulas-5647/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:35:30.243Z</news:publication_date>
-      <news:title>रिटायरमेंट प्लानिंग: क्या 1 करोड़ रुपये का फंड वाकई काफी है? जानें सही कैलकुलेशन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-auction-risk-management-tips-2518/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:35:17.460Z</news:publication_date>
-      <news:title>गोल्ड लोन में फंसा है आपका पैसा? बैंक और NBFCs की नीलामी से बचने का तरीका</news:title>
     </news:news>
   </url>
 </urlset>
