@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/australia-central-bank-gold-reserve-sale-impact-4562/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:25:29.795Z</news:publication_date>
+      <news:title>ऑस्ट्रेलियाई सेंट्रल बैंक ने बेचा 36 टन सोना: क्या अब निवेशकों को घबराने की ज़रूरत है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-us-trade-deal-mutual-fund-opportunity-1668/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:25:18.503Z</news:publication_date>
+      <news:title>भारत-अमेरिका ट्रेड डील: म्यूचुअल फंड में निवेश का नया मौका, इन सेक्टर्स में दिखेगा दम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shukra-medtech-bonus-share-dividend-news-1239/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T05:05:14.593Z</news:publication_date>
       <news:title>ITC Infotech और Happiest Minds का बड़ा विलय: निवेशकों के लिए क्या हैं मायने?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-update-7535/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:30.975Z</news:publication_date>
-      <news:title>शेयर बाज़ार में आज बड़ी गिरावट: सेंसेक्स 500 अंक फिसला, निफ्टी 25,800 के नीचे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-crash-reasons-6920/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:20.816Z</news:publication_date>
-      <news:title>शेयर बाजार में क्यों मचा है कोहराम? सेंसेक्स-निफ्टी की गिरावट के 5 बड़े कारण</news:title>
     </news:news>
   </url>
 </urlset>
