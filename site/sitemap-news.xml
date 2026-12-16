@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/am-naik-lt-journey-success-story-8591/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:32.587Z</news:publication_date>
+      <news:title>A.M. Naik: एक जूनियर इंजीनियर से कॉर्पोरेट दिग्गज बनने तक का प्रेरणादायक सफर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-update-nvidia-nasdaq-recovery-6784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:22.907Z</news:publication_date>
+      <news:title>Nvidia की वापसी से संभला Nasdaq, अमेरिकी बाज़ार में चिप शेयरों में क्यों लौटी रौनक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-fixed-deposit-types-for-beginners-7753/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T07:25:14.816Z</news:publication_date>
       <news:title>शेयर बाजार के दिग्गज Bernstein ने चुने 5 दमदार फाइनेंशियल स्टॉक्स, मिलेगा 43% तक रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vijay-kedia-buys-stake-bajaj-healthcare-shares-8740/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:18:22.159Z</news:publication_date>
-      <news:title>Bajaj Healthcare में दिग्गज निवेशक विजय केडिया की बड़ी हिस्सेदारी, शेयर में रॉकेट जैसी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-crash-mcx-analysis-9114/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:18:13.104Z</news:publication_date>
-      <news:title>सोने-चांदी में बड़ी गिरावट: MCX पर भाव ₹1,300 से ज्यादा फिसले, जानें वजह</news:title>
     </news:news>
   </url>
 </urlset>
