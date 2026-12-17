@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hfcl-demerger-promoter-stake-buying-analysis-7735/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:20:31.645Z</news:publication_date>
+      <news:title>HFCL Demerger: डीमर्जर से पहले प्रमोटर्स का बड़ा दांव, क्या निवेशकों को मिलेगा फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-reasons-3439/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:20:18.772Z</news:publication_date>
+      <news:title>शेयर बाजार में हाहाकार: सेंसेक्स-निफ्टी में बड़ी गिरावट के पीछे के 5 असली कारण</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sgb-vs-gold-etf-investment-strategy-2026-2284/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T09:30:15.753Z</news:publication_date>
       <news:title>Contra Mutual Funds: क्या भीड़ से अलग निवेश करने का दांव ला सकता है मोटा मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/australia-central-bank-gold-reserve-sale-impact-4562/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:25:29.795Z</news:publication_date>
-      <news:title>ऑस्ट्रेलियाई सेंट्रल बैंक ने बेचा 36 टन सोना: क्या अब निवेशकों को घबराने की ज़रूरत है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-mutual-fund-opportunity-1668/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:25:18.503Z</news:publication_date>
-      <news:title>भारत-अमेरिका ट्रेड डील: म्यूचुअल फंड में निवेश का नया मौका, इन सेक्टर्स में दिखेगा दम</news:title>
     </news:news>
   </url>
 </urlset>
