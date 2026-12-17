@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crude-oil-price-hike-impact-india-2293/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:45:26.675Z</news:publication_date>
+      <news:title>क्रूड ऑयल में 3% की भारी उछाल: क्या भारत में पेट्रोल-डीजल के दाम बढ़ेंगे?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/three-upcoming-ipo-investment-analysis-1913/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:45:16.199Z</news:publication_date>
+      <news:title>IPO का महा-सप्ताह: Ujin Pharma और Hotel Polo समेत 3 कंपनियों में निवेश का मौका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/incred-holdings-shares-bulk-deal-analysis-9000/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T22:36:16.385Z</news:publication_date>
       <news:title>Nvidia की रिकॉर्ड तोड़ तेजी के पीछे क्या है ट्रंप का &apos;चिप डिप्लोमेसी&apos; दांव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/government-rbi-bond-swap-strategy-explained-2384/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:40:26.654Z</news:publication_date>
-      <news:title>सरकारी खजाने की बड़ी रणनीति: RBI के साथ 1.25 लाख करोड़ के बॉन्ड स्वैप का क्या मतलब?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-stocks-to-buy-short-term-trading-8453/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:40:15.060Z</news:publication_date>
-      <news:title>शेयर बाजार में गिरावट के बीच इन 4 स्टॉक्स पर दांव लगाने की तैयारी, जानें एक्सपर्ट की राय</news:title>
     </news:news>
   </url>
 </urlset>
