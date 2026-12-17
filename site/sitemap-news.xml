@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/banking-system-liquidity-crunch-impact-india-2771/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:10:26.453Z</news:publication_date>
+      <news:title>बैंकिंग सिस्टम में दो साल की सबसे बड़ी नकदी किल्लत, क्या बढ़ सकती है आपकी EMI?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/micron-25-billion-investment-new-york-9783/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:10:13.876Z</news:publication_date>
+      <news:title>Micron का अमेरिका में 25 अरब डॉलर का दांव, सेमीकंडक्टर मार्केट में मचेगी हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-chip-sector-rebound-1387/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:09:33.203Z</news:publication_date>
       <news:title>टैक्सी की देरी से वोट देने से चूके मां-बेटे, कंज्यूमर कोर्ट ने कंपनी को दिया तगड़ा झटका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/am-naik-lt-journey-success-story-8591/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:32.587Z</news:publication_date>
-      <news:title>A.M. Naik: एक जूनियर इंजीनियर से कॉर्पोरेट दिग्गज बनने तक का प्रेरणादायक सफर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-update-nvidia-nasdaq-recovery-6784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:22.907Z</news:publication_date>
-      <news:title>Nvidia की वापसी से संभला Nasdaq, अमेरिकी बाज़ार में चिप शेयरों में क्यों लौटी रौनक?</news:title>
     </news:news>
   </url>
 </urlset>
