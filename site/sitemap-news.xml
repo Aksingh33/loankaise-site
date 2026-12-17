@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/moderna-merck-cancer-vaccine-trial-update-6964/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:30.918Z</news:publication_date>
+      <news:title>Moderna-Merck के कैंसर वैक्सीन ट्रायल ने भरी उड़ान, शेयर में 28% की जोरदार तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-birla-health-insurance-claim-rejected-consumer-court-3026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:19.795Z</news:publication_date>
+      <news:title>Aditya Birla Health Insurance को लगा बड़ा झटका: क्लेम रिजेक्ट करने पर भरना होगा हर्जाना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-eu-trade-agreement-stock-market-impact-1599/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T04:10:20.344Z</news:publication_date>
       <news:title>Gold Price Today: सोने की कीमतों में उतार-चढ़ाव, क्या खरीदारी का है सही समय?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-outlook-december-2026-5069/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:05:28.761Z</news:publication_date>
-      <news:title>US मार्केट्स में लौटी रौनक: क्या 17 दिसंबर को बदल जाएगी वॉल स्ट्रीट की चाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/west-bengal-da-arrears-payment-update-3484/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:05:19.890Z</news:publication_date>
-      <news:title>पश्चिम बंगाल के 6 लाख कर्मचारियों को बड़ी राहत: DA एरियर भुगतान पर सरकार का बड़ा वादा</news:title>
     </news:news>
   </url>
 </urlset>
