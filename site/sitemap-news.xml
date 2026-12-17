@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-governor-shillong-msme-credit-meeting-9490/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:35:23.109Z</news:publication_date>
+      <news:title>MSME लोन में आ रही दिक्कतों को सुलझाने के लिए RBI ने कसी कमर, शिलांग में हुई बड़ी बैठक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-governor-shillong-msme-credit-access-0138/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:35:14.226Z</news:publication_date>
+      <news:title>MSMEs को लोन मिलने में अब होगी आसानी, RBI गवर्नर ने शिलॉन्ग में उद्यमियों से की सीधी बात</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rupee-vs-dollar-outlook-future-prediction-3217/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:35:16.830Z</news:publication_date>
       <news:title>Micron-Apple Deal: $8.5 बिलियन की बड़ी डील से माइक्रोन के शेयरों में तूफानी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/am-naik-lt-success-story-career-7692/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:31:51.983Z</news:publication_date>
-      <news:title>7 स्पेलिंग मिस्टेक और रिजेक्शन: कैसे AM Naik ने खड़ा किया 5.9 लाख करोड़ का L&amp;T साम्राज्य</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-chip-theft-case-investigation-1134/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:31:37.309Z</news:publication_date>
-      <news:title>Nvidia Chip Theft: अमेरिका में 1600 करोड़ की चिप चोरी का खुलासा, पकड़े गए दो भारतीय</news:title>
     </news:news>
   </url>
 </urlset>
