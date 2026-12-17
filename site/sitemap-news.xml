@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/small-finance-bank-fd-rates-december-0424/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:20:24.127Z</news:publication_date>
+      <news:title>FD में बंपर मुनाफा: स्मॉल फाइनेंस बैंक दे रहे हैं 8.30% तक का तगड़ा रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-rally-nvidia-nasdaq-impact-1181/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:20:15.056Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में फिर लौटी रौनक: Nvidia की शानदार बढ़त से Nasdaq में 2% का उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/centre-sasci-scheme-states-capital-investment-1983/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:20:16.188Z</news:publication_date>
       <news:title>Nifty 29,500 का लक्ष्य: क्या 2027 तक भारतीय शेयर बाजार में आएगी बड़ी तेजी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-chip-stocks-micron-apple-deal-9439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:15:23.447Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ारों में जोरदार वापसी: माइक्रोन-एप्पल डील से चिप शेयरों में बहार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nexus-select-trust-secures-1080-crore-loan-9149/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:15:15.195Z</news:publication_date>
-      <news:title>Nexus Select Trust ने हासिल किया 1,080 करोड़ का बड़ा कर्ज, REIT सेक्टर के लिए क्या हैं मायने?</news:title>
     </news:news>
   </url>
 </urlset>
