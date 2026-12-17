@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/govt-banking-bill-sbi-psu-reforms-9046/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:52.891Z</news:publication_date>
+      <news:title>SBI और सरकारी बैंकों में बड़े प्रशासनिक बदलाव की तैयारी, सरकार लाएगी नया बैंकिंग बिल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upi-market-share-phonepe-google-pay-dominance-7432/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:41.534Z</news:publication_date>
+      <news:title>UPI मार्केट पर PhonePe का दबदबा: हर दूसरा ट्रांजैक्शन इस ऐप से, जानिए कौन है रेस में</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mamaearth-shares-peak-xv-sequoia-stake-sale-1019/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T14:55:22.307Z</news:publication_date>
       <news:title>सीनियर सिटीजन्स के लिए FD का सुनहरा मौका: दिसंबर 2026 में कौन सा बैंक दे रहा है सबसे ज्यादा ब्याज?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-today-market-analysis-3543/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:45:29.766Z</news:publication_date>
-      <news:title>Gold-Silver Price Today: क्या ₹1.26 लाख के पास सोना खरीदना सही है? जानें बाजार का हाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-motors-4000-crore-investment-gujarat-9856/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:45:19.127Z</news:publication_date>
-      <news:title>Tata Motors का बड़ा दांव: साणंद में 4,000 करोड़ का निवेश, क्या सुधरेगी शेयरों की चाल?</news:title>
     </news:news>
   </url>
 </urlset>
