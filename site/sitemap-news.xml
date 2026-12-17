@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nestle-india-stock-momentum-rsi-update-7850/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:25:31.790Z</news:publication_date>
+      <news:title>Nestle India समेत इन 5 शेयरों में दिखा दम, RSI ट्रेंड से मिला तेजी का संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bitcoin-price-analysis-etf-outflows-market-trend-7563/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:25:22.672Z</news:publication_date>
+      <news:title>बिटकॉइन में भारी उतार-चढ़ाव: क्या 44,000 डॉलर के स्तर पर टिक पाएगा मार्केट?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hfcl-demerger-promoter-stake-buying-analysis-7735/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T09:35:24.567Z</news:publication_date>
       <news:title>किराया या होम लोन की EMI: हर मध्यम वर्गीय परिवार के लिए क्या है बेहतर विकल्प?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/motilal-oswal-stock-picks-analysis-9888/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:30:34.508Z</news:publication_date>
-      <news:title>Motilal Oswal Stock Picks: रेंटोमोजो और अल्ट्राटेक सीमेंट पर दांव, जानें क्या है टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/contra-mutual-funds-investment-strategy-explained-9966/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:30:15.753Z</news:publication_date>
-      <news:title>Contra Mutual Funds: क्या भीड़ से अलग निवेश करने का दांव ला सकता है मोटा मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
