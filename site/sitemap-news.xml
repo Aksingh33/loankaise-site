@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-500-stocks-vwap-weakness-alert-6036/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:10:29.945Z</news:publication_date>
+      <news:title>शेयर बाजार में कमजोरी का संकेत: इन 5 स्टॉक्स में दिखा भारी दबाव, क्या आपको सतर्क रहने की जरूरत है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-trend-december-investment-insight-4607/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:10:20.344Z</news:publication_date>
+      <news:title>Gold Price Today: सोने की कीमतों में उतार-चढ़ाव, क्या खरीदारी का है सही समय?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-outlook-december-2026-5069/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T09:20:15.795Z</news:publication_date>
       <news:title>Shukra Medtech का बड़ा ऐलान: शेयरधारकों को मिलेगा बोनस और डिविडेंड का तोहफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-shares-crash-analysis-6305/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:15:30.515Z</news:publication_date>
-      <news:title>Bank of Maharashtra के शेयरों में क्यों आई 11% की भारी गिरावट? निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/svatantra-microfin-ipo-analysis-ananya-birla-3968/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:15:19.483Z</news:publication_date>
-      <news:title>Svatantra Microfin IPO: अनन्या बिड़ला की कंपनी का IPO खुला, निवेश करें या रहें दूर?</news:title>
     </news:news>
   </url>
 </urlset>
