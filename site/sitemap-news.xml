@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/banking-system-liquidity-deficit-impact-8892/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:25:22.636Z</news:publication_date>
+      <news:title>बैंकिंग सिस्टम में नकदी का भारी संकट: 2 साल के निचले स्तर पर लिक्विडिटी, क्या बढ़ेगी ब्याज दरें?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-prediction-support-resistance-levels-december-9955/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:25:13.794Z</news:publication_date>
+      <news:title>Nifty का अगला पड़ाव: 25,800 के पार निकलते ही क्या बुल रन शुरू होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/small-finance-bank-fd-rates-december-0424/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:25:22.586Z</news:publication_date>
       <news:title>शेयर बाजार में क्यों आई बैंक शेयरों की सुनामी? निफ्टी-सेंसेक्स पर दबाव का असली कारण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/divis-laboratories-share-price-performance-2026-1548/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:20:26.295Z</news:publication_date>
-      <news:title>Divi&apos;s Laboratories: साल 2026 में इस फार्मा शेयर ने निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-target-2027-jefferies-market-outlook-0442/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:20:16.188Z</news:publication_date>
-      <news:title>Nifty 29,500 का लक्ष्य: क्या 2027 तक भारतीय शेयर बाजार में आएगी बड़ी तेजी?</news:title>
     </news:news>
   </url>
 </urlset>
