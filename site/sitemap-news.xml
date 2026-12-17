@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-england-interest-rate-decision-9492/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:25:45.459Z</news:publication_date>
+      <news:title>Bank of England का बड़ा फैसला: ब्याज दरों को 4% पर स्थिर रखा, महंगाई से मिली राहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/windfall-tax-cut-diesel-atf-impact-1331/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:10:17.602Z</news:publication_date>
+      <news:title>Windfall Tax Update: डीजल निर्यात पर टैक्स में बड़ी कटौती, जानिए अब आम आदमी पर क्या होगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/simplicity-in-investing-wealth-creation-tips-7571/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T04:20:18.772Z</news:publication_date>
       <news:title>शेयर बाजार में हाहाकार: सेंसेक्स-निफ्टी में बड़ी गिरावट के पीछे के 5 असली कारण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sgb-vs-gold-etf-investment-strategy-2026-2284/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:15:26.288Z</news:publication_date>
-      <news:title>SGB बनाम Gold ETF: 2026 के नए टैक्स नियमों के बाद सोने में निवेश की सही रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-it-index-fall-reasons-analysis-9803/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:15:15.703Z</news:publication_date>
-      <news:title>IT शेयरों में क्यों मची है बड़ी बिकवाली? निफ्टी IT में 8% की गिरावट की असली वजह</news:title>
     </news:news>
   </url>
 </urlset>
