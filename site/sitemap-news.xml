@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mamaearth-shares-peak-xv-sequoia-stake-sale-1019/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:55:34.574Z</news:publication_date>
+      <news:title>Mamaearth के शेयरों में बड़ी हलचल: Peak XV और Sequoia ने बेची 9.8% हिस्सेदारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mirae-asset-nifty-nbfc-etf-nfo-details-1914/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:55:16.007Z</news:publication_date>
+      <news:title>Mirae Asset Nifty NBFC ETF: नॉन-बैंकिंग फाइनेंस कंपनियों में निवेश का नया मौका, जानें क्या है खास</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hul-non-executive-directors-commission-hike-1008/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T10:45:19.127Z</news:publication_date>
       <news:title>Tata Motors का बड़ा दांव: साणंद में 4,000 करोड़ का निवेश, क्या सुधरेगी शेयरों की चाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/au-small-finance-bank-fd-rate-hike-4819/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:10:28.975Z</news:publication_date>
-      <news:title>AU Small Finance Bank FD Rates Hike: एफडी पर अब मिलेगा 8.10% तक ब्याज, देखें नई दरें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/smart-financial-planning-first-international-solo-trip-9856/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:10:15.839Z</news:publication_date>
-      <news:title>पहली बार विदेश यात्रा पर जा रहे हैं? बजट बनाने और खर्चों को मैनेज करने का स्मार्ट तरीका</news:title>
     </news:news>
   </url>
 </urlset>
