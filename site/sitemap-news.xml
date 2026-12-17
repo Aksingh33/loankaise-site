@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/makemytrip-split-payment-feature-explained-2787/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:40:26.253Z</news:publication_date>
+      <news:title>MakeMyTrip का नया &apos;Split Payment&apos; फीचर: अब दोस्तों के साथ ट्रिप पर बिल शेयर करना होगा आसान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-nvidia-1664/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:40:15.322Z</news:publication_date>
+      <news:title>Wall Street में AI शेयरों की धमाकेदार वापसी: Nvidia के 10% उछाल से बाजार में लौटी रौनक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sobhagya-mercantile-bonus-share-record-date-0917/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T10:00:24.237Z</news:publication_date>
       <news:title>GAIL Dividend 2026: गेल के शेयरधारकों के लिए बड़ी खबर, कंपनी ने किया ₹5 प्रति शेयर डिविडेंड का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ather-energy-stock-performance-analysis-4475/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:55:30.577Z</news:publication_date>
-      <news:title>Ather Energy के शेयरों में 200% की तूफानी तेजी, क्या अब मुनाफावसूली का है सही वक्त?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/auto-stocks-tvs-hero-bajaj-kotak-analysis-2444/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:55:19.071Z</news:publication_date>
-      <news:title>ऑटो शेयरों में निवेश का गणित: कोटक की नई रिपोर्ट ने TVS, Hero और Bajaj को लेकर क्या कहा?</news:title>
     </news:news>
   </url>
 </urlset>
