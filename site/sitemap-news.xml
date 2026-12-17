@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/incred-holdings-shares-bulk-deal-analysis-9000/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:40:22.804Z</news:publication_date>
+      <news:title>InCred Holdings में निवेश की आंधी: 234 करोड़ की ब्लॉक डील के बाद शेयरों में 14% का उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/latest-bank-fd-interest-rates-comparison-0509/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:40:14.543Z</news:publication_date>
+      <news:title>FD में पैसा लगाने का सही समय? SBI, HDFC और इंडियन बैंक की लेटेस्ट ब्याज दरें देखें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-governor-shillong-msme-credit-meeting-9490/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T16:40:15.060Z</news:publication_date>
       <news:title>शेयर बाजार में गिरावट के बीच इन 4 स्टॉक्स पर दांव लगाने की तैयारी, जानें एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-fd-interest-rate-hike-1399/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:35:25.199Z</news:publication_date>
-      <news:title>HDFC Bank में FD कराना हुआ और भी फायदेमंद, ब्याज दरों में 45 बेसिस पॉइंट्स की बढ़ोतरी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-apple-8-billion-dollar-deal-stock-surge-1664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:35:16.830Z</news:publication_date>
-      <news:title>Micron-Apple Deal: $8.5 बिलियन की बड़ी डील से माइक्रोन के शेयरों में तूफानी तेजी</news:title>
     </news:news>
   </url>
 </urlset>
