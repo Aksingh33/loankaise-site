@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-eu-trade-agreement-stock-market-impact-1599/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:55:35.661Z</news:publication_date>
+      <news:title>India-EU Trade Deal: दलाल स्ट्रीट में इन 50+ शेयरों में आ सकती है बड़ी तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/government-of-india-top-stock-holdings-performance-4340/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:55:21.748Z</news:publication_date>
+      <news:title>सरकारी पोर्टफोलियो का हाल: SBI से LIC तक, राष्ट्रपति के निवेश का क्या है गणित?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bima-sugam-insurance-portal-benefits-explained-1823/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T04:05:19.890Z</news:publication_date>
       <news:title>पश्चिम बंगाल के 6 लाख कर्मचारियों को बड़ी राहत: DA एरियर भुगतान पर सरकार का बड़ा वादा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-recovery-mcx-update-0624/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:00:34.959Z</news:publication_date>
-      <news:title>सोने-चांदी में जोरदार रिकवरी: क्या फिर से रिकॉर्ड स्तरों की ओर बढ़ रही हैं कीमतें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-2027-forecast-7243/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:00:23.249Z</news:publication_date>
-      <news:title>Year Ender 2026: क्या 2027 में सोना-चांदी फिर भरेंगे उड़ान? जानें मेटल्स का पूरा गणित</news:title>
     </news:news>
   </url>
 </urlset>
