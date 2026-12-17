@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-recovery-december-outlook-2044/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:25:35.621Z</news:publication_date>
+      <news:title>सोने-चांदी में अचानक आई तेजी, क्या साल के अंत तक भरपाई कर पाएंगे कीमती धातुएं?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/european-central-bank-raises-interest-rates-7610/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:10:22.110Z</news:publication_date>
+      <news:title>यूरोपीय सेंट्रल बैंक का बड़ा फैसला: महंगाई पर लगाम लगाने के लिए ब्याज दरें बढ़ाईं</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/edgewood-high-school-assault-investigation-0648/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T09:45:20.121Z</news:publication_date>
       <news:title>TVS परिवार में संपत्ति का झगड़ा: मद्रास हाईकोर्ट ने वेणु श्रीनिवासन से पूछा बड़ा सवाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-copper-price-forecast-2027-5276/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:40:30.053Z</news:publication_date>
-      <news:title>सोना-चांदी और तांबे में भारी गिरावट: क्या 2027 में होगी रिकवरी या बढ़ेगी मुश्किल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-impact-government-finances-1996/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:40:18.498Z</news:publication_date>
-      <news:title>8th Pay Commission: सरकारी खजाने पर कितना पड़ेगा बोझ? मॉर्गन स्टेनली ने किया बड़ा खुलासा</news:title>
     </news:news>
   </url>
 </urlset>
