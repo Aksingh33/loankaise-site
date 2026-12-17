@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/hul-non-executive-directors-commission-hike-1008/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:50:54.766Z</news:publication_date>
+      <news:title>HUL के नॉन-एग्जीक्यूटिव डायरेक्टर्स की सैलरी में भारी बढ़ोतरी, जानिए क्या है नया नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/taiwan-ai-boom-economy-impact-4001/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:50:29.161Z</news:publication_date>
+      <news:title>AI की सुनामी में ताइवान की अर्थव्यवस्था: क्या सिर्फ टेक कंपनियों की हो रही है कमाई?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/moderna-cancer-vaccine-trial-success-impact-0067/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T10:10:15.839Z</news:publication_date>
       <news:title>पहली बार विदेश यात्रा पर जा रहे हैं? बजट बनाने और खर्चों को मैनेज करने का स्मार्ट तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-rules-mutual-fund-manager-salary-disclosure-8799/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:05:34.369Z</news:publication_date>
-      <news:title>म्यूचुअल फंड मैनेजर की सैलरी अब जान पाएंगे आप, SEBI के नए नियमों से बदलेगा खेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/year-end-life-insurance-coverage-review-6917/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:05:23.685Z</news:publication_date>
-      <news:title>साल खत्म होने से पहले चेक करें अपना लाइफ इंश्योरेंस कवर, कहीं कम तो नहीं है सुरक्षा?</news:title>
     </news:news>
   </url>
 </urlset>
