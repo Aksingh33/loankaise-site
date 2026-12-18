@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/parliament-winter-session-gst-banking-bills-7976/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:05:21.817Z</news:publication_date>
+      <news:title>संसद का शीतकालीन सत्र: GST और बैंकिंग सुधारों पर सरकार के बड़े फैसलों की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nse-vs-bse-share-price-analysis-0611/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:05:14.237Z</news:publication_date>
+      <news:title>NSE बनाम BSE: रिकॉर्ड ऊंचाई पर एक्सचेंज शेयर, क्या अब निवेश का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oyo-stock-market-listing-analysis-8953/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T05:45:12.505Z</news:publication_date>
       <news:title>गोल्ड लोन का बढ़ता क्रेज: क्यों महिलाएं और Gen Z गिरवी रख रहे हैं सोना?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/solar-stocks-fall-module-price-drop-8412/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:40:21.602Z</news:publication_date>
-      <news:title>सोलर शेयरों में बड़ी गिरावट: मॉड्यूल की गिरती कीमतों से निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-us-trade-deal-impact-stocks-9024/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:40:13.521Z</news:publication_date>
-      <news:title>भारत-US ट्रेड डील: इन 10 सेक्टरों में आएगी बहार, शेयर बाजार में दिखेगी तेजी</news:title>
     </news:news>
   </url>
 </urlset>
