@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/drought-impact-on-bank-asset-quality-4909/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:30:18.492Z</news:publication_date>
+      <news:title>सूखे का संकट: क्या सरकारी बैंकों के लोन पोर्टफोलियो पर मंडरा रहा है खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/urban-company-share-price-record-high-7418/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:30:11.089Z</news:publication_date>
+      <news:title>Urban Company के शेयरों में तूफानी तेजी: क्या 2026 में निवेशकों की किस्मत बदल गई?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/insurance-stocks-investment-guide-irdai-rules-9684/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T06:30:14.382Z</news:publication_date>
       <news:title>भारत में IPO की बहार, लेकिन इन्वेस्टमेंट बैंकरों की कमाई में क्यों आ रही है गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-weekly-update-india-7652/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:25:21.384Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: एक हफ्ते में 20,100 रुपये तक सस्ता हुआ सोना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itr-not-filed-section-54-tax-exemption-ruling-8644/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:25:13.930Z</news:publication_date>
-      <news:title>ITR फाइल नहीं की तो क्या टैक्स छूट नहीं मिलेगी? ITAT के इस फैसले ने NRI को दी बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>
