@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/accenture-q1-results-impact-indian-it-stocks-5925/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:20:19.488Z</news:publication_date>
+      <news:title>Accenture के Q1 नतीजों का भारतीय IT शेयरों पर असर: निवेशकों के लिए क्या है संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-top-10-wealth-creating-stocks-7774/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:20:11.644Z</news:publication_date>
+      <news:title>1 करोड़ का 13 करोड़: भारत के वे 10 दमदार स्टॉक्स जिन्होंने निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ulips-wealth-creation-strategy-2026-7661/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T03:50:13.954Z</news:publication_date>
       <news:title>2027 के लिए निवेश रणनीति: लार्ज-कैप से गोल्ड तक, पोर्टफोलियो कैसे सजाएं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-budget-2027-ltcg-tax-expectations-6910/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:45:20.142Z</news:publication_date>
-      <news:title>Union Budget 2027: क्या 12.5% LTCG टैक्स में मिलेगी राहत? निवेशकों की उम्मीदें और सरकार के सामने चुनौतियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-england-holds-interest-rates-8312/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:45:12.258Z</news:publication_date>
-      <news:title>Bank of England का बड़ा फैसला: ब्याज दरों को 4% पर स्थिर रखा, फरवरी में बढ़ोतरी के संकेत</news:title>
     </news:news>
   </url>
 </urlset>
