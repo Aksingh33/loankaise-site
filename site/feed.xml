@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:05:26 GMT</lastBuildDate>
+    <item>
+      <title>बच्चों के लिए Gemini AI का इस्तेमाल पड़ा महंगा, Google पर लगा 1 अरब डॉलर का जुर्माना</title>
+      <link>https://loankaise.in/news/google-gemini-ftc-fine-kids-privacy-8578/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/google-gemini-ftc-fine-kids-privacy-8578/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:05:22 GMT</pubDate>
+      <category>बिज़नेस &amp; इकोनॉमी</category>
+      <description>FTC के कड़े एक्शन के बाद Google ने अपनी नीतियों में किए बड़े बदलाव, जानिए माता-पिता और स्कूलों के लिए क्या हैं नए निर्देश।</description>
+    </item>
+    <item>
+      <title>बैंकिंग सिस्टम में नकदी का भारी संकट: RBI ने 1 लाख करोड़ रुपये की नीलामी का लिया फैसला</title>
+      <link>https://loankaise.in/news/rbi-liquidity-deficit-vrr-auction-update-8655/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/rbi-liquidity-deficit-vrr-auction-update-8655/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:05:13 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>सिस्टम में लिक्विडिटी की कमी को दूर करने के लिए RBI ने 28 दिन के VRR ऑक्शन का ऐलान किया है, जिसका सीधा असर बाजार पर पड़ेगा।</description>
+    </item>
     <item>
       <title>भारत में यूरोपीय बैंकों का बढ़ेगा दबदबा, अगले 4 साल में खुलेंगी 15 नई शाखाएं</title>
       <link>https://loankaise.in/news/eu-banks-expansion-india-branch-licensing-9211/</link>
@@ -231,22 +247,6 @@
       <pubDate>Fri, 18 Dec 2026 07:55:14 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>माइक्रोन की शानदार कमाई के बाद भी बाजार की उम्मीदों पर खरा न उतरने का क्या है पूरा गणित?</description>
-    </item>
-    <item>
-      <title>Block Inc. पर 1 बिलियन डॉलर का भारी जुर्माना: मनी लॉन्ड्रिंग नियमों की अनदेखी पड़ी महंगी</title>
-      <link>https://loankaise.in/news/block-inc-cash-app-money-laundering-fine-6999/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/block-inc-cash-app-money-laundering-fine-6999/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:50:20 GMT</pubDate>
-      <category>बिज़नेस &amp; इकोनॉमी</category>
-      <description>कैश ऐप (Cash App) के मालिक जैक डॉर्सी की कंपनी के खिलाफ अमेरिकी नियामकों की बड़ी कार्रवाई, जानिए क्या है पूरा मामला।</description>
-    </item>
-    <item>
-      <title>Piramal Finance Bond: फिक्स्ड डिपॉजिट से ज्यादा रिटर्न का मौका, 9.15% ब्याज के साथ सुरक्षित निवेश</title>
-      <link>https://loankaise.in/news/piramal-finance-bond-investment-opportunity-8340/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/piramal-finance-bond-investment-opportunity-8340/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:50:13 GMT</pubDate>
-      <category>पर्सनल फाइनेंस</category>
-      <description>अगर आप बैंक एफडी से बेहतर रिटर्न की तलाश में हैं, तो पिरामल फाइनेंस का यह बॉन्ड आपके पोर्टफोलियो के लिए एक बेहतरीन विकल्प हो सकता है।</description>
     </item>
   </channel>
 </rss>
