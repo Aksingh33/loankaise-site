@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-government-bond-yields-inflation-oil-hike-9792/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:30:23.188Z</news:publication_date>
+      <news:title>भारतीय सरकारी बॉन्ड में गिरावट: तेल की कीमतों में उछाल और महंगाई से बढ़ा दबाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-ipo-boom-investment-banker-fees-9673/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:30:14.382Z</news:publication_date>
+      <news:title>भारत में IPO की बहार, लेकिन इन्वेस्टमेंट बैंकरों की कमाई में क्यों आ रही है गिरावट?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-fall-weekly-update-india-7652/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T03:00:15.949Z</news:publication_date>
       <news:title>जनवरी 2027 से बदल रहे हैं क्रेडिट कार्ड के नियम: HDFC, Axis और Kotak ग्राहकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-england-interest-rate-decision-9492/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:25:45.459Z</news:publication_date>
-      <news:title>Bank of England का बड़ा फैसला: ब्याज दरों को 4% पर स्थिर रखा, महंगाई से मिली राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/windfall-tax-cut-diesel-atf-impact-1331/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:10:17.602Z</news:publication_date>
-      <news:title>Windfall Tax Update: डीजल निर्यात पर टैक्स में बड़ी कटौती, जानिए अब आम आदमी पर क्या होगा असर</news:title>
     </news:news>
   </url>
 </urlset>
