@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/new-climate-finance-framework-explained-8353/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:55:22.387Z</news:publication_date>
+      <news:title>क्लाइमेट फाइनेंस का नया फ्रेमवर्क: अब आर्थिक मजबूती और विकास पर होगा जोर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/micron-stock-performance-analysis-investors-9162/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:55:14.380Z</news:publication_date>
+      <news:title>Micron के दमदार नतीजों के बावजूद क्यों लुढ़के शेयर? निवेशकों के लिए सबक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/block-inc-cash-app-money-laundering-fine-6999/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T04:30:13.884Z</news:publication_date>
       <news:title>BSE-NSE के ट्रांजैक्शन चार्ज में बड़े बदलाव: क्या अब शेयरों में निवेश होगा महंगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/amritsar-tarn-taran-road-blast-update-8146/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T04:25:21.515Z</news:publication_date>
-      <news:title>अमृतसर के तरनतारन रोड पर जोरदार धमाका, कई दुकानें जमींदोज; पुलिस जांच में जुटी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-today-sensex-nifty-update-9156/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T04:25:13.027Z</news:publication_date>
-      <news:title>शेयर बाजार में सुस्ती: सेंसेक्स-निफ्टी में गिरावट और वाारी एनर्जीज के शेयर लुढ़के</news:title>
     </news:news>
   </url>
 </urlset>
