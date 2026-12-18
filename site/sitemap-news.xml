@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-holiday-december-shillong-rbi-list-3199/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:30:29.250Z</news:publication_date>
+      <news:title>18 दिसंबर को बैंक बंद या खुले? शिलांग में छुट्टी और छुट्टियों का पूरा कैलेंडर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-2978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:30:19.285Z</news:publication_date>
+      <news:title>सोने की चमक क्यों हो रही फीकी? अमेरिकी ब्याज दरों के बढ़ते साये से क्या है खतरा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/micron-shares-fall-ai-chip-outlook-1657/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T16:45:14.839Z</news:publication_date>
       <news:title>SEBI का बड़ा एक्शन: Aavishkaar और Stakeboat Capital ने जुर्माने के साथ सुलझाया विवाद</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/makemytrip-split-payment-feature-explained-2787/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:40:26.253Z</news:publication_date>
-      <news:title>MakeMyTrip का नया &apos;Split Payment&apos; फीचर: अब दोस्तों के साथ ट्रिप पर बिल शेयर करना होगा आसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-ai-stocks-rally-nvidia-1664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:40:15.322Z</news:publication_date>
-      <news:title>Wall Street में AI शेयरों की धमाकेदार वापसी: Nvidia के 10% उछाल से बाजार में लौटी रौनक</news:title>
     </news:news>
   </url>
 </urlset>
