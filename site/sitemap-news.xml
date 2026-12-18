@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-micron-chip-shares-impact-0093/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:50:23.647Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में चिप शेयरों की सुस्ती: माइक्रोन के नतीजों का निवेशकों पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-nasdaq-100-entry-investment-impact-0097/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:50:15.379Z</news:publication_date>
+      <news:title>Nasdaq-100 में Anthropic की एंट्री: क्या 18.7 बिलियन डॉलर की खरीदारी से शेयर में आएगा बड़ा उछाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/drought-impact-on-bank-asset-quality-4909/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T06:35:12.501Z</news:publication_date>
       <news:title>दिसंबर के तीसरे हफ्ते में बैंकों की लंबी छुट्टी: क्या आपका काम अटक सकता है? जानें पूरी लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bond-yields-inflation-oil-hike-9792/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:30:23.188Z</news:publication_date>
-      <news:title>भारतीय सरकारी बॉन्ड में गिरावट: तेल की कीमतों में उछाल और महंगाई से बढ़ा दबाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-ipo-boom-investment-banker-fees-9673/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:30:14.382Z</news:publication_date>
-      <news:title>भारत में IPO की बहार, लेकिन इन्वेस्टमेंट बैंकरों की कमाई में क्यों आ रही है गिरावट?</news:title>
     </news:news>
   </url>
 </urlset>
