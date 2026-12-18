@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/solar-stocks-fall-module-price-drop-8412/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:40:21.602Z</news:publication_date>
+      <news:title>सोलर शेयरों में बड़ी गिरावट: मॉड्यूल की गिरती कीमतों से निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-us-trade-deal-impact-stocks-9024/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:40:13.521Z</news:publication_date>
+      <news:title>भारत-US ट्रेड डील: इन 10 सेक्टरों में आएगी बहार, शेयर बाजार में दिखेगी तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/national-fertilizers-share-price-expansion-plan-0424/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T17:55:21.748Z</news:publication_date>
       <news:title>सरकारी पोर्टफोलियो का हाल: SBI से LIC तक, राष्ट्रपति के निवेश का क्या है गणित?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bima-sugam-insurance-portal-benefits-explained-1823/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:50:25.802Z</news:publication_date>
-      <news:title>बीमा सुगम पोर्टल: क्या वाकई कम होगा प्रीमियम और बढ़ेगा इंश्योरेंस का दायरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/raymond-lifestyle-share-price-surge-analysis-1558/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:50:17.351Z</news:publication_date>
-      <news:title>Raymond Lifestyle में लौटी रौनक: 5 दिनों में 23% उछला शेयर, क्या निवेशकों के लिए अच्छे दिन आ गए?</news:title>
     </news:news>
   </url>
 </urlset>
