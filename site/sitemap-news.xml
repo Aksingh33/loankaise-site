@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bse-share-price-target-motilal-oswal-7033/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:50:30.790Z</news:publication_date>
+      <news:title>BSE के शेयरों में आएगी बड़ी तेजी? मोतीलाल ओसवाल ने जारी किया नया टारगेट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-oil-dividend-announcement-december-2026-6041/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:50:22.063Z</news:publication_date>
+      <news:title>Indian Oil Dividend: क्या आपके पास हैं IOC के शेयर? 23 दिसंबर को होगा बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/white-marubozu-candlestick-pattern-stocks-8423/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T17:30:16.738Z</news:publication_date>
       <news:title>Voltamp Transformers को मिला 341 करोड़ का बड़ा ऑर्डर, क्या फिर से रॉकेट बनेगा यह मल्टीबैगर स्टॉक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banking-system-liquidity-deficit-impact-8892/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:25:22.636Z</news:publication_date>
-      <news:title>बैंकिंग सिस्टम में नकदी का भारी संकट: 2 साल के निचले स्तर पर लिक्विडिटी, क्या बढ़ेगी ब्याज दरें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-prediction-support-resistance-levels-december-9955/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:25:13.794Z</news:publication_date>
-      <news:title>Nifty का अगला पड़ाव: 25,800 के पार निकलते ही क्या बुल रन शुरू होगा?</news:title>
     </news:news>
   </url>
 </urlset>
