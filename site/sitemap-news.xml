@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/maharashtra-karnataka-drought-impact-bank-stocks-9736/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:05:23.361Z</news:publication_date>
+      <news:title>महाराष्ट्र और कर्नाटक में सूखे का साया: क्या अब बैंक शेयरों में निवेश का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/micron-q1-results-impact-chip-stocks-9507/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:05:14.918Z</news:publication_date>
+      <news:title>Micron के दमदार नतीजों के बाद भी क्यों गिरे Nvidia और AMD के शेयर? जानें असली वजह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/blackberry-q3-earnings-stock-price-analysis-7842/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T18:05:22.105Z</news:publication_date>
       <news:title>Accenture के Q1 नतीजों से IT सेक्टर में रौनक, शेयरों में 7% का उछाल: क्या भारत के लिए हैं अच्छे संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/moderna-merck-cancer-vaccine-trial-update-6964/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:00:30.918Z</news:publication_date>
-      <news:title>Moderna-Merck के कैंसर वैक्सीन ट्रायल ने भरी उड़ान, शेयर में 28% की जोरदार तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aditya-birla-health-insurance-claim-rejected-consumer-court-3026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:00:19.795Z</news:publication_date>
-      <news:title>Aditya Birla Health Insurance को लगा बड़ा झटका: क्लेम रिजेक्ट करने पर भरना होगा हर्जाना</news:title>
     </news:news>
   </url>
 </urlset>
