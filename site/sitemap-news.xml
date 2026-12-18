@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/himachal-pradesh-pensioners-arrears-payment-news-6932/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:55:20.558Z</news:publication_date>
+      <news:title>हिमाचल के पेंशनभोगियों के लिए बड़ी खुशखबरी: सरकार जारी करेगी 250 करोड़ का बकाया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/term-insurance-claim-process-guide-8724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:55:12.772Z</news:publication_date>
+      <news:title>टर्म इंश्योरेंस क्लेम: पॉलिसी पेपर खो जाने पर भी कैसे पाएं पूरा पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/psu-banks-fdi-limit-49-percent-reform-8420/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T03:25:17.646Z</news:publication_date>
       <news:title>साधना नाइट्रो केम को मिला 6 मिलियन डॉलर का बड़ा एक्सपोर्ट ऑर्डर, कंपनी के शेयरों में दिखेगा एक्शन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-decline-fed-rate-hike-6779/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:20:20.269Z</news:publication_date>
-      <news:title>सोने-चांदी में लगातार दूसरे हफ्ते गिरावट: क्या अमेरिकी फेड रिजर्व के फैसले से बढ़ रहा है दबाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/middle-east-conflict-crude-oil-price-impact-8023/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:20:12.520Z</news:publication_date>
-      <news:title>मिडल ईस्ट में तनाव से क्यों सहमा क्रूड ऑयल मार्केट? भारत पर क्या होगा असर</news:title>
     </news:news>
   </url>
 </urlset>
