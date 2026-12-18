@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gukesh-viral-photo-kata-karacsonyi-update-1090/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:55:24.683Z</news:publication_date>
+      <news:title>ग्रैंडमास्टर डी गुकेश की वायरल फोटो: क्या &apos;Calm Through The Storm&apos; का मतलब है कोई नया रिश्ता?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/atomberg-technologies-ipo-listing-analysis-9872/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:55:13.821Z</news:publication_date>
+      <news:title>Atomberg Technologies की धमाकेदार लिस्टिंग: निवेशकों की बल्ले-बल्ले, शेयर 49% उछला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/psu-bank-fdi-limit-hike-impact-7931/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T05:35:15.041Z</news:publication_date>
       <news:title>सोने के दाम में बड़ी गिरावट: क्या अभी खरीदारी का सही समय है? जानें अपने शहर का सटीक भाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-investment-strategy-india-0670/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:30:24.655Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या ₹1.25 लाख के भाव पर खरीदारी का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indigo-share-price-fall-adani-entry-impact-0730/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:30:16.615Z</news:publication_date>
-      <news:title>IndiGo के शेयरों में 4.5% की गिरावट: कच्चे तेल की कीमतों और अडानी की एंट्री की क्या है पूरी सच्चाई?</news:title>
     </news:news>
   </url>
 </urlset>
