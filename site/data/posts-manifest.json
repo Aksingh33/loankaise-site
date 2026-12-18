@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797576621952-iu9o",
+    "slug": "psu-banks-fdi-limit-49-percent-reform-8420",
+    "url": "/news/psu-banks-fdi-limit-49-percent-reform-8420/",
+    "title": "सरकारी बैंकों में विदेशी निवेश की राह होगी आसान, FDI लिमिट 49% करने की तैयारी",
+    "subtitle": "सरकार बैंकिंग सेक्टर में बड़े रिफॉर्म्स लाने की तैयारी में है, जिससे सरकारी बैंकों की कार्यक्षमता और वैश्विक पहुंच बढ़ेगी।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/psu-banks-fdi-limit-49-percent-reform-8420.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-18T06:50:21.952Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797576613137-1t4g",
+    "slug": "hdfc-amc-private-credit-fund-success-9253",
+    "url": "/news/hdfc-amc-private-credit-fund-success-9253/",
+    "title": "HDFC AMC का बड़ा धमाका: पहले प्राइवेट क्रेडिट फंड ने जुटाए 1800 करोड़, लक्ष्य से 20% ज्यादा",
+    "subtitle": "HDFC के नए एसेट मैनेजमेंट फंड में IFC और बड़ी बीमा कंपनियों ने दिखाया भरोसा, मिड-मार्केट कंपनियों को मिलेगा बड़ा सपोर्ट।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/hdfc-amc-private-credit-fund-success-9253.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-18T06:50:13.137Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797576319724-mwrq",
     "slug": "sadhana-nitro-chem-share-price-analysis-6178",
     "url": "/news/sadhana-nitro-chem-share-price-analysis-6178/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796319674954-nmix",
-    "slug": "gemini-edibles-madhur-iron-sebi-ipo-approval-1321",
-    "url": "/news/gemini-edibles-madhur-iron-sebi-ipo-approval-1321/",
-    "title": "Gemini Edibles और Madhur Iron को SEBI की हरी झंडी, जल्द आएंगे IPO",
-    "subtitle": "बाजार नियामक सेबी की मंजूरी मिलने के बाद जेमिनी एडिबल्स और मधुर आयरन एंड स्टील लिमिटेड के आईपीओ लाने का रास्ता साफ हो गया है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gemini-edibles-madhur-iron-sebi-ipo-approval-1321.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-03T17:41:14.954Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796319631835-7rci",
-    "slug": "coinbase-shares-plunge-bitcoin-low-ai-fears-7668",
-    "url": "/news/coinbase-shares-plunge-bitcoin-low-ai-fears-7668/",
-    "title": "क्रिप्टो बाजार में हाहाकार: बिटकॉइन में बड़ी गिरावट और कॉइनबेस शेयर 12% लुढ़के",
-    "subtitle": "अमेरिका में मैक्रोइकोनॉमिक दबाव, कमजोर तिमाही नतीजों और एआई सुरक्षा चिंताओं के बीच क्रिप्टो मार्केट में भारी बिकवाली देखी गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/coinbase-shares-plunge-bitcoin-low-ai-fears-7668.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-03T17:40:31.835Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },

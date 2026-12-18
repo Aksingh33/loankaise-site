@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/psu-banks-fdi-limit-49-percent-reform-8420/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:50:21.952Z</news:publication_date>
+      <news:title>सरकारी बैंकों में विदेशी निवेश की राह होगी आसान, FDI लिमिट 49% करने की तैयारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hdfc-amc-private-credit-fund-success-9253/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:50:13.137Z</news:publication_date>
+      <news:title>HDFC AMC का बड़ा धमाका: पहले प्राइवेट क्रेडिट फंड ने जुटाए 1800 करोड़, लक्ष्य से 20% ज्यादा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sadhana-nitro-chem-share-price-analysis-6178/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T03:20:12.520Z</news:publication_date>
       <news:title>मिडल ईस्ट में तनाव से क्यों सहमा क्रूड ऑयल मार्केट? भारत पर क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-today-adani-aviation-entry-focus-7724/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:15:21.308Z</news:publication_date>
-      <news:title>Stock Market Today: Adani की एविएशन में एंट्री से हलचल, इन शेयरों पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-shares-fall-despite-strong-earnings-8536/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:15:13.341Z</news:publication_date>
-      <news:title>Micron के शानदार नतीजों के बावजूद क्यों लुढ़के शेयर? निवेशकों के लिए क्या है बड़ा झटका</news:title>
     </news:news>
   </url>
 </urlset>
