@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/european-central-bank-interest-rate-hike-8690/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:50:22.101Z</news:publication_date>
+      <news:title>यूरोपीय सेंट्रल बैंक का बड़ा फैसला: महंगाई काबू करने के लिए फिर बढ़ाई ब्याज दरें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/investment-strategy-portfolio-allocation-2027-9680/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:50:13.954Z</news:publication_date>
+      <news:title>2027 के लिए निवेश रणनीति: लार्ज-कैप से गोल्ड तक, पोर्टफोलियो कैसे सजाएं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/union-budget-2027-ltcg-tax-expectations-6910/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T17:05:14.909Z</news:publication_date>
       <news:title>Nvidia के शेयरों में 10% की तूफानी तेजी, निवेशकों की नजरें अब Micron के नतीजों पर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/govt-banking-bill-sbi-psu-reforms-9046/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:00:52.891Z</news:publication_date>
-      <news:title>SBI और सरकारी बैंकों में बड़े प्रशासनिक बदलाव की तैयारी, सरकार लाएगी नया बैंकिंग बिल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-market-share-phonepe-google-pay-dominance-7432/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:00:41.534Z</news:publication_date>
-      <news:title>UPI मार्केट पर PhonePe का दबदबा: हर दूसरा ट्रांजैक्शन इस ऐप से, जानिए कौन है रेस में</news:title>
     </news:news>
   </url>
 </urlset>
