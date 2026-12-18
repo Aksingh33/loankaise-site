@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797609623108-eipb",
+    "slug": "eu-banks-expansion-india-branch-licensing-9211",
+    "url": "/news/eu-banks-expansion-india-branch-licensing-9211/",
+    "title": "भारत में यूरोपीय बैंकों का बढ़ेगा दबदबा, अगले 4 साल में खुलेंगी 15 नई शाखाएं",
+    "subtitle": "यूरोपीय संघ के साथ हुई बड़ी डील से भारतीय बैंकिंग सेक्टर में विदेशी निवेश और प्रतिस्पर्धा बढ़ने की उम्मीद है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/eu-banks-expansion-india-branch-licensing-9211.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-18T16:00:23.108Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797609615766-b7nf",
+    "slug": "credit-card-rules-change-january-2027-1568",
+    "url": "/news/credit-card-rules-change-january-2027-1568/",
+    "title": "जनवरी 2027 से बदल रहे हैं क्रेडिट कार्ड के नियम: Axis, HDFC और Canara बैंक के ग्राहकों पर होगा सीधा असर",
+    "subtitle": "नए साल की शुरुआत के साथ ही कई प्रमुख बैंकों ने अपने रिवॉर्ड पॉइंट्स, कैश लिमिट और चार्जेस में बड़े बदलाव किए हैं, जानें आपके कार्ड पर क्या असर पड़ेगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/credit-card-rules-change-january-2027-1568.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-18T16:00:15.766Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797609323964-tyej",
     "slug": "maharashtra-fda-suspends-restaurant-licenses-action-0260",
     "url": "/news/maharashtra-fda-suspends-restaurant-licenses-action-0260/",
@@ -26977,43 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796371544220-sckp",
-    "slug": "rbi-repo-rate-hike-impact-it-stocks-0905",
-    "url": "/news/rbi-repo-rate-hike-impact-it-stocks-0905/",
-    "title": "RBI Repo Rate Hike: रेपो रेट बढ़ने के बाद IT शेयरों में क्यों आई तेज़ी? क्या है निवेश की सही रणनीति",
-    "subtitle": "RBI के 50 बेसिस पॉइंट्स की बढ़ोतरी के बाद IT सेक्टर में हलचल, जानें निवेशकों के लिए क्या है खास मौका।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/rbi-repo-rate-hike-impact-it-stocks-0905.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-04T08:05:44.220Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796371535206-xb9e",
-    "slug": "rbi-repo-rate-hike-impact-emi-0417",
-    "url": "/news/rbi-repo-rate-hike-impact-emi-0417/",
-    "title": "RBI का बड़ा फैसला: रेपो रेट 6% पर पहुंचा, जानिए आपके लोन और EMI पर क्या होगा असर",
-    "subtitle": "RBI गवर्नर संजय मल्होत्रा ने रेपो रेट में 50 आधार अंकों की बढ़ोतरी की है, जिससे कर्ज महंगा होना तय है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-repo-rate-hike-impact-emi-0417.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-04T08:05:35.206Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 3,
-    "sourceNames": [
-      "NDTV Profit",
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
