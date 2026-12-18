@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-capf-pension-demands-0371/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:00:24.667Z</news:publication_date>
+      <news:title>8th Pay Commission: CAPF के पूर्व सैनिकों ने PM मोदी से की बड़ी मांग, पेंशन और ग्रेच्युटी में बदलाव की उम्मीद</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/credit-card-new-rules-january-2027-impact-9664/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:00:15.949Z</news:publication_date>
+      <news:title>जनवरी 2027 से बदल रहे हैं क्रेडिट कार्ड के नियम: HDFC, Axis और Kotak ग्राहकों पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-england-interest-rate-decision-9492/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T04:25:22.672Z</news:publication_date>
       <news:title>बिटकॉइन में भारी उतार-चढ़ाव: क्या 44,000 डॉलर के स्तर पर टिक पाएगा मार्केट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hfcl-demerger-promoter-stake-buying-analysis-7735/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:20:31.645Z</news:publication_date>
-      <news:title>HFCL Demerger: डीमर्जर से पहले प्रमोटर्स का बड़ा दांव, क्या निवेशकों को मिलेगा फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-reasons-3439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:20:18.772Z</news:publication_date>
-      <news:title>शेयर बाजार में हाहाकार: सेंसेक्स-निफ्टी में बड़ी गिरावट के पीछे के 5 असली कारण</news:title>
     </news:news>
   </url>
 </urlset>
