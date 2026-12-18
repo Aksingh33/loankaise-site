@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/amritsar-tarn-taran-road-blast-update-8146/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:25:21.515Z</news:publication_date>
+      <news:title>अमृतसर के तरनतारन रोड पर जोरदार धमाका, कई दुकानें जमींदोज; पुलिस जांच में जुटी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-today-sensex-nifty-update-9156/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:25:13.027Z</news:publication_date>
+      <news:title>शेयर बाजार में सुस्ती: सेंसेक्स-निफ्टी में गिरावट और वाारी एनर्जीज के शेयर लुढ़के</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/defence-sector-stocks-performance-analysis-2026-6867/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T17:20:15.056Z</news:publication_date>
       <news:title>अमेरिकी बाज़ार में फिर लौटी रौनक: Nvidia की शानदार बढ़त से Nasdaq में 2% का उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/centre-sasci-scheme-states-capital-investment-1983/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:16:05.417Z</news:publication_date>
-      <news:title>राज्यों के विकास के लिए केंद्र का बड़ा कदम: 50 साल के लिए मिल रहा ब्याज मुक्त कर्ज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pvr-inox-share-price-outlook-movies-3390/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:15:57.247Z</news:publication_date>
-      <news:title>PVR Inox के शेयरों में 81% की तूफानी तेजी: क्या &apos;Avengers&apos; और &apos;King&apos; दिलाएंगे नया मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
