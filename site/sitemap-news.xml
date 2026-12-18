@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-decline-fed-rate-hike-6779/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:20:20.269Z</news:publication_date>
+      <news:title>सोने-चांदी में लगातार दूसरे हफ्ते गिरावट: क्या अमेरिकी फेड रिजर्व के फैसले से बढ़ रहा है दबाव?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/middle-east-conflict-crude-oil-price-impact-8023/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:20:12.520Z</news:publication_date>
+      <news:title>मिडल ईस्ट में तनाव से क्यों सहमा क्रूड ऑयल मार्केट? भारत पर क्या होगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-today-adani-aviation-entry-focus-7724/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T16:35:43.834Z</news:publication_date>
       <news:title>ग्रीन फाइनेंस के लिए भारत का नया &apos;क्लाइमेट टैक्सोनॉमी&apos; फ्रेमवर्क, निवेश के खुलेंगे नए रास्ते</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/arvind-limited-share-price-target-analysis-4101/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:30:28.336Z</news:publication_date>
-      <news:title>Arvind Limited Share: टेक्सटाइल सेक्टर के इस शेयर में 23% उछाल की तैयारी, जानें ब्रोकरेज की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hyundai-motor-india-stock-outlook-analysis-0457/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:30:17.121Z</news:publication_date>
-      <news:title>Hyundai Motor India: क्या नए SUV और EV मॉडल्स शेयर बाजार में कंपनी की वापसी कराएंगे?</news:title>
     </news:news>
   </url>
 </urlset>
