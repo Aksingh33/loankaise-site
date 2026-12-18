@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797579622497-6f03",
+    "slug": "union-budget-2027-home-loan-tax-relief-8689",
+    "url": "/news/union-budget-2027-home-loan-tax-relief-8689/",
+    "title": "Union Budget 2027: क्या होम लोन की EMI का बोझ कम करेंगे वित्त मंत्री? ये हैं 3 बड़ी मांगें",
+    "subtitle": "बढ़ती ब्याज दरों के बीच बजट 2027 से घर खरीदारों को टैक्स में बड़ी राहत मिलने की उम्मीद है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/union-budget-2027-home-loan-tax-relief-8689.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-18T07:40:22.497Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797579613808-t84a",
+    "slug": "bse-hikes-transaction-fees-options-trading-8945",
+    "url": "/news/bse-hikes-transaction-fees-options-trading-8945/",
+    "title": "BSE का बड़ा ऐलान: 1 जनवरी से बढ़ेंगे ऑप्शंस ट्रेडिंग चार्ज, शेयर में आया उछाल",
+    "subtitle": "BSE ने इंडेक्स ऑप्शंस पर ट्रांजैक्शन फीस बढ़ाने का फैसला लिया है, जिसका सीधा असर शेयर बाजार के निवेशकों और ट्रेडर्स पर पड़ेगा।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/bse-hikes-transaction-fees-options-trading-8945.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-18T07:40:13.808Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797578419488-945k",
     "slug": "accenture-q1-results-impact-indian-it-stocks-5925",
     "url": "/news/accenture-q1-results-impact-indian-it-stocks-5925/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796321845274-h7vb",
-    "slug": "interest-rates-impact-gold-equity-debt-funds-0394",
-    "url": "/news/interest-rates-impact-gold-equity-debt-funds-0394/",
-    "title": "ब्याज दरें बढ़ने पर सोना, शेयर बाज़ार और डेट फंड्स पर क्या होता है असर?",
-    "subtitle": "ब्याज दरों में उतार-चढ़ाव का आपके पोर्टफोलियो और निवेश रिटर्न पर सीधा असर पड़ता है, जानें सही रणनीति।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/interest-rates-impact-gold-equity-debt-funds-0394.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-03T18:17:25.274Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796321801951-g0g8",
-    "slug": "rbi-repo-rate-journey-covid-to-inflation-0189",
-    "url": "/news/rbi-repo-rate-journey-covid-to-inflation-0189/",
-    "title": "साल 2020 से अब तक कैसे बदला RBI का रेपो रेट? जानिए महामारी से लेकर महंगाई तक का सफर",
-    "subtitle": "कोरोना काल की राहत से लेकर महंगाई पर काबू पाने तक, जानिए पिछले कुछ सालों में आरबीआई के ब्याज दरों में हुए बड़े बदलावों का पूरा इतिहास।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-repo-rate-journey-covid-to-inflation-0189.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-03T18:16:41.949Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
