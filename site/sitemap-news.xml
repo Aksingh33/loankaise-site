@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/psu-bank-fdi-limit-hike-impact-7931/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:50:21.355Z</news:publication_date>
+      <news:title>PSU बैंकों में विदेशी निवेश की राह होगी आसान? FDI लिमिट 49% होने की खबर से शेयर बाजार में हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/foreign-assets-disclosure-scheme-december-deadline-8330/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:50:12.480Z</news:publication_date>
+      <news:title>विदेशों में है संपत्ति या शेयर? 31 दिसंबर से पहले निपटा लें ये ज़रूरी काम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pc-jeweller-subsidiary-investment-expansion-plan-8772/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T05:30:16.615Z</news:publication_date>
       <news:title>IndiGo के शेयरों में 4.5% की गिरावट: कच्चे तेल की कीमतों और अडानी की एंट्री की क्या है पूरी सच्चाई?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/debt-mutual-funds-risk-factors-explained-3518/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:25:27.132Z</news:publication_date>
-      <news:title>डेट म्यूचुअल फंड्स को &apos;सेफ&apos; समझने की गलती न करें: क्या आपका पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bse-share-price-transaction-fee-hike-8595/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:25:13.420Z</news:publication_date>
-      <news:title>BSE Shares: ट्रांजेक्शन फीस बढ़ाने के फैसले से BSE के शेयर में 6% की उछाल, जानें क्या है टारगेट प्राइस</news:title>
     </news:news>
   </url>
 </urlset>
