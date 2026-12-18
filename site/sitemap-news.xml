@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/power-transformer-stocks-market-outlook-ubs-8607/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:22.035Z</news:publication_date>
+      <news:title>पावर ट्रांसफॉर्मर कंपनियों का गोल्डन पीरियड अभी खत्म नहीं हुआ: UBS की रिपोर्ट से क्या संकेत मिले?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/up-cm-kamal-yojana-online-application-errors-9454/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:13.530Z</news:publication_date>
+      <news:title>UP CM Kamal Yojana: आवेदन में आ रही तकनीकी दिक्कतें? परेशान न हों, अपनाएं ये आसान तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/himachal-pradesh-pensioners-arrears-payment-news-6932/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T03:30:19.285Z</news:publication_date>
       <news:title>सोने की चमक क्यों हो रही फीकी? अमेरिकी ब्याज दरों के बढ़ते साये से क्या है खतरा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-shares-fall-ai-chip-outlook-1657/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:25:29.095Z</news:publication_date>
-      <news:title>Micron के शेयरों में 6% की गिरावट: AI के दौर में क्या उम्मीदों पर पानी फिर गया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sadhana-nitro-chem-export-order-impact-0130/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:25:17.646Z</news:publication_date>
-      <news:title>साधना नाइट्रो केम को मिला 6 मिलियन डॉलर का बड़ा एक्सपोर्ट ऑर्डर, कंपनी के शेयरों में दिखेगा एक्शन</news:title>
     </news:news>
   </url>
 </urlset>
