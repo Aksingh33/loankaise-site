@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/maharashtra-fda-suspends-restaurant-licenses-action-0260/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:55:23.964Z</news:publication_date>
+      <news:title>महाराष्ट्र में फूड सेफ्टी का कड़ा एक्शन: Wow! Momo और Barbeque Nation समेत 86 आउटलेट्स पर गाज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/semiconductor-chip-stocks-market-rally-analysis-9572/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:55:13.287Z</news:publication_date>
+      <news:title>सेमीकंडक्टर शेयरों में 1.6 ट्रिलियन डॉलर की सुनामी: क्या 2000 के डॉट-कॉम क्रैश जैसा है खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-micron-chip-shares-impact-0093/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T06:40:13.541Z</news:publication_date>
       <news:title>Unichem Laboratories: USFDA से बड़ी राहत के बाद शेयरों में 30% का जोरदार उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/up-cm-kamal-yojana-transgender-loan-benefit-6811/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:35:20.517Z</news:publication_date>
-      <news:title>UP CM Kamal Yojana: अब ट्रांसजेंडर समुदाय को मिलेगा ब्याज मुक्त लोन, योगी सरकार का बड़ा फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-december-2024-schedule-list-8538/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:35:12.501Z</news:publication_date>
-      <news:title>दिसंबर के तीसरे हफ्ते में बैंकों की लंबी छुट्टी: क्या आपका काम अटक सकता है? जानें पूरी लिस्ट</news:title>
     </news:news>
   </url>
 </urlset>
