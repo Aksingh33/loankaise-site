@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-opening-crude-oil-impact-0445/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:10:24.036Z</news:publication_date>
+      <news:title>शेयर बाजार में आज तेजी के संकेत, कच्चे तेल की बढ़ती कीमतों से निवेशकों की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-vs-silver-price-prediction-2027-0913/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:10:15.837Z</news:publication_date>
+      <news:title>Gold vs Silver: 2027 में कौन सी धातु देगी बंपर रिटर्न? UBS की नई रिपोर्ट ने खोले राज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-today-expert-picks-dec-18-6774/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T14:10:22.110Z</news:publication_date>
       <news:title>यूरोपीय सेंट्रल बैंक का बड़ा फैसला: महंगाई पर लगाम लगाने के लिए ब्याज दरें बढ़ाईं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/edgewood-high-school-assault-investigation-0648/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:30:34.768Z</news:publication_date>
-      <news:title>Edgewood High School Assault Case: क्या किशोर न्याय प्रणाली में बदलाव की है ज़रूरत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jefferies-nifty-target-2027-top-stocks-8054/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T04:30:23.837Z</news:publication_date>
-      <news:title>2027 में निफ्टी 29,500 के पार! जेफरीज ने बताए वो 10 शेयर जो करेंगे मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
