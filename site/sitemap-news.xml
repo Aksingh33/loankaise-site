@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-weekly-update-india-7652/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:25:21.384Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी गिरावट: एक हफ्ते में 20,100 रुपये तक सस्ता हुआ सोना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/itr-not-filed-section-54-tax-exemption-ruling-8644/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:25:13.930Z</news:publication_date>
+      <news:title>ITR फाइल नहीं की तो क्या टैक्स छूट नहीं मिलेगी? ITAT के इस फैसले ने NRI को दी बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/maharashtra-karnataka-drought-impact-bank-stocks-9736/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T18:10:17.602Z</news:publication_date>
       <news:title>Windfall Tax Update: डीजल निर्यात पर टैक्स में बड़ी कटौती, जानिए अब आम आदमी पर क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/simplicity-in-investing-wealth-creation-tips-7571/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:05:45.151Z</news:publication_date>
-      <news:title>निवेश में सादगी ही सबसे बड़ी चालाकी: क्यों जटिल पोर्टफोलियो से दूर रहना है बेहतर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/accenture-q1-results-impact-it-sector-6128/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:05:22.105Z</news:publication_date>
-      <news:title>Accenture के Q1 नतीजों से IT सेक्टर में रौनक, शेयरों में 7% का उछाल: क्या भारत के लिए हैं अच्छे संकेत?</news:title>
     </news:news>
   </url>
 </urlset>
