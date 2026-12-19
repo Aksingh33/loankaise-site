@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bosch-share-split-bonus-issue-record-date-9409/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:15:22.889Z</news:publication_date>
+      <news:title>Bosch Share Split और Bonus का बड़ा धमाका: क्या आपके पास हैं ये शेयर? जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nse-investor-base-crosses-14-crore-milestone-0724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:15:15.342Z</news:publication_date>
+      <news:title>शेयर बाज़ार में भारतीयों का क्रेज: NSE पर निवेशकों की संख्या 14 करोड़ के पार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/budget-2027-rental-housing-relief-expectations-3695/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T09:10:12.278Z</news:publication_date>
       <news:title>DMart के शेयरों में क्यों है सुस्ती? क्विक कॉमर्स से मिल रही कड़ी टक्कर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/parliament-winter-session-gst-banking-bills-7976/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:05:21.817Z</news:publication_date>
-      <news:title>संसद का शीतकालीन सत्र: GST और बैंकिंग सुधारों पर सरकार के बड़े फैसलों की तैयारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nse-vs-bse-share-price-analysis-0611/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:05:14.237Z</news:publication_date>
-      <news:title>NSE बनाम BSE: रिकॉर्ड ऊंचाई पर एक्सचेंज शेयर, क्या अब निवेश का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
