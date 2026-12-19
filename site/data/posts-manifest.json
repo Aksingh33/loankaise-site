@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797643147549-z4dl",
+    "slug": "anthropic-market-cap-reaches-two-trillion-3341",
+    "url": "/news/anthropic-market-cap-reaches-two-trillion-3341/",
+    "title": "Anthropic का मार्केट कैप 2 ट्रिलियन डॉलर के पार, AI रेस में सबसे बड़ी चुनौती",
+    "subtitle": "आर्टिफिशियल इंटेलिजेंस की दिग्गज कंपनी Anthropic ने बाजार में नया इतिहास रचते हुए 2 ट्रिलियन डॉलर का आंकड़ा पार कर लिया है, जिसका निवेशकों पर बड़ा असर दिख रहा है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/anthropic-market-cap-reaches-two-trillion-3341.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-19T01:19:07.549Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797642236991-d809",
+    "slug": "are-banks-open-on-saturday-december-19-2077",
+    "url": "/news/are-banks-open-on-saturday-december-19-2077/",
+    "title": "क्या 19 दिसंबर को बैंक खुले रहेंगे? जानिए RBI के नियमों के अनुसार पूरी जानकारी",
+    "subtitle": "अगर आप शनिवार को बैंक जाने की प्लानिंग कर रहे हैं, तो यह खबर आपके काम की है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/are-banks-open-on-saturday-december-19-2077.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-19T01:03:56.991Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797609922305-due0",
     "slug": "google-gemini-ftc-fine-kids-privacy-8578",
     "url": "/news/google-gemini-ftc-fine-kids-privacy-8578/",
@@ -26977,42 +27013,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796372126343-04un",
-    "slug": "gold-loan-auction-bank-notice-alert-1930",
-    "url": "/news/gold-loan-auction-bank-notice-alert-1930/",
-    "title": "गोल्ड लोन डिफॉल्ट पर बैंकों की सख्ती, क्या आपकी गिरवी रखी ज्वेलरी नीलाम होगी?",
-    "subtitle": "सोने की कीमतों में भारी गिरावट के बाद बैंक और एनबीएफसी ने लोन रिकवरी के लिए नीलामी की प्रक्रिया तेज कर दी है।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/gold-loan-auction-bank-notice-alert-1930.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-04T08:15:26.343Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796372115732-3way",
-    "slug": "rbi-warning-gold-loan-nbfc-lending-9346",
-    "url": "/news/rbi-warning-gold-loan-nbfc-lending-9346/",
-    "title": "गोल्ड लोन देने वाली NBFCs पर RBI की कड़ी नज़र, क्या आपकी EMI और लोन सुरक्षित हैं?",
-    "subtitle": "भारतीय रिज़र्व बैंक ने गोल्ड लोन कारोबार में बढ़ती आक्रामकता को लेकर चेताया है, जानें इसका आपके वित्तीय फैसलों पर क्या असर होगा।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-warning-gold-loan-nbfc-lending-9346.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-04T08:15:15.732Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
