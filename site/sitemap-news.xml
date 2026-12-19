@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-treasury-yield-4-percent-bet-6920/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:20:30.795Z</news:publication_date>
+      <news:title>US Treasury Yields: क्या 10-वर्षीय बॉन्ड यील्ड में आने वाली है बड़ी गिरावट? निवेशकों का बड़ा दांव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/silver-investment-risk-warning-expert-advice-4038/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:20:19.686Z</news:publication_date>
+      <news:title>चांदी में निवेश करने की सोच रहे हैं? एक्सपर्ट्स की ये चेतावनी आपको भारी नुकसान से बचाएगी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/zero-balance-bank-account-free-services-guide-8838/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T07:45:19.403Z</news:publication_date>
       <news:title>Shalimar Paints: 8 महीने में 4 गुना हुआ पैसा, इस मल्टीबैगर स्टॉक में क्यों है दम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-budget-2027-home-loan-tax-relief-8689/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:40:22.497Z</news:publication_date>
-      <news:title>Union Budget 2027: क्या होम लोन की EMI का बोझ कम करेंगे वित्त मंत्री? ये हैं 3 बड़ी मांगें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bse-hikes-transaction-fees-options-trading-8945/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:40:13.808Z</news:publication_date>
-      <news:title>BSE का बड़ा ऐलान: 1 जनवरी से बढ़ेंगे ऑप्शंस ट्रेडिंग चार्ज, शेयर में आया उछाल</news:title>
     </news:news>
   </url>
 </urlset>
