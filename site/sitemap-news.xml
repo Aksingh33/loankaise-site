@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/foreign-investors-betting-on-new-india-growth-8850/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:35:22.339Z</news:publication_date>
+      <news:title>IT और FMCG से आगे निकली &apos;New India&apos; की चमक: विदेशी फंड्स अब इन सेक्टरों पर लगा रहे दांव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/incred-vs-poonawalla-fincorp-stock-analysis-7707/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:35:11.446Z</news:publication_date>
+      <news:title>InCred vs Poonawalla Fincorp: NBFC सेक्टर में निवेश के लिए कौन सा शेयर है बेहतर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-market-cap-reaches-two-trillion-3341/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T07:00:13.530Z</news:publication_date>
       <news:title>UP CM Kamal Yojana: आवेदन में आ रही तकनीकी दिक्कतें? परेशान न हों, अपनाएं ये आसान तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/himachal-pradesh-pensioners-arrears-payment-news-6932/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:55:20.558Z</news:publication_date>
-      <news:title>हिमाचल के पेंशनभोगियों के लिए बड़ी खुशखबरी: सरकार जारी करेगी 250 करोड़ का बकाया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/term-insurance-claim-process-guide-8724/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:55:12.772Z</news:publication_date>
-      <news:title>टर्म इंश्योरेंस क्लेम: पॉलिसी पेपर खो जाने पर भी कैसे पाएं पूरा पैसा?</news:title>
     </news:news>
   </url>
 </urlset>
