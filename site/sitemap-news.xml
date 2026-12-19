@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-rental-housing-relief-expectations-3695/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:10:27.915Z</news:publication_date>
+      <news:title>बजट 2027: क्या किराए के घर में रहने वाले युवाओं को मिलेगी टैक्स में राहत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/second-home-for-rental-income-investment-guide-1062/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:10:16.590Z</news:publication_date>
+      <news:title>किराये की कमाई के लिए दूसरा घर खरीदना: क्या वाकई यह एक फायदे का सौदा है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/kotak-mahindra-bank-fundraise-q2-results-7578/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T09:05:14.237Z</news:publication_date>
       <news:title>NSE बनाम BSE: रिकॉर्ड ऊंचाई पर एक्सचेंज शेयर, क्या अब निवेश का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-stock-market-listing-analysis-8953/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:00:22.504Z</news:publication_date>
-      <news:title>OYO की शेयर बाजार में तूफानी एंट्री: लिस्टिंग के बाद 24% उछला शेयर, अब क्या करें निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/unimech-aerospace-share-price-target-analysis-0191/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:00:14.117Z</news:publication_date>
-      <news:title>Unimech Aerospace में 17% की और तेजी के संकेत, क्या इस डिफेंस स्टॉक पर दांव लगाना सही?</news:title>
     </news:news>
   </url>
 </urlset>
