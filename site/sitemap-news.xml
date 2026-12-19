@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stocks-rally-micron-chip-sector-impact-8935/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:00:22.388Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में लगातार तीसरे दिन तेज़ी, लेकिन माइक्रोन के नतीजों ने चिप शेयरों की रफ्तार रोकी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-dollar-rally-analysis-0416/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:00:14.665Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या डॉलर की मजबूती और वैश्विक सख्ती है कारण?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-market-cap-nasdaq-inclusion-ai-stock-9157/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T07:10:11.937Z</news:publication_date>
       <news:title>OYO की पेरेंट कंपनी PRISM की शेयर बाजार में सुस्त शुरुआत, निवेशकों को मिला मामूली मुनाफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/psu-bank-governance-reforms-bill-2026-9381/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:05:22.620Z</news:publication_date>
-      <news:title>सरकारी बैंकों में बड़े बदलाव की तैयारी, Banking Governance Reforms Bill 2026 से क्या बदलेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bill-ackman-fannie-mae-freddie-mac-investment-0451/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:05:14.481Z</news:publication_date>
-      <news:title>Fannie Mae और Freddie Mac में बिल एकमैन का बड़ा दांव, क्या निवेशकों के लिए है यह मौका?</news:title>
     </news:news>
   </url>
 </urlset>
