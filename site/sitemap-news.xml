@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bima-sugam-vs-policybazaar-insurance-comparison-8229/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:35:21.884Z</news:publication_date>
+      <news:title>Bima Sugam vs Policybazaar: क्या बीमा सुगम से पॉलिसी लेना सच में सस्ता है? जानें सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-approves-kyc-aml-norms-review-9376/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:35:13.928Z</news:publication_date>
+      <news:title>RBI का बड़ा फैसला: अब KYC और AML नियमों की होगी बाहरी समीक्षा, ग्राहकों को मिलेगा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/digital-gold-upi-investment-risks-guide-8577/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T08:35:14.206Z</news:publication_date>
       <news:title>IRDAI का नया कमीशन नियम: क्या 20 लाख से ज्यादा इंश्योरेंस एजेंट्स की नौकरी पर है संकट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/new-climate-finance-framework-explained-8353/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:55:22.387Z</news:publication_date>
-      <news:title>क्लाइमेट फाइनेंस का नया फ्रेमवर्क: अब आर्थिक मजबूती और विकास पर होगा जोर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-stock-performance-analysis-investors-9162/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:55:14.380Z</news:publication_date>
-      <news:title>Micron के दमदार नतीजों के बावजूद क्यों लुढ़के शेयर? निवेशकों के लिए सबक</news:title>
     </news:news>
   </url>
 </urlset>
