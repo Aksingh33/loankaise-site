@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/google-launches-faster-cheaper-gemini-model-7718/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:40:21.305Z</news:publication_date>
+      <news:title>Google का नया Gemini मॉडल: अब कम कीमत में मिलेगी पहले से तेज AI सर्विस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/kotak-mahindra-bank-indusind-bank-stake-acquisition-9232/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:40:13.245Z</news:publication_date>
+      <news:title>IndusInd Bank में बड़ी हिस्सेदारी खरीदेगा Kotak Mahindra Bank, RBI ने दी मंजूरी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bima-sugam-vs-policybazaar-insurance-comparison-8229/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T08:40:12.187Z</news:publication_date>
       <news:title>मात्र 43 पैसे का शेयर बना करोड़पति! अब बोनस और डिविडेंड का है बड़ा ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bpcl-ramayapatnam-refinery-investment-analysis-2462/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:35:26.078Z</news:publication_date>
-      <news:title>BPCL का 1.27 लाख करोड़ का बड़ा दांव: क्या आंध्र प्रदेश रिफाइनरी से बदलेगी किस्मत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irdai-commission-cap-impact-insurance-agents-0102/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:35:14.206Z</news:publication_date>
-      <news:title>IRDAI का नया कमीशन नियम: क्या 20 लाख से ज्यादा इंश्योरेंस एजेंट्स की नौकरी पर है संकट?</news:title>
     </news:news>
   </url>
 </urlset>
