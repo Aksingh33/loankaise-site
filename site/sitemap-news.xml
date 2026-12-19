@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-9249/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:05:22.698Z</news:publication_date>
+      <news:title>सोने की चमक क्यों हो रही फीकी? फेडरल रिजर्व के तेवर से निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-hybrid-clo-private-credit-innovation-8246/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:05:12.823Z</news:publication_date>
+      <news:title>अमेरिकी क्रेडिट मार्केट में बड़ा बदलाव: प्राइवेट और सिंडिकेटेड लोन का हाइब्रिड मॉडल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stocks-rally-micron-chip-sector-impact-8935/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T07:15:13.648Z</news:publication_date>
       <news:title>RBI की 626वीं केंद्रीय बोर्ड बैठक: देश की आर्थिक दिशा और नीतिगत फैसलों पर मंथन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/black-box-share-price-surge-data-center-6673/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:10:19.950Z</news:publication_date>
-      <news:title>Black Box के शेयर में 11% का तूफानी उछाल, कंपनी को मिला 1,400 करोड़ का बड़ा ऑर्डर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/oyo-parent-prism-ipo-listing-analysis-8186/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:10:11.937Z</news:publication_date>
-      <news:title>OYO की पेरेंट कंपनी PRISM की शेयर बाजार में सुस्त शुरुआत, निवेशकों को मिला मामूली मुनाफा</news:title>
     </news:news>
   </url>
 </urlset>
