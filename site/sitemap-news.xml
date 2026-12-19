@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/govt-banks-fdi-limit-hike-impact-8996/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:38:17.275Z</news:publication_date>
+      <news:title>सरकारी बैंकों में 49% FDI का प्रस्ताव: क्या प्राइवेटाइजेशन की ओर बढ़ रहा है कदम?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/micron-shares-crash-wall-street-rally-8071/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:20:15.127Z</news:publication_date>
+      <news:title>Wall Street में रौनक, लेकिन Micron के निराशाजनक नतीजों ने AI शेयरों को डराया</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bosch-share-split-bonus-issue-record-date-9409/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T11:16:04.129Z</news:publication_date>
       <news:title>Sensex 1,00,000 का लक्ष्य: क्या 2027 तक शेयर बाजार में आएगा बड़ा उछाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sun-pharma-stock-rally-sensex-inflows-6735/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:10:20.024Z</news:publication_date>
-      <news:title>Sun Pharma का जलवा: 7 दिन में 12% रिटर्न, Sensex रीबैलेंसिंग से आएगी बड़ी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dmart-share-price-analysis-quick-commerce-threat-8443/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:10:12.278Z</news:publication_date>
-      <news:title>DMart के शेयरों में क्यों है सुस्ती? क्विक कॉमर्स से मिल रही कड़ी टक्कर</news:title>
     </news:news>
   </url>
 </urlset>
