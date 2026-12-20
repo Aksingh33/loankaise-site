@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-dividend-paying-indian-banks-2026-1704/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:15:16.813Z</news:publication_date>
+      <news:title>SBI से HDFC तक: साल 2026 में किस बैंक ने अपने निवेशकों को दिया सबसे ज्यादा डिविडेंड?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/inflation-outlook-2027-risks-impact-1319/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:15:16.151Z</news:publication_date>
       <news:title>FD पर 8.95% तक ब्याज: क्या अब फिक्स्ड डिपॉजिट में पैसा लगाना पूरी तरह सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-rally-truth-investor-strategy-8029/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:10:21.422Z</news:publication_date>
-      <news:title>शेयर बाजार में आई तूफानी तेजी के पीछे का सच: कहीं आप भी तो नहीं फंस रहे?</news:title>
     </news:news>
   </url>
 </urlset>
