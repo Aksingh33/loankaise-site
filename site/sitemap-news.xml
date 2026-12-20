@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/inflation-outlook-2027-risks-impact-1319/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:10:43.954Z</news:publication_date>
+      <news:title>क्या साल 2027 तक महंगाई से मिलेगी राहत? मौजूदा जोखिमों ने बढ़ाई आम आदमी की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-board-decision-questions-1526/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:10:21.422Z</news:publication_date>
       <news:title>शेयर बाजार में आई तूफानी तेजी के पीछे का सच: कहीं आप भी तो नहीं फंस रहे?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-mpc-december-2026-minutes-analysis-9374/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:10:14.136Z</news:publication_date>
-      <news:title>RBI MPC की 64वीं बैठक के मिनट्स जारी: जानिए क्या है गवर्नर संजय मल्होत्रा का रुख</news:title>
     </news:news>
   </url>
 </urlset>
