@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/radhakishan-damani-portfolio-2026-performance-analysis-5484/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:30:29.238Z</news:publication_date>
+      <news:title>राधाकिशन दमानी के पोर्टफोलियो का हाल: 2026 में किन शेयरों ने दिया झटका और किसने भरी उड़ान?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/top-performing-smallcap-stocks-2026-analysis-5709/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:30:21.492Z</news:publication_date>
+      <news:title>2026 में मालामाल करने वाले 10 स्मॉलकैप स्टॉक्स: क्या आपके पोर्टफोलियो में है ये मल्टीबैगर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-brokerage-stock-picks-high-upside-3972/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T09:05:13.170Z</news:publication_date>
       <news:title>निवेश का सही विकल्प: 20 सालों में किसने दिया सबसे शानदार रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/silver-investment-risks-iit-madras-warning-2144/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:53:45.798Z</news:publication_date>
-      <news:title>चांदी में निवेश करने का बना रहे हैं मन? IIT मद्रास के प्रोफेसर की चेतावनी आपको बचा सकती है बड़े नुकसान से</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-reward-points-fake-apk-scam-alert-3173/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:53:37.502Z</news:publication_date>
-      <news:title>SBI रिवॉर्ड पॉइंट्स के नाम पर हो रहा बड़ा फ्रॉड, लिंक पर क्लिक करते ही खाली हो सकता है बैंक अकाउंट</news:title>
     </news:news>
   </url>
 </urlset>
