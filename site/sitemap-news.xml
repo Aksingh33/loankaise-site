@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-inflow-gold-investment-trends-0517/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:30:15.580Z</news:publication_date>
+      <news:title>म्यूचुअल फंड की रफ्तार सुस्त, पर गोल्ड में निवेश का नया रिकॉर्ड: क्या बदल गई निवेशकों की पसंद?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-security-update-5785/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:35:26.656Z</news:publication_date>
       <news:title>रिटायरमेंट के बाद भी शेयर बाजार में निवेश: क्या आपकी जमा-पूंजी सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pre-approved-loan-interest-rate-truth-2806/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:35:18.549Z</news:publication_date>
-      <news:title>बैंक के &apos;प्री-अप्रूव्ड&apos; लोन ऑफर के झांसे में न आएं, ब्याज दर बदलने की असली वजह क्या है?</news:title>
     </news:news>
   </url>
 </urlset>
