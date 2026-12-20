@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/idbi-bank-stake-sale-rbi-fairfax-due-diligence-4255/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:05:28.201Z</news:publication_date>
+      <news:title>IDBI Bank की बिक्री पर RBI की कड़ी नज़र: फेयरफैक्स की &apos;फिट एंड प्रॉपर&apos; जांच शुरू</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/direct-tax-collection-fy27-growth-update-8925/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:05:13.943Z</news:publication_date>
+      <news:title>सरकारी खजाने में बंपर कमाई: डायरेक्ट टैक्स कलेक्शन 19 लाख करोड़ के पार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gen-z-personal-loan-repayment-stress-9633/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T02:50:14.737Z</news:publication_date>
       <news:title>Nvidia के शेयर में 24% की गिरावट: क्या जेन्सेन हुआंग का इस्तीफा और चीन कनेक्शन है वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-baroda-golden-goal-fd-rates-8990/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T02:45:33.996Z</news:publication_date>
-      <news:title>Bank of Baroda की 555 दिन वाली FD स्कीम: जानें 5 से 20 लाख पर कितना मिलेगा मुनाफा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-expert-analysis-sail-suzlon-tech-mahindra-8315/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T02:45:24.271Z</news:publication_date>
-      <news:title>SAIL से लेकर Suzlon तक: इन 5 दिग्गज शेयरों में निवेश का सही समय क्या है?</news:title>
     </news:news>
   </url>
 </urlset>
