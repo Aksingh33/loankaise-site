@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/axis-bank-rupee-forecast-dollar-rate-1451/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:25:25.742Z</news:publication_date>
+      <news:title>रुपये की चाल पर एक्सिस बैंक की बड़ी चेतावनी: क्या 2027 तक डॉलर के मुकाबले 100 का आंकड़ा छू लेगा भारतीय रुपया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-500-top-performing-stocks-weekly-0173/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:25:16.889Z</news:publication_date>
+      <news:title>शेयर बाजार की सुस्ती के बीच Nifty 500 के ये 12 स्टॉक्स बने निवेशकों के लिए जैकपॉट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/asian-stock-markets-ai-rally-update-1823/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:10:15.589Z</news:publication_date>
       <news:title>जापान का सुस्त ऑप्शंस मार्केट अब रफ्तार पकड़ने को तैयार, जानिए क्या है नई हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-bcci-security-9508/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:05:23.494Z</news:publication_date>
-      <news:title>Bank of Maharashtra में 92 करोड़ की बड़ी साइबर सेंध: BCCI और सरकारी फंड पर कैसे हुआ हमला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-stocks-under-100-rupees-analysis-9566/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:05:15.258Z</news:publication_date>
-      <news:title>100 रुपये से सस्ते ये 3 दमदार शेयर: क्या बाजार की तेजी में बनेगा आपका मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
