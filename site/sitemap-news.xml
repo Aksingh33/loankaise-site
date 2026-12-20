@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-stock-markets-ai-rally-update-1823/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:20:27.084Z</news:publication_date>
+      <news:title>AI शेयरों में नई जान: एशियाई बाज़ारों में दिखी शानदार तेज़ी, निवेशकों में उत्साह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-japan-interest-rate-hike-impact-1752/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:20:17.668Z</news:publication_date>
+      <news:title>जापान में 31 साल का रिकॉर्ड टूटा: बैंक ऑफ जापान के ब्याज दर बढ़ाने से क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ppf-sukanya-samriddhi-itr-data-sharing-impact-1120/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:05:15.258Z</news:publication_date>
       <news:title>100 रुपये से सस्ते ये 3 दमदार शेयर: क्या बाजार की तेजी में बनेगा आपका मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sectoral-mutual-funds-investing-risks-7372/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:00:31.355Z</news:publication_date>
-      <news:title>सेक्टोरल फंड्स में निवेश का झांसा: क्या आप भी मुनाफे के चक्कर में रिस्क ले रहे हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/2026-investment-performance-fd-vs-gold-7101/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:00:22.548Z</news:publication_date>
-      <news:title>2026 में निवेश का गणित: गोल्ड में घाटा, FD ने बचाई निवेशकों की पूंजी</news:title>
     </news:news>
   </url>
 </urlset>
