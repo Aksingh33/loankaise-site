@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-top-shares-to-buy-2139/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:35:36.836Z</news:publication_date>
+      <news:title>शेयर बाज़ार में गिरावट पर क्या करें? एक्सपर्ट्स ने इन 3 शेयरों में निवेश की दी सलाह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tech-layoff-at-50-financial-advice-0355/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:35:26.766Z</news:publication_date>
+      <news:title>50 की उम्र में नौकरी छूटी तो कैसे संभालें घर का बजट? पुणे के टेक प्रोफेशनल की आपबीती</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mutual-fund-aum-growth-sip-milestone-3651/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:30:16.716Z</news:publication_date>
       <news:title>बजट 2027 से पहले जानें इतिहास के वो बड़े फैसले, जिन्होंने आम आदमी की जेब बदली</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-bank-rupee-forecast-dollar-rate-1451/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:25:25.742Z</news:publication_date>
-      <news:title>रुपये की चाल पर एक्सिस बैंक की बड़ी चेतावनी: क्या 2027 तक डॉलर के मुकाबले 100 का आंकड़ा छू लेगा भारतीय रुपया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-500-top-performing-stocks-weekly-0173/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:25:16.889Z</news:publication_date>
-      <news:title>शेयर बाजार की सुस्ती के बीच Nifty 500 के ये 12 स्टॉक्स बने निवेशकों के लिए जैकपॉट</news:title>
     </news:news>
   </url>
 </urlset>
