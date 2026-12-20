@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-brokerage-stock-picks-high-upside-3972/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:25:27.791Z</news:publication_date>
+      <news:title>शेयर बाजार में कमाई का मौका: ये 3 दमदार स्टॉक्स दे सकते हैं 43% तक का शानदार रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-stocks-to-buy-this-week-nifty-outlook-4034/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:25:20.208Z</news:publication_date>
+      <news:title>शेयर बाजार में इस हफ्ते कमाई का मौका: एक्सपर्ट्स ने बताए ये 3 दमदार स्टॉक्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holidays-december-21-27-list-1155/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T08:53:37.502Z</news:publication_date>
       <news:title>SBI रिवॉर्ड पॉइंट्स के नाम पर हो रहा बड़ा फ्रॉड, लिंक पर क्लिक करते ही खाली हो सकता है बैंक अकाउंट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/idbi-bank-divestment-govt-revenue-target-9426/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:10:23.202Z</news:publication_date>
-      <news:title>IDBI Bank विनिवेश से सरकारी खजाने की बढ़ेगी रौनक, 1.5 लाख करोड़ के लक्ष्य के करीब</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sterlite-technologies-share-price-correction-analysis-0012/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:10:15.464Z</news:publication_date>
-      <news:title>Sterlite Technologies: 415% की तूफानी तेजी के बाद शेयर में 35% की गिरावट, क्या अब निवेश का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
