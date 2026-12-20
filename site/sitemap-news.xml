@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-security-update-5785/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:25:29.492Z</news:publication_date>
+      <news:title>बैंक ऑफ महाराष्ट्र में 92.5 करोड़ की बड़ी सेंध: क्या आपका बैंक बैलेंस सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-global-trade-deals-economic-impact-3657/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:25:20.185Z</news:publication_date>
+      <news:title>भारत की नई ट्रेड डील से खुलेगा 1500 लाख करोड़ का बाजार, PM मोदी ने बताया विजन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-outlook-top-shares-to-buy-2139/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:35:18.549Z</news:publication_date>
       <news:title>बैंक के &apos;प्री-अप्रूव्ड&apos; लोन ऑफर के झांसे में न आएं, ब्याज दर बदलने की असली वजह क्या है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-balance-vs-real-estate-investment-2634/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:30:26.443Z</news:publication_date>
-      <news:title>3 करोड़ रुपये बैंक में रखें या घर खरीदें? जानें क्या है बेहतर निवेश फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-history-tax-reforms-impact-1061/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:30:16.716Z</news:publication_date>
-      <news:title>बजट 2027 से पहले जानें इतिहास के वो बड़े फैसले, जिन्होंने आम आदमी की जेब बदली</news:title>
     </news:news>
   </url>
 </urlset>
