@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/openai-funding-challenges-bank-lending-concerns-3088/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:25:26.747Z</news:publication_date>
+      <news:title>OpenAI के पास 130 अरब डॉलर का कैश, फिर भी बैंक क्यों मांग रहे गारंटी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/punjab-traders-extortion-ransom-cover-promise-2606/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:25:18.113Z</news:publication_date>
+      <news:title>पंजाब के व्यापारियों को &apos;रंगदारी&apos; से बचाने का वादा: वारिस पंजाब दे का बड़ा ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/senior-citizen-fd-rates-post-rbi-hike-0034/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T04:00:21.515Z</news:publication_date>
       <news:title>क्या बिटकॉइन का दौर खत्म हो रहा है? 5% रिटर्न वाले सरकारी बॉन्ड ने निवेशकों की बढ़ाई चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gail-bambino-agro-dividend-record-date-strategy-1127/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:55:26.060Z</news:publication_date>
-      <news:title>डिविडेंड के जरिए कमाई का मौका: GAIL और बैम्बिनो एग्रो के शेयर खरीदने की आखिरी तारीखें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-inheritance-tax-rumours-fact-check-0299/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:55:15.878Z</news:publication_date>
-      <news:title>बजट 2027 में क्या इनहेरिटेंस टैक्स लागू होगा? जानिए वायरल दावों की सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
