@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-governor-slbc-rajasthan-banking-reforms-1379/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:35:25.901Z</news:publication_date>
+      <news:title>राजस्थान में बैंकिंग सुधारों पर RBI गवर्नर का बड़ा जोर, आम ग्राहकों के लिए दी ये खास नसीहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upi-sms-alert-rules-change-january-1085/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:35:16.401Z</news:publication_date>
+      <news:title>UPI पेमेंट पर SMS अलर्ट बंद: 500 रुपये से कम के ट्रांजेक्शन पर अब नहीं आएगा मैसेज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/reliance-industries-shareholding-pattern-ambani-family-9351/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:20:19.686Z</news:publication_date>
       <news:title>चांदी में निवेश करने की सोच रहे हैं? एक्सपर्ट्स की ये चेतावनी आपको भारी नुकसान से बचाएगी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/zero-balance-bank-account-free-services-guide-8838/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:15:22.549Z</news:publication_date>
-      <news:title>जीरो बैलेंस अकाउंट: बैंक कब काटते हैं पैसे? फ्री सेवाओं की पूरी लिस्ट जानें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kerala-gold-price-today-market-update-9530/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:15:13.625Z</news:publication_date>
-      <news:title>केरल में सोने के दाम क्यों हैं देश में सबसे महंगे? जानें 24K और 22K के ताजा भाव</news:title>
     </news:news>
   </url>
 </urlset>
