@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-rally-truth-investor-strategy-8029/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:10:21.422Z</news:publication_date>
+      <news:title>शेयर बाजार में आई तूफानी तेजी के पीछे का सच: कहीं आप भी तो नहीं फंस रहे?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-mpc-december-2026-minutes-analysis-9374/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:10:14.136Z</news:publication_date>
+      <news:title>RBI MPC की 64वीं बैठक के मिनट्स जारी: जानिए क्या है गवर्नर संजय मल्होत्रा का रुख</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/idbi-bank-stake-sale-rbi-fairfax-due-diligence-4255/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T02:55:13.744Z</news:publication_date>
       <news:title>हांगकांग के IPO बाजार में मंदी का साया: क्या 600 कंपनियों का सपना होगा पूरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-market-update-sagar-defence-issue-9814/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T02:50:23.703Z</news:publication_date>
-      <news:title>IPO की धूम: इस हफ्ते खुल रहे 3 नए इश्यूज, सागर डिफेंस समेत इन कंपनियों पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-price-fall-analysis-2026-9184/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T02:50:14.737Z</news:publication_date>
-      <news:title>Nvidia के शेयर में 24% की गिरावट: क्या जेन्सेन हुआंग का इस्तीफा और चीन कनेक्शन है वजह?</news:title>
     </news:news>
   </url>
 </urlset>
