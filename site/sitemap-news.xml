@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mangaluru-csmt-express-derailment-ratnagiri-update-1750/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:50:25.829Z</news:publication_date>
+      <news:title>महाराष्ट्र के रत्नागिरी में मंगलुरु-CSMT एक्सप्रेस बेपटरी: जानिए क्या है स्थिति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-bcci-case-0796/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:50:16.786Z</news:publication_date>
+      <news:title>बैंक ऑफ महाराष्ट्र में 92 करोड़ की साइबर सेंध: BCCI और सरकारी फंड पर कैसे हुआ हमला?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-market-outlook-consolidation-range-1264/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:35:13.928Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला: अब KYC और AML नियमों की होगी बाहरी समीक्षा, ग्राहकों को मिलेगा फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/digital-gold-upi-investment-risks-guide-8577/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:30:22.247Z</news:publication_date>
-      <news:title>UPI से डिजिटल गोल्ड खरीदना क्या वाकई फायदेमंद है? निवेश से पहले ये 4 बातें जान लें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itat-ruling-cash-rent-tuition-fees-9012/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:30:13.698Z</news:publication_date>
-      <news:title>कैश रेंट और ट्यूशन फीस पर IT विभाग का नोटिस? ITAT के इस फैसले से मिली बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>
