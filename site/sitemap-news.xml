@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/senior-citizen-fd-rates-post-rbi-hike-0034/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:20:23.726Z</news:publication_date>
+      <news:title>सीनियर सिटीजन FD पर 8.70% तक ब्याज: RBI के रेपो रेट फैसले के बाद कहां मिल रहा है सबसे ज्यादा मुनाफा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/dfs-secretary-instructions-bank-customer-service-9775/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:20:14.320Z</news:publication_date>
+      <news:title>बैंकों की मनमानी पर सरकार सख्त: DFS सचिव ने ग्रामीण ग्राहकों के लिए दिए कड़े निर्देश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/physicswallah-share-price-target-investment-analysis-6905/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:55:15.878Z</news:publication_date>
       <news:title>बजट 2027 में क्या इनहेरिटेंस टैक्स लागू होगा? जानिए वायरल दावों की सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mangaluru-csmt-express-derailment-ratnagiri-update-1750/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:50:25.829Z</news:publication_date>
-      <news:title>महाराष्ट्र के रत्नागिरी में मंगलुरु-CSMT एक्सप्रेस बेपटरी: जानिए क्या है स्थिति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-bcci-case-0796/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:50:16.786Z</news:publication_date>
-      <news:title>बैंक ऑफ महाराष्ट्र में 92 करोड़ की साइबर सेंध: BCCI और सरकारी फंड पर कैसे हुआ हमला?</news:title>
     </news:news>
   </url>
 </urlset>
