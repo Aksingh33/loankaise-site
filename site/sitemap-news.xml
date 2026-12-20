@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/2026-investment-performance-fd-gold-review-5490/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:35:29.090Z</news:publication_date>
+      <news:title>साल 2026 के निवेश का लेखा-जोखा: FD ने दी गोल्ड और शेयर बाजार को मात</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-loan-pricing-war-impact-ecl-costs-6054/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:35:20.522Z</news:publication_date>
+      <news:title>बैंकों के बीच लोन प्राइसिंग वॉर: क्या अब ग्राहकों को मिलेगा सस्ता कर्ज और बैंकों का घटेगा मुनाफा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-attack-bcci-security-1931/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T04:25:20.208Z</news:publication_date>
       <news:title>शेयर बाजार में इस हफ्ते कमाई का मौका: एक्सपर्ट्स ने बताए ये 3 दमदार स्टॉक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-december-21-27-list-1155/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T04:20:25.149Z</news:publication_date>
-      <news:title>अगले हफ्ते बैंक जाने से पहले चेक करें लिस्ट: 21 से 27 दिसंबर के बीच 5 दिन रहेगी छुट्टी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bengaluru-real-estate-ai-layoff-risk-0996/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T04:20:16.932Z</news:publication_date>
-      <news:title>बेंगलुरु के रियल एस्टेट में AI का खतरा: क्या टेक ले-ऑफ से डूब सकते हैं होम लोन?</news:title>
     </news:news>
   </url>
 </urlset>
