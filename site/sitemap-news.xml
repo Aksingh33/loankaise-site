@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/investing-in-us-vs-indian-defence-stocks-8682/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:45:22.248Z</news:publication_date>
+      <news:title>भारतीय डिफेंस शेयरों की ओवरवैल्यूएशन से परेशान हैं? अमेरिकी डिफेंस सेक्टर में निवेश का ये है सही गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-asset-allocation-strategy-for-investors-9574/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:45:14.069Z</news:publication_date>
+      <news:title>पोर्टफोलियो का रिस्क कम करने के लिए बेस्ट एसेट एलोकेशन स्ट्रेटजी कौन सी है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/low-volatility-vs-momentum-market-strategy-9700/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:30:14.160Z</news:publication_date>
       <news:title>क्या AI का बुलबुला फूट गया है? Nvidia और Microsoft में गिरावट के पीछे की सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-range-bound-market-analysis-8407/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:25:21.952Z</news:publication_date>
-      <news:title>Nifty 50 का 700 अंकों का चक्रव्यूह: क्या बाजार में आने वाला है बड़ा ब्रेकआउट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-holiday-december-25-christmas-9549/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:25:13.674Z</news:publication_date>
-      <news:title>Stock Market Holiday: 25 दिसंबर को बंद रहेंगे शेयर बाज़ार, क्या है MCX का हाल?</news:title>
     </news:news>
   </url>
 </urlset>
