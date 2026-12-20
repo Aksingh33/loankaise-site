@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/mutual-fund-aum-growth-sip-milestone-3651/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:30:28.014Z</news:publication_date>
+      <news:title>म्यूचुअल फंड इंडस्ट्री का नया कीर्तिमान: क्या 2027 तक 100 लाख करोड़ का आंकड़ा छू पाएंगे निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-2026-1234/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:30:17.734Z</news:publication_date>
+      <news:title>शेयर बाजार में जारी है रस्साकशी: क्या 26,100 के स्तर को पार कर पाएगा निफ्टी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-92-crore-fraud-case-1923/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:25:16.889Z</news:publication_date>
       <news:title>शेयर बाजार की सुस्ती के बीच Nifty 500 के ये 12 स्टॉक्स बने निवेशकों के लिए जैकपॉट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asian-stock-markets-ai-rally-update-1823/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:20:27.084Z</news:publication_date>
-      <news:title>AI शेयरों में नई जान: एशियाई बाज़ारों में दिखी शानदार तेज़ी, निवेशकों में उत्साह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-japan-interest-rate-hike-impact-1752/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:20:17.668Z</news:publication_date>
-      <news:title>जापान में 31 साल का रिकॉर्ड टूटा: बैंक ऑफ जापान के ब्याज दर बढ़ाने से क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
