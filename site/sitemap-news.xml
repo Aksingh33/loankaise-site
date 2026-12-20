@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-governor-sanjay-malhotra-rate-cut-outlook-9604/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:55:23.501Z</news:publication_date>
+      <news:title>RBI का बड़ा संकेत: क्या अभी नहीं घटेंगी लोन की EMI? गवर्नर संजय मल्होत्रा ने कही ये बात</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/multi-cap-vs-flexi-cap-mutual-fund-investment-strategy-9497/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:55:14.698Z</news:publication_date>
+      <news:title>म्यूचुअल फंड में कंफ्यूज हैं? मल्टी-कैप बनाम फ्लेक्सी-कैप: आपके पोर्टफोलियो के लिए क्या सही है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/health-insurance-awareness-vs-ownership-gap-0645/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T16:05:13.787Z</news:publication_date>
       <news:title>IT सेक्टर में बड़ा उलटफेर: Tech Mahindra ने पछाड़ा Wipro, निवेशकों के लिए क्या है संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-flexi-cap-mutual-funds-portfolio-changes-2228/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:00:56.308Z</news:publication_date>
-      <news:title>म्यूचुअल फंड पोर्टफोलियो में बड़ा बदलाव: नवंबर 2026 में किन शेयरों पर दांव लगा रहे दिग्गज़?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shalimar-paints-infra-market-merger-investment-2106/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:00:47.143Z</news:publication_date>
-      <news:title>Shalimar Paints में बड़ा बदलाव: आशीष कचोलिया और कामथ बंधुओं ने लगाई दांव, जानिए पूरी डील</news:title>
     </news:news>
   </url>
 </urlset>
