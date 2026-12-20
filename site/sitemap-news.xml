@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-tax-saving-mistakes-salaried-2175/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:11:35.751Z</news:publication_date>
+      <news:title>बजट 2027 से पहले टैक्स प्लानिंग में न करें ये 6 गलतियां, वरना डूब सकता है आपका पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-home-loan-interest-rates-december-2026-1006/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:11:25.683Z</news:publication_date>
+      <news:title>होम लोन की ब्याज दरों में भारी अंतर: LIC हाउसिंग से ICICI तक, कहाँ मिल रहा है सबसे सस्ता कर्ज?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/investing-in-us-vs-indian-defence-stocks-8682/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:35:16.401Z</news:publication_date>
       <news:title>UPI पेमेंट पर SMS अलर्ट बंद: 500 रुपये से कम के ट्रांजेक्शन पर अब नहीं आएगा मैसेज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reliance-industries-shareholding-pattern-ambani-family-9351/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:30:23.154Z</news:publication_date>
-      <news:title>रिलायंस इंडस्ट्रीज में मुकेश अंबानी की हिस्सेदारी कितनी है? चौंका देगा ये डेटा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-stocks-market-correction-2027-outlook-0026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:30:14.160Z</news:publication_date>
-      <news:title>क्या AI का बुलबुला फूट गया है? Nvidia और Microsoft में गिरावट के पीछे की सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
