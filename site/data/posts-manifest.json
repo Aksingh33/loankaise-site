@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797773425672-i0kk",
+    "slug": "bank-of-maharashtra-cyber-attack-bcci-security-1931",
+    "url": "/news/bank-of-maharashtra-cyber-attack-bcci-security-1931/",
+    "title": "बैंक ऑफ महाराष्ट्र हैक: 88 करोड़ की सेंधमारी और BCCI का पैसा कैसे बचा?",
+    "subtitle": "पुणे स्थित सार्वजनिक बैंक के सर्वर में सेंध लगाकर साइबर अपराधियों ने किया बड़ा खेल, जानें आपकी जमा पूंजी कितनी सुरक्षित है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-of-maharashtra-cyber-attack-bcci-security-1931.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-20T13:30:25.672Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797773415670-c9gb",
+    "slug": "live-tv-reporter-phone-snatching-rio-0526",
+    "url": "/news/live-tv-reporter-phone-snatching-rio-0526/",
+    "title": "ब्राजील में लाइव टीवी रिपोर्टिंग के दौरान फोन चोरी: कैमरे में कैद हुआ अपराधी का चेहरा",
+    "subtitle": "रियो डी जनेरियो में एक लाइव न्यूज़ रिपोर्टिंग के दौरान हुई चोरी की घटना ने सुरक्षा व्यवस्था पर खड़े किए बड़े सवाल।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/live-tv-reporter-phone-snatching-rio-0526.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-20T13:30:15.670Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797773126747-dxva",
     "slug": "openai-funding-challenges-bank-lending-concerns-3088",
     "url": "/news/openai-funding-challenges-bank-lending-concerns-3088/",
@@ -26978,42 +27014,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796542180828-fzu8",
-    "slug": "epfo-pf-balance-check-whatsapp-guide-6864",
-    "url": "/news/epfo-pf-balance-check-whatsapp-guide-6864/",
-    "title": "EPFO WhatsApp Service: अब घर बैठे WhatsApp पर चेक करें अपना PF बैलेंस और पासबुक",
-    "subtitle": "कर्मचारी भविष्य निधि संगठन (EPFO) ने PF खाताधारकों के लिए WhatsApp पर बैलेंस चेक करने की नई सुविधा शुरू की है, जिससे अब बिना पोर्टल लॉगिन किए जानकारी पाना बेहद आसान हो गया है।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/epfo-pf-balance-check-whatsapp-guide-6864.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-06T07:29:40.828Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796542172671-s12k",
-    "slug": "upcoming-ipo-calendar-december-market-update-6207",
-    "url": "/news/upcoming-ipo-calendar-december-market-update-6207/",
-    "title": "अगले हफ्ते IPO की आंधी: 11 नए निवेश के मौके और 10 कंपनियों की शेयर बाजार में एंट्री",
-    "subtitle": "7 से 11 दिसंबर के बीच शेयर बाजार में हलचल तेज, निवेशकों के लिए कमाई के नए द्वार खुलेंगे।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/upcoming-ipo-calendar-december-market-update-6207.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-06T07:29:32.671Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
     ],
     "isLegacyGuide": false
   },
