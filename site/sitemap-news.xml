@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-balance-vs-real-estate-investment-2634/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:30:26.443Z</news:publication_date>
+      <news:title>3 करोड़ रुपये बैंक में रखें या घर खरीदें? जानें क्या है बेहतर निवेश फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/budget-2027-history-tax-reforms-impact-1061/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:30:16.716Z</news:publication_date>
+      <news:title>बजट 2027 से पहले जानें इतिहास के वो बड़े फैसले, जिन्होंने आम आदमी की जेब बदली</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/axis-bank-rupee-forecast-dollar-rate-1451/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:15:13.503Z</news:publication_date>
       <news:title>म्यूचुअल फंड पोर्टफोलियो का साल खत्म होने से पहले करें रिव्यू, क्या आप सही राह पर हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-national-team-stock-buying-strategy-0567/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:10:24.530Z</news:publication_date>
-      <news:title>चीन की &apos;नेशनल टीम&apos; ने बदली शेयर बाज़ार को संभालने की रणनीति, क्या छोटे शेयरों में है दम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/japan-stock-options-market-growth-analysis-0365/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:10:15.589Z</news:publication_date>
-      <news:title>जापान का सुस्त ऑप्शंस मार्केट अब रफ्तार पकड़ने को तैयार, जानिए क्या है नई हलचल</news:title>
     </news:news>
   </url>
 </urlset>
