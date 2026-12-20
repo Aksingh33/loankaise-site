@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/upcoming-ipo-subscription-december-2026-3045/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:20:26.868Z</news:publication_date>
+      <news:title>IPO अलर्ट: इस हफ्ते खुल रहे 6 बड़े IPO, सागर डिफेंस समेत इन शेयरों पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-forecast-2027-market-analysis-4221/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:20:18.404Z</news:publication_date>
+      <news:title>सोने की कीमतों में लगातार दूसरे हफ्ते बड़ी गिरावट: क्या नए साल में फिर चमकेंगे दाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/silver-price-outlook-2027-market-analysis-6609/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T04:55:14.698Z</news:publication_date>
       <news:title>म्यूचुअल फंड में कंफ्यूज हैं? मल्टी-कैप बनाम फ्लेक्सी-कैप: आपके पोर्टफोलियो के लिए क्या सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-awareness-vs-ownership-gap-0645/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T04:50:24.382Z</news:publication_date>
-      <news:title>बीमा जागरूकता और खरीदारी में बड़ी खाई: क्या आप भी सिर्फ जानकारी तक सीमित हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/google-ai-chip-growth-alphabet-stock-forecast-9928/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T04:50:15.607Z</news:publication_date>
-      <news:title>Google के AI चिप्स में छिपा है 82% रिटर्न का फॉर्मूला? जानिए क्यों बदल रही है Alphabet की रणनीति</news:title>
     </news:news>
   </url>
 </urlset>
