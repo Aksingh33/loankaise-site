@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/itr-revised-filing-penalty-rule-december-31-8404/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:20:22.469Z</news:publication_date>
+      <news:title>ITR Revised Filing: 31 दिसंबर के बाद भारी जुर्माना, नई धारा 234-I का क्या है गणित?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shalimar-paints-major-investors-stake-analysis-8548/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:20:12.983Z</news:publication_date>
+      <news:title>शालिमार पेंट्स में बड़े दिग्गजों का दांव: राधिका मर्चेंट और कामथ ब्रदर्स की बड़ी हिस्सेदारी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-corporate-actions-bonus-dividend-8073/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:05:12.823Z</news:publication_date>
       <news:title>अमेरिकी क्रेडिट मार्केट में बड़ा बदलाव: प्राइवेट और सिंडिकेटेड लोन का हाइब्रिड मॉडल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stocks-rally-micron-chip-sector-impact-8935/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:00:22.388Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ार में लगातार तीसरे दिन तेज़ी, लेकिन माइक्रोन के नतीजों ने चिप शेयरों की रफ्तार रोकी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-dollar-rally-analysis-0416/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:00:14.665Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या डॉलर की मजबूती और वैश्विक सख्ती है कारण?</news:title>
     </news:news>
   </url>
 </urlset>
