@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-baroda-golden-goal-fd-rates-8990/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:45:33.996Z</news:publication_date>
+      <news:title>Bank of Baroda की 555 दिन वाली FD स्कीम: जानें 5 से 20 लाख पर कितना मिलेगा मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-expert-analysis-sail-suzlon-tech-mahindra-8315/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:45:24.271Z</news:publication_date>
+      <news:title>SAIL से लेकर Suzlon तक: इन 5 दिग्गज शेयरों में निवेश का सही समय क्या है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-financial-inclusion-strategy-new-vision-8558/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T15:55:13.287Z</news:publication_date>
       <news:title>सेमीकंडक्टर शेयरों में 1.6 ट्रिलियन डॉलर की सुनामी: क्या 2000 के डॉट-कॉम क्रैश जैसा है खतरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-micron-chip-shares-impact-0093/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:50:23.647Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ार में चिप शेयरों की सुस्ती: माइक्रोन के नतीजों का निवेशकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-nasdaq-100-entry-investment-impact-0097/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:50:15.379Z</news:publication_date>
-      <news:title>Nasdaq-100 में Anthropic की एंट्री: क्या 18.7 बिलियन डॉलर की खरीदारी से शेयर में आएगा बड़ा उछाल?</news:title>
     </news:news>
   </url>
 </urlset>
