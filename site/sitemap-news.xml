@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/micron-q3-results-ai-investor-impact-0669/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:45:24.354Z</news:publication_date>
+      <news:title>Micron के शानदार नतीजों के बाद AI निवेशकों को क्यों लगा बड़ा झटका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/blackberry-stock-surge-five-year-high-0654/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:45:15.820Z</news:publication_date>
+      <news:title>स्मार्टफोन से दूर BlackBerry के शेयरों में आई ऐतिहासिक तेजी, क्या है निवेशकों की खुशी का असली राज?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-10-stocks-buy-rating-upside-8382/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T09:20:15.127Z</news:publication_date>
       <news:title>Wall Street में रौनक, लेकिन Micron के निराशाजनक नतीजों ने AI शेयरों को डराया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bosch-share-split-bonus-issue-record-date-9409/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:15:22.889Z</news:publication_date>
-      <news:title>Bosch Share Split और Bonus का बड़ा धमाका: क्या आपके पास हैं ये शेयर? जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nse-investor-base-crosses-14-crore-milestone-0724/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:15:15.342Z</news:publication_date>
-      <news:title>शेयर बाज़ार में भारतीयों का क्रेज: NSE पर निवेशकों की संख्या 14 करोड़ के पार</news:title>
     </news:news>
   </url>
 </urlset>
