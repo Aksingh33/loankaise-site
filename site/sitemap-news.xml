@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-bcci-funds-8189/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:55:22.046Z</news:publication_date>
+      <news:title>Bank of Maharashtra में 92 करोड़ की बड़ी सेंध: BCCI और सरकारी फंड पर साइबर हमला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hong-kong-ipo-market-slowdown-2027-9091/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:55:13.744Z</news:publication_date>
+      <news:title>हांगकांग के IPO बाजार में मंदी का साया: क्या 600 कंपनियों का सपना होगा पूरा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ipo-market-update-sagar-defence-issue-9814/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T16:05:13.040Z</news:publication_date>
       <news:title>बैंकिंग सिस्टम में नकदी का भारी संकट: RBI ने 1 लाख करोड़ रुपये की नीलामी का लिया फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/eu-banks-expansion-india-branch-licensing-9211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:23.108Z</news:publication_date>
-      <news:title>भारत में यूरोपीय बैंकों का बढ़ेगा दबदबा, अगले 4 साल में खुलेंगी 15 नई शाखाएं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/credit-card-rules-change-january-2027-1568/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:15.766Z</news:publication_date>
-      <news:title>जनवरी 2027 से बदल रहे हैं क्रेडिट कार्ड के नियम: Axis, HDFC और Canara बैंक के ग्राहकों पर होगा सीधा असर</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,42 @@
 [
   {
+    "id": "lk-1797735322046-nfxx",
+    "slug": "bank-of-maharashtra-cyber-fraud-bcci-funds-8189",
+    "url": "/news/bank-of-maharashtra-cyber-fraud-bcci-funds-8189/",
+    "title": "Bank of Maharashtra में 92 करोड़ की बड़ी सेंध: BCCI और सरकारी फंड पर साइबर हमला",
+    "subtitle": "बैंक ऑफ महाराष्ट्र के सिस्टम में हैकिंग के जरिए हुई इस बड़ी चोरी ने बैंकिंग सुरक्षा पर खड़े किए सवाल।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-of-maharashtra-cyber-fraud-bcci-funds-8189.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-20T02:55:22.046Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "Financial Express Finance",
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797735313744-roqg",
+    "slug": "hong-kong-ipo-market-slowdown-2027-9091",
+    "url": "/news/hong-kong-ipo-market-slowdown-2027-9091/",
+    "title": "हांगकांग के IPO बाजार में मंदी का साया: क्या 600 कंपनियों का सपना होगा पूरा?",
+    "subtitle": "दुनिया के सबसे बड़े फंडरेज़िंग हब में अचानक आई सुस्ती से निवेशकों की चिंता बढ़ी, जानिए क्या है इसका असर।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/hong-kong-ipo-market-slowdown-2027-9091.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-20T02:55:13.744Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797735023703-h8kb",
     "slug": "ipo-market-update-sagar-defence-issue-9814",
     "url": "/news/ipo-market-update-sagar-defence-issue-9814/",
@@ -26978,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796399810461-bp1e",
-    "slug": "gold-price-drop-december-2026-tanishq-kalyan-6365",
-    "url": "/news/gold-price-drop-december-2026-tanishq-kalyan-6365/",
-    "title": "Gold Price Drop Today: तनिष्क और कल्याण ज्वैलर्स के सोने के भाव में भारी गिरावट",
-    "subtitle": "4 दिसंबर को सोने की कीमतों में आई बड़ी गिरावट, जानिए आपके शहर में 22 कैरेट गोल्ड के लेटेस्ट रेट्स।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-drop-december-2026-tanishq-kalyan-6365.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-04T15:56:50.460Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Wealth"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796399713969-6ppp",
-    "slug": "rbi-repo-rate-hike-impact-loan-emi-0077",
-    "url": "/news/rbi-repo-rate-hike-impact-loan-emi-0077/",
-    "title": "RBI का बड़ा झटका: रेपो रेट में 50 बेसिस पॉइंट्स की बढ़ोतरी, अब महंगा होगा आपका लोन",
-    "subtitle": "रिजर्व बैंक के इस फैसले से होम, कार और पर्सनल लोन की EMI में हो सकती है भारी बढ़ोतरी, जानें क्या है पूरी खबर।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/rbi-repo-rate-hike-impact-loan-emi-0077.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-04T15:55:13.969Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
