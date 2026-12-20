@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-corporate-actions-bonus-dividend-8073/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:15:21.729Z</news:publication_date>
+      <news:title>अगले हफ्ते शेयर बाजार में हलचल: GAIL और Bosch समेत इन कंपनियों के कॉर्पोरेट एक्शन पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mutual-fund-portfolio-review-year-end-tips-8724/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:15:13.503Z</news:publication_date>
+      <news:title>म्यूचुअल फंड पोर्टफोलियो का साल खत्म होने से पहले करें रिव्यू, क्या आप सही राह पर हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/china-national-team-stock-buying-strategy-0567/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:00:14.665Z</news:publication_date>
       <news:title>सोने की कीमतों में बड़ी गिरावट: क्या डॉलर की मजबूती और वैश्विक सख्ती है कारण?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-market-cap-nasdaq-inclusion-ai-stock-9157/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:55:22.630Z</news:publication_date>
-      <news:title>Anthropic का मार्केट कैप $2 ट्रिलियन के पार: AI सेक्टर की इस नई लहर से निवेशकों को क्या उम्मीद है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-impact-on-mutual-funds-9507/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:55:14.571Z</news:publication_date>
-      <news:title>8th Pay Commission: सरकारी कर्मचारियों की सैलरी बढ़ने से किन सेक्टरों में आएगी बहार?</news:title>
     </news:news>
   </url>
 </urlset>
