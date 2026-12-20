@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/low-volatility-vs-momentum-market-strategy-9700/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:40:23.368Z</news:publication_date>
+      <news:title>शेयर बाज़ार में &apos;कछुए&apos; की जीत: मोमेंटम को पछाड़कर क्यों आगे निकला लो-वोलैटिलिटी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/foreign-investors-record-inflow-indian-equities-0383/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:40:14.502Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार में विदेशी निवेशकों की जोरदार वापसी: नवंबर में आए 1.5 लाख करोड़</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/retirement-planning-equity-investment-strategy-2812/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T03:25:13.674Z</news:publication_date>
       <news:title>Stock Market Holiday: 25 दिसंबर को बंद रहेंगे शेयर बाज़ार, क्या है MCX का हाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/itr-revised-filing-penalty-rule-december-31-8404/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:20:22.469Z</news:publication_date>
-      <news:title>ITR Revised Filing: 31 दिसंबर के बाद भारी जुर्माना, नई धारा 234-I का क्या है गणित?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shalimar-paints-major-investors-stake-analysis-8548/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:20:12.983Z</news:publication_date>
-      <news:title>शालिमार पेंट्स में बड़े दिग्गजों का दांव: राधिका मर्चेंट और कामथ ब्रदर्स की बड़ी हिस्सेदारी</news:title>
     </news:news>
   </url>
 </urlset>
