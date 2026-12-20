@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-board-decision-questions-1526/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:35:25.138Z</news:publication_date>
+      <news:title>Nvidia के CEO जेनसेन हुआंग की वापसी पर उठे सवाल: बोर्ड के फैसले पर क्यों छिड़ी बहस?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/biggest-cyber-heists-banking-crypto-history-0584/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:35:14.930Z</news:publication_date>
+      <news:title>डिजिटल युग के 10 सबसे बड़े साइबर अटैक: कैसे हैकर्स ने रातों-रात लूटे करोड़ों डॉलर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-investment-strategy-2027-8975/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:10:14.136Z</news:publication_date>
       <news:title>RBI MPC की 64वीं बैठक के मिनट्स जारी: जानिए क्या है गवर्नर संजय मल्होत्रा का रुख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/idbi-bank-stake-sale-rbi-fairfax-due-diligence-4255/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:05:28.201Z</news:publication_date>
-      <news:title>IDBI Bank की बिक्री पर RBI की कड़ी नज़र: फेयरफैक्स की &apos;फिट एंड प्रॉपर&apos; जांच शुरू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/direct-tax-collection-fy27-growth-update-8925/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:05:13.943Z</news:publication_date>
-      <news:title>सरकारी खजाने में बंपर कमाई: डायरेक्ट टैक्स कलेक्शन 19 लाख करोड़ के पार</news:title>
     </news:news>
   </url>
 </urlset>
