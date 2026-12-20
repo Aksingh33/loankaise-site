@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-holidays-december-21-27-list-1155/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:20:25.149Z</news:publication_date>
+      <news:title>अगले हफ्ते बैंक जाने से पहले चेक करें लिस्ट: 21 से 27 दिसंबर के बीच 5 दिन रहेगी छुट्टी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bengaluru-real-estate-ai-layoff-risk-0996/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:20:16.932Z</news:publication_date>
+      <news:title>बेंगलुरु के रियल एस्टेट में AI का खतरा: क्या टेक ले-ऑफ से डूब सकते हैं होम लोन?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pharma-stocks-weight-loss-drugs-boom-6101/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T08:10:15.464Z</news:publication_date>
       <news:title>Sterlite Technologies: 415% की तूफानी तेजी के बाद शेयर में 35% की गिरावट, क्या अब निवेश का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-celebrity-financial-ad-guidelines-7524/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:45:21.162Z</news:publication_date>
-      <news:title>सेलिब्रिटी विज्ञापनों पर SEBI की नकेल: अब बिना इजाजत नहीं कर पाएंगे वित्तीय ब्रांडिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-mpc-minutes-inflation-repo-rate-hike-8606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:45:12.519Z</news:publication_date>
-      <news:title>RBI MPC मिनट्स का खुलासा: महंगाई काबू करने के लिए क्यों जरूरी था 0.50% का इजाफा?</news:title>
     </news:news>
   </url>
 </urlset>
