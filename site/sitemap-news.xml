@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-92-crore-fraud-case-1923/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:25:46.386Z</news:publication_date>
+      <news:title>बैंक ऑफ महाराष्ट्र में 92.5 करोड़ का बड़ा फ्रॉड: 57 खातों के जरिए कैसे हुआ खेल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-liquidity-injection-banking-system-update-9767/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:25:16.311Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: बैंकिंग सिस्टम में नकदी की कमी दूर करने के लिए 1 लाख करोड़ रुपये की मदद</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-dividend-paying-indian-banks-2026-1704/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:20:17.668Z</news:publication_date>
       <news:title>जापान में 31 साल का रिकॉर्ड टूटा: बैंक ऑफ जापान के ब्याज दर बढ़ाने से क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ppf-sukanya-samriddhi-itr-data-sharing-impact-1120/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:15:25.411Z</news:publication_date>
-      <news:title>PPF और सुकन्या समृद्धि खाताधारकों के लिए बड़ी खबर: सरकार क्यों चेक कर रही आपकी इनकम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-fd-interest-rates-safety-guide-9945/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:15:16.151Z</news:publication_date>
-      <news:title>FD पर 8.95% तक ब्याज: क्या अब फिक्स्ड डिपॉजिट में पैसा लगाना पूरी तरह सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
