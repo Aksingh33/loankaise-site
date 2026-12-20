@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-50-range-bound-market-analysis-8407/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:25:21.952Z</news:publication_date>
+      <news:title>Nifty 50 का 700 अंकों का चक्रव्यूह: क्या बाजार में आने वाला है बड़ा ब्रेकआउट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-holiday-december-25-christmas-9549/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:25:13.674Z</news:publication_date>
+      <news:title>Stock Market Holiday: 25 दिसंबर को बंद रहेंगे शेयर बाज़ार, क्या है MCX का हाल?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/itr-revised-filing-penalty-rule-december-31-8404/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:10:13.252Z</news:publication_date>
       <news:title>पतंजलि फूड्स ने शेयर बायबैक पर लगाई रोक: निवेशकों के लिए क्या हैं इसके मायने?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-9249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:05:22.698Z</news:publication_date>
-      <news:title>सोने की चमक क्यों हो रही फीकी? फेडरल रिजर्व के तेवर से निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-hybrid-clo-private-credit-innovation-8246/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:05:12.823Z</news:publication_date>
-      <news:title>अमेरिकी क्रेडिट मार्केट में बड़ा बदलाव: प्राइवेट और सिंडिकेटेड लोन का हाइब्रिड मॉडल</news:title>
     </news:news>
   </url>
 </urlset>
