@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ipo-market-update-sagar-defence-issue-9814/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:50:23.703Z</news:publication_date>
+      <news:title>IPO की धूम: इस हफ्ते खुल रहे 3 नए इश्यूज, सागर डिफेंस समेत इन कंपनियों पर रखें नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-price-fall-analysis-2026-9184/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:50:14.737Z</news:publication_date>
+      <news:title>Nvidia के शेयर में 24% की गिरावट: क्या जेन्सेन हुआंग का इस्तीफा और चीन कनेक्शन है वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-baroda-golden-goal-fd-rates-8990/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T16:00:15.766Z</news:publication_date>
       <news:title>जनवरी 2027 से बदल रहे हैं क्रेडिट कार्ड के नियम: Axis, HDFC और Canara बैंक के ग्राहकों पर होगा सीधा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-fda-suspends-restaurant-licenses-action-0260/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:55:23.964Z</news:publication_date>
-      <news:title>महाराष्ट्र में फूड सेफ्टी का कड़ा एक्शन: Wow! Momo और Barbeque Nation समेत 86 आउटलेट्स पर गाज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/semiconductor-chip-stocks-market-rally-analysis-9572/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:55:13.287Z</news:publication_date>
-      <news:title>सेमीकंडक्टर शेयरों में 1.6 ट्रिलियन डॉलर की सुनामी: क्या 2000 के डॉट-कॉम क्रैश जैसा है खतरा?</news:title>
     </news:news>
   </url>
 </urlset>
