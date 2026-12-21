@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797848431011-8yjl",
+    "slug": "rural-india-financial-habits-digital-growth-7461",
+    "url": "/news/rural-india-financial-habits-digital-growth-7461/",
+    "title": "बदल गई भारत के गांवों की तस्वीर: कर्ज से लेकर बचत तक में आया डिजिटल क्रांति का नया दौर",
+    "subtitle": "पे-नियरबाय की नई रिपोर्ट से खुलासा, ग्रामीण भारत अब बैंकिंग के लिए सिर्फ बैंकों पर नहीं, बल्कि अपने पास की दुकानों पर कर रहा है भरोसा।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/rural-india-financial-habits-digital-growth-7461.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-21T10:20:31.011Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797848423529-ci7q",
+    "slug": "nate-allman-ondo-finance-legal-battle-8964",
+    "url": "/news/nate-allman-ondo-finance-legal-battle-8964/",
+    "title": "क्रिप्टो दिग्गज नेट ऑलमैन का निधन: ओन्डो फाइनेंस की विरासत पर क्यों छिड़ी कानूनी जंग?",
+    "subtitle": "बिना वसीयत के ओन्डो फाइनेंस के सीईओ के निधन से उपजे विवाद और कंपनी के भविष्य पर मंडराते संकट की पूरी कहानी।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/nate-allman-ondo-finance-legal-battle-8964.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-21T10:20:23.529Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797848124899-swk4",
     "slug": "bharatpe-gets-rbi-payment-aggregator-license-1428",
     "url": "/news/bharatpe-gets-rbi-payment-aggregator-license-1428/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796632861581-sysv",
-    "slug": "gold-silver-ratio-investment-strategy-2027-8264",
-    "url": "/news/gold-silver-ratio-investment-strategy-2027-8264/",
-    "title": "गोल्ड-सिल्वर का 82:1 का रेश्यो: क्या चांदी में निवेश का यह सही मौका है या बड़ा जोखिम?",
-    "subtitle": "सोने के मुकाबले चांदी की गिरती कीमतों ने निवेशकों को उलझन में डाल दिया है, जानें 2027 के लिए क्या है एक्सपर्ट्स की राय।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-silver-ratio-investment-strategy-2027-8264.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T08:41:01.581Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796632831581-mx87",
-    "slug": "generali-central-business-cycle-fund-ulip-nfo-7385",
-    "url": "/news/generali-central-business-cycle-fund-ulip-nfo-7385/",
-    "title": "Generali Central का नया Business Cycle Fund लॉन्च: क्या आपको निवेश करना चाहिए?",
-    "subtitle": "Generali Central Life Insurance ने एक नया ULIP प्लान पेश किया है, जो बीमा और बाजार के रिटर्न का दोहरा फायदा देने का दावा करता है।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/generali-central-business-cycle-fund-ulip-nfo-7385.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-07T08:40:31.581Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
