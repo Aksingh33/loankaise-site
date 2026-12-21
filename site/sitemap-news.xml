@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-drop-india-market-update-4655/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:05:28.049Z</news:publication_date>
+      <news:title>सोने की कीमतों में गिरावट: क्या अमेरिकी महंगाई के आंकड़ों से पहले निवेश का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cm-kamal-yojana-first-installment-update-2119/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:05:16.187Z</news:publication_date>
+      <news:title>CM-Kamal Yojana: यूपी की महिलाओं के खाते में कब आएंगे 10,000 रुपये? जानें लेटेस्ट अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-stocks-to-buy-2027-nirmal-bang-picks-8301/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T14:30:22.864Z</news:publication_date>
       <news:title>2027 में शेयर बाजार की चाल: &apos;हॉट स्टॉक&apos; के पीछे भागना पड़ सकता है भारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-3-stocks-to-buy-this-week-8784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:30:13.884Z</news:publication_date>
-      <news:title>शेयर बाजार में इस हफ्ते कमाई का मौका: एक्सपर्ट ने सुझाए ये 3 दमदार स्टॉक्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-stability-market-outlook-december-0851/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:25:24.190Z</news:publication_date>
-      <news:title>Gold Price Today: सोने की कीमतों में स्थिरता, क्या अब निवेश का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
