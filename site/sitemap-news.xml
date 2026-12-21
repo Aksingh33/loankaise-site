@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gst-amendment-bill-2026-arrest-powers-relief-9190/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:45:22.783Z</news:publication_date>
+      <news:title>GST नियमों में बड़े बदलाव: अब टैक्सपेयर्स को गिरफ्तारी का डर नहीं, नई बिल से होगा फायदा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/irdai-insurance-misselling-commission-caps-0479/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:45:14.450Z</news:publication_date>
+      <news:title>इंश्योरेंस मिस-सेलिंग पर IRDAI का कड़ा प्रहार: लोन के साथ बिकने वाली पॉलिसी पर बदलेगा कमीशन का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nabfid-raises-300-million-infrastructure-funding-7710/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T07:45:13.829Z</news:publication_date>
       <news:title>Gold Price Drop: चेन्नई में सोना हुआ सस्ता, खरीदारी के लिए सही मौका या और गिरेगा भाव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-silver-price-outlook-dec-2026-6673/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:40:40.593Z</news:publication_date>
-      <news:title>MCX पर सोना-चांदी में सुस्ती: क्या अमेरिकी महंगाई के आंकड़े बदलेंगे सोने की चाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-update-8805/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:40:13.656Z</news:publication_date>
-      <news:title>8th Pay Commission: मई 2027 तक आएगी रिपोर्ट, जानें सरकारी कर्मचारियों को क्या मिलेगा?</news:title>
     </news:news>
   </url>
 </urlset>
