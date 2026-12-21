@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/invits-vs-bonds-investment-guide-2074/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:26:15.652Z</news:publication_date>
+      <news:title>InvITs बनाम बॉन्ड्स: जानिए आपके निवेश के लिए कौन सा विकल्प है बेहतर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banking-liquidity-deficit-widens-rbi-4747/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:25:38.496Z</news:publication_date>
+      <news:title>बैंकिंग सिस्टम में लिक्विडिटी का संकट गहराया, घाटा बढ़कर ₹3.17 लाख करोड़ पहुंचा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nvidia-stock-market-record-break-analysis-2852/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:55:13.796Z</news:publication_date>
       <news:title>बीमा में भारत की &apos;आधी-अधूरी&apos; तैयारी: हेल्थ और होम कवर को लेकर क्या कहते हैं आंकड़े?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-earnings-stock-price-analysis-0195/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:50:13.880Z</news:publication_date>
-      <news:title>Micron के शानदार नतीजों के बाद भी शेयर में गिरावट क्यों? निवेशकों के लिए खास रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gst-amendment-bill-2026-arrest-powers-relief-9190/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:45:22.783Z</news:publication_date>
-      <news:title>GST नियमों में बड़े बदलाव: अब टैक्सपेयर्स को गिरफ्तारी का डर नहीं, नई बिल से होगा फायदा</news:title>
     </news:news>
   </url>
 </urlset>
