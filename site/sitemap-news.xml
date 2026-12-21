@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/wall-street-market-rally-fed-interest-rates-7586/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:50:50.913Z</news:publication_date>
+      <news:title>Wall Street में फिर लौटी रौनक, क्या इस साल Santa Claus Rally की उम्मीद है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/avengers-doomsday-india-box-office-record-4693/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:50:38.965Z</news:publication_date>
+      <news:title>Avengers: Doomsday की बंपर कमाई से भारत बना ग्लोबल पावरहाउस, तोड़े सभी रिकॉर्ड</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sudarshan-chemical-bonus-issue-news-7766/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:15:21.655Z</news:publication_date>
       <news:title>किसान कर्ज माफी पर सरकार का बड़ा बयान: क्या आपका लोन माफ होगा? जानें वित्त मंत्रालय का रुख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-8774/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:15:13.053Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या ₹1.21 लाख के नीचे जाएगा भाव? जानें पूरी सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-data-privacy-violation-penalty-6314/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:10:19.771Z</news:publication_date>
-      <news:title>बैंक ने बिना पूछे साझा की ग्राहक की निजी जानकारी, कोर्ट ने लगाया 75,000 का जुर्माना</news:title>
     </news:news>
   </url>
 </urlset>
