@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-bullet-train-railway-projects-9067/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:35:43.340Z</news:publication_date>
+      <news:title>बजट 2027: क्या बुलेट ट्रेन और मेट्रो प्रोजेक्ट्स को मिलेगी रफ्तार? जानें बड़े ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-100-debut-7064/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:35:23.233Z</news:publication_date>
+      <news:title>Nasdaq-100 में एंट्री के बाद Anthropic के शेयरों में भारी गिरावट, निवेशकों को लगा झटका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/invest-in-bonds-angel-one-upstox-2621/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:00:25.878Z</news:publication_date>
       <news:title>Bank of Maharashtra के शेयरों में क्यों आई बड़ी गिरावट? जानिए निवेशकों के लिए क्या है संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spicejet-flight-suspension-financial-crisis-update-0236/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:00:14.118Z</news:publication_date>
-      <news:title>SpiceJet का संकट गहराया: साल 2026 तक उड़ानें बंद, कर्मचारियों का फूटा गुस्सा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-fraud-data-rise-cyber-security-india-5779/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:55:30.212Z</news:publication_date>
-      <news:title>UPI फ्रॉड का बढ़ता जाल: 218 करोड़ से 1700 करोड़ के पार कैसे पहुंचा आंकड़ा?</news:title>
     </news:news>
   </url>
 </urlset>
