@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-ai-chip-export-controls-impact-7359/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:35:20.999Z</news:publication_date>
+      <news:title>US AI चिप निर्यात पर सख्त हुआ अमेरिका: Nvidia और AMD के शेयरों पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-santa-rally-investor-outlook-9076/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:35:13.098Z</news:publication_date>
+      <news:title>US Stock Market में सांता रैली की आहट: क्या निवेशकों के लिए खुलेंगे मुनाफे के रास्ते?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-recovery-market-analysis-2070/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T07:11:35.751Z</news:publication_date>
       <news:title>बजट 2027 से पहले टैक्स प्लानिंग में न करें ये 6 गलतियां, वरना डूब सकता है आपका पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-home-loan-interest-rates-december-2026-1006/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T07:11:25.683Z</news:publication_date>
-      <news:title>होम लोन की ब्याज दरों में भारी अंतर: LIC हाउसिंग से ICICI तक, कहाँ मिल रहा है सबसे सस्ता कर्ज?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/investing-in-us-vs-indian-defence-stocks-8682/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:45:22.248Z</news:publication_date>
-      <news:title>भारतीय डिफेंस शेयरों की ओवरवैल्यूएशन से परेशान हैं? अमेरिकी डिफेंस सेक्टर में निवेश का ये है सही गणित</news:title>
     </news:news>
   </url>
 </urlset>
