@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/upi-fraud-data-rise-cyber-security-india-5779/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:55:30.212Z</news:publication_date>
+      <news:title>UPI फ्रॉड का बढ़ता जाल: 218 करोड़ से 1700 करोड़ के पार कैसे पहुंचा आंकड़ा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-market-outlook-2027-ambit-analysis-9945/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:55:13.877Z</news:publication_date>
+      <news:title>शेयर बाजार का सुस्त दौर: 2027 में निफ्टी की चाल और निवेशकों के लिए बड़ी चुनौतियां</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-guidelines-gold-loan-auction-nbfc-8361/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T03:40:16.922Z</news:publication_date>
       <news:title>HDFC Securities की टॉप 5 पिक्स: इन शेयरों में दिख रहा है 97% तक का दमदार उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-ai-chip-export-controls-impact-7359/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:20.999Z</news:publication_date>
-      <news:title>US AI चिप निर्यात पर सख्त हुआ अमेरिका: Nvidia और AMD के शेयरों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-santa-rally-investor-outlook-9076/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:13.098Z</news:publication_date>
-      <news:title>US Stock Market में सांता रैली की आहट: क्या निवेशकों के लिए खुलेंगे मुनाफे के रास्ते?</news:title>
     </news:news>
   </url>
 </urlset>
