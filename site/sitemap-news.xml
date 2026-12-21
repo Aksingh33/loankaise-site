@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sudarshan-chemical-bonus-issue-news-7766/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:47:11.227Z</news:publication_date>
+      <news:title>Sudarshan Chemical के निवेशकों के लिए बड़ी खुशखबरी, बोनस शेयर का ऐलान संभव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/index-funds-vs-active-mutual-funds-investment-strategy-8149/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:46:54.243Z</news:publication_date>
+      <news:title>इंडेक्स फंड बनाम एक्टिव म्यूचुअल फंड: कम खर्च में बेहतर रिटर्न कैसे पाएं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-small-cap-mutual-funds-analysis-4492/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:10:19.771Z</news:publication_date>
       <news:title>बैंक ने बिना पूछे साझा की ग्राहक की निजी जानकारी, कोर्ट ने लगाया 75,000 का जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/carlsberg-ipo-subscription-listing-analysis-7460/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:10:11.229Z</news:publication_date>
-      <news:title>Carlsberg IPO: क्या लिस्टिंग पर निवेशकों को मिलेगा बंपर मुनाफा? जानिए पूरी डिटेल्स</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/share-market-mean-reversion-wealth-creation-strategy-8784/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:06:22.341Z</news:publication_date>
-      <news:title>शेयर बाजार में पैसा बनाने का &apos;मीन रिवर्जन&apos; फॉर्मूला: क्या अब अनदेखे शेयरों में निवेश का समय है?</news:title>
     </news:news>
   </url>
 </urlset>
