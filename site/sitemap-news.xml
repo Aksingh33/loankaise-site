@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-holidays-december-21-27-schedule-7632/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:25:51.447Z</news:publication_date>
+      <news:title>21 से 27 दिसंबर के बीच बैंक रहेंगे बंद: क्रिसमस और वीकेंड पर काम निपटा लें वरना होगी परेशानी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/using-ai-for-personal-finance-risks-1762/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:25:42.846Z</news:publication_date>
+      <news:title>क्या AI से मैनेज करना चाहिए अपना पैसा? जानिए इसके फायदे और छिपे हुए खतरे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-fall-impact-muthoot-manappuram-finance-0856/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:30:25.672Z</news:publication_date>
       <news:title>बैंक ऑफ महाराष्ट्र हैक: 88 करोड़ की सेंधमारी और BCCI का पैसा कैसे बचा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/live-tv-reporter-phone-snatching-rio-0526/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:30:15.670Z</news:publication_date>
-      <news:title>ब्राजील में लाइव टीवी रिपोर्टिंग के दौरान फोन चोरी: कैमरे में कैद हुआ अपराधी का चेहरा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/openai-funding-challenges-bank-lending-concerns-3088/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:25:26.747Z</news:publication_date>
-      <news:title>OpenAI के पास 130 अरब डॉलर का कैश, फिर भी बैंक क्यों मांग रहे गारंटी?</news:title>
     </news:news>
   </url>
 </urlset>
