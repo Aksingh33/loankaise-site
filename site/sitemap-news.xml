@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-100-0028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:01:03.642Z</news:publication_date>
+      <news:title>नैस्डैक-100 में एंट्री लेते ही एंथ्रोपिक का शेयर 10% टूटा, निवेशकों की बढ़ी धड़कनें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/aditya-birla-nps-swasthya-health-insurance-benefits-1624/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:00:25.453Z</news:publication_date>
+      <news:title>NPS Swasthya: अब रिटायरमेंट सेविंग्स के साथ मिलेगा 30 लाख का हेल्थ इंश्योरेंस, जानें पूरी स्कीम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fsdc-meeting-kyc-simplification-rbi-update-8362/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:25:40.994Z</news:publication_date>
       <news:title>गोल्ड लोन की EMI भरने में हो रही है देरी? बैंक नीलामी से बचने के लिए जानें अपने अधिकार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/up-cm-kamal-yojana-women-loan-scheme-2356/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:25:27.200Z</news:publication_date>
-      <news:title>CM Kamal Yojana: यूपी की महिलाओं को 20 हजार रुपये और 10 लाख तक का लोन, ऐसे उठाएं लाभ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-trend-dollar-impact-9114/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:20:32.288Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में आई चमक: डॉलर की नरमी का भारतीय बाजार पर क्या असर?</news:title>
     </news:news>
   </url>
 </urlset>
