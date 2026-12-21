@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797848124899-swk4",
+    "slug": "bharatpe-gets-rbi-payment-aggregator-license-1428",
+    "url": "/news/bharatpe-gets-rbi-payment-aggregator-license-1428/",
+    "title": "BharatPe को मिली RBI से बड़ी मंजूरी: पेमेंट एग्रीगेटर के तौर पर अब बदलेगा कारोबार",
+    "subtitle": "RBI ने भारतपे को पेमेंट एग्रीगेटर के रूप में काम करने की अंतिम मंजूरी दे दी है, जिससे कंपनी के डिजिटल भुगतान कारोबार को नई मजबूती मिलेगी।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bharatpe-gets-rbi-payment-aggregator-license-1428.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-21T10:15:24.899Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797848115217-obsa",
+    "slug": "anthropic-stock-ipo-nasdaq-performance-analysis-0908",
+    "url": "/news/anthropic-stock-ipo-nasdaq-performance-analysis-0908/",
+    "title": "Anthropic का तूफानी सफर: IPO के बाद 87% उछला शेयर, क्या यह AI स्टॉक बनेगा नया मल्टीबैगर?",
+    "subtitle": "NASDAQ पर लिस्टिंग के बाद Anthropic के शेयरों में आई जबरदस्त तेजी ने निवेशकों को मालामाल कर दिया है, जानिए इस ग्रोथ के पीछे की असली वजह।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/anthropic-stock-ipo-nasdaq-performance-analysis-0908.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-21T10:15:15.217Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797847822632-52mz",
     "slug": "sagar-defence-ipo-valuation-analysis-8960",
     "url": "/news/sagar-defence-ipo-valuation-analysis-8960/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796632551234-7ez4",
-    "slug": "retirement-planning-monthly-income-strategy-7877",
-    "url": "/news/retirement-planning-monthly-income-strategy-7877/",
-    "title": "रिटायरमेंट के बाद चाहिए 20,000 रुपये की मंथली पेंशन? ऐसे तैयार करें अपना सुरक्षित पोर्टफोलियो",
-    "subtitle": "महंगाई को मात देकर हर महीने निश्चित आय पाने के लिए आज ही अपनाएं यह स्मार्ट निवेश रणनीति।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/retirement-planning-monthly-income-strategy-7877.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-07T08:35:51.234Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796632536605-b72l",
-    "slug": "us-fed-rate-hike-impact-gold-silver-prices-2716",
-    "url": "/news/us-fed-rate-hike-impact-gold-silver-prices-2716/",
-    "title": "US Fed Rate Hike: क्या सोने-चांदी में गिरावट का दौर जारी रहेगा? निवेशकों के लिए खास रिपोर्ट",
-    "subtitle": "अमेरिकी फेडरल रिजर्व के आगामी फैसलों का भारतीय सर्राफा बाजार और आपके निवेश पर क्या असर होगा, समझें पूरी गणित।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-fed-rate-hike-impact-gold-silver-prices-2716.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T08:35:36.605Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },

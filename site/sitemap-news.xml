@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bharatpe-gets-rbi-payment-aggregator-license-1428/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:15:24.899Z</news:publication_date>
+      <news:title>BharatPe को मिली RBI से बड़ी मंजूरी: पेमेंट एग्रीगेटर के तौर पर अब बदलेगा कारोबार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-stock-ipo-nasdaq-performance-analysis-0908/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:15:15.217Z</news:publication_date>
+      <news:title>Anthropic का तूफानी सफर: IPO के बाद 87% उछला शेयर, क्या यह AI स्टॉक बनेगा नया मल्टीबैगर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sagar-defence-ipo-valuation-analysis-8960/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:00:51.657Z</news:publication_date>
       <news:title>2027 के लिए मालामाल करने वाले 6 शेयर: क्या आपके पोर्टफोलियो में हैं ये दिग्गज?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-aia-business-cycle-growth-fund-ulip-6536/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:00:41.425Z</news:publication_date>
-      <news:title>Tata AIA का नया Business Cycle Growth Fund: क्या यह निवेश आपके पोर्टफोलियो के लिए सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-compliance-rules-pf-contribution-guidelines-8666/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:55:22.278Z</news:publication_date>
-      <news:title>EPFO का नियोक्ताओं को सख्त निर्देश: PF और पेंशन योगदान में अब नहीं चलेगी लापरवाही</news:title>
     </news:news>
   </url>
 </urlset>
