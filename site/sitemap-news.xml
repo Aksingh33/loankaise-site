@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-trend-dollar-impact-9114/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:20:32.288Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में आई चमक: डॉलर की नरमी का भारतीय बाजार पर क्या असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-500-stocks-rsi-momentum-analysis-8669/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:20:12.771Z</news:publication_date>
+      <news:title>शेयर बाजार में तेजी के संकेत: इन 5 स्टॉक्स में दिखा मोमेंटम, क्या आपके पोर्टफोलियो में हैं ये नाम?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/government-clarifies-no-farmer-loan-waiver-7402/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T04:25:42.846Z</news:publication_date>
       <news:title>क्या AI से मैनेज करना चाहिए अपना पैसा? जानिए इसके फायदे और छिपे हुए खतरे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-impact-muthoot-manappuram-finance-0856/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T04:05:14.648Z</news:publication_date>
-      <news:title>सोने की कीमतों में गिरावट का मुथूट और मन्नापुरम पर क्या असर? समझिए बड़ा रिस्क</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-list-2027-rbi-calendar-4983/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T04:04:33.594Z</news:publication_date>
-      <news:title>वर्ष 2027 में बैंक रहेंगे 155 दिन बंद! कहीं आपका जरूरी काम न अटक जाए, अभी चेक करें लिस्ट</news:title>
     </news:news>
   </url>
 </urlset>
