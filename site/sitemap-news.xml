@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/share-market-mean-reversion-wealth-creation-strategy-8784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:06:22.341Z</news:publication_date>
+      <news:title>शेयर बाजार में पैसा बनाने का &apos;मीन रिवर्जन&apos; फॉर्मूला: क्या अब अनदेखे शेयरों में निवेश का समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/amfi-rejig-2027-nse-jio-large-cap-stocks-6633/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:06:10.541Z</news:publication_date>
+      <news:title>AMFI Rejig 2027: NSE और जियो प्लेटफॉर्म्स बन सकते हैं लार्ज-कैप, इन शेयरों पर गिरेगी गाज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-share-price-fall-analysis-2591/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T03:50:15.195Z</news:publication_date>
       <news:title>अमेरिकी पाबंदियों का साया: क्या जापान की चिप कंपनियों के लिए चीन का बाज़ार बंद होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-3860/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:45:28.392Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या अब खरीदारी का सही मौका है या और इंतज़ार करें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mcx-gold-silver-price-outlook-trading-strategy-1085/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:45:15.804Z</news:publication_date>
-      <news:title>MCX पर सोने-चांदी में जारी है गिरावट: क्या ₹1.26 लाख के स्तर पर खरीदारी का सही मौका है?</news:title>
     </news:news>
   </url>
 </urlset>
