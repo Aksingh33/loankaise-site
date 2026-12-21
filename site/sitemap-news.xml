@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asian-markets-rally-ai-stocks-surge-9681/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:21:03.945Z</news:publication_date>
+      <news:title>एशियाई बाजारों में लौटी रौनक: वॉल स्ट्रीट की तेजी और AI शेयरों में उछाल का असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-analysis-6492/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:20:51.874Z</news:publication_date>
+      <news:title>Bank of Maharashtra में 92 करोड़ का साइबर फ्रॉड: क्या शेयर में गिरावट पर खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holidays-december-21-27-schedule-7632/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:35:29.090Z</news:publication_date>
       <news:title>साल 2026 के निवेश का लेखा-जोखा: FD ने दी गोल्ड और शेयर बाजार को मात</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-loan-pricing-war-impact-ecl-costs-6054/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:35:20.522Z</news:publication_date>
-      <news:title>बैंकों के बीच लोन प्राइसिंग वॉर: क्या अब ग्राहकों को मिलेगा सस्ता कर्ज और बैंकों का घटेगा मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-attack-bcci-security-1931/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:30:25.672Z</news:publication_date>
-      <news:title>बैंक ऑफ महाराष्ट्र हैक: 88 करोड़ की सेंधमारी और BCCI का पैसा कैसे बचा?</news:title>
     </news:news>
   </url>
 </urlset>
