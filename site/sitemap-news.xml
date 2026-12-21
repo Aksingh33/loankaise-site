@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nvidia-stock-market-record-break-analysis-2852/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:20:26.064Z</news:publication_date>
+      <news:title>Nvidia की आंधी में उड़ा शेयर बाजार का रिकॉर्ड, एक दिन में 952 अरब डॉलर की कमाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gst-amendment-bills-lok-sabha-relief-2349/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:20:16.820Z</news:publication_date>
+      <news:title>GST के नियमों में बड़ा बदलाव: अब गिरफ्तारी का डर खत्म, व्यापारियों को मिलेगी बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/union-budget-2027-income-tax-expectations-7651/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:45:22.783Z</news:publication_date>
       <news:title>GST नियमों में बड़े बदलाव: अब टैक्सपेयर्स को गिरफ्तारी का डर नहीं, नई बिल से होगा फायदा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irdai-insurance-misselling-commission-caps-0479/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:45:14.450Z</news:publication_date>
-      <news:title>इंश्योरेंस मिस-सेलिंग पर IRDAI का कड़ा प्रहार: लोन के साथ बिकने वाली पॉलिसी पर बदलेगा कमीशन का गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nabfid-raises-300-million-infrastructure-funding-7710/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:40:21.631Z</news:publication_date>
-      <news:title>NaBFID का बड़ा दांव: इंफ्रास्ट्रक्चर प्रोजेक्ट्स के लिए जुटाएगा 300 मिलियन डॉलर</news:title>
     </news:news>
   </url>
 </urlset>
