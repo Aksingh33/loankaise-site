@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/health-insurance-claim-rejection-finance-ministry-data-1765/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:06:38.109Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्शन का बड़ा आंकड़ा: 5 साल में 1.35 करोड़ दावे खारिज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-insurance-awareness-vs-ownership-trends-8942/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T07:51:07.374Z</news:publication_date>
       <news:title>सेविंग्स अकाउंट पर कैसे कैलकुलेट होता है ब्याज? समझें पूरा गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hal-share-price-target-analysis-8749/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:50:12.904Z</news:publication_date>
-      <news:title>HAL के शेयरों में रॉकेट जैसी तेजी, क्या ₹6,800 का लक्ष्य छू पाएगा डिफेंस स्टॉक?</news:title>
     </news:news>
   </url>
 </urlset>
