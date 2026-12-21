@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-3860/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:45:28.392Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या अब खरीदारी का सही मौका है या और इंतज़ार करें?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mcx-gold-silver-price-outlook-trading-strategy-1085/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:45:15.804Z</news:publication_date>
+      <news:title>MCX पर सोने-चांदी में जारी है गिरावट: क्या ₹1.26 लाख के स्तर पर खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-stocks-under-50-rupees-investment-2197/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:10:24.600Z</news:publication_date>
       <news:title>अमेरिका से भारत लौटे हैं? विदेशी शेयरों (RSUs) की बिक्री पर टैक्स के नियम समझें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banks-liquidity-crunch-certificate-of-deposit-0546/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:10:15.737Z</news:publication_date>
-      <news:title>बैंकों में नकदी का संकट: रिकॉर्ड स्तर पर बढ़ी सर्टिफिकेट ऑफ डिपॉजिट की मांग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/unimech-aerospace-share-price-target-analysis-7701/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:05:21.002Z</news:publication_date>
-      <news:title>Unimech Aerospace Share: 17% की तेजी का अनुमान, मोतीलाल ओसवाल ने दी &apos;Buy&apos; रेटिंग</news:title>
     </news:news>
   </url>
 </urlset>
