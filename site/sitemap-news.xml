@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-share-market-nifty-outlook-december-0325/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:50:24.088Z</news:publication_date>
+      <news:title>शेयर बाजार का नया हफ्ता: क्या Nifty 26,000 के पार जाएगा या बना रहेगा कंसोलिडेशन?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/japan-chip-stocks-us-export-controls-china-9701/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:50:15.195Z</news:publication_date>
+      <news:title>अमेरिकी पाबंदियों का साया: क्या जापान की चिप कंपनियों के लिए चीन का बाज़ार बंद होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-fall-december-update-3860/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:15:31.921Z</news:publication_date>
       <news:title>Physicswallah Share: 6 महीने में 25% की उछाल, क्या अब भी है निवेश का सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/heg-limited-graphite-india-stock-analysis-5285/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:15:22.125Z</news:publication_date>
-      <news:title>HEG Limited और Graphite India पर ब्रोकरेज बुलिश: डीमर्जर के बाद क्यों बढ़ रही है शेयरों की चमक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tax-on-us-rsu-shares-after-returning-india-0692/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:10:24.600Z</news:publication_date>
-      <news:title>अमेरिका से भारत लौटे हैं? विदेशी शेयरों (RSUs) की बिक्री पर टैक्स के नियम समझें</news:title>
     </news:news>
   </url>
 </urlset>
