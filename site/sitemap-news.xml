@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-deposit-trends-loan-emi-impact-8988/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:35:15.205Z</news:publication_date>
+      <news:title>बैंक डिपॉजिट क्यों घट रहे हैं? क्या आपके होम लोन की EMI और बढ़ेगी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/asian-markets-nvidia-inflation-impact-9805/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:50:15.081Z</news:publication_date>
       <news:title>IPO की बहार: 22 दिसंबर को खुल रहे 3 धाकड़ आईपीओ, निवेश से पहले जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/up-cm-kamal-yojana-women-financial-aid-6638/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:45:40.367Z</news:publication_date>
-      <news:title>UP CM Kamal Yojana: महिलाओं को मिलेंगे 10,000 रुपये, ऐसे उठाएं 20,000 की आर्थिक मदद</news:title>
     </news:news>
   </url>
 </urlset>
