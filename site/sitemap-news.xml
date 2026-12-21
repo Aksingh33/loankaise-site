@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sbi-discontinuing-yono-lite-migration-steps-9278/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:25:22.887Z</news:publication_date>
+      <news:title>SBI YONO Lite बंद होने जा रहा है, ऐप यूजर्स तुरंत कर लें ये जरूरी काम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-rbi-rules-9470/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:25:13.384Z</news:publication_date>
+      <news:title>बैंक ऑफ महाराष्ट्र साइबर फ्रॉड: क्या आपके खाते के पैसे भी सुरक्षित हैं? RBI के नए नियम जानें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mv-electrosystems-share-price-surge-analysis-9791/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:30:28.014Z</news:publication_date>
       <news:title>म्यूचुअल फंड इंडस्ट्री का नया कीर्तिमान: क्या 2027 तक 100 लाख करोड़ का आंकड़ा छू पाएंगे निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-2026-1234/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:30:17.734Z</news:publication_date>
-      <news:title>शेयर बाजार में जारी है रस्साकशी: क्या 26,100 के स्तर को पार कर पाएगा निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-92-crore-fraud-case-1923/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:25:46.386Z</news:publication_date>
-      <news:title>बैंक ऑफ महाराष्ट्र में 92.5 करोड़ का बड़ा फ्रॉड: 57 खातों के जरिए कैसे हुआ खेल?</news:title>
     </news:news>
   </url>
 </urlset>
