@@ -1,5 +1,23 @@
 [
   {
+    "id": "lk-1797849315103-dycv",
+    "slug": "claim-unclaimed-deposits-udgam-portal-0115",
+    "url": "/news/claim-unclaimed-deposits-udgam-portal-0115/",
+    "title": "दादा-दादी के पुराने बैंक खातों या FD में फंसा है पैसा? ऐसे ढूंढें और क्लेम करें",
+    "subtitle": "RBI के UDGAM पोर्टल के जरिए आप अपने पूर्वजों की भूली-बिसरी जमा पूंजी को वापस पाने की प्रक्रिया जान सकते हैं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/claim-unclaimed-deposits-udgam-portal-0115.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-21T10:35:15.103Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797849025988-rkeb",
     "slug": "pnb-fixed-deposit-interest-rates-revised-2660",
     "url": "/news/pnb-fixed-deposit-interest-rates-revised-2660/",
@@ -26998,24 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796633413271-pawx",
-    "slug": "mirae-asset-capital-markets-nfo-launch-9488",
-    "url": "/news/mirae-asset-capital-markets-nfo-launch-9488/",
-    "title": "मिरे एसेट का नया दांव: भारतीय कैपिटल मार्केट्स में निवेश का अनोखा मौका",
-    "subtitle": "मिरे एसेट म्यूचुअल फंड ने कैपिटल मार्केट्स से जुड़ी कंपनियों में निवेश के लिए दो नई स्कीम लॉन्च की हैं, जो निवेशकों को वित्तीय बाजार की ग्रोथ में हिस्सेदारी का मौका देंगी।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/mirae-asset-capital-markets-nfo-launch-9488.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T08:50:13.271Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
