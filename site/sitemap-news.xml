@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/broadcom-openai-partnership-stock-market-impact-6927/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:06:30.394Z</news:publication_date>
+      <news:title>Broadcom और OpenAI की बढ़ती साझेदारी से बदला मार्केट का मिजाज, क्या है निवेशकों के लिए संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-short-sale-g-secs-rules-approval-8840/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:05:32.621Z</news:publication_date>
+      <news:title>Government Securities में शॉर्ट सेल पर RBI का कड़ा नियम, इन संस्थानों को लेनी होगी अनुमति</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-100-0028/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T09:30:23.010Z</news:publication_date>
       <news:title>वर्ष 2027 में पैसा कहाँ लगाएं? FD की सुरक्षा या इक्विटी का दमदार रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nirmal-bang-top-stock-picks-2027-9505/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:30:13.928Z</news:publication_date>
-      <news:title>2027 के लिए निर्मल बांग की टॉप 6 पिक्स: HDFC बैंक समेत इन शेयरों में दिखेगा दम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-repayment-auction-rules-india-7105/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:25:40.994Z</news:publication_date>
-      <news:title>गोल्ड लोन की EMI भरने में हो रही है देरी? बैंक नीलामी से बचने के लिए जानें अपने अधिकार</news:title>
     </news:news>
   </url>
 </urlset>
