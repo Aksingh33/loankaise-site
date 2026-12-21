@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/six-ipos-opening-this-week-details-8234/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:36:21.392Z</news:publication_date>
+      <news:title>IPO की बहार: इस हफ्ते शेयर बाजार से 4,000 करोड़ जुटाने आ रहीं 6 नई कंपनियां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/icici-prudential-flexi-cap-fund-strategy-2026-9026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:36:12.689Z</news:publication_date>
+      <news:title>2026 में निवेश का सही फॉर्मूला: ICICI प्रूडेंशियल फ्लेक्सी कैप फंड की रणनीति</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-stock-market-megacap-rally-1613/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:15:15.217Z</news:publication_date>
       <news:title>Anthropic का तूफानी सफर: IPO के बाद 87% उछला शेयर, क्या यह AI स्टॉक बनेगा नया मल्टीबैगर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sagar-defence-ipo-valuation-analysis-8960/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:10:22.631Z</news:publication_date>
-      <news:title>Sagar Defence IPO: क्या 21,600 करोड़ की वैल्यूएशन पर दांव लगाना है सही फैसला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/iifl-finance-tax-penalty-share-price-fall-8993/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:10:14.300Z</news:publication_date>
-      <news:title>IIFL Finance पर ₹9,292 करोड़ की टैक्स पेनल्टी का खतरा, शेयरों में 13% की भारी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
