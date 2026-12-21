@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-recovery-market-analysis-2070/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:30:26.320Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में लौटी चमक: क्या यह खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pernod-ricard-india-ipo-filing-details-1672/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:30:17.476Z</news:publication_date>
+      <news:title>Royal Stag बनाने वाली कंपनी Pernod Ricard India लाएगी IPO, जानें क्या है प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-board-meeting-sme-ipo-fpi-reforms-5317/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:45:22.248Z</news:publication_date>
       <news:title>भारतीय डिफेंस शेयरों की ओवरवैल्यूएशन से परेशान हैं? अमेरिकी डिफेंस सेक्टर में निवेश का ये है सही गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-asset-allocation-strategy-for-investors-9574/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:45:14.069Z</news:publication_date>
-      <news:title>पोर्टफोलियो का रिस्क कम करने के लिए बेस्ट एसेट एलोकेशन स्ट्रेटजी कौन सी है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/low-volatility-vs-momentum-market-strategy-9700/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:40:23.368Z</news:publication_date>
-      <news:title>शेयर बाज़ार में &apos;कछुए&apos; की जीत: मोमेंटम को पछाड़कर क्यों आगे निकला लो-वोलैटिलिटी?</news:title>
     </news:news>
   </url>
 </urlset>
