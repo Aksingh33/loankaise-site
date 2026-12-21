@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/ahmedabad-2030-commonwealth-games-budget-details-7432/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:15:22.300Z</news:publication_date>
+      <news:title>अहमदाबाद में 2030 कॉमनवेल्थ गेम्स की तैयारी: सरकार ने तय किया 4000 करोड़ का बजट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/oyo-stock-market-listing-ritesh-agarwal-shareholders-day-1659/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:45:32.962Z</news:publication_date>
       <news:title>Stock Market 2027: क्या निफ्टी 28,000 के पार जाएगा? जानें मार्केट एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/digital-financial-fraud-india-safety-tips-6251/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:40:19.797Z</news:publication_date>
-      <news:title>डिजिटल धोखाधड़ी का जाल: हर 10 में से 4 भारतीय परिवार शिकार, पैसे वापस पाना क्यों है नामुमकिन?</news:title>
     </news:news>
   </url>
 </urlset>
