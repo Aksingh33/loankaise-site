@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/azad-engineering-stock-price-target-motilal-oswal-0291/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:40:14.919Z</news:publication_date>
+      <news:title>Azad Engineering पर मोतीलाल ओसवाल बुलिश: क्या 25% की और तेजी के लिए तैयार है शेयर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/claim-unclaimed-deposits-udgam-portal-0115/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:15:21.312Z</news:publication_date>
       <news:title>Adani Enterprises Bond: 8.80% ब्याज का मौका, FD से बेहतर रिटर्न या जोखिम का खेल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/finance-minister-gold-loan-auction-advisory-8605/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:15:12.752Z</news:publication_date>
-      <news:title>गोल्ड लोन डिफॉल्ट पर वित्त मंत्री की सख्त सलाह: नीलामी से पहले ग्राहकों को दें &apos;संजीवनी&apos; का मौका</news:title>
     </news:news>
   </url>
 </urlset>
