@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/global-market-outlook-2027-investor-strategy-1032/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:31:23.813Z</news:publication_date>
+      <news:title>साल 2027 में शेयर बाजार में बड़ी हलचल की आहट: निवेशकों के लिए 5 बड़े संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/online-shopping-refund-issues-consumer-rights-0124/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:30:33.952Z</news:publication_date>
+      <news:title>ऑनलाइन शॉपिंग में रिफंड का चक्कर: क्या आपका पैसा भी फंसा है? जानें ताजा आंकड़े</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sbi-discontinuing-yono-lite-migration-steps-9278/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:35:36.836Z</news:publication_date>
       <news:title>शेयर बाज़ार में गिरावट पर क्या करें? एक्सपर्ट्स ने इन 3 शेयरों में निवेश की दी सलाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tech-layoff-at-50-financial-advice-0355/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:35:26.766Z</news:publication_date>
-      <news:title>50 की उम्र में नौकरी छूटी तो कैसे संभालें घर का बजट? पुणे के टेक प्रोफेशनल की आपबीती</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-aum-growth-sip-milestone-3651/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:30:28.014Z</news:publication_date>
-      <news:title>म्यूचुअल फंड इंडस्ट्री का नया कीर्तिमान: क्या 2027 तक 100 लाख करोड़ का आंकड़ा छू पाएंगे निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
