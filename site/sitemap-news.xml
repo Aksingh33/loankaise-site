@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-impact-muthoot-manappuram-finance-0856/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:05:14.648Z</news:publication_date>
+      <news:title>सोने की कीमतों में गिरावट का मुथूट और मन्नापुरम पर क्या असर? समझिए बड़ा रिस्क</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-holidays-list-2027-rbi-calendar-4983/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:04:33.594Z</news:publication_date>
+      <news:title>वर्ष 2027 में बैंक रहेंगे 155 दिन बंद! कहीं आपका जरूरी काम न अटक जाए, अभी चेक करें लिस्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nse-investor-base-crosses-14-crore-9483/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:25:26.747Z</news:publication_date>
       <news:title>OpenAI के पास 130 अरब डॉलर का कैश, फिर भी बैंक क्यों मांग रहे गारंटी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/punjab-traders-extortion-ransom-cover-promise-2606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:25:18.113Z</news:publication_date>
-      <news:title>पंजाब के व्यापारियों को &apos;रंगदारी&apos; से बचाने का वादा: वारिस पंजाब दे का बड़ा ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/senior-citizen-fd-rates-post-rbi-hike-0034/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:20:23.726Z</news:publication_date>
-      <news:title>सीनियर सिटीजन FD पर 8.70% तक ब्याज: RBI के रेपो रेट फैसले के बाद कहां मिल रहा है सबसे ज्यादा मुनाफा?</news:title>
     </news:news>
   </url>
 </urlset>
