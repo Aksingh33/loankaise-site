@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797873321370-mke9",
+    "slug": "union-budget-2027-income-tax-expectations-7651",
+    "url": "/news/union-budget-2027-income-tax-expectations-7651/",
+    "title": "Budget 2027: क्या इस बार टैक्सपेयर्स को मिलेगी बड़ी राहत? जानें 7 प्रमुख मांगें",
+    "subtitle": "बजट 2027 से पहले वेतनभोगी और निवेशकों की उम्मीदें बढ़ गई हैं, स्टैंडर्ड डिडक्शन से लेकर FD टैक्स राहत तक पर चर्चा तेज है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/union-budget-2027-income-tax-expectations-7651.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-21T17:15:21.370Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797873312933-9d8g",
+    "slug": "upi-fraud-spike-safety-tips-8971",
+    "url": "/news/upi-fraud-spike-safety-tips-8971/",
+    "title": "UPI फ्रॉड का बढ़ा खतरा: 8 महीनों में 1701 करोड़ रुपये की चपत, कैसे सुरक्षित रखें अपना पैसा?",
+    "subtitle": "डिजिटल पेमेंट के बढ़ते चलन के बीच UPI धोखाधड़ी के आंकड़े चिंताजनक हैं, जानें सरकार और RBI ने सुरक्षा के लिए क्या कदम उठाए हैं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/upi-fraud-spike-safety-tips-8971.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-21T17:15:12.933Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797873072918-p2tr",
     "slug": "anthropic-nasdaq-100-inclusion-market-impact-9906",
     "url": "/news/anthropic-nasdaq-100-inclusion-market-impact-9906/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796662236799-c8iu",
-    "slug": "black-box-share-price-jumps-15-percent-1461",
-    "url": "/news/black-box-share-price-jumps-15-percent-1461/",
-    "title": "ब्लैक बॉक्स शेयर में 15% का तूफानी उछाल, एस्सार ग्रुप के इस IT स्टॉक ने पकड़ी रफ्तार",
-    "subtitle": "एस्सार ग्रुप की आईटी सर्विसेज कंपनी ब्लैक बॉक्स लिमिटेड के शेयरों में भारी वॉल्यूम के साथ जबरदस्त तेजी दर्ज की गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/black-box-share-price-jumps-15-percent-1461.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T16:50:36.799Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796661970803-8br7",
-    "slug": "rbi-warns-financial-institutions-on-ai-agents-6355",
-    "url": "/news/rbi-warns-financial-institutions-on-ai-agents-6355/",
-    "title": "AI एजेंट्स पर रिजर्व बैंक की सख्त चेतावनी, तय करने होंगे स्पष्ट दायरे",
-    "subtitle": "RBI डिप्टी गवर्नर स्वामीनाथन जे ने वित्तीय क्षेत्र में बढ़ते एजेंटिक AI के इस्तेमाल पर सुरक्षा, सहमति और जवाबदेही तय करने की वकालत की है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-warns-financial-institutions-on-ai-agents-6355.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-07T16:46:10.802Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },
