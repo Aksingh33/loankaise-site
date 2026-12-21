@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-50-market-correction-outlook-0775/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:40:16.063Z</news:publication_date>
+      <news:title>Nifty 50 में बड़ी गिरावट के बाद क्या 25,000 के स्तर तक फिसलेगा बाजार?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-deposit-trends-loan-emi-impact-8988/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:50:41.993Z</news:publication_date>
       <news:title>गोल्ड लोन डिफॉल्ट पर RBI की सख्ती: क्या अब आपकी गिरवी ज्वेलरी नीलाम नहीं होगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/three-mainboard-ipos-opening-december-22-9801/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:50:15.081Z</news:publication_date>
-      <news:title>IPO की बहार: 22 दिसंबर को खुल रहे 3 धाकड़ आईपीओ, निवेश से पहले जानें पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
