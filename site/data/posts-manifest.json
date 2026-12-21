@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797874265210-wa85",
+    "slug": "us-stock-market-megacap-rally-1613",
+    "url": "/news/us-stock-market-megacap-rally-1613/",
+    "title": "अमेरिकी शेयर बाज़ार में तेजी: मेगाकैप शेयरों के दम पर वॉल स्ट्रीट में शानदार वापसी",
+    "subtitle": "चिप शेयरों में कमजोरी के बावजूद मेगाकैप शेयरों की दमदार रैली से अमेरिकी शेयर बाज़ार में बढ़त दर्ज की गई है।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-stock-market-megacap-rally-1613.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-21T17:31:05.210Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797874217500-gyet",
+    "slug": "nifty-bank-crash-psu-banks-selloff-3747",
+    "url": "/news/nifty-bank-crash-psu-banks-selloff-3747/",
+    "title": "Nifty Bank में 1000 अंकों की बड़ी गिरावट, PSU बैंकों के शेयर क्यों टूटे?",
+    "subtitle": "सरकारी बैंकों में विदेशी निवेश की सीमा बढ़ाने की खबरों और साइबर सुरक्षा में सेंध के बीच निवेशकों की घबराहट से बाजार में भारी बिकवाली देखी गई।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-bank-crash-psu-banks-selloff-3747.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-21T17:30:17.500Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797873975653-zz4v",
     "slug": "invits-vs-bonds-investment-guide-2074",
     "url": "/news/invits-vs-bonds-investment-guide-2074/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796663466837-rg4g",
-    "slug": "paras-defence-tata-motors-stock-advice-2768",
-    "url": "/news/paras-defence-tata-motors-stock-advice-2768/",
-    "title": "Paras Defence और Tata Motors समेत इन 5 शेयरों पर एक्सपर्ट्स की बड़ी सलाह",
-    "subtitle": "दिग्गज शेयरों में टाटा मोटर्स, टाटा स्टील और हुंडई को लेकर मार्केट एक्सपर्ट्स ने दिए अहम ट्रेडिंग और निवेश टारगेट।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/paras-defence-tata-motors-stock-advice-2768.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T17:11:06.837Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796663432378-e5ry",
-    "slug": "itat-ruling-income-tax-scrutiny-deduction-7778",
-    "url": "/news/itat-ruling-income-tax-scrutiny-deduction-7778/",
-    "title": "ITAT का बड़ा फैसला: नोटिस के दायरे से बाहर जाकर नहीं मांग सकते टैक्स",
-    "subtitle": "दिल्ली ITAT ने उषा रानी के मामले में 34 लाख रुपये की टैक्स डिमांड रद्द करते हुए स्पष्ट किया है कि अधिकारी तय दायरे से बाहर जाकर कार्रवाई नहीं कर सकते।",
-    "category": "tax-saving",
-    "categoryLabel": "टैक्स & बचत",
-    "featuredImage": "/uploads/news/itat-ruling-income-tax-scrutiny-deduction-7778.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-07T17:10:32.378Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

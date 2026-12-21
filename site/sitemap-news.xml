@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-stock-market-megacap-rally-1613/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:31:05.210Z</news:publication_date>
+      <news:title>अमेरिकी शेयर बाज़ार में तेजी: मेगाकैप शेयरों के दम पर वॉल स्ट्रीट में शानदार वापसी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-bank-crash-psu-banks-selloff-3747/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:30:17.500Z</news:publication_date>
+      <news:title>Nifty Bank में 1000 अंकों की बड़ी गिरावट, PSU बैंकों के शेयर क्यों टूटे?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/invits-vs-bonds-investment-guide-2074/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:10:14.300Z</news:publication_date>
       <news:title>IIFL Finance पर ₹9,292 करोड़ की टैक्स पेनल्टी का खतरा, शेयरों में 13% की भारी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/health-insurance-claim-rejection-finance-ministry-data-1765/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:06:38.109Z</news:publication_date>
-      <news:title>हेल्थ इंश्योरेंस क्लेम रिजेक्शन का बड़ा आंकड़ा: 5 साल में 1.35 करोड़ दावे खारिज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-insurance-awareness-vs-ownership-trends-8942/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:55:13.796Z</news:publication_date>
-      <news:title>बीमा में भारत की &apos;आधी-अधूरी&apos; तैयारी: हेल्थ और होम कवर को लेकर क्या कहते हैं आंकड़े?</news:title>
     </news:news>
   </url>
 </urlset>
