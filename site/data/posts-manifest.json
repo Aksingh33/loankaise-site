@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797825323403-a5el",
+    "slug": "nse-investor-base-crosses-14-crore-9483",
+    "url": "/news/nse-investor-base-crosses-14-crore-9483/",
+    "title": "शेयर बाजार में युवाओं की सुनामी: NSE पर 14 करोड़ निवेशकों का आंकड़ा पार",
+    "subtitle": "देश के शेयर बाजार में छोटे शहरों और युवाओं की बढ़ती भागीदारी से बदल रही है भारत की निवेश तस्वीर।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nse-investor-base-crosses-14-crore-9483.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-21T03:55:23.403Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797825314513-kvva",
+    "slug": "india-canada-upi-payment-linkage-impact-9472",
+    "url": "/news/india-canada-upi-payment-linkage-impact-9472/",
+    "title": "भारत-कनाडा UPI लिंक: अब विदेश में भी चलेगा भारतीय डिजिटल पेमेंट, जानें क्या होगा फायदा",
+    "subtitle": "भारत और कनाडा के बीच डिजिटल भुगतान को आसान बनाने की तैयारी, भारतीय छात्रों और पर्यटकों को मिलेगी बड़ी राहत।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/india-canada-upi-payment-linkage-impact-9472.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-21T03:55:14.513Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797825024088-vvpa",
     "slug": "indian-share-market-nifty-outlook-december-0325",
     "url": "/news/indian-share-market-nifty-outlook-december-0325/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796567167171-0qku",
-    "slug": "gold-price-hike-rbi-repo-rate-impact-2599",
-    "url": "/news/gold-price-hike-rbi-repo-rate-impact-2599/",
-    "title": "सोने की कीमतों में फिर आया उछाल: RBI के रेपो रेट बढ़ाने के बाद भी क्यों महंगा हुआ गोल्ड?",
-    "subtitle": "RBI की सख्ती के बावजूद सोने के भाव 1.30 लाख के पार पहुंचे, जानें निवेशकों और खरीदारों के लिए क्या हैं मायने।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-hike-rbi-repo-rate-impact-2599.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-06T14:26:07.171Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796558114216-peme",
-    "slug": "sbi-banking-services-outage-december-7-8742",
-    "url": "/news/sbi-banking-services-outage-december-7-8742/",
-    "title": "7 दिसंबर को SBI की बैंकिंग सेवाएं रहेंगी ठप: UPI और YONO यूजर्स के लिए चेतावनी",
-    "subtitle": "SBI ने अपने ग्राहकों को तकनीकी मेंटेनेंस के चलते 1 घंटे से ज्यादा के लिए बैंकिंग सेवाएं बंद रहने की जानकारी दी है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/sbi-banking-services-outage-december-7-8742.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-06T11:55:14.216Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
     ],
     "isLegacyGuide": false
   },
