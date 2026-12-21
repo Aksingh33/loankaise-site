@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-monitoring-nbfc-gold-loan-margin-calls-0392/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:41:14.019Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों की बढ़ी टेंशन: RBI की निगरानी में NBFCs, मार्जिन कॉल की आई बाढ़</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/up-cm-kamal-yojana-first-instalment-status-2152/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:40:46.099Z</news:publication_date>
+      <news:title>CM Kamal Yojana: महिलाओं को ₹10,000 की पहली किस्त कब मिलेगी? स्टेटस चेक करने का पूरा तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/six-ipos-opening-this-week-details-8234/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:20:23.529Z</news:publication_date>
       <news:title>क्रिप्टो दिग्गज नेट ऑलमैन का निधन: ओन्डो फाइनेंस की विरासत पर क्यों छिड़ी कानूनी जंग?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bharatpe-gets-rbi-payment-aggregator-license-1428/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:15:24.899Z</news:publication_date>
-      <news:title>BharatPe को मिली RBI से बड़ी मंजूरी: पेमेंट एग्रीगेटर के तौर पर अब बदलेगा कारोबार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-ipo-nasdaq-performance-analysis-0908/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:15:15.217Z</news:publication_date>
-      <news:title>Anthropic का तूफानी सफर: IPO के बाद 87% उछला शेयर, क्या यह AI स्टॉक बनेगा नया मल्टीबैगर?</news:title>
     </news:news>
   </url>
 </urlset>
