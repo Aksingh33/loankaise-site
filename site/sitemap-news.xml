@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-ltcg-tax-expectations-investors-8779/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:45:22.346Z</news:publication_date>
+      <news:title>बजट 2027: क्या शेयर बाजार के निवेशकों को LTCG टैक्स से मिलेगी राहत? समझिए गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-drop-chennai-market-update-9172/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:45:13.829Z</news:publication_date>
+      <news:title>Gold Price Drop: चेन्नई में सोना हुआ सस्ता, खरीदारी के लिए सही मौका या और गिरेगा भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/mcx-gold-silver-price-outlook-dec-2026-6673/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:55:29.899Z</news:publication_date>
       <news:title>डिजिटल इंडिया की नई रफ्तार: 2031 तक 7 लाख करोड़ के पार होगा पर्सनल लोन मार्केट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-technology-stock-market-analysis-3560/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:55:20.267Z</news:publication_date>
-      <news:title>Micron Technology के शेयरों में हलचल: क्या निवेशकों के लिए यह सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-home-loan-rejection-compensation-ruling-8745/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:50:22.156Z</news:publication_date>
-      <news:title>होम लोन रिजेक्ट होने पर बैंक को देना होगा हर्जाना, उपभोक्ता आयोग का सख्त फैसला</news:title>
     </news:news>
   </url>
 </urlset>
