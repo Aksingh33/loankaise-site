@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-guidelines-gold-loan-auction-nbfc-8361/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:50:41.993Z</news:publication_date>
+      <news:title>गोल्ड लोन डिफॉल्ट पर RBI की सख्ती: क्या अब आपकी गिरवी ज्वेलरी नीलाम नहीं होगी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/three-mainboard-ipos-opening-december-22-9801/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:50:15.081Z</news:publication_date>
+      <news:title>IPO की बहार: 22 दिसंबर को खुल रहे 3 धाकड़ आईपीओ, निवेश से पहले जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/up-cm-kamal-yojana-women-financial-aid-6638/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T03:35:13.098Z</news:publication_date>
       <news:title>US Stock Market में सांता रैली की आहट: क्या निवेशकों के लिए खुलेंगे मुनाफे के रास्ते?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-recovery-market-analysis-2070/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:30:26.320Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में लौटी चमक: क्या यह खरीदारी का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pernod-ricard-india-ipo-filing-details-1672/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:30:17.476Z</news:publication_date>
-      <news:title>Royal Stag बनाने वाली कंपनी Pernod Ricard India लाएगी IPO, जानें क्या है प्लान</news:title>
     </news:news>
   </url>
 </urlset>
