@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/adani-enterprises-bond-investment-analysis-8001/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:15:21.312Z</news:publication_date>
+      <news:title>Adani Enterprises Bond: 8.80% ब्याज का मौका, FD से बेहतर रिटर्न या जोखिम का खेल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/finance-minister-gold-loan-auction-advisory-8605/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:15:12.752Z</news:publication_date>
+      <news:title>गोल्ड लोन डिफॉल्ट पर वित्त मंत्री की सख्त सलाह: नीलामी से पहले ग्राहकों को दें &apos;संजीवनी&apos; का मौका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bulgaria-stock-market-boom-2026-1187/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:15:16.813Z</news:publication_date>
       <news:title>SBI से HDFC तक: साल 2026 में किस बैंक ने अपने निवेशकों को दिया सबसे ज्यादा डिविडेंड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/inflation-outlook-2027-risks-impact-1319/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:10:43.954Z</news:publication_date>
-      <news:title>क्या साल 2027 तक महंगाई से मिलेगी राहत? मौजूदा जोखिमों ने बढ़ाई आम आदमी की चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-ceo-jensen-huang-board-decision-questions-1526/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:35:25.138Z</news:publication_date>
-      <news:title>Nvidia के CEO जेनसेन हुआंग की वापसी पर उठे सवाल: बोर्ड के फैसले पर क्यों छिड़ी बहस?</news:title>
     </news:news>
   </url>
 </urlset>
