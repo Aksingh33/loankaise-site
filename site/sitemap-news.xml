@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/invest-in-bonds-angel-one-upstox-2621/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:45:26.317Z</news:publication_date>
+      <news:title>अब सिर्फ 1000 रुपये में करें बॉन्ड्स में निवेश: Angel One और Upstox का नया प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/emergency-fund-tips-for-renters-india-3468/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:45:18.850Z</news:publication_date>
+      <news:title>किराये के घर में रहते हैं? तो 3-6 महीने की सेविंग आपके लिए काफी नहीं, जानें क्यों</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-50-market-correction-outlook-0775/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:55:30.212Z</news:publication_date>
       <news:title>UPI फ्रॉड का बढ़ता जाल: 218 करोड़ से 1700 करोड़ के पार कैसे पहुंचा आंकड़ा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-market-outlook-2027-ambit-analysis-9945/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:55:13.877Z</news:publication_date>
-      <news:title>शेयर बाजार का सुस्त दौर: 2027 में निफ्टी की चाल और निवेशकों के लिए बड़ी चुनौतियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-guidelines-gold-loan-auction-nbfc-8361/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:50:41.993Z</news:publication_date>
-      <news:title>गोल्ड लोन डिफॉल्ट पर RBI की सख्ती: क्या अब आपकी गिरवी ज्वेलरी नीलाम नहीं होगी?</news:title>
     </news:news>
   </url>
 </urlset>
