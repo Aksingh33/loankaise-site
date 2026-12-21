@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/digital-financial-fraud-india-safety-tips-6251/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:40:19.797Z</news:publication_date>
+      <news:title>डिजिटल धोखाधड़ी का जाल: हर 10 में से 4 भारतीय परिवार शिकार, पैसे वापस पाना क्यों है नामुमकिन?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-us-inflation-data-7838/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:40:11.922Z</news:publication_date>
+      <news:title>सोने की चाल पर क्यों लगा है ब्रेक? 2013 के बाद सबसे खराब साल की ओर पीली धातु</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fd-interest-rate-hike-investment-strategy-5716/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T00:09:51.258Z</news:publication_date>
       <news:title>शेयर बाजार में सोमवार की हलचल: इन कंपनियों के बड़े फैसलों पर रखें नज़र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/mutual-fund-inflow-gold-investment-trends-0517/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:30:15.580Z</news:publication_date>
-      <news:title>म्यूचुअल फंड की रफ्तार सुस्त, पर गोल्ड में निवेश का नया रिकॉर्ड: क्या बदल गई निवेशकों की पसंद?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-security-update-5785/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T16:25:29.492Z</news:publication_date>
-      <news:title>बैंक ऑफ महाराष्ट्र में 92.5 करोड़ की बड़ी सेंध: क्या आपका बैंक बैलेंस सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
