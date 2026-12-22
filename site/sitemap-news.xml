@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/how-to-build-diversified-portfolio-with-etfs-3456/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:10:27.548Z</news:publication_date>
+      <news:title>ETF में निवेश का सही तरीका: कम खर्च में कैसे बनाएं एक मजबूत और सुरक्षित पोर्टफोलियो?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bengaluru-rising-cost-of-living-budgeting-1278/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:10:18.007Z</news:publication_date>
+      <news:title>बेंगलुरु में रहना हुआ महंगा: क्या अब बाहर घूमने के लिए भी बनानी होगी बजट प्लानिंग?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-analysis-2768/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T16:55:23.039Z</news:publication_date>
       <news:title>बैंकिंग गवर्नेंस रिफॉर्म्स बिल क्या है? क्यों बैंक यूनियनों और विपक्ष को है एतराज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-market-rally-fed-interest-rates-7586/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:50:50.913Z</news:publication_date>
-      <news:title>Wall Street में फिर लौटी रौनक, क्या इस साल Santa Claus Rally की उम्मीद है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/avengers-doomsday-india-box-office-record-4693/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:50:38.965Z</news:publication_date>
-      <news:title>Avengers: Doomsday की बंपर कमाई से भारत बना ग्लोबल पावरहाउस, तोड़े सभी रिकॉर्ड</news:title>
     </news:news>
   </url>
 </urlset>
