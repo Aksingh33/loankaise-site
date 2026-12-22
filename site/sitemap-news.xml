@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-crash-december-fii-selling-3729/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:18:17.330Z</news:publication_date>
+      <news:title>शेयर बाजार में 1100 अंकों की भारी गिरावट: क्या क्रिसमस की छुट्टियों से पहले घबरा गए हैं विदेशी निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-volatility-impact-on-indian-stocks-4075/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:18:08.022Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में सुस्ती: क्या डाउ जोंस और नैस्डैक की गिरावट का असर भारतीय शेयर बाज़ार पर पड़ेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bambino-agro-dividend-record-date-december-2026-6910/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:55:13.616Z</news:publication_date>
       <news:title>5 लाख के निवेश पर पोस्ट ऑफिस TD बनाम बैंक FD: कहां मिल रहा है आपको ज्यादा रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/amazon-google-anthropic-ai-investment-strategy-9219/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:50:13.532Z</news:publication_date>
-      <news:title>AI की रेस में Amazon और Google का बड़ा दांव: Anthropic में निवेश का क्या है गणित?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-performing-multi-cap-mutual-funds-2026-2927/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:45:16.886Z</news:publication_date>
-      <news:title>मल्टी-कैप म्यूचुअल फंड्स में बंपर कमाई: 2026 में इन 5 फंड्स ने निवेशकों को किया मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
