@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797947029871-kpv2",
+    "slug": "sebi-new-tenure-rules-nse-bse-3321",
+    "url": "/news/sebi-new-tenure-rules-nse-bse-3321/",
+    "title": "NSE-BSE में अब नहीं चलेगी मनमानी: SEBI ने MD और बोर्ड प्रमुखों के लिए बदले नियम",
+    "subtitle": "भारतीय शेयर बाज़ार की मजबूती के लिए SEBI ने मार्केट इन्फ्रास्ट्रक्चर इंस्टीट्यूशंस के गवर्नेंस ढांचे में किए बड़े बदलाव।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sebi-new-tenure-rules-nse-bse-3321.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-22T13:43:49.869Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797946818536-3pw0",
+    "slug": "sebi-scraps-sme-lot-trading-rules-3275",
+    "url": "/news/sebi-scraps-sme-lot-trading-rules-3275/",
+    "title": "SEBI का बड़ा फैसला: अब SME शेयरों में लॉट का झंझट खत्म, सिंगल शेयर भी खरीद सकेंगे निवेशक",
+    "subtitle": "SEBI के नए नियमों से अब SME आईपीओ और ट्रेडिंग में रिटेल निवेशकों की राह होगी आसान, विदेशी निवेशकों के लिए भी नियमों में ढील।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sebi-scraps-sme-lot-trading-rules-3275.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-22T13:40:18.536Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797939323862-6iye",
     "slug": "bank-nifty-doji-pattern-market-outlook-9614",
     "url": "/news/bank-nifty-doji-pattern-market-outlook-9614/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796694337534-lkxh",
-    "slug": "retirement-planning-fd-vs-annuity-plan-2350",
-    "url": "/news/retirement-planning-fd-vs-annuity-plan-2350/",
-    "title": "रिटायरमेंट के लिए 1 करोड़ का फंड: FD चुनें या एन्युटी प्लान? समझें कहां मिलेगा ज्यादा फायदा",
-    "subtitle": "रिटायरमेंट के बाद नियमित आय के लिए फिक्स्ड डिपॉजिट और एन्युटी प्लान में से कौन सा विकल्प आपके लिए बेहतर है, जानें इस विस्तृत रिपोर्ट में।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/retirement-planning-fd-vs-annuity-plan-2350.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-08T01:45:37.534Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796694316207-wp76",
-    "slug": "stock-market-outlook-nvidia-fed-impact-8807",
-    "url": "/news/stock-market-outlook-nvidia-fed-impact-8807/",
-    "title": "शेयर बाज़ार: क्या आज सुस्त रहेगी चाल? Nvidia और अमेरिकी फेड के फैसले का असर",
-    "subtitle": "ग्लोबल मार्केट में टेक शेयरों की बिकवाली के बीच भारतीय बाज़ार के लिए आज के प्रमुख संकेतों को समझें।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/stock-market-outlook-nvidia-fed-impact-8807.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T01:45:16.207Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },

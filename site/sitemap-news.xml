@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-new-tenure-rules-nse-bse-3321/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:43:49.869Z</news:publication_date>
+      <news:title>NSE-BSE में अब नहीं चलेगी मनमानी: SEBI ने MD और बोर्ड प्रमुखों के लिए बदले नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-scraps-sme-lot-trading-rules-3275/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:40:18.536Z</news:publication_date>
+      <news:title>SEBI का बड़ा फैसला: अब SME शेयरों में लॉट का झंझट खत्म, सिंगल शेयर भी खरीद सकेंगे निवेशक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-nifty-doji-pattern-market-outlook-9614/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:30:17.500Z</news:publication_date>
       <news:title>Nifty Bank में 1000 अंकों की बड़ी गिरावट, PSU बैंकों के शेयर क्यों टूटे?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/invits-vs-bonds-investment-guide-2074/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:26:15.652Z</news:publication_date>
-      <news:title>InvITs बनाम बॉन्ड्स: जानिए आपके निवेश के लिए कौन सा विकल्प है बेहतर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banking-liquidity-deficit-widens-rbi-4747/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:25:38.496Z</news:publication_date>
-      <news:title>बैंकिंग सिस्टम में लिक्विडिटी का संकट गहराया, घाटा बढ़कर ₹3.17 लाख करोड़ पहुंचा</news:title>
     </news:news>
   </url>
 </urlset>
