@@ -1,5 +1,42 @@
 [
   {
+    "id": "lk-1797927946839-vbug",
+    "slug": "indian-bank-net-banking-outage-status-2696",
+    "url": "/news/indian-bank-net-banking-outage-status-2696/",
+    "title": "Indian Bank की इंटरनेट बैंकिंग सेवा ठप: क्या आपका पैसा सुरक्षित है?",
+    "subtitle": "अगर आप भी इंडियन बैंक के ग्राहक हैं और ऑनलाइन ट्रांजेक्शन नहीं कर पा रहे हैं, तो जानें कि सेवाएं कब तक बहाल होंगी।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/indian-bank-net-banking-outage-status-2696.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-22T08:25:46.839Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 2,
+    "sourceNames": [
+      "NDTV Profit",
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797927934568-h3pj",
+    "slug": "young-investors-stock-market-nse-trends-9121",
+    "url": "/news/young-investors-stock-market-nse-trends-9121/",
+    "title": "शेयर बाजार में युवाओं का जलवा: क्या 30 साल से कम उम्र के निवेशक बदल रहे हैं दलाल स्ट्रीट की तस्वीर?",
+    "subtitle": "NSE के ताजा आंकड़ों के अनुसार, भारतीय शेयर बाजार में युवाओं की भागीदारी तेजी से बढ़ रही है, लेकिन अब एक बड़े बदलाव के संकेत भी मिल रहे हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/young-investors-stock-market-nse-trends-9121.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-22T08:25:34.568Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797927634465-3dxj",
     "slug": "rbi-new-upi-sms-alert-rules-2027-0691",
     "url": "/news/rbi-new-upi-sms-alert-rules-2027-0691/",
@@ -26980,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796667220258-ti7n",
-    "slug": "bitcoin-tax-notice-itat-ruling-mumbai-student-5956",
-    "url": "/news/bitcoin-tax-notice-itat-ruling-mumbai-student-5956/",
-    "title": "क्रिप्टो निवेशकों के लिए बड़ी राहत: ITAT का फैसला, स्टूडेंट को ₹11 लाख के टैक्स नोटिस से मुक्ति",
-    "subtitle": "मुंबई के एक छात्र को बिटकॉइन ट्रेडिंग पर मिले भारी-भरकम इनकम टैक्स नोटिस को ITAT ने खारिज कर दिया है, जानिए पूरा मामला।",
-    "category": "tax-saving",
-    "categoryLabel": "टैक्स & बचत",
-    "featuredImage": "/uploads/news/bitcoin-tax-notice-itat-ruling-mumbai-student-5956.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-07T18:13:40.258Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796667165714-j0pu",
-    "slug": "monomark-engineering-ipo-allotment-status-check-8909",
-    "url": "/news/monomark-engineering-ipo-allotment-status-check-8909/",
-    "title": "Monomark Engineering IPO Allotment: अलॉटमेंट स्टेटस ऐसे करें चेक, जानिए लिस्टिंग की तारीख",
-    "subtitle": "मोनोमार्क इंजीनियरिंग के ₹175.7 करोड़ के आईपीओ को निवेशकों का जबरदस्त रिस्पॉन्स मिला है, जानिए कैसे चेक करें अलॉटमेंट स्टेटस।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/monomark-engineering-ipo-allotment-status-check-8909.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T18:12:45.712Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },

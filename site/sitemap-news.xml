@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-bank-net-banking-outage-status-2696/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:25:46.839Z</news:publication_date>
+      <news:title>Indian Bank की इंटरनेट बैंकिंग सेवा ठप: क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/young-investors-stock-market-nse-trends-9121/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:25:34.568Z</news:publication_date>
+      <news:title>शेयर बाजार में युवाओं का जलवा: क्या 30 साल से कम उम्र के निवेशक बदल रहे हैं दलाल स्ट्रीट की तस्वीर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-upi-sms-alert-rules-2027-0691/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:05:18.483Z</news:publication_date>
       <news:title>सियाचिन में इतिहास रचने वाले एयर मार्शल बी. चंद्र शेखर अब इस डिफेंस स्टार्टअप को देंगे धार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-capital-vehicle-loan-rural-demand-0308/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:00:23.777Z</news:publication_date>
-      <news:title>Tata Capital के सामने दोहरी चुनौती: ग्रामीण इलाकों में राहत, पर व्हीकल लोन की चिंता क्यों?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/why-flexi-cap-funds-are-needed-market-volatility-0533/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:00:14.911Z</news:publication_date>
-      <news:title>बाजार की बदलती चाल में क्यों जरूरी है फ्लेक्सिबल निवेश? जानिए ICICI प्रूडेंशियल का नजरिया</news:title>
     </news:news>
   </url>
 </urlset>
