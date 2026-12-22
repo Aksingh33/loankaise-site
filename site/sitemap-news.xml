@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gst-evasion-cases-corporate-companies-india-1375/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:50:25.253Z</news:publication_date>
+      <news:title>GST चोरी के मामले 5 साल के उच्चतम स्तर पर: इंफोसिस और ड्रीम11 समेत 10 कंपनियां लिस्ट में</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/states-fiscal-dependence-on-centre-report-1656/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:50:16.524Z</news:publication_date>
+      <news:title>क्या आपका राज्य भी है कर्ज में? 11 राज्यों की सैलरी-पेंशन के लिए केंद्र पर निर्भरता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rvnl-dividend-announcement-board-meeting-7803/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T16:35:23.233Z</news:publication_date>
       <news:title>Nasdaq-100 में एंट्री के बाद Anthropic के शेयरों में भारी गिरावट, निवेशकों को लगा झटका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/invest-in-bonds-angel-one-upstox-2621/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:45:26.317Z</news:publication_date>
-      <news:title>अब सिर्फ 1000 रुपये में करें बॉन्ड्स में निवेश: Angel One और Upstox का नया प्लान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/emergency-fund-tips-for-renters-india-3468/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:45:18.850Z</news:publication_date>
-      <news:title>किराये के घर में रहते हैं? तो 3-6 महीने की सेविंग आपके लिए काफी नहीं, जानें क्यों</news:title>
     </news:news>
   </url>
 </urlset>
