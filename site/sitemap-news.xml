@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/itat-ruling-lottery-agent-tax-dispute-8089/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:20:22.029Z</news:publication_date>
+      <news:title>ITAT का बड़ा फैसला: लॉटरी एजेंटों पर जबरन नहीं थोपा जा सकता 44ADA, जानें पूरा मामला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/raymond-vs-azad-mtar-defence-stock-analysis-8403/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:20:13.082Z</news:publication_date>
+      <news:title>डिफेंस शेयरों में मची है हलचल: क्या Raymond है Azad और MTAR से बेहतर दांव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/acko-ipo-details-zerodha-merchant-banking-9915/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:05:32.621Z</news:publication_date>
       <news:title>Government Securities में शॉर्ट सेल पर RBI का कड़ा नियम, इन संस्थानों को लेनी होगी अनुमति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-100-0028/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:01:03.642Z</news:publication_date>
-      <news:title>नैस्डैक-100 में एंट्री लेते ही एंथ्रोपिक का शेयर 10% टूटा, निवेशकों की बढ़ी धड़कनें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/aditya-birla-nps-swasthya-health-insurance-benefits-1624/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:00:25.453Z</news:publication_date>
-      <news:title>NPS Swasthya: अब रिटायरमेंट सेविंग्स के साथ मिलेगा 30 लाख का हेल्थ इंश्योरेंस, जानें पूरी स्कीम</news:title>
     </news:news>
   </url>
 </urlset>
