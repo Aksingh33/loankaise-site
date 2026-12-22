@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fd-interest-rate-calculator-returns-tax-rules-3944/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:30:37.737Z</news:publication_date>
+      <news:title>10 लाख की FD पर कितना ब्याज मिलेगा? 5 साल में कमाई का पूरा गणित समझें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/retirement-planning-sip-vs-step-up-sip-2254/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:30:28.840Z</news:publication_date>
+      <news:title>1 करोड़ का रिटायरमेंट कॉर्पस: बड़ी SIP या छोटी शुरुआत? क्या है पैसा बनाने का सही फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-bank-net-banking-outage-status-2696/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:10:14.797Z</news:publication_date>
       <news:title>सिर्फ 63 रुपये के लिए 10 साल लड़े रिटायर्ड कर्मचारी, कोर्ट ने SBI Life और BEL को दिया बड़ा झटका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-correction-portfolio-management-strategy-2992/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:05:25.681Z</news:publication_date>
-      <news:title>बाजार की गिरावट में घबराएं नहीं: अपने पोर्टफोलियो को सुरक्षित बनाने का सही तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/air-marshal-b-chandra-sekhar-apollyon-dynamics-3905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:05:18.483Z</news:publication_date>
-      <news:title>सियाचिन में इतिहास रचने वाले एयर मार्शल बी. चंद्र शेखर अब इस डिफेंस स्टार्टअप को देंगे धार</news:title>
     </news:news>
   </url>
 </urlset>
