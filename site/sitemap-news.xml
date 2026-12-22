@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/laurus-labs-share-price-target-jefferies-buy-0877/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:43:11.027Z</news:publication_date>
+      <news:title>Laurus Labs: जेफरीज ने शेयर को दिया &apos;बाय&apos; रेटिंग, क्या 3350 रुपये तक जाएगा भाव?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/agra-pensioner-whatsapp-scam-18-crore-0908/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:38:06.195Z</news:publication_date>
+      <news:title>आगरा के रिटायर्ड बुजुर्ग को लगा 18.6 करोड़ का चूना: WhatsApp कॉल से कैसे खाली हुए बैंक खाते?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-monitoring-nbfc-gold-loan-margin-calls-0392/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:30:16.147Z</news:publication_date>
       <news:title>भारतीय बॉन्ड मार्केट में बड़ा बदलाव: RBI के नए नियमों से NRI और विदेशी निवेशकों के लिए खुले रास्ते</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rural-india-financial-habits-digital-growth-7461/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:20:31.011Z</news:publication_date>
-      <news:title>बदल गई भारत के गांवों की तस्वीर: कर्ज से लेकर बचत तक में आया डिजिटल क्रांति का नया दौर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nate-allman-ondo-finance-legal-battle-8964/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:20:23.529Z</news:publication_date>
-      <news:title>क्रिप्टो दिग्गज नेट ऑलमैन का निधन: ओन्डो फाइनेंस की विरासत पर क्यों छिड़ी कानूनी जंग?</news:title>
     </news:news>
   </url>
 </urlset>
