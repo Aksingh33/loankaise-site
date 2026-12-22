@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/acko-ipo-details-zerodha-merchant-banking-9915/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:15:23.740Z</news:publication_date>
+      <news:title>Acko IPO: इंश्योरेंस टेक कंपनी का बड़ा कदम, Zerodha के साथ मिलकर बाजार में दस्तक</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sudarshan-chemical-share-buyback-news-9280/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:15:15.283Z</news:publication_date>
+      <news:title>Sudarshan Chemical में बड़ी हलचल: बायबैक के ऐलान से निवेशकों में उत्साह, क्या है पूरी रणनीति?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/how-to-build-diversified-portfolio-with-etfs-3456/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:00:25.453Z</news:publication_date>
       <news:title>NPS Swasthya: अब रिटायरमेंट सेविंग्स के साथ मिलेगा 30 लाख का हेल्थ इंश्योरेंस, जानें पूरी स्कीम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fsdc-meeting-kyc-simplification-rbi-update-8362/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:55:31.575Z</news:publication_date>
-      <news:title>FSDC बैठक: अब KYC प्रक्रिया होगी और भी आसान, RBI ने वित्तीय स्थिरता पर बुलाई अहम मीटिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/banking-corporate-governance-reforms-bill-explained-9359/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:55:23.039Z</news:publication_date>
-      <news:title>बैंकिंग गवर्नेंस रिफॉर्म्स बिल क्या है? क्यों बैंक यूनियनों और विपक्ष को है एतराज</news:title>
     </news:news>
   </url>
 </urlset>
