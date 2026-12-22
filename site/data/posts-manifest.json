@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797927634465-3dxj",
+    "slug": "rbi-new-upi-sms-alert-rules-2027-0691",
+    "url": "/news/rbi-new-upi-sms-alert-rules-2027-0691/",
+    "title": "UPI और डिजिटल पेमेंट पर RBI का बड़ा फैसला: 500 रुपये से कम के ट्रांजैक्शन पर SMS अलर्ट बंद?",
+    "subtitle": "नए साल से बदल रहे हैं डिजिटल ट्रांजैक्शन अलर्ट के नियम, जानिए क्या आपको अब हर पेमेंट पर मैसेज मिलेगा या नहीं।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-new-upi-sms-alert-rules-2027-0691.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-22T08:20:34.465Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797927625639-ocp0",
+    "slug": "nps-new-rules-withdrawal-changes-2026-1859",
+    "url": "/news/nps-new-rules-withdrawal-changes-2026-1859/",
+    "title": "NPS में बड़े बदलाव: 80% लम्पसम निकासी और नए नियमों से बदलेगा आपका रिटायरमेंट",
+    "subtitle": "PFRDA के नए सुधारों से NPS सब्सक्राइबर्स को मिली बड़ी राहत, अब निकासी और निवेश के नियम पहले से ज्यादा आसान और लचीले हो गए हैं।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/nps-new-rules-withdrawal-changes-2026-1859.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-22T08:20:25.639Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797927497331-3gte",
     "slug": "stock-market-crash-december-fii-selling-3729",
     "url": "/news/stock-market-crash-december-fii-selling-3729/",
@@ -26976,42 +27012,6 @@
     "featuredImage": "/uploads/news/monomark-engineering-ipo-allotment-status-check-8909.webp",
     "authorName": "अमित मिश्रा",
     "publishedAt": "2026-12-07T18:12:45.712Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796666657637-7gs0",
-    "slug": "home-loan-balance-transfer-save-money-3282",
-    "url": "/news/home-loan-balance-transfer-save-money-3282/",
-    "title": "होम लोन की ईएमआई से परेशान? ऐसे बचाएं लाखों रुपये, अपनाएं ये अचूक तरीके",
-    "subtitle": "महंगे होम लोन के बोझ से बचना है, तो बैंक बदलने और ब्याज दर पर मोलभाव करने के ये स्मार्ट तरीके अपनाएं।",
-    "category": "loans-emi",
-    "categoryLabel": "लोन & EMI",
-    "featuredImage": "/uploads/news/home-loan-balance-transfer-save-money-3282.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-07T18:04:17.637Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796666564735-rtxa",
-    "slug": "bitcoin-worst-over-binance-richard-teng-8102",
-    "url": "/news/bitcoin-worst-over-binance-richard-teng-8102/",
-    "title": "क्रिप्टो निवेशकों के लिए राहत! क्या बिटकॉइन में सबसे बुरा दौर गुजर चुका है?",
-    "subtitle": "बिनेंस के को-सीईओ रिचर्ड टेंग ने क्वांटम कंप्यूटिंग के डर को खारिज करते हुए कहा कि बाजार में बिकवाली का दौर खत्म होने की कगार पर है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/bitcoin-worst-over-binance-richard-teng-8102.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T18:02:44.733Z",
     "indexedInGoogle": true,
     "sourcesCount": 1,
     "sourceNames": [

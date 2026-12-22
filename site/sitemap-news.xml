@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-new-upi-sms-alert-rules-2027-0691/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:20:34.465Z</news:publication_date>
+      <news:title>UPI और डिजिटल पेमेंट पर RBI का बड़ा फैसला: 500 रुपये से कम के ट्रांजैक्शन पर SMS अलर्ट बंद?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nps-new-rules-withdrawal-changes-2026-1859/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:20:25.639Z</news:publication_date>
+      <news:title>NPS में बड़े बदलाव: 80% लम्पसम निकासी और नए नियमों से बदलेगा आपका रिटायरमेंट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-december-fii-selling-3729/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:00:14.911Z</news:publication_date>
       <news:title>बाजार की बदलती चाल में क्यों जरूरी है फ्लेक्सिबल निवेश? जानिए ICICI प्रूडेंशियल का नजरिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/narayana-hrudayalaya-share-price-fall-viren-shetty-resignation-0046/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:55:23.471Z</news:publication_date>
-      <news:title>Narayana Hrudayalaya के शेयरों में 13% की बड़ी गिरावट: क्या वीरेंद्र शेट्टी का इस्तीफा है वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/post-office-td-vs-bank-fd-returns-comparison-8627/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:55:13.616Z</news:publication_date>
-      <news:title>5 लाख के निवेश पर पोस्ट ऑफिस TD बनाम बैंक FD: कहां मिल रहा है आपको ज्यादा रिटर्न?</news:title>
     </news:news>
   </url>
 </urlset>
