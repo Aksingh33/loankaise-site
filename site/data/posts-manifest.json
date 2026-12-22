@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1797930326410-vbst",
+    "slug": "bank-of-maharashtra-cyber-fraud-analysis-2768",
+    "url": "/news/bank-of-maharashtra-cyber-fraud-analysis-2768/",
+    "title": "बैंक ऑफ महाराष्ट्र में 92 करोड़ का साइबर फ्रॉड: कैसे OTP बाईपास कर उड़ाए पैसे?",
+    "subtitle": "देश के बड़े सरकारी बैंक में हुई इस सेंधमारी ने बैंकिंग सुरक्षा पर खड़े किए सवाल, जानिए क्या है पूरा मामला।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/bank-of-maharashtra-cyber-fraud-analysis-2768.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-22T09:05:26.410Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1797930315527-xgi1",
+    "slug": "us-fed-rate-hike-gold-price-impact-9912",
+    "url": "/news/us-fed-rate-hike-gold-price-impact-9912/",
+    "title": "US Fed की ब्याज दरों का सोने पर असर: क्या आपका गोल्ड निवेश खतरे में है?",
+    "subtitle": "अमेरिकी फेडरल रिजर्व के रेट हाइक साइकिल का गोल्ड की कीमतों पर क्या असर पड़ता है और निवेशकों को अब क्या सावधानी बरतनी चाहिए, जानिए पूरी सच्चाई।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-fed-rate-hike-gold-price-impact-9912.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-22T09:05:15.527Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1797930028876-2emw",
     "slug": "budget-2027-bond-market-tax-reforms-5054",
     "url": "/news/budget-2027-bond-market-tax-reforms-5054/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796669551158-y3mg",
-    "slug": "mcx-gold-silver-price-drop-federal-reserve-6269",
-    "url": "/news/mcx-gold-silver-price-drop-federal-reserve-6269/",
-    "title": "MCX पर सोने-चांदी में बड़ी गिरावट, फेड रिजर्व बैठक से पहले औंधे मुंह गिरे दाम",
-    "subtitle": "मल्टी कमोडिटी एक्सचेंज पर सोना और चांदी दोनों की कीमतों में सुस्ती देखी जा रही है, जिसका असर भारतीय सर्राफा बाजार पर भी पड़ रहा है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/mcx-gold-silver-price-drop-federal-reserve-6269.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T18:52:31.158Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796669447365-h09n",
-    "slug": "aditya-birla-sun-life-overnight-etf-nfo-0885",
-    "url": "/news/aditya-birla-sun-life-overnight-etf-nfo-0885/",
-    "title": "Aditya Birla Sun Life ने लॉन्च किया ओवरनाइट ETF, जानें NFO और फायदे",
-    "subtitle": "आदित्य बिड़ला सन लाइफ एएमसी का नया ओवरनाइट ईटीएफ निवेशकों को सरप्लस कैश मैनेज करने का कम जोखिम वाला विकल्प देगा।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/aditya-birla-sun-life-overnight-etf-nfo-0885.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-07T18:50:47.364Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
