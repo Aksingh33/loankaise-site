@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rvnl-dividend-announcement-board-meeting-7803/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:45:21.795Z</news:publication_date>
+      <news:title>RVNL Dividend News: रेल विकास निगम के निवेशकों के लिए बड़ी खबर, 24 दिसंबर को होगा डिविडेंड का ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/hcl-tech-q3-results-dividend-announcement-2027-8500/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:45:14.276Z</news:publication_date>
+      <news:title>HCL Tech Q3 Results 2027: निवेशकों के लिए डिविडेंड और नतीजों की तारीख तय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-forecast-2027-outlook-6591/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:45:18.850Z</news:publication_date>
       <news:title>किराये के घर में रहते हैं? तो 3-6 महीने की सेविंग आपके लिए काफी नहीं, जानें क्यों</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-50-market-correction-outlook-0775/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:40:16.063Z</news:publication_date>
-      <news:title>Nifty 50 में बड़ी गिरावट के बाद क्या 25,000 के स्तर तक फिसलेगा बाजार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-deposit-trends-loan-emi-impact-8988/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:35:15.205Z</news:publication_date>
-      <news:title>बैंक डिपॉजिट क्यों घट रहे हैं? क्या आपके होम लोन की EMI और बढ़ेगी?</news:title>
     </news:news>
   </url>
 </urlset>
