@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/growth-vs-value-investing-strategy-india-8872/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:05:23.215Z</news:publication_date>
+      <news:title>ग्रोथ बनाम वैल्यू इन्वेस्टिंग: शेयर बाजार में पैसा बनाने का कौन सा तरीका है बेस्ट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/voltas-nifty500-stocks-rsi-momentum-trading-9361/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:05:14.309Z</news:publication_date>
+      <news:title>शेयर बाजार में Voltas समेत इन 5 स्टॉक्स का जलवा, RSI इंडिकेटर ने दिए तेजी के बड़े संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-treasury-yield-fed-rate-hike-impact-2444/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:40:46.099Z</news:publication_date>
       <news:title>CM Kamal Yojana: महिलाओं को ₹10,000 की पहली किस्त कब मिलेगी? स्टेटस चेक करने का पूरा तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/six-ipos-opening-this-week-details-8234/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:36:21.392Z</news:publication_date>
-      <news:title>IPO की बहार: इस हफ्ते शेयर बाजार से 4,000 करोड़ जुटाने आ रहीं 6 नई कंपनियां</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/icici-prudential-flexi-cap-fund-strategy-2026-9026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:36:12.689Z</news:publication_date>
-      <news:title>2026 में निवेश का सही फॉर्मूला: ICICI प्रूडेंशियल फ्लेक्सी कैप फंड की रणनीति</news:title>
     </news:news>
   </url>
 </urlset>
