@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/asia-ai-stock-boom-wall-street-revenue-9691/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:23.573Z</news:publication_date>
+      <news:title>AI का जलवा: एशियाई शेयर बाज़ार बने वॉल स्ट्रीट के लिए कमाई का नया अड्डा, जानिए वजह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-bans-unregistered-trading-advisory-firms-9666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:14.733Z</news:publication_date>
+      <news:title>SEBI का बड़ा एक्शन: 12 कंपनियों और लोगों पर लगा बैन, निवेशकों के 47 करोड़ रुपये फ्रीज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sheikh-hasina-awami-league-return-plan-3099/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:15:14.243Z</news:publication_date>
       <news:title>Cohance Lifesciences के शेयरों में 20% की तूफानी तेजी: क्या यह रैली अभी और लंबी चलेगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-forecast-2027-market-outlook-9144/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:10:44.184Z</news:publication_date>
-      <news:title>Gold Price Forecast 2027: क्या सोना फिर से छुएगा नया शिखर? जानें ग्लोबल बैंकों का अनुमान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vedanta-group-share-buyback-investment-strategy-9000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:10:35.153Z</news:publication_date>
-      <news:title>Vedanta Group में ₹3,400 करोड़ के बायबैक का धमाका: क्या अब निवेश का सही समय है?</news:title>
     </news:news>
   </url>
 </urlset>
