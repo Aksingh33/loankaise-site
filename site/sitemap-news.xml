@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/chinese-electric-comb-hair-regrowth-technology-0200/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:10:23.985Z</news:publication_date>
+      <news:title>गंजापन अब बीते कल की बात? चीनी वैज्ञानिकों के &apos;इलेक्ट्रिक कॉम्ब&apos; ने मचाई हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-new-rules-clearing-corporations-investment-9604/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:10:14.383Z</news:publication_date>
+      <news:title>SEBI का बड़ा फैसला: क्लियरिंग कॉरपोरेशन अब कर सकेंगे इन सरकारी बॉन्ड्स में निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-performing-mutual-funds-20-year-sip-4467/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T04:10:15.972Z</news:publication_date>
       <news:title>EPFO का बड़ा तोहफा: अब UPI के जरिए निकाल सकेंगे PF का पैसा, जानें नए नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/growth-vs-value-investing-strategy-india-8872/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:05:23.215Z</news:publication_date>
-      <news:title>ग्रोथ बनाम वैल्यू इन्वेस्टिंग: शेयर बाजार में पैसा बनाने का कौन सा तरीका है बेस्ट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/voltas-nifty500-stocks-rsi-momentum-trading-9361/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:05:14.309Z</news:publication_date>
-      <news:title>शेयर बाजार में Voltas समेत इन 5 स्टॉक्स का जलवा, RSI इंडिकेटर ने दिए तेजी के बड़े संकेत</news:title>
     </news:news>
   </url>
 </urlset>
