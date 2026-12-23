@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/psl-player-salary-debate-haris-rauf-4629/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:25:39.766Z</news:publication_date>
+      <news:title>PSL ऑक्शन से पहले खिलाड़ियों की सैलरी पर घमासान: हारिस रऊफ ने उठाए सवाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-rural-consumption-impact-2027-2337/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:25:28.987Z</news:publication_date>
+      <news:title>सोने की गिरती कीमतों से ग्रामीण भारत की जेब पर असर, क्या गोल्ड लोन का दौर थमने वाला है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-24-8903/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:25:31.509Z</news:publication_date>
       <news:title>मुंद्रा पोर्ट पर GST रिफंड का बड़ा खेल: 11 कंटेनरों में मिली सिर्फ हवा, DRI की जांच शुरू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-merchant-discount-rate-mdr-deferred-6802/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:21:20.018Z</news:publication_date>
-      <news:title>UPI पर मर्चेंट चार्जेज की तलवार टली: आम ग्राहकों और दुकानदारों को मिली बड़ी राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pnb-444-days-special-fd-interest-rates-4993/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:21:09.724Z</news:publication_date>
-      <news:title>पंजाब नेशनल बैंक की 444 दिन वाली स्पेशल FD पर बंपर ब्याज, जानिए किसे मिलेगा 7.45% तक रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
