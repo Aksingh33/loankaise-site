@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/tcs-q3-results-dividend-announcement-2027-0315/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:20:24.305Z</news:publication_date>
+      <news:title>TCS Q3 Results: टाटा कंसल्टेंसी का बड़ा ऐलान, निवेशकों को फिर मिलेगा डिविडेंड का तोहफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-jewellery-price-calculation-december-2026-0108/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:20:16.582Z</news:publication_date>
+      <news:title>सोना खरीदने का है प्लान? 10 ग्राम ज्वेलरी की फाइनल कीमत जानकर चौंक जाएंगे आप</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-inflation-data-fed-rate-hike-outlook-3592/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:35:14.244Z</news:publication_date>
       <news:title>Motisons Jewellers के शेयरों में कोहराम: 6 दिनों में 46% की भारी गिरावट, क्या निवेशक फंस गए हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bosch-share-split-bonus-adjustment-explained-8712/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:30:22.617Z</news:publication_date>
-      <news:title>Bosch Share Price: क्या 95% टूट गया बॉश का शेयर? जानिए स्प्लिट और बोनस का सच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/office-leasing-market-reits-impact-interest-rates-9314/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:30:14.630Z</news:publication_date>
-      <news:title>ऑफिस लीजिंग मार्केट में मजबूती, क्या बढ़ती ब्याज दरें REITs निवेशकों के लिए खतरा हैं?</news:title>
     </news:news>
   </url>
 </urlset>
