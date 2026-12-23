@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-crash-us-inflation-data-impact-8222/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:35:21.995Z</news:publication_date>
+      <news:title>सोने में 16% की बड़ी गिरावट: क्या अमेरिकी महंगाई के आंकड़े बदलेंगे गोल्ड की किस्मत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/motisons-jewellers-share-price-crash-analysis-8679/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:35:14.244Z</news:publication_date>
+      <news:title>Motisons Jewellers के शेयरों में कोहराम: 6 दिनों में 46% की भारी गिरावट, क्या निवेशक फंस गए हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bosch-share-split-bonus-adjustment-explained-8712/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T09:10:18.007Z</news:publication_date>
       <news:title>बेंगलुरु में रहना हुआ महंगा: क्या अब बाहर घूमने के लिए भी बनानी होगी बजट प्लानिंग?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-maharashtra-cyber-fraud-analysis-2768/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:05:26.410Z</news:publication_date>
-      <news:title>बैंक ऑफ महाराष्ट्र में 92 करोड़ का साइबर फ्रॉड: कैसे OTP बाईपास कर उड़ाए पैसे?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hike-gold-price-impact-9912/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:05:15.527Z</news:publication_date>
-      <news:title>US Fed की ब्याज दरों का सोने पर असर: क्या आपका गोल्ड निवेश खतरे में है?</news:title>
     </news:news>
   </url>
 </urlset>
