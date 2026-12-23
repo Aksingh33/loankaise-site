@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/svatantra-microfin-ipo-listing-ananya-birla-9800/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:36:43.293Z</news:publication_date>
+      <news:title>Svatantra Microfin की शेयर बाजार में शानदार एंट्री: अनन्या बिड़ला ने याद किए संघर्ष के दिन</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/upi-mdr-charges-deferred-merchants-relief-3409/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:36:28.131Z</news:publication_date>
+      <news:title>UPI ट्रांजैक्शन पर MDR चार्ज का फैसला टला: व्यापारियों और ग्राहकों को मिली बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-rally-bosch-52-week-high-6721/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:50:14.544Z</news:publication_date>
       <news:title>इस स्मॉल फाइनेंस बैंक में निवेश का मौका: जेफरीज ने दिया 33% रिटर्न का भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-rules-gold-silver-etf-storage-8252/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:45:21.990Z</news:publication_date>
-      <news:title>Gold-Silver ETF निवेशकों के लिए SEBI का बड़ा फैसला, सुरक्षित होगा आपका निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cm-kamal-yojana-payment-status-check-8478/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:45:14.324Z</news:publication_date>
-      <news:title>CM Kamal Yojana: ₹10,000 की पहली किश्त मिली या नहीं? ऐसे चेक करें अपना स्टेटस</news:title>
     </news:news>
   </url>
 </urlset>
