@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/railway-stocks-budget-2027-outlook-1949/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:10:25.465Z</news:publication_date>
+      <news:title>Budget 2027: क्या रेलवे स्टॉक्स में फिर आएगा बूम या &apos;सेल-द-न्यूज&apos; का डर? जानें एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epfo-upi-withdrawal-rules-2027-update-0585/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:10:15.972Z</news:publication_date>
+      <news:title>EPFO का बड़ा तोहफा: अब UPI के जरिए निकाल सकेंगे PF का पैसा, जानें नए नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/growth-vs-value-investing-strategy-india-8872/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T04:38:06.195Z</news:publication_date>
       <news:title>आगरा के रिटायर्ड बुजुर्ग को लगा 18.6 करोड़ का चूना: WhatsApp कॉल से कैसे खाली हुए बैंक खाते?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-monitoring-nbfc-gold-loan-margin-calls-0392/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:41:14.019Z</news:publication_date>
-      <news:title>गोल्ड लोन लेने वालों की बढ़ी टेंशन: RBI की निगरानी में NBFCs, मार्जिन कॉल की आई बाढ़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/up-cm-kamal-yojana-first-instalment-status-2152/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:40:46.099Z</news:publication_date>
-      <news:title>CM Kamal Yojana: महिलाओं को ₹10,000 की पहली किस्त कब मिलेगी? स्टेटस चेक करने का पूरा तरीका</news:title>
     </news:news>
   </url>
 </urlset>
