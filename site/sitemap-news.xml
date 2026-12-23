@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/svatantra-microfin-sillverton-industries-ipo-listing-8572/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:15:22.523Z</news:publication_date>
+      <news:title>IPO Listing: स्वतंत्र माइक्रोफिन और सिल्वरटन इंडस्ट्रीज की सुस्त शुरुआत, निवेशकों को झटका</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cohance-lifesciences-share-price-rally-analysis-8784/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:15:14.243Z</news:publication_date>
+      <news:title>Cohance Lifesciences के शेयरों में 20% की तूफानी तेजी: क्या यह रैली अभी और लंबी चलेगी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-forecast-2027-market-outlook-9144/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:50:16.524Z</news:publication_date>
       <news:title>क्या आपका राज्य भी है कर्ज में? 11 राज्यों की सैलरी-पेंशन के लिए केंद्र पर निर्भरता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rvnl-dividend-announcement-board-meeting-7803/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:45:21.795Z</news:publication_date>
-      <news:title>RVNL Dividend News: रेल विकास निगम के निवेशकों के लिए बड़ी खबर, 24 दिसंबर को होगा डिविडेंड का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hcl-tech-q3-results-dividend-announcement-2027-8500/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:45:14.276Z</news:publication_date>
-      <news:title>HCL Tech Q3 Results 2027: निवेशकों के लिए डिविडेंड और नतीजों की तारीख तय</news:title>
     </news:news>
   </url>
 </urlset>
