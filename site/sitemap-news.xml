@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/epfo-new-rules-2027-wage-ceiling-withdrawal-6902/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:30:30.566Z</news:publication_date>
+      <news:title>EPFO के 9 बड़े बदलाव: 2027 में PF निकासी और सैलरी लिमिट के नियम बदलेंगे, जानें सब कुछ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cupid-share-price-promoter-stake-buy-7334/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:30:21.851Z</news:publication_date>
+      <news:title>Cupid Share Price: प्रमोटर ने फिर बढ़ाया भरोसा, क्या आपके पोर्टफोलियो में है ये मल्टीबैगर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/it-sector-q3-results-midcap-preference-2719/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T10:21:11.121Z</news:publication_date>
       <news:title>पैसिव इनकम के लिए बेस्ट: कोका-कोला या रियल्टी इनकम, 2027 में कहां लगाएं पैसा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/titan-stock-performance-vs-gold-2026-1823/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:30:25.380Z</news:publication_date>
-      <news:title>Titan Share Price: टाटा के इस स्टॉक ने गोल्ड को दी मात, निवेशकों की हुई चांदी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/update-epf-account-details-online-guide-1600/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:30:18.041Z</news:publication_date>
-      <news:title>EPF खाते में नाम या जन्मतिथि गलत है? बिना EPFO दफ्तर जाए ऐसे करें सुधार</news:title>
     </news:news>
   </url>
 </urlset>
