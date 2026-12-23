@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-weakens-against-dollar-0560/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:10:24.334Z</news:publication_date>
+      <news:title>रुपये में बड़ी गिरावट: डॉलर के मुकाबले 92.84 के स्तर पर फिसली भारतीय मुद्रा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epf-withdrawal-rules-changes-2026-0970/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:10:16.716Z</news:publication_date>
+      <news:title>EPF Withdrawal Rules 2026: अब पीएफ निकालना होगा और भी आसान, जानें क्या बदले नियम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-50-outlook-2027-market-prediction-0710/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:10:14.383Z</news:publication_date>
       <news:title>SEBI का बड़ा फैसला: क्लियरिंग कॉरपोरेशन अब कर सकेंगे इन सरकारी बॉन्ड्स में निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-performing-mutual-funds-20-year-sip-4467/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:06:18.253Z</news:publication_date>
-      <news:title>20 साल की SIP का कमाल: फार्मा फंड्स ने दी बंपर कमाई, क्या आप भी हैं रेस में?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gen-z-spending-saving-habits-super-money-report-8275/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:06:03.789Z</news:publication_date>
-      <news:title>Gen Z के खर्च करने का तरीका बदला: सुपर मनी रिपोर्ट के चौंकाने वाले खुलासे</news:title>
     </news:news>
   </url>
 </urlset>
