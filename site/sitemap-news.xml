@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-treasury-yield-fed-rate-hike-impact-2444/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:00:36.333Z</news:publication_date>
+      <news:title>US 10-Year Treasury Yield 5% के पार: क्या फेड रिजर्व के फैसले से बदलेंगे भारतीय बाजार के समीकरण?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/lt-share-price-target-analysis-1348/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:00:28.063Z</news:publication_date>
+      <news:title>L&amp;T शेयर में बड़ा उछाल: क्या 15% रिटर्न के लिए यह सही मौका है? जानें एक्सपर्ट की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-new-tenure-rules-nse-bse-3321/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:36:12.689Z</news:publication_date>
       <news:title>2026 में निवेश का सही फॉर्मूला: ICICI प्रूडेंशियल फ्लेक्सी कैप फंड की रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-stock-market-megacap-rally-1613/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:31:05.210Z</news:publication_date>
-      <news:title>अमेरिकी शेयर बाज़ार में तेजी: मेगाकैप शेयरों के दम पर वॉल स्ट्रीट में शानदार वापसी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-bank-crash-psu-banks-selloff-3747/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:30:17.500Z</news:publication_date>
-      <news:title>Nifty Bank में 1000 अंकों की बड़ी गिरावट, PSU बैंकों के शेयर क्यों टूटे?</news:title>
     </news:news>
   </url>
 </urlset>
