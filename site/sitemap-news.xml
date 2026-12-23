@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/public-sector-banks-infra-bonds-fundraising-3612/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:45:49.109Z</news:publication_date>
+      <news:title>सरकारी बैंकों का मेगा प्लान: इंफ्रास्ट्रक्चर बॉन्ड के जरिए जुटाएंगे लंबी अवधि का फंड</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/2026-investment-performance-sensex-gold-fd-returns-2528/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:45:36.312Z</news:publication_date>
+      <news:title>साल 2026 में निवेश का लेखा-जोखा: शेयर बाजार, सोना और चांदी रहे फिसड्डी, FD ने बचाई साख</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/himachal-pradesh-pension-arrears-payment-january-2027-0794/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:35:14.051Z</news:publication_date>
       <news:title>Kross के शेयरों में 19% का तूफानी उछाल: IPO के बाद सबसे बड़ी रैली के पीछे की वजह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fd-interest-rate-calculator-returns-tax-rules-3944/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:30:37.737Z</news:publication_date>
-      <news:title>10 लाख की FD पर कितना ब्याज मिलेगा? 5 साल में कमाई का पूरा गणित समझें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/retirement-planning-sip-vs-step-up-sip-2254/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:30:28.840Z</news:publication_date>
-      <news:title>1 करोड़ का रिटायरमेंट कॉर्पस: बड़ी SIP या छोटी शुरुआत? क्या है पैसा बनाने का सही फॉर्मूला</news:title>
     </news:news>
   </url>
 </urlset>
