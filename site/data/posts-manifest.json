@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798001720709-4kee",
+    "slug": "rbi-strict-norms-bank-audit-compliance-7073",
+    "url": "/news/rbi-strict-norms-bank-audit-compliance-7073/",
+    "title": "RBI का बैंकों को सख्त निर्देश: ऑडिट और रिस्क मैनेजमेंट अब बोर्ड की सीधी जिम्मेदारी",
+    "subtitle": "भारतीय रिजर्व बैंक ने बैंकों के बोर्ड के लिए अनुपालन और ऑडिट से जुड़ी शक्तियों के प्रत्यायोजन पर लगाई रोक।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-strict-norms-bank-audit-compliance-7073.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-23T04:55:20.709Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798001713545-emvi",
+    "slug": "microfinance-stocks-q2-profit-market-fall-8593",
+    "url": "/news/microfinance-stocks-q2-profit-market-fall-8593/",
+    "title": "माइक्रोफाइनेंस शेयरों में मुनाफे की आंधी, फिर भी क्यों गिर रहे हैं दाम?",
+    "subtitle": "Q2 नतीजों में शानदार प्रदर्शन के बावजूद माइक्रोफाइनेंस कंपनियों के शेयरों में निवेशकों की घबराहट के पीछे का सच जानें।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/microfinance-stocks-q2-profit-market-fall-8593.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T04:55:13.545Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798001149131-fyvk",
     "slug": "public-sector-banks-infra-bonds-fundraising-3612",
     "url": "/news/public-sector-banks-infra-bonds-fundraising-3612/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796702914399-tukc",
-    "slug": "wall-street-nasdaq-nyse-23-hour-trading-6319",
-    "url": "/news/wall-street-nasdaq-nyse-23-hour-trading-6319/",
-    "title": "वॉल स्ट्रीट में सबसे बड़ा बदलाव: नैस्डैक और एनवाईएसई शुरू करने जा रहे हैं 23 घंटे की ट्रेडिंग",
-    "subtitle": "साल 1985 के बाद अमेरिकी शेयर बाजार में होने जा रहा है यह ऐतिहासिक बदलाव, टेस्ला और स्पेसएक्स शेयरों में तेजी।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/wall-street-nasdaq-nyse-23-hour-trading-6319.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T04:08:34.391Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796702824401-jn90",
-    "slug": "nvidia-secret-agreement-shareholder-lawsuit-2590",
-    "url": "/news/nvidia-secret-agreement-shareholder-lawsuit-2590/",
-    "title": "Nvidia Share Crash: 'सीक्रेट समझौते' और मुकदमे से धड़ाम हुआ एनवीडिया का शेयर",
-    "subtitle": "दिग्गज टेक कंपनी एनवीडिया पर लगे गंभीर आरोपों और निवेशकों की कानूनी कार्रवाई के बाद शेयरों में भारी गिरावट दर्ज की गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nvidia-secret-agreement-shareholder-lawsuit-2590.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T04:07:04.399Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
     ],
     "isLegacyGuide": false
   },
