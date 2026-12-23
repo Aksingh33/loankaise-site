@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/shukra-medtech-bonus-share-dividend-announcement-2762/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:26:36.308Z</news:publication_date>
+      <news:title>Shukra Medtech का बड़ा धमाका: 1:1 बोनस शेयर और डिविडेंड का ऐलान, निवेशकों की हुई मौज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gst-law-amendment-no-arrest-powers-2910/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:26:27.846Z</news:publication_date>
+      <news:title>GST कानून में बड़ा बदलाव: अब टैक्स अधिकारियों की गिरफ्तारी की ताकत होगी खत्म</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/tcs-q3-results-dividend-announcement-2027-0315/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:40:14.265Z</news:publication_date>
       <news:title>सोने की कीमतों में बड़ी गिरावट: क्या 2027 में फिर से ₹1.80 लाख तक पहुंच पाएगा गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-crash-us-inflation-data-impact-8222/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:35:21.995Z</news:publication_date>
-      <news:title>सोने में 16% की बड़ी गिरावट: क्या अमेरिकी महंगाई के आंकड़े बदलेंगे गोल्ड की किस्मत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/motisons-jewellers-share-price-crash-analysis-8679/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:35:14.244Z</news:publication_date>
-      <news:title>Motisons Jewellers के शेयरों में कोहराम: 6 दिनों में 46% की भारी गिरावट, क्या निवेशक फंस गए हैं?</news:title>
     </news:news>
   </url>
 </urlset>
