@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798046127233-5d4y",
+    "slug": "us-inflation-data-fed-rate-hike-outlook-3592",
+    "url": "/news/us-inflation-data-fed-rate-hike-outlook-3592/",
+    "title": "अमेरिकी महंगाई डेटा के बाद बाजार की चाल: क्या अब फेड रिजर्व ब्याज दरों पर लेगा सख्त फैसला?",
+    "subtitle": "महंगाई के ताजा आंकड़ों ने निवेशकों की चिंता बढ़ाई, जानिए बाजार के रुख और फेडरल रिजर्व की भविष्य की रणनीति का असर।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-inflation-data-fed-rate-hike-outlook-3592.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T17:15:27.233Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798046115731-jz7o",
+    "slug": "indian-bond-market-crude-oil-impact-9465",
+    "url": "/news/indian-bond-market-crude-oil-impact-9465/",
+    "title": "कच्चे तेल की कीमतों में गिरावट से भारतीय बॉन्ड बाजार में लौटी रौनक, निवेशकों को क्या संकेत?",
+    "subtitle": "क्रूड ऑयल के भाव घटने और सरकारी बॉन्ड में खरीदारी बढ़ने से निवेशकों के लिए नए मौके बन रहे हैं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/indian-bond-market-crude-oil-impact-9465.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T17:15:15.731Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Economic Times Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798045823051-it4y",
     "slug": "rbi-t-bill-auction-liquidity-crunch-impact-9116",
     "url": "/news/rbi-t-bill-auction-liquidity-crunch-impact-9116/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796724036065-ki5v",
-    "slug": "itat-ruling-itr-cash-seizure-tax-evasion-1637",
-    "url": "/news/itat-ruling-itr-cash-seizure-tax-evasion-1637/",
-    "title": "ITR में बड़ी आय दिखाने से नहीं बचेगा काला धन: ITAT का प्रॉपर्टी डीलर पर बड़ा फैसला",
-    "subtitle": "इनकम टैक्स रिटर्न में मोटी कमाई दिखाना ही काफी नहीं, कैश के स्रोत का ठोस सबूत देना अनिवार्य है।",
-    "category": "tax-saving",
-    "categoryLabel": "टैक्स & बचत",
-    "featuredImage": "/uploads/news/itat-ruling-itr-cash-seizure-tax-evasion-1637.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-08T10:00:36.065Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796724026465-1pbz",
-    "slug": "mutual-fund-aum-vs-returns-analysis-1720",
-    "url": "/news/mutual-fund-aum-vs-returns-analysis-1720/",
-    "title": "म्यूचुअल फंड में निवेश से पहले क्या बड़े AUM वाले फंड्स पर भरोसा करना सही है?",
-    "subtitle": "क्या सबसे बड़े एसेट साइज वाले फंड्स वाकई बेहतर रिटर्न देते हैं? आइए आंकड़ों के जरिए समझते हैं कि निवेश का सही पैमाना क्या होना चाहिए।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/mutual-fund-aum-vs-returns-analysis-1720.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T10:00:26.465Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

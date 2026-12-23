@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-inflation-data-fed-rate-hike-outlook-3592/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:15:27.233Z</news:publication_date>
+      <news:title>अमेरिकी महंगाई डेटा के बाद बाजार की चाल: क्या अब फेड रिजर्व ब्याज दरों पर लेगा सख्त फैसला?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-bond-market-crude-oil-impact-9465/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:15:15.731Z</news:publication_date>
+      <news:title>कच्चे तेल की कीमतों में गिरावट से भारतीय बॉन्ड बाजार में लौटी रौनक, निवेशकों को क्या संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-t-bill-auction-liquidity-crunch-impact-9116/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:30:14.630Z</news:publication_date>
       <news:title>ऑफिस लीजिंग मार्केट में मजबूती, क्या बढ़ती ब्याज दरें REITs निवेशकों के लिए खतरा हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-whatsapp-service-pf-balance-guide-7913/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:25:23.055Z</news:publication_date>
-      <news:title>EPFO WhatsApp Service: अब घर बैठे चेक करें PF बैलेंस, जानिए क्या-क्या सुविधाएं हैं उपलब्ध</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/capri-global-share-price-qip-update-8797/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:25:13.914Z</news:publication_date>
-      <news:title>Capri Global Share: QIP के बाद मल्टीबैगर स्टॉक में 9% की उछाल, क्या है निवेशकों के लिए मौका?</news:title>
     </news:news>
   </url>
 </urlset>
