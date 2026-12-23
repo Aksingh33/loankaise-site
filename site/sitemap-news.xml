@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sheikh-hasina-awami-league-return-plan-3099/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:55:36.994Z</news:publication_date>
+      <news:title>शेख हसीना की वापसी की चर्चा और अवामी लीग का &apos;दिसंबर प्लान&apos;: क्या है सच?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sebi-new-investment-norms-clearing-corporations-7689/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:55:22.773Z</news:publication_date>
+      <news:title>SEBI का बड़ा फैसला: अब क्लियरिंग कॉर्पोरेशन कर सकेंगे सरकारी बॉन्ड्स और गिल्ट फंड्स में निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-liquidity-crisis-2027-banking-outlook-1911/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T06:10:35.153Z</news:publication_date>
       <news:title>Vedanta Group में ₹3,400 करोड़ के बायबैक का धमाका: क्या अब निवेश का सही समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-strict-norms-bank-audit-compliance-7073/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:55:20.709Z</news:publication_date>
-      <news:title>RBI का बैंकों को सख्त निर्देश: ऑडिट और रिस्क मैनेजमेंट अब बोर्ड की सीधी जिम्मेदारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microfinance-stocks-q2-profit-market-fall-8593/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:55:13.545Z</news:publication_date>
-      <news:title>माइक्रोफाइनेंस शेयरों में मुनाफे की आंधी, फिर भी क्यों गिर रहे हैं दाम?</news:title>
     </news:news>
   </url>
 </urlset>
