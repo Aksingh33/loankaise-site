@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-nifty-sensex-fall-analysis-1351/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:20:25.903Z</news:publication_date>
+      <news:title>शेयर बाजार में गिरावट: निफ्टी 25,400 के नीचे फिसला, Tech Mahindra में बड़ी बिकवाली</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-impact-0790/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:20:16.906Z</news:publication_date>
+      <news:title>Anthropic के शेयरों में भारी गिरावट: क्या AI सेक्टर में निवेश का बुलबुला फूट रहा है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-outlook-2027-market-analysis-1971/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:10:30.183Z</news:publication_date>
       <news:title>शेयर बाज़ार में हाहाकार: निफ्टी 25,300 के नीचे फिसला, निवेशकों के डूबे लाखों करोड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/defense-small-cap-stock-price-surge-0478/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:08:24.545Z</news:publication_date>
-      <news:title>डिफेंस सेक्टर का यह स्मॉल-कैप शेयर हुआ रॉकेट, एक महीने में 38% की तूफानी तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-deposit-norms-nbfc-hfc-1676/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:08:07.012Z</news:publication_date>
-      <news:title>RBI के नए नियमों से बदलेगा NBFC और HFC का काम, डिपॉजिटर्स को मिलेगा बड़ा सुरक्षा कवच</news:title>
     </news:news>
   </url>
 </urlset>
