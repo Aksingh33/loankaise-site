@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798044053294-7lw3",
+    "slug": "sebi-bans-unregistered-investment-advisory-firms-8049",
+    "url": "/news/sebi-bans-unregistered-investment-advisory-firms-8049/",
+    "title": "SEBI का बड़ा एक्शन: फर्जी निवेश सलाह देने वाली 12 कंपनियों पर लगा 47 करोड़ का जुर्माना",
+    "subtitle": "शेयर बाजार में अनरजिस्टर्ड एडवाइजरी चलाने वाले गिरोह पर नकेल, निवेशकों से किए गए थे मुनाफे के झूठे वादे।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/sebi-bans-unregistered-investment-advisory-firms-8049.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T16:40:53.294Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798044042987-41hs",
+    "slug": "nse-market-data-integration-chatgpt-claude-1213",
+    "url": "/news/nse-market-data-integration-chatgpt-claude-1213/",
+    "title": "NSE का बड़ा कदम: अब ChatGPT और Claude से मिलेगा शेयर बाजार का सटीक डेटा",
+    "subtitle": "नेशनल स्टॉक एक्सचेंज ने अपने डेटा को AI मॉडल्स के साथ जोड़ा, अब बिना कोडिंग के चुटकियों में मिलेगा मार्केट एनालिसिस।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nse-market-data-integration-chatgpt-claude-1213.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T16:40:42.977Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798043725076-sxdx",
     "slug": "us-inflation-data-fed-interest-rates-impact-0746",
     "url": "/news/us-inflation-data-fed-interest-rates-impact-0746/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Business Standard Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796721936939-tn7q",
-    "slug": "sc-agrotech-fundraise-qip-stock-update-2333",
-    "url": "/news/sc-agrotech-fundraise-qip-stock-update-2333/",
-    "title": "SC Agrotech: 300 करोड़ जुटाने की तैयारी में यह मल्टीबैगर स्टॉक, लगातार 30 दिनों से लग रहा अपर सर्किट",
-    "subtitle": "बोनस और स्टॉक स्प्लिट के ऐलान के बाद अब कंपनी ने फंड जुटाने का बड़ा फैसला लिया है, निवेशकों की नजरें 14 दिसंबर की बोर्ड बैठक पर टिकी हैं।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sc-agrotech-fundraise-qip-stock-update-2333.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:25:36.939Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796721921103-3ff7",
-    "slug": "nomura-nifty-outlook-2027-investment-picks-5398",
-    "url": "/news/nomura-nifty-outlook-2027-investment-picks-5398/",
-    "title": "Nomura का बड़ा दावा: 2027 तक 28,000 के पार पहुंचेगा Nifty, इन 10 सेक्टर्स में दिखेगी कमाई",
-    "subtitle": "ग्लोबल ब्रोकरेज फर्म नोमुरा ने भारतीय बाजार के लिए लंबी अवधि का आउटलुक जारी किया है, जानें किन शेयरों पर दांव लगाना फायदेमंद हो सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nomura-nifty-outlook-2027-investment-picks-5398.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:25:21.103Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },

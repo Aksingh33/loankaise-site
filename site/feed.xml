@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:35:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:40:58 GMT</lastBuildDate>
+    <item>
+      <title>SEBI का बड़ा एक्शन: फर्जी निवेश सलाह देने वाली 12 कंपनियों पर लगा 47 करोड़ का जुर्माना</title>
+      <link>https://loankaise.in/news/sebi-bans-unregistered-investment-advisory-firms-8049/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/sebi-bans-unregistered-investment-advisory-firms-8049/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:40:53 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>शेयर बाजार में अनरजिस्टर्ड एडवाइजरी चलाने वाले गिरोह पर नकेल, निवेशकों से किए गए थे मुनाफे के झूठे वादे।</description>
+    </item>
+    <item>
+      <title>NSE का बड़ा कदम: अब ChatGPT और Claude से मिलेगा शेयर बाजार का सटीक डेटा</title>
+      <link>https://loankaise.in/news/nse-market-data-integration-chatgpt-claude-1213/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/nse-market-data-integration-chatgpt-claude-1213/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:40:42 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>नेशनल स्टॉक एक्सचेंज ने अपने डेटा को AI मॉडल्स के साथ जोड़ा, अब बिना कोडिंग के चुटकियों में मिलेगा मार्केट एनालिसिस।</description>
+    </item>
     <item>
       <title>अमेरिकी महंगाई डेटा का बाजार पर असर: क्या Fed फिर बढ़ाएगा ब्याज दरें?</title>
       <link>https://loankaise.in/news/us-inflation-data-fed-interest-rates-impact-0746/</link>
@@ -231,22 +247,6 @@
       <pubDate>Wed, 23 Dec 2026 06:45:14 GMT</pubDate>
       <category>पर्सनल फाइनेंस</category>
       <description>उत्तर प्रदेश की सीएम कमल योजना के तहत मिलने वाली आर्थिक सहायता का स्टेटस अब आप घर बैठे ऑनलाइन देख सकते हैं, जानिए पूरा तरीका।</description>
-    </item>
-    <item>
-      <title>विदेशी संपत्ति का खुलासा करने का आखिरी मौका: 31 दिसंबर से पहले निपटा लें ये काम</title>
-      <link>https://loankaise.in/news/foreign-assets-disclosure-scheme-2026-deadline-9122/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/foreign-assets-disclosure-scheme-2026-deadline-9122/</guid>
-      <pubDate>Wed, 23 Dec 2026 06:40:22 GMT</pubDate>
-      <category>टैक्स &amp; बचत</category>
-      <description>अगर आपकी भी कोई विदेशी संपत्ति या आय टैक्स के दायरे से बाहर रह गई है, तो सरकार की नई स्कीम का फायदा उठाकर जुर्माने से बच सकते हैं।</description>
-    </item>
-    <item>
-      <title>सोने की कीमतों में बड़ी गिरावट: क्या 2027 में फिर से ₹1.80 लाख तक पहुंच पाएगा गोल्ड?</title>
-      <link>https://loankaise.in/news/gold-price-forecast-2027-market-outlook-9430/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/gold-price-forecast-2027-market-outlook-9430/</guid>
-      <pubDate>Wed, 23 Dec 2026 06:40:14 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>अंतरराष्ट्रीय बाजार में सोने की सुस्त चाल और फेडरल रिजर्व की नीतियों का भारतीय निवेशकों पर क्या असर होगा, जानिए पूरी रिपोर्ट।</description>
     </item>
   </channel>
 </rss>
