@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-24-8903/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:20:22.891Z</news:publication_date>
+      <news:title>शेयर बाज़ार में वापसी के संकेत: Nifty 25,400 के ऊपर टिका, क्या खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/canara-bank-mclr-hike-loan-emi-impact-9886/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:20:14.503Z</news:publication_date>
+      <news:title>Canara Bank Loan Update: क्या आपकी EMI बढ़ने वाली है? नई MCLR दरें चेक करें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/upi-payment-trends-india-2026-report-8327/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:21:09.724Z</news:publication_date>
       <news:title>पंजाब नेशनल बैंक की 444 दिन वाली स्पेशल FD पर बंपर ब्याज, जानिए किसे मिलेगा 7.45% तक रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-eases-fpi-norms-sme-ipo-rules-1322/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:15:35.474Z</news:publication_date>
-      <news:title>SEBI का बड़ा फैसला: FPI के लिए नियमों में ढील और SME IPO में निवेश हुआ आसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/microsoft-veteran-retirement-financial-planning-lesson-2913/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:15:18.560Z</news:publication_date>
-      <news:title>26 साल की नौकरी के बाद रिटायरमेंट: शॉन म्ज़ेना की कहानी से सीखें वित्तीय आजादी का मंत्र</news:title>
     </news:news>
   </url>
 </urlset>
