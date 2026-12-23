@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crude-oil-prices-impact-indian-stock-market-6173/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:30:30.104Z</news:publication_date>
+      <news:title>क्रूड ऑयल की बढ़ती कीमतों और मिडिल ईस्ट तनाव का भारतीय शेयर बाजार पर क्या असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/can-fin-homes-interim-dividend-record-date-6499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:30:22.088Z</news:publication_date>
+      <news:title>Can Fin Homes Dividend: निवेशकों के लिए बड़ा ऐलान, ₹8.50 प्रति शेयर डिविडेंड का हुआ ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bitcoin-price-rise-anthropic-quantum-computing-impact-9952/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:20:25.639Z</news:publication_date>
       <news:title>NPS में बड़े बदलाव: 80% लम्पसम निकासी और नए नियमों से बदलेगा आपका रिटायरमेंट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-december-fii-selling-3729/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:18:17.330Z</news:publication_date>
-      <news:title>शेयर बाजार में 1100 अंकों की भारी गिरावट: क्या क्रिसमस की छुट्टियों से पहले घबरा गए हैं विदेशी निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-volatility-impact-on-indian-stocks-4075/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:18:08.022Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ार में सुस्ती: क्या डाउ जोंस और नैस्डैक की गिरावट का असर भारतीय शेयर बाज़ार पर पड़ेगा?</news:title>
     </news:news>
   </url>
 </urlset>
