@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/upi-merchant-discount-rate-mdr-deferred-6802/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:21:20.018Z</news:publication_date>
+      <news:title>UPI पर मर्चेंट चार्जेज की तलवार टली: आम ग्राहकों और दुकानदारों को मिली बड़ी राहत</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pnb-444-days-special-fd-interest-rates-4993/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:21:09.724Z</news:publication_date>
+      <news:title>पंजाब नेशनल बैंक की 444 दिन वाली स्पेशल FD पर बंपर ब्याज, जानिए किसे मिलेगा 7.45% तक रिटर्न</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sebi-eases-fpi-norms-sme-ipo-rules-1322/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T04:20:16.906Z</news:publication_date>
       <news:title>Anthropic के शेयरों में भारी गिरावट: क्या AI सेक्टर में निवेश का बुलबुला फूट रहा है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-2027-market-analysis-1971/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:15:46.188Z</news:publication_date>
-      <news:title>साल 2026 में सोने की चमक क्यों हुई फीकी? जानिए एक्सपर्ट्स की 2027 की भविष्यवाणी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-nasdaq-100-market-performance-7173/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:15:35.335Z</news:publication_date>
-      <news:title>Nasdaq-100 में एंट्री के बाद भी Anthropic के शेयरों में गिरावट, क्या निवेशकों का भरोसा डगमगाया?</news:title>
     </news:news>
   </url>
 </urlset>

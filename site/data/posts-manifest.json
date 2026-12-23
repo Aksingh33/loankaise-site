@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798042880018-erde",
+    "slug": "upi-merchant-discount-rate-mdr-deferred-6802",
+    "url": "/news/upi-merchant-discount-rate-mdr-deferred-6802/",
+    "title": "UPI पर मर्चेंट चार्जेज की तलवार टली: आम ग्राहकों और दुकानदारों को मिली बड़ी राहत",
+    "subtitle": "सरकार ने फिलहाल UPI पर MDR शुल्क लगाने के फैसले को अनिश्चित काल के लिए टाल दिया है, जानें आपकी जेब पर इसका क्या असर होगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/upi-merchant-discount-rate-mdr-deferred-6802.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-23T16:21:20.018Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798042869724-cd22",
+    "slug": "pnb-444-days-special-fd-interest-rates-4993",
+    "url": "/news/pnb-444-days-special-fd-interest-rates-4993/",
+    "title": "पंजाब नेशनल बैंक की 444 दिन वाली स्पेशल FD पर बंपर ब्याज, जानिए किसे मिलेगा 7.45% तक रिटर्न",
+    "subtitle": "PNB ने अपनी 444 दिनों की स्पेशल फिक्सड डिपॉजिट स्कीम पर ब्याज दरों में संशोधन किया है, जिसका फायदा अलग-अलग आयु वर्ग के निवेशकों को मिलेगा।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/pnb-444-days-special-fd-interest-rates-4993.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-23T16:21:09.724Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798042535474-rfqe",
     "slug": "sebi-eases-fpi-norms-sme-ipo-rules-1322",
     "url": "/news/sebi-eases-fpi-norms-sme-ipo-rules-1322/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Money"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796720827201-8mbm",
-    "slug": "incred-holdings-ipo-analysis-subscription-1846",
-    "url": "/news/incred-holdings-ipo-analysis-subscription-1846/",
-    "title": "InCred Holdings IPO: KKR समर्थित NBFC का 1,494 करोड़ का IPO, क्या निवेश करना सही है?",
-    "subtitle": "तेजी से बढ़ते लोन पोर्टफोलियो और वित्तीय आंकड़ों के बीच जानिए क्या है इनक्रेड होल्डिंग्स के IPO का पूरा गणित।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/incred-holdings-ipo-analysis-subscription-1846.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:07:07.201Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796720817301-m3zq",
-    "slug": "ipo-lock-in-expiry-market-impact-1981",
-    "url": "/news/ipo-lock-in-expiry-market-impact-1981/",
-    "title": "IPO लॉक-इन खत्म होने से बाजार में हलचल, 94 अरब डॉलर के शेयर होंगे अनलॉक",
-    "subtitle": "दिसंबर 2026 से मार्च 2027 के बीच 119 कंपनियों के शेयर ट्रेडिंग के लिए उपलब्ध होंगे, जानिए निवेशकों पर इसका क्या असर पड़ेगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/ipo-lock-in-expiry-market-impact-1981.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:06:57.301Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
