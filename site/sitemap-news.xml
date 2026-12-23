@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bitcoin-price-rise-anthropic-quantum-computing-impact-9952/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:25:23.696Z</news:publication_date>
+      <news:title>बिटकॉइन में आई 6% की शानदार तेजी, क्या क्वांटम कंप्यूटिंग का डर हुआ खत्म?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/himachal-pradesh-pension-arrears-payment-update-9572/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:25:15.671Z</news:publication_date>
+      <news:title>हिमाचल प्रदेश के पेंशनभोगियों के लिए बड़ी खबर: जनवरी 2027 में मिलेगा एरियर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-nifty-sensex-fall-analysis-1351/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:18:08.022Z</news:publication_date>
       <news:title>अमेरिकी बाज़ार में सुस्ती: क्या डाउ जोंस और नैस्डैक की गिरावट का असर भारतीय शेयर बाज़ार पर पड़ेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bambino-agro-dividend-record-date-december-2026-6910/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:10:40.660Z</news:publication_date>
-      <news:title>Bambino Agro और दो Infrastructure Trusts में डिविडेंड का मौका, चेक करें रिकॉर्ड डेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-nifty-sensex-fall-5674/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:10:30.183Z</news:publication_date>
-      <news:title>शेयर बाज़ार में हाहाकार: निफ्टी 25,300 के नीचे फिसला, निवेशकों के डूबे लाखों करोड़</news:title>
     </news:news>
   </url>
 </urlset>
