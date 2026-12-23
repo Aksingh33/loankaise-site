@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/banks-funding-cost-credit-growth-pressure-0278/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:45:23.880Z</news:publication_date>
+      <news:title>बैंकों का मुनाफा और लोन बांटने की रफ्तार पर क्यों मंडरा रहा है संकट का साया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/shalimar-paints-ed-raid-rumours-clarification-9185/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:45:15.154Z</news:publication_date>
+      <news:title>Shalimar Paints पर ED रेड की खबरों का सच: शेयर में आई तेजी के पीछे का असली खेल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/silver-price-crash-investment-strategy-2026-8317/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:30:21.851Z</news:publication_date>
       <news:title>Cupid Share Price: प्रमोटर ने फिर बढ़ाया भरोसा, क्या आपके पोर्टफोलियो में है ये मल्टीबैगर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/it-sector-q3-results-midcap-preference-2719/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:55:46.665Z</news:publication_date>
-      <news:title>IT शेयरों में निवेश का बदल रहा है गणित: लार्ज कैप के बजाय मिड-कैप पर क्यों दांव लगा रहे एक्सपर्ट्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jbm-auto-share-price-delhi-ev-bus-expansion-9090/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T06:55:14.629Z</news:publication_date>
-      <news:title>JBM Auto में 19% का तूफानी उछाल: दिल्ली की 6,130 नई ई-बसों का क्या है गणित?</news:title>
     </news:news>
   </url>
 </urlset>

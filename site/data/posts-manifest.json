@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798047923880-sdx1",
+    "slug": "banks-funding-cost-credit-growth-pressure-0278",
+    "url": "/news/banks-funding-cost-credit-growth-pressure-0278/",
+    "title": "बैंकों का मुनाफा और लोन बांटने की रफ्तार पर क्यों मंडरा रहा है संकट का साया?",
+    "subtitle": "बढ़ती फंडिंग लागत के कारण बैंकों के मार्जिन पर दबाव बढ़ रहा है, जिसका सीधा असर आपकी लोन ईएमआई और क्रेडिट ग्रोथ पर पड़ सकता है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/banks-funding-cost-credit-growth-pressure-0278.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-23T17:45:23.880Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798047915154-uhz7",
+    "slug": "shalimar-paints-ed-raid-rumours-clarification-9185",
+    "url": "/news/shalimar-paints-ed-raid-rumours-clarification-9185/",
+    "title": "Shalimar Paints पर ED रेड की खबरों का सच: शेयर में आई तेजी के पीछे का असली खेल",
+    "subtitle": "सोशल मीडिया पर फैली अफवाहों को कंपनी ने किया खारिज, साथ ही नए बड़े ऑर्डर्स से निवेशकों में लौटी खुशी।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/shalimar-paints-ed-raid-rumours-clarification-9185.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T17:45:15.154Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798047622043-pfu3",
     "slug": "silver-price-crash-investment-strategy-2026-8317",
     "url": "/news/silver-price-crash-investment-strategy-2026-8317/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796741081549-ji6n",
-    "slug": "vascon-engineers-hdfc-bank-orders-share-price-7009",
-    "url": "/news/vascon-engineers-hdfc-bank-orders-share-price-7009/",
-    "title": "Vascon Engineers को मिले ₹354 करोड़ के बड़े ऑर्डर, शेयरों में उछाल",
-    "subtitle": "HDFC बैंक और कनकिया डेवलपर्स से नए कंस्ट्रक्शन कॉन्ट्रैक्ट मिलने के बाद वास्कॉन इंजीनियर्स के शेयरों में जोरदार तेजी देखने को मिली है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/vascon-engineers-hdfc-bank-orders-share-price-7009.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T14:44:41.546Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796740851745-rbvr",
-    "slug": "union-bank-senior-citizen-odisha-case-7445",
-    "url": "/news/union-bank-senior-citizen-odisha-case-7445/",
-    "title": "33 साल पुराना निवेश: बैंक ने दिए सिर्फ 9743 रुपये, फिर ग्राहक ने अदालत में ऐसे जीता हक",
-    "subtitle": "ओडिशा के 75 वर्षीय बुजुर्ग को 1.29 लाख रुपये की जगह सिर्फ 9,743 रुपये देने पर यूनियन बैंक को लगा बड़ा झटका, कंज्यूमर कमीशन ने सुनाया कड़ा फैसला।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/union-bank-senior-citizen-odisha-case-7445.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-08T14:40:51.745Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
