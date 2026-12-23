@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-market-chip-stocks-inflation-update-7501/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:25:41.058Z</news:publication_date>
+      <news:title>US मार्केट में चिप शेयरों में भारी गिरावट, महंगाई के आंकड़ों ने बढ़ाई निवेशकों की चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/mundra-port-gst-refund-fraud-investigation-7394/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:25:31.509Z</news:publication_date>
+      <news:title>मुंद्रा पोर्ट पर GST रिफंड का बड़ा खेल: 11 कंटेनरों में मिली सिर्फ हवा, DRI की जांच शुरू</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/upi-merchant-discount-rate-mdr-deferred-6802/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T04:25:15.671Z</news:publication_date>
       <news:title>हिमाचल प्रदेश के पेंशनभोगियों के लिए बड़ी खबर: जनवरी 2027 में मिलेगा एरियर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-nifty-sensex-fall-analysis-1351/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:20:25.903Z</news:publication_date>
-      <news:title>शेयर बाजार में गिरावट: निफ्टी 25,400 के नीचे फिसला, Tech Mahindra में बड़ी बिकवाली</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/anthropic-stock-crash-nasdaq-impact-0790/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:20:16.906Z</news:publication_date>
-      <news:title>Anthropic के शेयरों में भारी गिरावट: क्या AI सेक्टर में निवेश का बुलबुला फूट रहा है?</news:title>
     </news:news>
   </url>
 </urlset>
