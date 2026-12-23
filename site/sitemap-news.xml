@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/upi-payment-trends-india-2026-report-8327/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:15:32.268Z</news:publication_date>
+      <news:title>डिजिटल इंडिया की नई रफ्तार: 2026 में UPI ने कैसे बदली पेमेंट की पूरी तस्वीर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nri-ppf-account-maturity-rules-guide-8397/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:15:24.012Z</news:publication_date>
+      <news:title>NRI बनने के बाद PPF अकाउंट का क्या करें? मैच्योरिटी के बाद इन नियमों का रखें ध्यान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-weakens-against-dollar-0560/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:15:18.560Z</news:publication_date>
       <news:title>26 साल की नौकरी के बाद रिटायरमेंट: शॉन म्ज़ेना की कहानी से सीखें वित्तीय आजादी का मंत्र</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/chinese-electric-comb-hair-regrowth-technology-0200/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:10:23.985Z</news:publication_date>
-      <news:title>गंजापन अब बीते कल की बात? चीनी वैज्ञानिकों के &apos;इलेक्ट्रिक कॉम्ब&apos; ने मचाई हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-rules-clearing-corporations-investment-9604/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:10:14.383Z</news:publication_date>
-      <news:title>SEBI का बड़ा फैसला: क्लियरिंग कॉरपोरेशन अब कर सकेंगे इन सरकारी बॉन्ड्स में निवेश</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798049732268-9a51",
+    "slug": "upi-payment-trends-india-2026-report-8327",
+    "url": "/news/upi-payment-trends-india-2026-report-8327/",
+    "title": "डिजिटल इंडिया की नई रफ्तार: 2026 में UPI ने कैसे बदली पेमेंट की पूरी तस्वीर?",
+    "subtitle": "डेबिट कार्ड और नेट बैंकिंग को पछाड़कर UPI बना भारत की पहली पसंद, जानें क्या कहते हैं नए आंकड़े।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/upi-payment-trends-india-2026-report-8327.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-23T18:15:32.268Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798049724013-yht0",
+    "slug": "nri-ppf-account-maturity-rules-guide-8397",
+    "url": "/news/nri-ppf-account-maturity-rules-guide-8397/",
+    "title": "NRI बनने के बाद PPF अकाउंट का क्या करें? मैच्योरिटी के बाद इन नियमों का रखें ध्यान",
+    "subtitle": "यदि आप भारत छोड़कर विदेश में बस गए हैं, तो अपने पब्लिक प्रोविडेंट फंड (PPF) को लेकर इन जरूरी नियमों को जानना आपके लिए बेहद जरूरी है।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/nri-ppf-account-maturity-rules-guide-8397.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-23T18:15:24.012Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798049424334-ds4r",
     "slug": "indian-rupee-weakens-against-dollar-0560",
     "url": "/news/indian-rupee-weakens-against-dollar-0560/",
@@ -26980,42 +27016,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796743018108-wcxk",
-    "slug": "gold-price-prediction-fed-rate-hike-angel-one-4181",
-    "url": "/news/gold-price-prediction-fed-rate-hike-angel-one-4181/",
-    "title": "फेडरल रिजर्व के रेट हाइक से क्या 1 लाख रुपये से नीचे आ जाएंगे सोने के दाम?",
-    "subtitle": "एंजेल वन के एक्सपर्ट्स ने अमेरिकी केंद्रीय बैंक की ब्याज दरों और त्योहारी मांग को लेकर सोने की कीमतों पर बड़ा आउटलुक जारी किया है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-prediction-fed-rate-hike-angel-one-4181.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T15:16:58.108Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796742978121-nmmq",
-    "slug": "us-fed-rate-hike-impact-on-markets-3803",
-    "url": "/news/us-fed-rate-hike-impact-on-markets-3803/",
-    "title": "US Fed Rate Hike: क्या दिसंबर में फिर महंगे होंगे कर्ज? जानिए अमेरिकी ब्याज दरों का भारतीय बाज़ार और डॉलर पर असर",
-    "subtitle": "अमेरिकी फेडरल रिजर्व की इस साल की आखिरी बैठक में 25 bps ब्याज दरें बढ़ाने की पूरी उम्मीद, जानिए वैश्विक अर्थव्यवस्था और भारत पर इसका क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-fed-rate-hike-impact-on-markets-3803.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T15:16:18.121Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
