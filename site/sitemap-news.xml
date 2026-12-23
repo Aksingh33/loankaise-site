@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/sebi-eases-fpi-norms-sme-ipo-rules-1322/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:15:35.474Z</news:publication_date>
+      <news:title>SEBI का बड़ा फैसला: FPI के लिए नियमों में ढील और SME IPO में निवेश हुआ आसान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/microsoft-veteran-retirement-financial-planning-lesson-2913/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:15:18.560Z</news:publication_date>
+      <news:title>26 साल की नौकरी के बाद रिटायरमेंट: शॉन म्ज़ेना की कहानी से सीखें वित्तीय आजादी का मंत्र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/chinese-electric-comb-hair-regrowth-technology-0200/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T04:15:35.335Z</news:publication_date>
       <news:title>Nasdaq-100 में एंट्री के बाद भी Anthropic के शेयरों में गिरावट, क्या निवेशकों का भरोसा डगमगाया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/railway-stocks-budget-2027-outlook-1949/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:10:25.465Z</news:publication_date>
-      <news:title>Budget 2027: क्या रेलवे स्टॉक्स में फिर आएगा बूम या &apos;सेल-द-न्यूज&apos; का डर? जानें एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epfo-upi-withdrawal-rules-2027-update-0585/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T04:10:15.972Z</news:publication_date>
-      <news:title>EPFO का बड़ा तोहफा: अब UPI के जरिए निकाल सकेंगे PF का पैसा, जानें नए नियम</news:title>
     </news:news>
   </url>
 </urlset>
