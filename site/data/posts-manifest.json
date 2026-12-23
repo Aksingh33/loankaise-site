@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798045524631-czt2",
+    "slug": "us-pce-inflation-fed-rate-hike-impact-0782",
+    "url": "/news/us-pce-inflation-fed-rate-hike-impact-0782/",
+    "title": "अमेरिका में महंगाई का नया झटका: क्या जनवरी में ब्याज दरें बढ़ाएगा फेडरल रिजर्व?",
+    "subtitle": "PCE महंगाई दर में 3.8% की बढ़ोतरी के बाद वैश्विक बाजारों में हलचल, जानें भारत पर क्या होगा असर।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/us-pce-inflation-fed-rate-hike-impact-0782.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-23T17:05:24.631Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798045516725-p7qr",
+    "slug": "specialised-investment-funds-growth-india-0877",
+    "url": "/news/specialised-investment-funds-growth-india-0877/",
+    "title": "Specialised Investment Funds का जलवा: 1 साल में 10 गुना बढ़ा निवेशकों का भरोसा",
+    "subtitle": "पारंपरिक म्यूचुअल फंड से अलग हटकर बेहतर रिटर्न की तलाश कर रहे निवेशकों के लिए SIF एक नया और दमदार विकल्प बनकर उभरा है।",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/specialised-investment-funds-growth-india-0877.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-23T17:05:16.725Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798045223573-j2ld",
     "slug": "asia-ai-stock-boom-wall-street-revenue-9691",
     "url": "/news/asia-ai-stock-boom-wall-street-revenue-9691/",
@@ -26981,42 +27017,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796723452424-pid3",
-    "slug": "indian-defence-stocks-sipri-top-100-analysis-8586",
-    "url": "/news/indian-defence-stocks-sipri-top-100-analysis-8586/",
-    "title": "दुनिया की टॉप 100 रक्षा कंपनियों में शामिल भारत के दिग्गज, HAL-BEL और Mazagon Dock का जलवा",
-    "subtitle": "SIPRI की ताजा रिपोर्ट ने भारतीय रक्षा क्षेत्र की ताकत को वैश्विक मंच पर साबित किया है, जानें निवेशकों के लिए क्या है संकेत।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/indian-defence-stocks-sipri-top-100-analysis-8586.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:50:52.424Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796723443157-nmf0",
-    "slug": "atomberg-ipo-growth-strategy-analysis-7696",
-    "url": "/news/atomberg-ipo-growth-strategy-analysis-7696/",
-    "title": "Atomberg IPO: क्या BLDC पंखों वाली कंपनी का दांव निवेशकों को दिलाएगा मुनाफा?",
-    "subtitle": "स्मार्ट होम अप्लायंसेज सेक्टर की दिग्गज कंपनी एटमबर्ग 1,329 करोड़ रुपये का IPO लेकर आ रही है, जानिए क्या है कंपनी की भविष्य की रणनीति।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/atomberg-ipo-growth-strategy-analysis-7696.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-08T09:50:43.157Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
