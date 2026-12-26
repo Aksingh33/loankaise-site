@@ -596,9 +596,10 @@ async function runAutoPoster({ limit = 2, push = false } = {}) {
           cwd: ROOT,
           stdio: 'inherit',
         });
-        execSync('git pull --rebase --autostash origin main && git push origin main', {
+        execSync('git -c http.version=HTTP/1.1 pull --rebase --autostash origin main && git -c http.version=HTTP/1.1 push origin main', {
           cwd: ROOT,
           stdio: 'inherit',
+          timeout: 120000,
         });
         console.log('🚀 Pushed to GitHub -> Cloudflare Pages deployment triggered!');
         // Wait 30s for Cloudflare Pages deployment, then ping WebSub, IndexNow, and Google Indexing API

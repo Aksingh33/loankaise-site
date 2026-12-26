@@ -25,8 +25,8 @@ fi
 
 echo "$(date '+%Y-%m-%d %H:%M:%S') | INFO | finance-autopost | Starting 5-min Top-10 finance sync (--limit 2 --push)..." >> "$LOGS_DIR/finance-autopost.log"
 set +e
-git pull --rebase --autostash origin main >> "$LOGS_DIR/finance-autopost.log" 2>&1
-/usr/local/bin/node "$PROJECT_DIR/scripts/finance_autoposter.mjs" --limit 2 --push >> "$LOGS_DIR/finance-autopost.log" 2>&1
+GIT_TERMINAL_PROMPT=0 perl -e 'alarm shift; exec @ARGV' 120 git -c http.version=HTTP/1.1 pull --rebase --autostash origin main >> "$LOGS_DIR/finance-autopost.log" 2>&1
+GIT_TERMINAL_PROMPT=0 perl -e 'alarm shift; exec @ARGV' 300 /usr/local/bin/node "$PROJECT_DIR/scripts/finance_autoposter.mjs" --limit 2 --push >> "$LOGS_DIR/finance-autopost.log" 2>&1
 STATUS=$?
 set -e
 
