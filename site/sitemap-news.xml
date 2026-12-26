@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-gold-loan-repayment-extension-proposal-3013/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:20:14.877Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों को बड़ी राहत की तैयारी, RBI के पास पहुंचा 2 साल का प्रस्ताव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-study-bank-loan-recovery-complaints-4065/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:20:08.115Z</news:publication_date>
+      <news:title>लोন चुकाने के बाद भी आ रहे रिकवरी एजेंट के फोन? RBI की रिपोर्ट ने खोली बैंकों की पोल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-outlook-budget-2027-8100/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:35:15.146Z</news:publication_date>
       <news:title>सीनियर सिटीजन FD: 8.75% तक ब्याज देने वाले बैंक, निवेश से पहले देखें पूरी लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sip-vs-ppf-vs-fd-investment-returns-2026-3348/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:30:27.406Z</news:publication_date>
-      <news:title>SIP, PPF या FD: 1.5 लाख रुपये निवेश के लिए 2026 में कौन सा विकल्प रहा सबसे बेहतर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-forecast-2027-outlook-2436/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:30:18.162Z</news:publication_date>
-      <news:title>2027 में गोल्ड से ज्यादा चमक सकती है चांदी, जानें क्या है एक्सपर्ट्स का अनुमान</news:title>
     </news:news>
   </url>
 </urlset>
