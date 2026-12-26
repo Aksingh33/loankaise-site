@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/new-banking-rules-january-2027-impact-5385/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:57:17.617Z</news:publication_date>
+      <news:title>जनवरी 2027 से बदलेंगे बैंकिंग और क्रेडिट कार्ड के नियम: आपकी जेब पर होगा ये बड़ा असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/reliance-industries-hathway-cable-stake-acquisition-7119/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:46:21.049Z</news:publication_date>
+      <news:title>Reliance का बड़ा कदम: Hathway में 52% हिस्सेदारी खरीदेगी RIL, जानिए निवेशकों पर क्या होगा असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-sensex-market-outlook-investment-strategy-8408/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T17:05:16.725Z</news:publication_date>
       <news:title>Specialised Investment Funds का जलवा: 1 साल में 10 गुना बढ़ा निवेशकों का भरोसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/asia-ai-stock-boom-wall-street-revenue-9691/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:00:23.573Z</news:publication_date>
-      <news:title>AI का जलवा: एशियाई शेयर बाज़ार बने वॉल स्ट्रीट के लिए कमाई का नया अड्डा, जानिए वजह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-bans-unregistered-trading-advisory-firms-9666/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:00:14.733Z</news:publication_date>
-      <news:title>SEBI का बड़ा एक्शन: 12 कंपनियों और लोगों पर लगा बैन, निवेशकों के 47 करोड़ रुपये फ्रीज</news:title>
     </news:news>
   </url>
 </urlset>
