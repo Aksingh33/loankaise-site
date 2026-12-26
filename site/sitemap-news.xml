@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/property-capital-gains-tax-exemption-itat-ruling-5502/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:45:37.152Z</news:publication_date>
+      <news:title>प्रॉपर्टी बेचकर टैक्स छूट पाने का नया नियम: क्या CGAS में पैसा न डालना अब भी बनेगा मुसीबत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/northern-arc-capital-stock-analysis-buy-8152/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:45:30.946Z</news:publication_date>
+      <news:title>Northern Arc Capital: आशीष धवन के पोर्टफोलियो वाले इस शेयर में 37% कमाई का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/archean-chemical-share-price-target-analysis-9366/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:55:22.773Z</news:publication_date>
       <news:title>SEBI का बड़ा फैसला: अब क्लियरिंग कॉर्पोरेशन कर सकेंगे सरकारी बॉन्ड्स और गिल्ट फंड्स में निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-liquidity-crisis-2027-banking-outlook-1911/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:50:25.454Z</news:publication_date>
-      <news:title>2027 में बैंकों में नकदी का संकट? RBI को झोंकने होंगे 5 लाख करोड़ रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/axis-mf-2027-outlook-inflation-rbi-rates-1401/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:50:17.187Z</news:publication_date>
-      <news:title>2027 में महंगाई और ब्याज दरों का क्या होगा? एक्सिस म्यूचुअल फंड की रिपोर्ट से समझें</news:title>
     </news:news>
   </url>
 </urlset>
