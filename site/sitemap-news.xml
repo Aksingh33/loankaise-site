@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-investment-strategy-8408/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:52:59.973Z</news:publication_date>
+      <news:title>शेयर बाज़ार में जारी है गिरावट का दौर: क्या अब खरीदारी का सही समय आ गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/highway-infrastructure-share-price-analysis-1712/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:52:54.383Z</news:publication_date>
+      <news:title>Highway Infrastructure Share: ₹100 से कम के इस स्टॉक में आई 14% की गिरावट, क्या खरीदारी का सही मौका है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/property-capital-gains-tax-exemption-itat-ruling-5502/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T17:00:14.733Z</news:publication_date>
       <news:title>SEBI का बड़ा एक्शन: 12 कंपनियों और लोगों पर लगा बैन, निवेशकों के 47 करोड़ रुपये फ्रीज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sheikh-hasina-awami-league-return-plan-3099/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:55:36.994Z</news:publication_date>
-      <news:title>शेख हसीना की वापसी की चर्चा और अवामी लीग का &apos;दिसंबर प्लान&apos;: क्या है सच?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-investment-norms-clearing-corporations-7689/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:55:22.773Z</news:publication_date>
-      <news:title>SEBI का बड़ा फैसला: अब क्लियरिंग कॉर्पोरेशन कर सकेंगे सरकारी बॉन्ड्स और गिल्ट फंड्स में निवेश</news:title>
     </news:news>
   </url>
 </urlset>
