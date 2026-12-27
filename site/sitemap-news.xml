@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-failed-upi-card-payment-compensation-rules-5138/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:47:57.185Z</news:publication_date>
+      <news:title>UPI या कार्ड पेमेंट फेल होने पर बैंक को देना होगा जुर्माना, RBI का नया नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/budget-2027-section-123-deduction-limit-hike-8772/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:47:51.605Z</news:publication_date>
+      <news:title>Budget 2027: क्या 1.5 लाख की सीमा बढ़कर 3 लाख होगी? टैक्सपेयर्स की बढ़ी उम्मीदें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/private-banks-vs-nbfc-investment-strategy-1046/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T02:33:43.513Z</news:publication_date>
       <news:title>सोने-चांदी की कीमतों में ठहराव: क्या 2025 की शुरुआत में निवेश करना सही रहेगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-crash-rental-model-analysis-3570/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:33:37.149Z</news:publication_date>
-      <news:title>Nvidia में बड़ी गिरावट: क्या जेनसेन हुआंग का नया &apos;रेंटल मॉडल&apos; बदल देगा गेम?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/new-banking-rules-january-2027-impact-5385/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T22:57:17.617Z</news:publication_date>
-      <news:title>जनवरी 2027 से बदलेंगे बैंकिंग और क्रेडिट कार्ड के नियम: आपकी जेब पर होगा ये बड़ा असर</news:title>
     </news:news>
   </url>
 </urlset>
