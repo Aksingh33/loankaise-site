@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-to-watch-28-december-market-update-8760/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:14:20.641Z</news:publication_date>
+      <news:title>28 दिसंबर को शेयर बाज़ार में दिखेगी हलचल: इन स्टॉक्स पर रखें पैनी नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-stock-market-investment-strategy-2027-1701/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:14:14.843Z</news:publication_date>
+      <news:title>साल 2027 में शेयर बाजार से कैसे होगी कमाई? इन 10 सेक्टर्स में दिखेगा बड़ा एक्शन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-correction-investment-strategy-2027-1339/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:15:34.043Z</news:publication_date>
       <news:title>Adani Group का दमदार कमबैक: टाटा और रिलायंस को पछाड़कर बाजार में मचाई हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-memory-stocks-2028-outlook-analysis-6983/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:15:04.971Z</news:publication_date>
-      <news:title>Micron और मेमोरी चिप शेयरों में निवेश का क्या है भविष्य? 2028 में आ सकता है बड़ा संकट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-mdr-charge-update-government-clarification-8166/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:08:10.665Z</news:publication_date>
-      <news:title>UPI पर MDR चार्ज का क्या है सच? क्या 2000 रुपये से ऊपर के पेमेंट हो जाएंगे महंगे?</news:title>
     </news:news>
   </url>
 </urlset>
