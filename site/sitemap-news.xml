@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/boi-sbi-life-cyber-security-alert-0498/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:00:21.996Z</news:publication_date>
+      <news:title>बैंक ऑफ इंडिया और एसबीआई लाइफ में साइबर सुरक्षा को लेकर अलर्ट, क्या आपके पैसे सुरक्षित हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-governance-norms-banks-power-equation-3226/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:00:16.678Z</news:publication_date>
+      <news:title>RBI का नया फरमान: बैंकों के बोर्ड रूम में अब नहीं चलेगी मनमानी, बदल गए पावर इक्वेशन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-holiday-christmas-december-2026-updates-9043/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T02:46:27.125Z</news:publication_date>
       <news:title>शेयर बाजार का नया साल: क्या 2026 के आखिरी हफ्ते में वापसी कर पाएंगे बुल्स?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-december-2026-january-2027-9479/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:46:22.254Z</news:publication_date>
-      <news:title>नए साल पर बैंक बंद रहेंगे या खुले? 28 दिसंबर से 3 जनवरी के बीच की पूरी लिस्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-alcohol-stocks-to-buy-2027-3976/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:40:15.414Z</news:publication_date>
-      <news:title>नए साल से पहले शराब कंपनियों के शेयरों में दांव लगाने का मौका? जानें एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
