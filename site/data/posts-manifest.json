@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798366143729-o3zf",
+    "slug": "rbi-report-banking-service-failures-loans-1842",
+    "url": "/news/rbi-report-banking-service-failures-loans-1842/",
+    "title": "लोन चुकाने के बाद भी आ रहे रिकवरी कॉल? RBI की नई रिपोर्ट ने बैंकों की खोली पोल",
+    "subtitle": "अगर आप भी लोन क्लोजर के बाद बैंक की लापरवाही से परेशान हैं, तो RBI का यह नया डेटा आपकी मुश्किलों की असली वजह बता देगा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-report-banking-service-failures-loans-1842.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-27T10:09:03.729Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Money"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798366137209-g8r7",
+    "slug": "nifty-2027-outlook-market-trends-5497",
+    "url": "/news/nifty-2027-outlook-market-trends-5497/",
+    "title": "Nifty 2027 का रोडमैप: क्या 30,000 का आंकड़ा छुएगा भारतीय शेयर बाज़ार?",
+    "subtitle": "दिग्गज फंड मैनेजर्स की लेटेस्ट रिपोर्ट के मुताबिक, अगले तीन सालों में भारतीय बाज़ार की चाल किन सेक्टरों के दम पर तय होगी, जानिए पूरी डीटेल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/nifty-2027-outlook-market-trends-5497.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-27T10:08:57.209Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798365719209-301b",
     "slug": "stock-market-outlook-fii-outflow-weekly-analysis-7888",
     "url": "/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796826377716-8uln",
-    "slug": "phonepe-acquires-flipkart-finance-lending-arm-2405",
-    "url": "/news/phonepe-acquires-flipkart-finance-lending-arm-2405/",
-    "title": "PhonePe का बड़ा दांव: Flipkart की लेंडिंग यूनिट को खरीदकर क्या नया गुल खिलाएगी कंपनी?",
-    "subtitle": "डिजिटल पेमेंट दिग्गज PhonePe अब Flipkart की फाइनेंस कंपनी के जरिए लोन मार्केट में अपनी पकड़ और मजबूत करने की तैयारी में है।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/phonepe-acquires-flipkart-finance-lending-arm-2405.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-12-09T14:26:17.714Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796822731459-4off",
-    "slug": "rbi-payments-regulatory-board-meeting-updates-7496",
-    "url": "/news/rbi-payments-regulatory-board-meeting-updates-7496/",
-    "title": "डिजिटल पेमेंट की सुरक्षा पर RBI का बड़ा एक्शन: मुंबई में हुई PRB की दूसरी अहम बैठक",
-    "subtitle": "पेमेंट्स रेगुलेटरी बोर्ड की बैठक में ऑनलाइन धोखाधड़ी रोकने और पेमेंट सिस्टम को और अधिक सुरक्षित बनाने के लिए नई नीतियों पर हुई चर्चा।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/rbi-payments-regulatory-board-meeting-updates-7496.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-09T13:25:31.459Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Reserve Bank of India (RBI)"
     ],
     "isLegacyGuide": false
   },
