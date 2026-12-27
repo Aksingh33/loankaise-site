@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cm-kamal-yojana-application-status-guide-6211/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:19:38.176Z</news:publication_date>
+      <news:title>CM KAMAL Yojana: 3.62 करोड़ महिलाओं ने किया आवेदन, कैसे चेक करें अपना स्टेटस?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stocks-in-focus-today-market-update-7520/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:19:31.572Z</news:publication_date>
+      <news:title>शेयर बाजार में आज इन स्टॉक्स पर रहेगी निवेशकों की नजर, क्या आपको भी है खरीदारी का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/russia-respiratory-infection-outbreak-schools-closed-5063/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:48:38.784Z</news:publication_date>
       <news:title>Budget 2027: क्या फिक्स्ड डिपॉजिट पर टैक्स घटेगा? निवेशकों की उम्मीदें और सरकार का रुख</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-of-india-samriddhi-fd-returns-calculation-2663/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:42:25.567Z</news:publication_date>
-      <news:title>Bank of India की नई Samriddhi FD: 700 दिनों में ₹30 लाख तक के निवेश पर कितना मिलेगा रिटर्न?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-expectations-5270/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:41:58.772Z</news:publication_date>
-      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की सैलरी में 30% तक बढ़ोतरी की उम्मीद, जानें कब से लागू होगा नया पे-स्केल</news:title>
     </news:news>
   </url>
 </urlset>
