@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-of-india-samriddhi-fd-returns-calculation-2663/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:42:25.567Z</news:publication_date>
+      <news:title>Bank of India की नई Samriddhi FD: 700 दिनों में ₹30 लाख तक के निवेश पर कितना मिलेगा रिटर्न?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-expectations-5270/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:41:58.772Z</news:publication_date>
+      <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की सैलरी में 30% तक बढ़ोतरी की उम्मीद, जानें कब से लागू होगा नया पे-स्केल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-december-bulletin-economic-outlook-analysis-4220/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:15:37.522Z</news:publication_date>
       <news:title>बजट 2027: क्या FD पर मिलने वाले ब्याज पर टैक्स कम होगा? निवेशकों की बढ़ी उम्मीदें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-2027-nifty-strategy-8161/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:09:20.793Z</news:publication_date>
-      <news:title>2026 की खामोश गिरावट और 2027 का रोडमैप: शेयर बाजार में क्या तैयारी रखें?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-new-year-trend-8167/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:09:12.416Z</news:publication_date>
-      <news:title>Gold-Silver Price Outlook: नए साल से पहले सोने-चांदी में हलचल, क्या निवेश का सही समय आ गया है?</news:title>
     </news:news>
   </url>
 </urlset>
