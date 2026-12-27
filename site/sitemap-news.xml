@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-infrastructure-growth-investment-opportunities-6702/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:08:48.221Z</news:publication_date>
+      <news:title>भारत का इंफ्रास्ट्रक्चर मेगा-बूम: कैसे बदल रही है देश की आर्थिक तस्वीर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-hindi-book-writing-award-2025-7833/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:08:41.304Z</news:publication_date>
+      <news:title>RBI ने वित्तीय और बैंकिंग विषयों पर हिंदी लेखन को दिया बड़ा प्रोत्साहन, जानिए कौन सी किताब बनी विजेता</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-retail-lending-trends-2026-gold-loans-9477/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:41:36.621Z</news:publication_date>
       <news:title>बैंकों पर साइबर हमलों का साया: क्या आपका पैसा सुरक्षित है? जानें पूरी सच्चाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-special-fd-interest-rates-india-9527/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:35:21.358Z</news:publication_date>
-      <news:title>FD में निवेश का सही मौका: इन खास टेन्योर पर मिल रहा है 7.90% तक का तगड़ा रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/credit-card-rewards-spending-trap-tips-2003/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:35:15.021Z</news:publication_date>
-      <news:title>क्रेडिट कार्ड रिवॉर्ड्स के जाल में न फंसें: क्या आप भी &apos;फ्री&apos; के चक्कर में ज्यादा खर्च कर रहे हैं?</news:title>
     </news:news>
   </url>
 </urlset>
