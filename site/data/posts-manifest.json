@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798366930073-81ic",
+    "slug": "csb-bank-cyber-incident-security-update-6302",
+    "url": "/news/csb-bank-cyber-incident-security-update-6302/",
+    "title": "CSB Bank में साइबर हमले की आहट: क्या आपका पैसा और डेटा सुरक्षित है?",
+    "subtitle": "CSB बैंक ने अनधिकृत लेनदेन की पुष्टि की है, जानें ग्राहकों को अब क्या कदम उठाने चाहिए।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/csb-bank-cyber-incident-security-update-6302.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-27T10:22:10.072Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798366922432-wyve",
+    "slug": "sbi-pension-fund-investment-strategy-shift-8431",
+    "url": "/news/sbi-pension-fund-investment-strategy-shift-8431/",
+    "title": "बदल गई भारत के सबसे बड़े पेंशन फंड की रणनीति: अब कैपिटल गेन्स नहीं, ब्याज से होगी मोटी कमाई",
+    "subtitle": "बढ़ती बॉन्ड यील्ड के बीच एसबीआई पेंशन फंड्स ने अपनी निवेश नीति में बड़ा बदलाव किया है, जिसका सीधा असर आपके रिटायरमेंट कॉर्पस पर पड़ेगा।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/sbi-pension-fund-investment-strategy-shift-8431.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-27T10:22:02.432Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798366521528-q1ud",
     "slug": "stock-market-holiday-christmas-trading-status-9800",
     "url": "/news/stock-market-holiday-christmas-trading-status-9800/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796830822438-mtys",
-    "slug": "south-indian-bank-fd-interest-rates-hike-7310",
-    "url": "/news/south-indian-bank-fd-interest-rates-hike-7310/",
-    "title": "South Indian Bank FD Rates: सीनियर सिटीजन्स को अब 7.70% तक ब्याज, जानें नई दरें",
-    "subtitle": "साउथ इंडियन बैंक ने अपनी फिक्स्ड डिपॉजिट दरों में बड़ा बदलाव किया है, जिसका सीधा फायदा अब आम ग्राहकों और वरिष्ठ नागरिकों को मिलेगा।",
-    "category": "personal-finance",
-    "categoryLabel": "पर्सनल फाइनेंस",
-    "featuredImage": "/uploads/news/south-indian-bank-fd-interest-rates-hike-7310.webp",
-    "authorName": "प्रिया वर्मा",
-    "publishedAt": "2026-12-09T15:40:22.438Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796830426406-p4s8",
-    "slug": "knowledge-realty-trust-debt-fundraising-9937",
-    "url": "/news/knowledge-realty-trust-debt-fundraising-9937/",
-    "title": "Knowledge Realty Trust ने जुटाए 1,850 करोड़ रुपये, फिक्स्ड रेट डेट से बदली रणनीति",
-    "subtitle": "यूरोपीय बैंक से भारी-भरकम फंड जुटाकर कंपनी ने अपने कर्ज पोर्टफोलियो को किया अधिक सुरक्षित और स्थिर।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/knowledge-realty-trust-debt-fundraising-9937.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-12-09T15:33:46.401Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Business Standard Finance"
     ],
     "isLegacyGuide": false
   },

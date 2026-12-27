@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/csb-bank-cyber-incident-security-update-6302/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:22:10.072Z</news:publication_date>
+      <news:title>CSB Bank में साइबर हमले की आहट: क्या आपका पैसा और डेटा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sbi-pension-fund-investment-strategy-shift-8431/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:22:02.432Z</news:publication_date>
+      <news:title>बदल गई भारत के सबसे बड़े पेंशन फंड की रणनीति: अब कैपिटल गेन्स नहीं, ब्याज से होगी मोटी कमाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-holiday-christmas-trading-status-9800/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T04:46:22.566Z</news:publication_date>
       <news:title>क्या सिर्फ 401(k) या रिटायरमेंट फंड काफी हैं? अब अमीर निवेशक अपना रहे हैं ये नए तरीके</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/multibagger-largecap-stocks-2026-performance-5825/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:46:11.936Z</news:publication_date>
-      <news:title>शेयर बाजार की सुस्ती के बीच इन 7 लार्ज-कैप शेयरों ने निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/government-bond-market-yield-outlook-1808/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:38:24.805Z</news:publication_date>
-      <news:title>Bond Market में निवेश का सुनहरा मौका: क्या सरकारी बॉन्ड्स की तेजी अभी बाकी है?</news:title>
     </news:news>
   </url>
 </urlset>
