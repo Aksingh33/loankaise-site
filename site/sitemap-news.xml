@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-money-supply-inflation-impact-analysis-3071/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:12:44.551Z</news:publication_date>
+      <news:title>क्या अब मनी सप्लाई बढ़ने से नहीं बढ़ती महंगाई? RBI की नई रिपोर्ट ने खोले बड़े राज</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-update-december-27-6092/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:12:39.063Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में ठहराव: जानिए आज आपके शहर में क्या है लेटेस्ट भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/young-indians-nps-retirement-planning-trends-4573/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T02:59:43.798Z</news:publication_date>
       <news:title>डिफेंस सेक्टर में तूफानी तेजी: 2026 में इन 8 सरकारी और प्राइवेट कंपनियों ने निवेशकों को किया मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-short-term-stocks-to-buy-this-week-1104/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:59:36.898Z</news:publication_date>
-      <news:title>शेयर बाज़ार में गिरावट के बीच ये 4 स्टॉक्स दिला सकते हैं मुनाफा, एक्सपर्ट की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-5-high-dividend-yield-stocks-india-2528/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:52:54.559Z</news:publication_date>
-      <news:title>शेयर बाज़ार में कमाई का मौका: ये 5 दमदार डिविडेंड स्टॉक्स दे रहे हैं शानदार रिटर्न</news:title>
     </news:news>
   </url>
 </urlset>
