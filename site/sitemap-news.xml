@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-travel-trends-2026-insurance-comfort-5119/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:13:08.652Z</news:publication_date>
+      <news:title>2026 में बदल रहा है भारतीयों का ट्रैवल बजट: इंश्योरेंस और सुविधा को प्राथमिकता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-new-banking-rules-january-2027-2141/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:12:57.598Z</news:publication_date>
+      <news:title>RBI के नए नियम: 1 जनवरी 2027 से बदल जाएगी बैंकिंग, ग्राहकों को मिलेगा 25,000 का सुरक्षा कवच</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/cyber-fraud-prevention-tips-2027-9726/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T18:15:24.012Z</news:publication_date>
       <news:title>NRI बनने के बाद PPF अकाउंट का क्या करें? मैच्योरिटी के बाद इन नियमों का रखें ध्यान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-weakens-against-dollar-0560/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:10:24.334Z</news:publication_date>
-      <news:title>रुपये में बड़ी गिरावट: डॉलर के मुकाबले 92.84 के स्तर पर फिसली भारतीय मुद्रा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-withdrawal-rules-changes-2026-0970/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:10:16.716Z</news:publication_date>
-      <news:title>EPF Withdrawal Rules 2026: अब पीएफ निकालना होगा और भी आसान, जानें क्या बदले नियम</news:title>
     </news:news>
   </url>
 </urlset>
