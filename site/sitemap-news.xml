@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/government-bond-market-yield-outlook-1808/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:38:24.805Z</news:publication_date>
+      <news:title>Bond Market में निवेश का सुनहरा मौका: क्या सरकारी बॉन्ड्स की तेजी अभी बाकी है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tejas-networks-share-price-target-analysis-1255/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:38:07.609Z</news:publication_date>
+      <news:title>Tejas Networks Share: क्या 1100 रुपये तक जाएगा भाव? जानिए ब्रोकरेज की नई राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/hdfc-bank-stock-target-price-buy-rating-4754/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T18:25:28.987Z</news:publication_date>
       <news:title>सोने की गिरती कीमतों से ग्रामीण भारत की जेब पर असर, क्या गोल्ड लोन का दौर थमने वाला है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-24-8903/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:20:22.891Z</news:publication_date>
-      <news:title>शेयर बाज़ार में वापसी के संकेत: Nifty 25,400 के ऊपर टिका, क्या खरीदारी का सही मौका है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/canara-bank-mclr-hike-loan-emi-impact-9886/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:20:14.503Z</news:publication_date>
-      <news:title>Canara Bank Loan Update: क्या आपकी EMI बढ़ने वाली है? नई MCLR दरें चेक करें</news:title>
     </news:news>
   </url>
 </urlset>
