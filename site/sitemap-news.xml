@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/smart-retirement-investment-strategies-for-wealth-8572/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:46:22.566Z</news:publication_date>
+      <news:title>क्या सिर्फ 401(k) या रिटायरमेंट फंड काफी हैं? अब अमीर निवेशक अपना रहे हैं ये नए तरीके</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/multibagger-largecap-stocks-2026-performance-5825/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:46:11.936Z</news:publication_date>
+      <news:title>शेयर बाजार की सुस्ती के बीच इन 7 लार्ज-कैप शेयरों ने निवेशकों को किया मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/government-bond-market-yield-outlook-1808/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T17:12:22.183Z</news:publication_date>
       <news:title>भारत का विदेशी मुद्रा भंडार 700 अरब डॉलर के नीचे फिसला, गोल्ड की वैल्यू में बड़ी गिरावट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/psl-player-salary-debate-haris-rauf-4629/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:25:39.766Z</news:publication_date>
-      <news:title>PSL ऑक्शन से पहले खिलाड़ियों की सैलरी पर घमासान: हारिस रऊफ ने उठाए सवाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-rural-consumption-impact-2027-2337/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:25:28.987Z</news:publication_date>
-      <news:title>सोने की गिरती कीमतों से ग्रामीण भारत की जेब पर असर, क्या गोल्ड लोन का दौर थमने वाला है?</news:title>
     </news:news>
   </url>
 </urlset>
