@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/spacex-stock-price-target-hike-stifel-2946/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:44.584Z</news:publication_date>
+      <news:title>SpaceX की उड़ान से निवेशकों में जोश: Stifel ने टारगेट प्राइस बढ़ाकर किया $225</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/budget-2027-fixed-deposit-tax-relief-4138/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:38.784Z</news:publication_date>
+      <news:title>Budget 2027: क्या फिक्स्ड डिपॉजिट पर टैक्स घटेगा? निवेशकों की उम्मीदें और सरकार का रुख</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-of-india-samriddhi-fd-returns-calculation-2663/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:21:59.414Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी गिरावट: क्या 100 रुपये से कम वाले इन शेयरों में निवेश का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-ltcg-stt-tax-relief-expectations-2102/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:15:45.771Z</news:publication_date>
-      <news:title>बजट 2027: क्या शेयर बाजार निवेशकों को LTCG और STT से मिलेगी बड़ी राहत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-fd-taxation-changes-expectations-3051/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:15:37.522Z</news:publication_date>
-      <news:title>बजट 2027: क्या FD पर मिलने वाले ब्याज पर टैक्स कम होगा? निवेशकों की बढ़ी उम्मीदें</news:title>
     </news:news>
   </url>
 </urlset>
