@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:01:59.209Z</news:publication_date>
+      <news:title>शेयर बाज़ार की चाल: क्या इस हफ्ते संभलेगा सेंसेक्स-निफ्टी या जारी रहेगी गिरावट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cii-budget-2027-tax-tds-reform-suggestions-0321/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:01:53.289Z</news:publication_date>
+      <news:title>Budget 2027: टैक्स विवादों और TDS के झंझट से मिलेगी मुक्ति? CII ने सरकार को दिए ये बड़े सुझाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-etf-investment-market-correction-analysis-0894/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T04:13:08.652Z</news:publication_date>
       <news:title>2026 में बदल रहा है भारतीयों का ट्रैवल बजट: इंश्योरेंस और सुविधा को प्राथमिकता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-banking-rules-january-2027-2141/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:12:57.598Z</news:publication_date>
-      <news:title>RBI के नए नियम: 1 जनवरी 2027 से बदल जाएगी बैंकिंग, ग्राहकों को मिलेगा 25,000 का सुरक्षा कवच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cyber-fraud-prevention-tips-2027-9726/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:00:02.369Z</news:publication_date>
-      <news:title>साल 2026 में साइबर फ्रॉड के नए जाल: डिजिटल अरेस्ट और AI से कैसे बचाएं अपनी जमा-पूंजी?</news:title>
     </news:news>
   </url>
 </urlset>

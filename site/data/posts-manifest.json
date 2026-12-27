@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798365719209-301b",
+    "slug": "stock-market-outlook-fii-outflow-weekly-analysis-7888",
+    "url": "/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/",
+    "title": "शेयर बाज़ार की चाल: क्या इस हफ्ते संभलेगा सेंसेक्स-निफ्टी या जारी रहेगी गिरावट?",
+    "subtitle": "विदेशी निवेशकों की बिकवाली और कच्चे तेल की कीमतों के बीच इस हफ्ते किन आंकड़ों पर रहेगी निवेशकों की नज़र, जानिए पूरी डिटेल।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/stock-market-outlook-fii-outflow-weekly-analysis-7888.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-27T10:01:59.209Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798365713289-mrfk",
+    "slug": "cii-budget-2027-tax-tds-reform-suggestions-0321",
+    "url": "/news/cii-budget-2027-tax-tds-reform-suggestions-0321/",
+    "title": "Budget 2027: टैक्स विवादों और TDS के झंझट से मिलेगी मुक्ति? CII ने सरकार को दिए ये बड़े सुझाव",
+    "subtitle": "सीआईआई की नई सिफारिशों से टैक्स रिफंड में तेजी आने और व्यापारियों को अनुपालन के भारी बोझ से राहत मिलने की उम्मीद है।",
+    "category": "tax-saving",
+    "categoryLabel": "टैक्स & बचत",
+    "featuredImage": "/uploads/news/cii-budget-2027-tax-tds-reform-suggestions-0321.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-27T10:01:53.289Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798365312384-grxq",
     "slug": "gold-etf-investment-market-correction-analysis-0894",
     "url": "/news/gold-etf-investment-market-correction-analysis-0894/",
@@ -26979,43 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Reserve Bank of India (RBI)"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796822716525-lvx8",
-    "slug": "jane-street-sebi-sat-order-update-0943",
-    "url": "/news/jane-street-sebi-sat-order-update-0943/",
-    "title": "Jane Street बनाम SEBI: SAT का बड़ा फैसला, ट्रेडिंग फर्म को मिलेंगे अहम दस्तावेज",
-    "subtitle": "मार्केट रेगुलेटर SEBI और अमेरिकी ट्रेडिंग फर्म जेन स्ट्रीट के बीच चल रहे कानूनी विवाद में SAT ने दी आंशिक राहत, जानें इसका निवेशकों पर क्या असर होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/jane-street-sebi-sat-order-update-0943.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-09T13:25:16.525Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Livemint Markets",
-      "NDTV Profit"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796821765668-hcm7",
-    "slug": "sail-ofs-floor-price-investment-details-0382",
-    "url": "/news/sail-ofs-floor-price-investment-details-0382/",
-    "title": "SAIL OFS का ऐलान: जानिए ₹148 के फ्लोर प्राइस पर निवेश का क्या है पूरा गणित",
-    "subtitle": "सरकार ने स्टील अथॉरिटी ऑफ इंडिया में हिस्सेदारी बेचने का फैसला किया है, रिटेल निवेशकों के लिए यह एक बड़ा मौका हो सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sail-ofs-floor-price-investment-details-0382.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-09T13:09:25.666Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
     ],
     "isLegacyGuide": false
   },
