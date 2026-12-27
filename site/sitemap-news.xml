@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-december-bulletin-economic-outlook-analysis-4220/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:35:46.058Z</news:publication_date>
+      <news:title>RBI दिसंबर बुलेटिन: क्या भारतीय अर्थव्यवस्था की रफ्तार पर महंगाई का साया? जानें पूरी रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/olectra-greentech-800-crore-order-analysis-5777/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:35:39.566Z</news:publication_date>
+      <news:title>Olectra Greentech को मिला 800 करोड़ का बड़ा ऑर्डर, क्या अब बदलेगी निवेशकों की किस्मत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-fixed-deposit-interest-rates-2027-4426/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:09:12.416Z</news:publication_date>
       <news:title>Gold-Silver Price Outlook: नए साल से पहले सोने-चांदी में हलचल, क्या निवेश का सही समय आ गया है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/top-stocks-to-buy-nifty-outlook-2664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:01:05.976Z</news:publication_date>
-      <news:title>शेयर बाज़ार में गिरावट के बीच इन 3 स्टॉक्स में निवेश का मौका, जानें टारगेट और स्टॉप-लॉस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/magnificent-seven-stock-market-performance-2026-4874/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:00:58.548Z</news:publication_date>
-      <news:title>Magnificent Seven का खेल: 2026 में Apple बना सुपरस्टार, Nvidia को लगा बड़ा झटका</news:title>
     </news:news>
   </url>
 </urlset>
