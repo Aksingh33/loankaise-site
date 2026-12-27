@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/global-economic-trends-2027-market-outlook-6106/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:53:58.835Z</news:publication_date>
+      <news:title>वर्ष 2027 में क्या बदल सकती है दुनिया की तस्वीर? इन 10 बड़े बदलावों के लिए रहें तैयार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bulgaria-sofix-index-global-market-rally-2859/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:53:50.347Z</news:publication_date>
+      <news:title>दुनिया का सबसे दमदार शेयर बाज़ार: बुल्गारिया का SOFIX इंडेक्स बना मालामाल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/money-market-operations-december-2026-analysis-5572/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:01:59.209Z</news:publication_date>
       <news:title>शेयर बाज़ार की चाल: क्या इस हफ्ते संभलेगा सेंसेक्स-निफ्टी या जारी रहेगी गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cii-budget-2027-tax-tds-reform-suggestions-0321/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:01:53.289Z</news:publication_date>
-      <news:title>Budget 2027: टैक्स विवादों और TDS के झंझट से मिलेगी मुक्ति? CII ने सरकार को दिए ये बड़े सुझाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-etf-investment-market-correction-analysis-0894/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:55:12.384Z</news:publication_date>
-      <news:title>गोल्ड ETF में रिकॉर्ड निवेश: क्या 24% की गिरावट के बाद सोने में पैसा लगाना सही है?</news:title>
     </news:news>
   </url>
 </urlset>
