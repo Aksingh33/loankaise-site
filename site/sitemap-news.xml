@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/yes-bank-smfg-acquisition-deal-details-0077/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:08:22.709Z</news:publication_date>
+      <news:title>YES Bank में जापानी दिग्गज SMFG की बड़ी एंट्री: 74,000 करोड़ की डील से क्या बदलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-minutes-rate-hike-impact-8719/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:08:15.061Z</news:publication_date>
+      <news:title>US Fed Minutes: क्या जनवरी 2027 में फिर बढ़ेगी ब्याज दरें? अमेरिकी बाज़ार की हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-upi-banking-sms-notification-rules-6039/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:15:21.528Z</news:publication_date>
       <news:title>क्रिसमस पर क्या शेयर बाजार में कामकाज होगा? जानिए आपके ट्रेड का स्टेटस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/financial-trends-review-2026-analysis-2774/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:15:16.098Z</news:publication_date>
-      <news:title>साल 2026 की बड़ी आर्थिक हलचल: शेयर बाजार से लेकर रुपये के सफर तक, क्या रहा खास?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-report-banking-service-failures-loans-1842/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:09:03.729Z</news:publication_date>
-      <news:title>लोन चुकाने के बाद भी आ रहे रिकवरी कॉल? RBI की नई रिपोर्ट ने बैंकों की खोली पोल</news:title>
     </news:news>
   </url>
 </urlset>
