@@ -7,7 +7,15 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:06:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:18:48 GMT</lastBuildDate>
+    <item>
+      <title>बैंक खाते से निकले 60 हजार रुपये, कंज्यूमर कोर्ट ने बैंक को दिया भारी जुर्माना भरने का आदेश</title>
+      <link>https://loankaise.in/news/bank-unauthorized-transaction-consumer-court-compensation-2654/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/bank-unauthorized-transaction-consumer-court-compensation-2654/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:18:46 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>अनाधिकृत लेनदेन के मामले में कोर्ट ने बैंक की लापरवाही को माना जिम्मेदार, ग्राहक को मिला ब्याज सहित हर्जाना।</description>
+    </item>
     <item>
       <title>डिजिटल बैंकिंग में आ सकती हैं बार-बार रुकावटें, साइबर सुरक्षा मजबूत करने में जुटे बैंक</title>
       <link>https://loankaise.in/news/digital-banking-outages-cyber-security-update-8391/</link>
@@ -239,14 +247,6 @@
       <pubDate>Sun, 27 Dec 2026 10:15:21 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>25 दिसंबर के मौके पर भारतीय शेयर बाजार की छुट्टियों को लेकर कन्फ्यूजन दूर करें और अपनी ट्रेडिंग प्लानिंग पहले से तैयार रखें।</description>
-    </item>
-    <item>
-      <title>साल 2026 की बड़ी आर्थिक हलचल: शेयर बाजार से लेकर रुपये के सफर तक, क्या रहा खास?</title>
-      <link>https://loankaise.in/news/financial-trends-review-2026-analysis-2774/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/financial-trends-review-2026-analysis-2774/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:15:16 GMT</pubDate>
-      <category>बिज़नेस &amp; इकोनॉमी</category>
-      <description>बीते साल के सबसे महत्वपूर्ण वित्तीय घटनाक्रमों का विश्लेषण, जो आपके निवेश और भविष्य के फैसलों को प्रभावित करेंगे।</description>
     </item>
   </channel>
 </rss>

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-unauthorized-transaction-consumer-court-compensation-2654/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:18:46.861Z</news:publication_date>
+      <news:title>बैंक खाते से निकले 60 हजार रुपये, कंज्यूमर कोर्ट ने बैंक को दिया भारी जुर्माना भरने का आदेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/digital-banking-outages-cyber-security-update-8391/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:08:03.228Z</news:publication_date>
       <news:title>सोने में बड़ी गिरावट के बाद क्या फिर से निवेश का है सही मौका? जानें एक्सपर्ट राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holidays-end-of-year-2026-alert-2754/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:07:56.285Z</news:publication_date>
-      <news:title>Bank Holidays Alert: साल के आखिरी हफ्ते में बैंक बंद या खुले? जानें पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
