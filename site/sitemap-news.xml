@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-2027-nifty-strategy-8161/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:09:20.793Z</news:publication_date>
+      <news:title>2026 की खामोश गिरावट और 2027 का रोडमैप: शेयर बाजार में क्या तैयारी रखें?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-outlook-new-year-trend-8167/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:09:12.416Z</news:publication_date>
+      <news:title>Gold-Silver Price Outlook: नए साल से पहले सोने-चांदी में हलचल, क्या निवेश का सही समय आ गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-stocks-to-buy-nifty-outlook-2664/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T17:26:31.685Z</news:publication_date>
       <news:title>शेयर बाजार का नया साल: क्या सेंसेक्स और निफ्टी में और गहराएगा संकट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/karur-vysya-bank-dlite-app-suspension-1691/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:26:24.579Z</news:publication_date>
-      <news:title>करूर वैश्य बैंक का DLite ऐप हुआ सस्पेंड: क्या आपके पैसे सुरक्षित हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-gold-loan-repayment-extension-proposal-3013/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:20:14.877Z</news:publication_date>
-      <news:title>गोल्ड लोन लेने वालों को बड़ी राहत की तैयारी, RBI के पास पहुंचा 2 साल का प्रस्ताव</news:title>
     </news:news>
   </url>
 </urlset>
