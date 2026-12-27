@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-fall-mcx-outlook-2027-2145/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:53:35.811Z</news:publication_date>
+      <news:title>सोने की कीमतों में लगातार तीसरी हफ्ते गिरावट: क्या 2027 में और सस्ता होगा गोल्ड?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-deposit-decline-liquidity-crisis-impact-7230/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T06:12:44.551Z</news:publication_date>
       <news:title>क्या अब मनी सप्लाई बढ़ने से नहीं बढ़ती महंगाई? RBI की नई रिपोर्ट ने खोले बड़े राज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-update-december-27-6092/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:12:39.063Z</news:publication_date>
-      <news:title>सोने-चांदी की कीमतों में ठहराव: जानिए आज आपके शहर में क्या है लेटेस्ट भाव</news:title>
     </news:news>
   </url>
 </urlset>
