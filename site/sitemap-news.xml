@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/psu-bank-merger-budget-2027-implications-5553/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:41:48.391Z</news:publication_date>
+      <news:title>PSU बैंकों के विलय की नई चर्चा: क्या बजट 2027 में बैंक ऑफ इंडिया और UCO बैंक का होगा मर्जर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/budget-2027-28-ltcg-stt-relief-expectations-7066/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:41:41.535Z</news:publication_date>
+      <news:title>बजट 2027-28: क्या LTCG और STT में मिलेगी राहत? निवेशकों की उम्मीदें हुईं तेज़</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/fpi-outflow-indian-equities-market-outlook-2027-8820/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:45:07.130Z</news:publication_date>
       <news:title>EPFO के नए नियम: पीएफ निकासी से लेकर ऑटो-सेटलमेंट तक, बदल गया सब कुछ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/2026-economic-trends-india-global-impact-5757/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:44:58.940Z</news:publication_date>
-      <news:title>वर्ष 2026 की आर्थिक हलचल: भारत की जीडीपी से चीन की मैन्युफैक्चरिंग तक, क्या बदला?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/credit-card-new-rules-2027-impact-9583/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:37:32.121Z</news:publication_date>
-      <news:title>क्रेडिट कार्ड इस्तेमाल करने का बदल जाएगा तरीका: 2027 के नए नियमों से क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
