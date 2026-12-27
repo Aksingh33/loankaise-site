@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-new-upi-banking-sms-notification-rules-6039/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:01:18.257Z</news:publication_date>
+      <news:title>UPI और बैंकिंग ट्रांजेक्शन के नियमों में बड़ा बदलाव, 1 जनवरी 2027 से बदल जाएगा SMS अलर्ट का सिस्टम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-vs-copper-investment-strategy-2027-3592/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:01:10.256Z</news:publication_date>
+      <news:title>2027 में गोल्ड या कॉपर: क्या आपकी निवेश रणनीति में बदलाव का समय आ गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/global-economic-trends-2027-market-outlook-6106/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:09:03.729Z</news:publication_date>
       <news:title>लोन चुकाने के बाद भी आ रहे रिकवरी कॉल? RBI की नई रिपोर्ट ने बैंकों की खोली पोल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-2027-outlook-market-trends-5497/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:08:57.209Z</news:publication_date>
-      <news:title>Nifty 2027 का रोडमैप: क्या 30,000 का आंकड़ा छुएगा भारतीय शेयर बाज़ार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:01:59.209Z</news:publication_date>
-      <news:title>शेयर बाज़ार की चाल: क्या इस हफ्ते संभलेगा सेंसेक्स-निफ्टी या जारी रहेगी गिरावट?</news:title>
     </news:news>
   </url>
 </urlset>
