@@ -7,7 +7,23 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>ताज़ा फाइनेंस न्यूज़, लोन गाइड्स, RBI अपडेट्स और बैंकिंग टूल्स हिंदी में।</description>
     <language>hi-in</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:00 GMT</lastBuildDate>
+    <item>
+      <title>बैंकों से 15 दिन में निकले 2.9 लाख करोड़ रुपये, क्या आपकी EMI पर भी पड़ेगा असर?</title>
+      <link>https://loankaise.in/news/bank-deposit-decline-liquidity-crisis-impact-7230/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/bank-deposit-decline-liquidity-crisis-impact-7230/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:41:58 GMT</pubDate>
+      <category>बैंकिंग &amp; RBI</category>
+      <description>बैंकों में जमा राशि घटने और लोन की मांग बढ़ने से लिक्विडिटी का संकट गहरा गया है, जानें आपके निवेश और लोन पर इसका क्या असर होगा।</description>
+    </item>
+    <item>
+      <title>गोल्ड ETF में रिकॉर्ड निवेश: क्या फिजिकल गोल्ड से बेहतर है डिजिटल सोना खरीदना?</title>
+      <link>https://loankaise.in/news/gold-etf-investment-record-inflow-analysis-9562/</link>
+      <guid isPermaLink="true">https://loankaise.in/news/gold-etf-investment-record-inflow-analysis-9562/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:41:52 GMT</pubDate>
+      <category>शेयर बाज़ार &amp; गोल्ड</category>
+      <description>साल 2026 में निवेशकों ने गोल्ड ETF में झोंके 58,000 करोड़ रुपये से ज्यादा, जानिए क्यों बढ़ रहा है डिजिटल गोल्ड का क्रेज।</description>
+    </item>
     <item>
       <title>Edelweiss Mid Cap Fund के स्टार मैनेजर ने छोड़ा साथ, क्या निवेशकों को घबराने की है ज़रूरत?</title>
       <link>https://loankaise.in/news/edelweiss-mid-cap-fund-manager-resignation-impact-0694/</link>
@@ -231,22 +247,6 @@
       <pubDate>Sun, 27 Dec 2026 10:08:57 GMT</pubDate>
       <category>शेयर बाज़ार &amp; गोल्ड</category>
       <description>दिग्गज फंड मैनेजर्स की लेटेस्ट रिपोर्ट के मुताबिक, अगले तीन सालों में भारतीय बाज़ार की चाल किन सेक्टरों के दम पर तय होगी, जानिए पूरी डीटेल।</description>
-    </item>
-    <item>
-      <title>शेयर बाज़ार की चाल: क्या इस हफ्ते संभलेगा सेंसेक्स-निफ्टी या जारी रहेगी गिरावट?</title>
-      <link>https://loankaise.in/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/stock-market-outlook-fii-outflow-weekly-analysis-7888/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:01:59 GMT</pubDate>
-      <category>शेयर बाज़ार &amp; गोल्ड</category>
-      <description>विदेशी निवेशकों की बिकवाली और कच्चे तेल की कीमतों के बीच इस हफ्ते किन आंकड़ों पर रहेगी निवेशकों की नज़र, जानिए पूरी डिटेल।</description>
-    </item>
-    <item>
-      <title>Budget 2027: टैक्स विवादों और TDS के झंझट से मिलेगी मुक्ति? CII ने सरकार को दिए ये बड़े सुझाव</title>
-      <link>https://loankaise.in/news/cii-budget-2027-tax-tds-reform-suggestions-0321/</link>
-      <guid isPermaLink="true">https://loankaise.in/news/cii-budget-2027-tax-tds-reform-suggestions-0321/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:01:53 GMT</pubDate>
-      <category>टैक्स &amp; बचत</category>
-      <description>सीआईआई की नई सिफारिशों से टैक्स रिफंड में तेजी आने और व्यापारियों को अनुपालन के भारी बोझ से राहत मिलने की उम्मीद है।</description>
     </item>
   </channel>
 </rss>
