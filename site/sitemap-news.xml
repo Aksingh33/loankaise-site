@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indusind-bank-share-price-recovery-analysis-5172/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:56:56.736Z</news:publication_date>
+      <news:title>IndusInd Bank की शानदार वापसी: 2 साल की गिरावट के बाद कैसे बदला निवेशकों का मूड?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-market-fed-minutes-impact-investors-5975/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:56:49.582Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ार में हलचल: फेड मिनट्स पर टिकी दुनिया भर के निवेशकों की नज़र</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ai-cyber-attacks-asian-banks-security-risk-7284/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:41:41.535Z</news:publication_date>
       <news:title>बजट 2027-28: क्या LTCG और STT में मिलेगी राहत? निवेशकों की उम्मीदें हुईं तेज़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fpi-outflow-indian-equities-market-outlook-2027-8820/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:34:10.909Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार से FPIs की 1 लाख करोड़ की निकासी: क्या 2027 में लौटेगी बहार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-pharma-stocks-rally-2026-analysis-8860/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:34:03.191Z</news:publication_date>
-      <news:title>Nifty Pharma की तूफानी तेजी: 2026 में इन शेयरों ने निवेशकों को किया मालामाल</news:title>
     </news:news>
   </url>
 </urlset>
