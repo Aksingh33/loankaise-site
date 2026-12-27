@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/digital-banking-outages-cyber-security-update-8391/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:06:52.051Z</news:publication_date>
+      <news:title>डिजिटल बैंकिंग में आ सकती हैं बार-बार रुकावटें, साइबर सुरक्षा मजबूत करने में जुटे बैंक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-fall-mcx-outlook-2027-2145/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:07:56.285Z</news:publication_date>
       <news:title>Bank Holidays Alert: साल के आखिरी हफ्ते में बैंक बंद या खुले? जानें पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-money-supply-inflation-impact-analysis-3071/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:12:44.551Z</news:publication_date>
-      <news:title>क्या अब मनी सप्लाई बढ़ने से नहीं बढ़ती महंगाई? RBI की नई रिपोर्ट ने खोले बड़े राज</news:title>
     </news:news>
   </url>
 </urlset>
