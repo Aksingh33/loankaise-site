@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/russia-respiratory-infection-outbreak-schools-closed-5063/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:54:56.251Z</news:publication_date>
+      <news:title>रूस में फैला सांस की बीमारियों का संकट: 564 स्कूल बंद, क्या फिर लौट रहा है कोरोना का खतरा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-crash-2026-analysis-8090/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:54:50.160Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में बड़ी गिरावट: 2026 के अंत में क्यों फिसले कीमती धातु?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/madras-high-court-ruling-insurance-pension-rights-4109/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:41:58.772Z</news:publication_date>
       <news:title>8th Pay Commission: केंद्रीय कर्मचारियों की सैलरी में 30% तक बढ़ोतरी की उम्मीद, जानें कब से लागू होगा नया पे-स्केल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-december-bulletin-economic-outlook-analysis-4220/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:35:46.058Z</news:publication_date>
-      <news:title>RBI दिसंबर बुलेटिन: क्या भारतीय अर्थव्यवस्था की रफ्तार पर महंगाई का साया? जानें पूरी रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/olectra-greentech-800-crore-order-analysis-5777/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:35:39.566Z</news:publication_date>
-      <news:title>Olectra Greentech को मिला 800 करोड़ का बड़ा ऑर्डर, क्या अब बदलेगी निवेशकों की किस्मत?</news:title>
     </news:news>
   </url>
 </urlset>
