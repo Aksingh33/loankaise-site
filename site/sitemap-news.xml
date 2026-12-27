@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/repo-rate-cut-outlook-neelkanth-mishra-2157/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:53:30.246Z</news:publication_date>
+      <news:title>क्या रेपो रेट में कटौती का समय आ गया है? नीलकांत मिश्रा के बड़े संकेत से बाजार में उत्साह</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/smart-retirement-investment-strategies-for-wealth-8572/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T17:12:49.823Z</news:publication_date>
       <news:title>Gold-Silver Outlook 2027: क्या बजट में ड्यूटी घटने से सस्ता होगा सोना-चांदी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-forex-reserves-decline-gold-value-8779/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:12:22.183Z</news:publication_date>
-      <news:title>भारत का विदेशी मुद्रा भंडार 700 अरब डॉलर के नीचे फिसला, गोल्ड की वैल्यू में बड़ी गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
