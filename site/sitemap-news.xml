@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/vijay-kedia-warning-retail-investors-stock-market-4100/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:15:09.389Z</news:publication_date>
+      <news:title>विजय केडिया की निवेशकों को बड़ी चेतावनी: बड़े फंड्स के पीछे भागना पड़ सकता है भारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-oil-dividend-record-date-check-0183/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:14:57.144Z</news:publication_date>
+      <news:title>Indian Oil Dividend: क्या आपके पास है IOC के शेयर? डिविडेंड पाने की आखिरी तारीख जान लें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/yes-bank-smfg-acquisition-deal-details-0077/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:22:10.072Z</news:publication_date>
       <news:title>CSB Bank में साइबर हमले की आहट: क्या आपका पैसा और डेटा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sbi-pension-fund-investment-strategy-shift-8431/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:22:02.432Z</news:publication_date>
-      <news:title>बदल गई भारत के सबसे बड़े पेंशन फंड की रणनीति: अब कैपिटल गेन्स नहीं, ब्याज से होगी मोटी कमाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-holiday-christmas-trading-status-9800/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:15:21.528Z</news:publication_date>
-      <news:title>क्रिसमस पर क्या शेयर बाजार में कामकाज होगा? जानिए आपके ट्रेड का स्टेटस</news:title>
     </news:news>
   </url>
 </urlset>
