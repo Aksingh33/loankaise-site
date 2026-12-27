@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/madras-high-court-ruling-insurance-pension-rights-4109/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:43:37.430Z</news:publication_date>
+      <news:title>क्या खराब परफॉरमेंस पर नौकरी से निकालना पेंशन रोकने का आधार है? मद्रास हाई कोर्ट का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/elon-musk-spacex-shares-child-accounts-5592/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:35:39.566Z</news:publication_date>
       <news:title>Olectra Greentech को मिला 800 करोड़ का बड़ा ऑर्डर, क्या अब बदलेगी निवेशकों की किस्मत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/best-fixed-deposit-interest-rates-2027-4426/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:28:45.862Z</news:publication_date>
-      <news:title>2027 में FD पर मिलेगा सबसे ज्यादा रिटर्न? इन बैंकों में मिल रहा है 8.25% तक का तगड़ा ब्याज</news:title>
     </news:news>
   </url>
 </urlset>
