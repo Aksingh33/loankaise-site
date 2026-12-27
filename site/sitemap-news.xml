@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/up-cm-kamal-yojana-payment-status-guide-8722/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:20:30.415Z</news:publication_date>
+      <news:title>CM Kamal Yojana: ₹10,000 की पहली किस्त नहीं मिली? ऐसे चेक करें स्टेटस और दूर करें गलतियां</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-rupee-outlook-2027-recovery-analysis-0199/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:20:23.862Z</news:publication_date>
+      <news:title>रुपये की चाल में बड़ा बदलाव: 2027 में भारतीय करेंसी की मजबूती के क्या हैं संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stocks-to-watch-28-december-market-update-8760/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:22:26.833Z</news:publication_date>
       <news:title>साल 2027 के लिए वॉल स्ट्रीट में घमासान: क्या महंगाई और AI का दांव पलटेगा बाज़ार की चाल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-china-trade-truce-market-impact-6869/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:22:20.567Z</news:publication_date>
-      <news:title>US-China ट्रेड ट्रूस: क्या उभरते बाजारों में आएगी तेजी? निवेशकों के लिए खास रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/adani-group-market-value-growth-2026-0792/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:15:34.043Z</news:publication_date>
-      <news:title>Adani Group का दमदार कमबैक: टाटा और रिलायंस को पछाड़कर बाजार में मचाई हलचल</news:title>
     </news:news>
   </url>
 </urlset>
