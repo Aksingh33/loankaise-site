@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/epfo-new-rules-withdrawal-auto-settlement-2026-5154/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:45:07.130Z</news:publication_date>
+      <news:title>EPFO के नए नियम: पीएफ निकासी से लेकर ऑटो-सेटलमेंट तक, बदल गया सब कुछ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/2026-economic-trends-india-global-impact-5757/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:44:58.940Z</news:publication_date>
+      <news:title>वर्ष 2026 की आर्थिक हलचल: भारत की जीडीपी से चीन की मैन्युफैक्चरिंग तक, क्या बदला?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/credit-card-new-rules-2027-impact-9583/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T18:00:14.825Z</news:publication_date>
       <news:title>शेयर बाजार की छुट्टी 2027: जानें NSE-BSE पर कब बंद रहेगा ट्रेडिंग का काम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bima-sugam-insurance-marketplace-review-9086/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:55:23.492Z</news:publication_date>
-      <news:title>बीमा सुगम पोर्टल हुआ लाइव: क्या वाकई सस्ते प्रीमियम का वादा पूरा कर पाएगा यह प्लेटफॉर्म?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-bank-internet-banking-services-restored-8592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:55:13.622Z</news:publication_date>
-      <news:title>Indian Bank की इंटरनेट बैंकिंग सेवा बहाल: मेंटेनेंस के बाद अब ग्राहक कर सकेंगे ट्रांजैक्शन</news:title>
     </news:news>
   </url>
 </urlset>
