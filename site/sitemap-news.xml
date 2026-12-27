@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/fpi-investments-cautious-outlook-2027-0614/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:27:43.320Z</news:publication_date>
+      <news:title>शेयर बाजार में विदेशी निवेशकों की सुस्ती: क्या 2027 में फिर लौटेगा FPI का भरोसा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/health-insurance-hidden-traps-claim-rejection-2108/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:27:36.422Z</news:publication_date>
+      <news:title>हेल्थ इंश्योरेंस के 5 छिपे हुए जाल: अस्पताल में भर्ती होने से पहले जरूर जान लें ये बातें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/up-cm-kamal-yojana-payment-status-guide-8722/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T03:29:25.849Z</news:publication_date>
       <news:title>Nvidia Stock: क्या 2027 तक दोगुना हो जाएगा एनवीडिया का भाव? बड़े एक्सपर्ट का बड़ा दावा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/loan-to-daughter-in-law-tax-implications-6334/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:29:19.581Z</news:publication_date>
-      <news:title>बहू को 30 लाख रुपये का लोन देना पड़ सकता है भारी? जानें इनकम टैक्स के नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wall-street-2027-market-outlook-analysis-3986/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:22:26.833Z</news:publication_date>
-      <news:title>साल 2027 के लिए वॉल स्ट्रीट में घमासान: क्या महंगाई और AI का दांव पलटेगा बाज़ार की चाल?</news:title>
     </news:news>
   </url>
 </urlset>
