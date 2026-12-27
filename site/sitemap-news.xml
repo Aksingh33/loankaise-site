@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/private-banks-vs-nbfc-investment-strategy-1046/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:41:43.340Z</news:publication_date>
+      <news:title>शेयर बाजार में बड़ी हलचल: क्यों दिग्गज निवेशक NBFCs छोड़ बड़े प्राइवेट बैंकों पर लगा रहे दांव?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-banks-cyber-security-threats-safety-2699/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:41:36.621Z</news:publication_date>
+      <news:title>बैंकों पर साइबर हमलों का साया: क्या आपका पैसा सुरक्षित है? जानें पूरी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/best-special-fd-interest-rates-india-9527/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T22:57:17.617Z</news:publication_date>
       <news:title>जनवरी 2027 से बदलेंगे बैंकिंग और क्रेडिट कार्ड के नियम: आपकी जेब पर होगा ये बड़ा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/reliance-industries-hathway-cable-stake-acquisition-7119/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T22:46:21.049Z</news:publication_date>
-      <news:title>Reliance का बड़ा कदम: Hathway में 52% हिस्सेदारी खरीदेगी RIL, जानिए निवेशकों पर क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-investment-strategy-8408/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:52:59.973Z</news:publication_date>
-      <news:title>शेयर बाज़ार में जारी है गिरावट का दौर: क्या अब खरीदारी का सही समय आ गया है?</news:title>
     </news:news>
   </url>
 </urlset>
