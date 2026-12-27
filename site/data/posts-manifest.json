@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798412938747-pvd0",
+    "slug": "axis-bank-cyber-security-incident-update-6966",
+    "url": "/news/axis-bank-cyber-security-incident-update-6966/",
+    "title": "Axis Bank Cyber Security: क्या आपका पैसा और डेटा सुरक्षित है? जानिए बैंक ने क्या कहा",
+    "subtitle": "एक्सिस बैंक में साइबर सुरक्षा घटना की खबर के बाद ग्राहकों के लिए बैंक ने जारी किया अपना आधिकारिक बयान।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/axis-bank-cyber-security-incident-update-6966.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-27T23:08:58.747Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798412932070-rygr",
+    "slug": "axis-bank-cyberattack-security-update-customers-8628",
+    "url": "/news/axis-bank-cyberattack-security-update-customers-8628/",
+    "title": "Axis Bank Cyberattack: क्या आपके बैंक अकाउंट का पैसा सुरक्षित है? जानें अपडेट",
+    "subtitle": "एक्सिस बैंक ने अपने सिस्टम पर साइबर हमले की पुष्टि की है, जानें ग्राहकों की बैंकिंग सेवाओं पर इसका क्या असर पड़ा है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/axis-bank-cyberattack-security-update-customers-8628.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-27T23:08:52.069Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798399178176-ugj5",
     "slug": "cm-kamal-yojana-application-status-guide-6211",
     "url": "/news/cm-kamal-yojana-application-status-guide-6211/",
@@ -26979,42 +27015,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Economic Times Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796876414406-98uh",
-    "slug": "karnataka-bike-taxi-new-rules-impact-9231",
-    "url": "/news/karnataka-bike-taxi-new-rules-impact-9231/",
-    "title": "बेंगलुरु में बाइक टैक्सी अब होगी महंगी? जानिए नए नियमों का आप पर क्या असर",
-    "subtitle": "कर्नाटक सरकार के नए परिवहन नियमों से बाइक टैक्सी का स्वरूप बदलने वाला है, जिसका सीधा असर आपकी जेब पर पड़ेगा।",
-    "category": "business",
-    "categoryLabel": "बिज़नेस & इकोनॉमी",
-    "featuredImage": "/uploads/news/karnataka-bike-taxi-new-rules-impact-9231.webp",
-    "authorName": "नेहा गुप्ता",
-    "publishedAt": "2026-12-10T04:20:14.405Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Goodreturns Finance & Gold"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796876140734-e2ds",
-    "slug": "kotak-portfolio-rebalancing-hdfc-adani-ports-7037",
-    "url": "/news/kotak-portfolio-rebalancing-hdfc-adani-ports-7037/",
-    "title": "कोटक की पोर्टफोलियो रणनीति: HDFC बैंक पर घटी पकड़, इन 3 शेयरों पर बढ़ा भरोसा",
-    "subtitle": "दिग्गज ब्रोकरेज हाउस कोटक ने बाजार के मौजूदा उतार-चढ़ाव के बीच अपने पोर्टफोलियो में बड़ा फेरबदल किया है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/kotak-portfolio-rebalancing-hdfc-adani-ports-7037.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-10T04:15:40.734Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "NDTV Profit"
     ],
     "isLegacyGuide": false
   },
