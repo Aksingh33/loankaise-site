@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/eternal-shares-focus-christmas-order-milestone-2264/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:25:36.475Z</news:publication_date>
+      <news:title>Eternal के शेयर पर सोमवार को रहेगी नजर, क्रिसमस पर 500 करोड़ का रिकॉर्ड ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-unauthorized-transaction-consumer-court-compensation-2654/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:14:14.843Z</news:publication_date>
       <news:title>साल 2027 में शेयर बाजार से कैसे होगी कमाई? इन 10 सेक्टर्स में दिखेगा बड़ा एक्शन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-correction-investment-strategy-2027-1339/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:08:03.228Z</news:publication_date>
-      <news:title>सोने में बड़ी गिरावट के बाद क्या फिर से निवेश का है सही मौका? जानें एक्सपर्ट राय</news:title>
     </news:news>
   </url>
 </urlset>
