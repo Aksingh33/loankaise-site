@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/senior-living-real-estate-investment-india-1788/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:15:13.213Z</news:publication_date>
+      <news:title>रिटायरमेंट होम में निवेश: क्या सीनियर लिविंग प्रोजेक्ट्स बन सकते हैं आपकी वेल्थ का नया जरिया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-last-week-2026-3064/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:15:06.790Z</news:publication_date>
+      <news:title>शेयर बाजार का आखिरी हफ्ता: इन 5 बड़े ट्रिगर्स पर टिकी है निवेशकों की नजर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-infrastructure-growth-investment-opportunities-6702/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:47:51.605Z</news:publication_date>
       <news:title>Budget 2027: क्या 1.5 लाख की सीमा बढ़कर 3 लाख होगी? टैक्सपेयर्स की बढ़ी उम्मीदें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/private-banks-vs-nbfc-investment-strategy-1046/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:41:43.340Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी हलचल: क्यों दिग्गज निवेशक NBFCs छोड़ बड़े प्राइवेट बैंकों पर लगा रहे दांव?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-banks-cyber-security-threats-safety-2699/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:41:36.621Z</news:publication_date>
-      <news:title>बैंकों पर साइबर हमलों का साया: क्या आपका पैसा सुरक्षित है? जानें पूरी सच्चाई</news:title>
     </news:news>
   </url>
 </urlset>
