@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-job-market-ai-it-hiring-trends-3376/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:37:05.262Z</news:publication_date>
+      <news:title>2026 में बदल गया भारतीय जॉब मार्केट: क्या IT में नौकरियों का दौर खत्म हो गया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/jio-payments-bank-cyber-fraud-analysis-5758/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:36:38.090Z</news:publication_date>
+      <news:title>Jio Payments Bank में 17 मिनट में 3.63 करोड़ की सेंध: क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/premier-explosives-defence-ministry-order-impact-4979/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T23:08:52.069Z</news:publication_date>
       <news:title>Axis Bank Cyberattack: क्या आपके बैंक अकाउंट का पैसा सुरक्षित है? जानें अपडेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cm-kamal-yojana-application-status-guide-6211/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T19:19:38.176Z</news:publication_date>
-      <news:title>CM KAMAL Yojana: 3.62 करोड़ महिलाओं ने किया आवेदन, कैसे चेक करें अपना स्टेटस?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-in-focus-today-market-update-7520/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T19:19:31.572Z</news:publication_date>
-      <news:title>शेयर बाजार में आज इन स्टॉक्स पर रहेगी निवेशकों की नजर, क्या आपको भी है खरीदारी का मौका?</news:title>
     </news:news>
   </url>
 </urlset>
