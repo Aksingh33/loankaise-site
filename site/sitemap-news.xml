@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-to-watch-today-market-focus-4177/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:54:17.473Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज इन 6 स्टॉक्स पर रहेगी नज़र, निवेश से पहले जानें पूरी डिटेल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-municipal-bond-market-crash-december-3163/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:53:48.596Z</news:publication_date>
+      <news:title>अमेरिकी म्युनिसिपल बॉन्ड मार्केट में 1981 के बाद सबसे बड़ी गिरावट, निवेशकों की बढ़ी चिंता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ltcg-tax-collection-growth-analysis-2191/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:48:31.637Z</news:publication_date>
+      <news:title>शेयर बाजार से सरकार की कमाई 10 गुना बढ़ी: LTCG टैक्स कलेक्शन में बड़ा उछाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/fpi-inflow-india-market-update-1304/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:48:17.184Z</news:publication_date>
+      <news:title>FPIs का भारत पर भरोसा कायम: नवंबर से अब तक 1.81 लाख करोड़ का भारी निवेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/pm-viksit-bharat-rozgar-yojana-flc-guide-4116/</loc>
     <news:news>
       <news:publication>
@@ -505,50 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T03:23:52.626Z</news:publication_date>
       <news:title>US-China चिप वॉर का ग्लोबल बाज़ार पर असर: क्या AI शेयरों में निवेश खतरे में है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-drop-middle-east-tensions-1128/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:16:22.802Z</news:publication_date>
-      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या मिडिल ईस्ट तनाव और डॉलर की मजबूती है वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ai-chip-stocks-cybersecurity-risk-market-outlook-4153/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:16:16.869Z</news:publication_date>
-      <news:title>AI चिप कंपनियों पर क्यों मंडरा रहा है साइबर हमलों का खतरा? निवेशकों के लिए अलर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-risks-2027-5869/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:08:57.477Z</news:publication_date>
-      <news:title>2027 में भारतीय शेयर बाजार के लिए 4 बड़े खतरे: क्या आपकी निवेश रणनीति सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-share-market-outlook-crude-oil-6635/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:08:39.616Z</news:publication_date>
-      <news:title>शेयर बाजार में फिर लौटेगी रौनक? मिडिल ईस्ट तनाव कम होने से निवेशकों को राहत</news:title>
     </news:news>
   </url>
 </urlset>
