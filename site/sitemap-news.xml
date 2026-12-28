@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-december-28-nifty-sensex-4770/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:01:06.190Z</news:publication_date>
+      <news:title>शेयर बाजार में साल का आखिरी हफ्ता: क्या आज संभलेंगे सेंसेक्स और निफ्टी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/china-market-stabilization-policy-proposal-4956/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:00:59.067Z</news:publication_date>
+      <news:title>चीनी शेयर बाज़ार में सुधार की कवायद: क्या सरकारी हस्तक्षेप से बदलेगी तस्वीर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-silver-price-outlook-new-year-4212/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:53:35.811Z</news:publication_date>
       <news:title>सोने की कीमतों में लगातार तीसरी हफ्ते गिरावट: क्या 2027 में और सस्ता होगा गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-deposit-decline-liquidity-crisis-impact-7230/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:41:58.813Z</news:publication_date>
-      <news:title>बैंकों से 15 दिन में निकले 2.9 लाख करोड़ रुपये, क्या आपकी EMI पर भी पड़ेगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-etf-investment-record-inflow-analysis-9562/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:41:52.645Z</news:publication_date>
-      <news:title>गोल्ड ETF में रिकॉर्ड निवेश: क्या फिजिकल गोल्ड से बेहतर है डिजिटल सोना खरीदना?</news:title>
     </news:news>
   </url>
 </urlset>
