@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-market-outlook-support-levels-7598/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:47:09.090Z</news:publication_date>
+      <news:title>Nifty का 25,000 के नीचे जाना कितना खतरनाक? जानिए क्या है एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-iran-tension-impact-defence-stocks-0514/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:47:03.310Z</news:publication_date>
+      <news:title>US-Iran तनाव के बीच क्यों चमक रहे हैं अमेरिकी डिफेंस स्टॉक्स? निवेशकों के लिए खास रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/budget-2027-expectations-tax-relief-jobs-0865/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:33:55.609Z</news:publication_date>
       <news:title>विरासत में मिले सोने पर क्या हैं कानूनी नियम? विवाद और टैक्स से बचने के लिए जानें ये 7 बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/santa-claus-rally-stock-market-strategy-4223/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:27:45.974Z</news:publication_date>
-      <news:title>शेयर बाजार में &apos;सांता क्लॉज रैली&apos; क्या है? क्या दिसंबर के अंत में पैसा लगाना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/godrej-properties-delhi-ncr-vs-mumbai-sales-6631/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:27:39.793Z</news:publication_date>
-      <news:title>रियल एस्टेट का नया पावरहाउस: दिल्ली-NCR में गोदरेज प्रॉपर्टीज ने मुंबई को कैसे पछाड़ा?</news:title>
     </news:news>
   </url>
 </urlset>
