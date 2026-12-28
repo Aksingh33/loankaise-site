@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/yes-bank-acquisition-rumors-fundraising-update-7847/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:50:59.368Z</news:publication_date>
+      <news:title>YES Bank के अधिग्रहण की खबरों पर बैंक का बड़ा बयान, 30 दिसंबर को फंड जुटाने पर होगी चर्चा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gst-officers-notice-compliance-rules-update-0423/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:50:53.074Z</news:publication_date>
+      <news:title>GST नोटिस से परेशान टैक्सपेयर्स के लिए बड़ी राहत, सरकार ने अधिकारियों को दी सख्त हिदायत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-chip-stocks-crash-nvidia-intel-impact-2449/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T16:01:18.257Z</news:publication_date>
       <news:title>UPI और बैंकिंग ट्रांजेक्शन के नियमों में बड़ा बदलाव, 1 जनवरी 2027 से बदल जाएगा SMS अलर्ट का सिस्टम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-vs-copper-investment-strategy-2027-3592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:01:10.256Z</news:publication_date>
-      <news:title>2027 में गोल्ड या कॉपर: क्या आपकी निवेश रणनीति में बदलाव का समय आ गया है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-economic-trends-2027-market-outlook-6106/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:53:58.835Z</news:publication_date>
-      <news:title>वर्ष 2027 में क्या बदल सकती है दुनिया की तस्वीर? इन 10 बड़े बदलावों के लिए रहें तैयार</news:title>
     </news:news>
   </url>
 </urlset>
