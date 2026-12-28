@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-winning-streak-risk-7579/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:26:28.879Z</news:publication_date>
+      <news:title>भारतीय शेयर बाज़ार की 10 साल पुरानी जीत का सिलसिला क्या टूटने वाला है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-6431/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:26:19.530Z</news:publication_date>
+      <news:title>सोने में भारी गिरावट: क्या फेडरल रिजर्व की सख्ती से और सस्ता होगा गोल्ड?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-bond-market-outlook-year-end-7206/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:15:06.790Z</news:publication_date>
       <news:title>शेयर बाजार का आखिरी हफ्ता: इन 5 बड़े ट्रिगर्स पर टिकी है निवेशकों की नजर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-infrastructure-growth-investment-opportunities-6702/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:08:48.221Z</news:publication_date>
-      <news:title>भारत का इंफ्रास्ट्रक्चर मेगा-बूम: कैसे बदल रही है देश की आर्थिक तस्वीर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-hindi-book-writing-award-2025-7833/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:08:41.304Z</news:publication_date>
-      <news:title>RBI ने वित्तीय और बैंकिंग विषयों पर हिंदी लेखन को दिया बड़ा प्रोत्साहन, जानिए कौन सी किताब बनी विजेता</news:title>
     </news:news>
   </url>
 </urlset>
