@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-dec-2026-4666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:01:06.848Z</news:publication_date>
+      <news:title>शेयर बाजार का साल 2026 का आखिरी हफ्ता: निफ्टी में रिकवरी के संकेत, क्या 25500 का स्तर पार होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-lists-safe-loan-apps-fraud-prevention-4067/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:00:59.866Z</news:publication_date>
+      <news:title>लोन ऐप्स के जाल से सावधान: RBI ने जारी की 3207 वैध ऐप्स की सूची, 674 फर्जी ऐप्स पर लगा ताला</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stocks-to-watch-today-market-focus-4177/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T03:31:15.098Z</news:publication_date>
       <news:title>Vedanta Aluminium Buyback: ₹425 के भाव पर शेयर बेचने का आखिरी मौका, आज ही करें ये काम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/five-major-companies-filing-ipo-papers-6644/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:23:57.852Z</news:publication_date>
-      <news:title>IPO मार्केट में हलचल: Acko और Scripbox समेत 5 बड़ी कंपनियां ला रही हैं अपना IPO</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-china-chip-war-global-market-impact-0158/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:23:52.626Z</news:publication_date>
-      <news:title>US-China चिप वॉर का ग्लोबल बाज़ार पर असर: क्या AI शेयरों में निवेश खतरे में है?</news:title>
     </news:news>
   </url>
 </urlset>
