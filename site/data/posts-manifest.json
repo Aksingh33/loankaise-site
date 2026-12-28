@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798463023973-42u9",
+    "slug": "new-car-ev-insurance-claim-trends-0605",
+    "url": "/news/new-car-ev-insurance-claim-trends-0605/",
+    "title": "नई कार और EV मालिक हो जाएं सावधान! इंश्योरेंस क्लेम के बढ़ते आंकड़े दे रहे बड़ी चेतावनी",
+    "subtitle": "क्या आपकी कार का इंश्योरेंस कवर पर्याप्त है? जानिए क्यों नई गाड़ियों के रिपेयरिंग खर्च और क्लेम की दरें आपके बजट पर भारी पड़ रही हैं।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/new-car-ev-insurance-claim-trends-0605.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-28T13:03:43.971Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798463015582-aejy",
+    "slug": "impact-of-crypto-tax-rules-india-7285",
+    "url": "/news/impact-of-crypto-tax-rules-india-7285/",
+    "title": "क्रिप्टो पर 30% टैक्स और 1% TDS का असर: क्या भारतीय निवेशक विदेशी प्लेटफॉर्म्स की ओर भाग रहे हैं?",
+    "subtitle": "भारत के सख्त क्रिप्टो टैक्स नियमों ने घरेलू एक्सचेंजों की राह मुश्किल कर दी है, जानिए निवेशकों पर इसका क्या असर पड़ रहा है।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/impact-of-crypto-tax-rules-india-7285.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-28T13:03:35.558Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798462635322-kl62",
     "slug": "hdfc-bank-merchant-services-technical-glitch-3818",
     "url": "/news/hdfc-bank-merchant-services-technical-glitch-3818/",
@@ -26983,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796882417635-wcm6",
-    "slug": "rupee-strength-us-fed-rate-hike-impact-2035",
-    "url": "/news/rupee-strength-us-fed-rate-hike-impact-2035/",
-    "title": "रुपये में मजबूती और बॉन्ड बाजार में सुस्ती: अमेरिकी फेड के फैसलों का भारतीय बाजार पर क्या असर?",
-    "subtitle": "कच्चे तेल की गिरती कीमतों और अमेरिकी बॉन्ड यील्ड में नरमी से भारतीय मुद्रा को मिला सहारा, जानिए निवेशकों के लिए क्या हैं संकेत।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/rupee-strength-us-fed-rate-hike-impact-2035.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-10T06:00:17.635Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796882135910-zf4t",
-    "slug": "bank-unauthorized-insurance-deduction-consumer-court-1949",
-    "url": "/news/bank-unauthorized-insurance-deduction-consumer-court-1949/",
-    "title": "बिना साइन किए कट रहे थे बीमा प्रीमियम? बैंक को भरना पड़ा भारी हर्जाना",
-    "subtitle": "अगर आपके बैंक खाते से भी बिना अनुमति के पैसे कट रहे हैं, तो यह खबर आपको सतर्क कर देगी और न्याय दिलाने का रास्ता दिखाएगी।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-unauthorized-insurance-deduction-consumer-court-1949.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-10T05:55:35.910Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Financial Express Finance"
     ],
     "isLegacyGuide": false
   },
