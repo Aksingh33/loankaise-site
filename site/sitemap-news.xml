@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rupee-falls-against-dollar-impact-2950/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:38:34.382Z</news:publication_date>
+      <news:title>रुपये में बड़ी गिरावट: डॉलर के मुकाबले एक महीने के निचले स्तर पर फिसली भारतीय करेंसी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/quality-vs-momentum-investing-strategy-india-4626/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:38:28.594Z</news:publication_date>
+      <news:title>शेयर बाज़ार में निवेश की सही रणनीति: क्वालिटी बनाम मोमेंटम स्टॉक में क्या चुनें?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nifty-50-prediction-fo-expiry-outlook-6502/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T15:18:08.464Z</news:publication_date>
       <news:title>मनी मार्केट अपडेट: 23 दिसंबर को ओवरनाइट सेगमेंट में 6.88 लाख करोड़ का भारी लेन-देन</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shah-rukh-khan-suhana-king-training-update-4488/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:11:36.556Z</news:publication_date>
-      <news:title>शाहरुख खान की फिल्म &apos;किंग&apos; के लिए सुहाना का कड़ा संघर्ष, क्या यह मेहनत बॉक्स ऑफिस पर लाएगी रंग?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-it-sector-ai-strategy-openai-anthropic-5977/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:11:28.818Z</news:publication_date>
-      <news:title>भारतीय IT सेक्टर का नया दांव: क्या OpenAI और Anthropic की मदद से संभलेगा बाज़ार?</news:title>
     </news:news>
   </url>
 </urlset>
