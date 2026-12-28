@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/pm-viksit-bharat-rozgar-yojana-flc-guide-4116/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:37:18.871Z</news:publication_date>
+      <news:title>PM Viksit Bharat Rozgar Yojana: ₹7,500 की दूसरी किस्त पाने के लिए ऐसे पूरा करें FLC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-banks-npa-record-low-rbi-report-5121/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:37:10.220Z</news:publication_date>
+      <news:title>भारतीय बैंकों का एनपीए दशकों के निचले स्तर पर, क्या अब लोन लेना होगा और भी आसान?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/contra-funds-investment-strategy-risks-explained-8627/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T03:08:39.616Z</news:publication_date>
       <news:title>शेयर बाजार में फिर लौटेगी रौनक? मिडिल ईस्ट तनाव कम होने से निवेशकों को राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-outlook-december-28-nifty-sensex-4770/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:01:06.190Z</news:publication_date>
-      <news:title>शेयर बाजार में साल का आखिरी हफ्ता: क्या आज संभलेंगे सेंसेक्स और निफ्टी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/china-market-stabilization-policy-proposal-4956/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:00:59.067Z</news:publication_date>
-      <news:title>चीनी शेयर बाज़ार में सुधार की कवायद: क्या सरकारी हस्तक्षेप से बदलेगी तस्वीर?</news:title>
     </news:news>
   </url>
 </urlset>
