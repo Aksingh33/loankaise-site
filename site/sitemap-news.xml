@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-banks-gross-npa-record-low-7744/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:25:59.328Z</news:publication_date>
+      <news:title>बैंकिंग सेक्टर में बड़ा सुधार: ग्रॉस NPA घटकर 1.5% के निचले स्तर पर पहुंचा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/buying-home-in-wife-name-benefits-0436/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:25:54.079Z</news:publication_date>
+      <news:title>घर खरीदने जा रहे हैं? पत्नी के नाम पर प्रॉपर्टी रजिस्टर कराने के ये हैं असली फायदे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/investment-portfolio-strategy-2027-guide-2404/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T15:04:41.860Z</news:publication_date>
       <news:title>2027 में सोने-चांदी की चमक: निवेशकों के लिए गोल्ड बेहतर या सिल्वर में है असली मुनाफा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indusind-bank-share-price-recovery-analysis-5172/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:56:56.736Z</news:publication_date>
-      <news:title>IndusInd Bank की शानदार वापसी: 2 साल की गिरावट के बाद कैसे बदला निवेशकों का मूड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-market-fed-minutes-impact-investors-5975/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:56:49.582Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ार में हलचल: फेड मिनट्स पर टिकी दुनिया भर के निवेशकों की नज़र</news:title>
     </news:news>
   </url>
 </urlset>
