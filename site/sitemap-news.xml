@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-chip-stocks-crash-nvidia-intel-impact-2449/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:44:44.063Z</news:publication_date>
+      <news:title>US Chip Stocks में बड़ी गिरावट: Nvidia और Intel के निवेशकों के लिए क्या है संकेत?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/union-budget-2027-nps-tax-deduction-new-regime-5224/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:44:38.140Z</news:publication_date>
+      <news:title>Union Budget 2027: क्या नई टैक्स रिजीम में NPS पर मिलेगी टैक्स छूट? जानें सरकार का प्लान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rupee-falls-against-dollar-impact-2950/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T15:53:58.835Z</news:publication_date>
       <news:title>वर्ष 2027 में क्या बदल सकती है दुनिया की तस्वीर? इन 10 बड़े बदलावों के लिए रहें तैयार</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bulgaria-sofix-index-global-market-rally-2859/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:53:50.347Z</news:publication_date>
-      <news:title>दुनिया का सबसे दमदार शेयर बाज़ार: बुल्गारिया का SOFIX इंडेक्स बना मालामाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/money-market-operations-december-2026-analysis-5572/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:18:08.464Z</news:publication_date>
-      <news:title>मनी मार्केट अपडेट: 23 दिसंबर को ओवरनाइट सेगमेंट में 6.88 लाख करोड़ का भारी लेन-देन</news:title>
     </news:news>
   </url>
 </urlset>
