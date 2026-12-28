@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/five-major-companies-filing-ipo-papers-6644/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:23:57.852Z</news:publication_date>
+      <news:title>IPO मार्केट में हलचल: Acko और Scripbox समेत 5 बड़ी कंपनियां ला रही हैं अपना IPO</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-china-chip-war-global-market-impact-0158/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:23:52.626Z</news:publication_date>
+      <news:title>US-China चिप वॉर का ग्लोबल बाज़ार पर असर: क्या AI शेयरों में निवेश खतरे में है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-drop-middle-east-tensions-1128/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T13:57:06.701Z</news:publication_date>
       <news:title>US Markets News: क्या सांता क्लॉज रैली साल के अंत तक जारी रहेगी? निवेशकों के लिए अहम संकेत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/saraswat-bank-digital-services-cyber-incident-6134/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:05:48.951Z</news:publication_date>
-      <news:title>सारस्वत बैंक की डिजिटल सेवाएं ठप: साइबर हमले के बाद बैंक ने उठाए ये बड़े कदम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sumitomo-mitsui-yes-bank-acquisition-deal-6871/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:05:41.557Z</news:publication_date>
-      <news:title>Yes Bank में जापानी निवेश की बड़ी हलचल: 68,000 करोड़ की डील से बदलेगी तस्वीर</news:title>
     </news:news>
   </url>
 </urlset>
