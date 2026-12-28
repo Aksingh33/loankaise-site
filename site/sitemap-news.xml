@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-drop-middle-east-tensions-1128/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:16:22.802Z</news:publication_date>
+      <news:title>सोने की कीमतों में बड़ी गिरावट: क्या मिडिल ईस्ट तनाव और डॉलर की मजबूती है वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/ai-chip-stocks-cybersecurity-risk-market-outlook-4153/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:16:16.869Z</news:publication_date>
+      <news:title>AI चिप कंपनियों पर क्यों मंडरा रहा है साइबर हमलों का खतरा? निवेशकों के लिए अलर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-stock-market-risks-2027-5869/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T13:05:41.557Z</news:publication_date>
       <news:title>Yes Bank में जापानी निवेश की बड़ी हलचल: 68,000 करोड़ की डील से बदलेगी तस्वीर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/eternal-shares-focus-christmas-order-milestone-2264/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:25:36.475Z</news:publication_date>
-      <news:title>Eternal के शेयर पर सोमवार को रहेगी नजर, क्रिसमस पर 500 करोड़ का रिकॉर्ड ऑर्डर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-unauthorized-transaction-consumer-court-compensation-2654/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:18:46.861Z</news:publication_date>
-      <news:title>बैंक खाते से निकले 60 हजार रुपये, कंज्यूमर कोर्ट ने बैंक को दिया भारी जुर्माना भरने का आदेश</news:title>
     </news:news>
   </url>
 </urlset>
