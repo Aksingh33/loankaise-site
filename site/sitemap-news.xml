@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-stock-market-risks-2027-5869/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:08:57.477Z</news:publication_date>
+      <news:title>2027 में भारतीय शेयर बाजार के लिए 4 बड़े खतरे: क्या आपकी निवेश रणनीति सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-share-market-outlook-crude-oil-6635/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:08:39.616Z</news:publication_date>
+      <news:title>शेयर बाजार में फिर लौटेगी रौनक? मिडिल ईस्ट तनाव कम होने से निवेशकों को राहत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-outlook-december-28-nifty-sensex-4770/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T12:18:46.861Z</news:publication_date>
       <news:title>बैंक खाते से निकले 60 हजार रुपये, कंज्यूमर कोर्ट ने बैंक को दिया भारी जुर्माना भरने का आदेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/digital-banking-outages-cyber-security-update-8391/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:06:52.051Z</news:publication_date>
-      <news:title>डिजिटल बैंकिंग में आ सकती हैं बार-बार रुकावटें, साइबर सुरक्षा मजबूत करने में जुटे बैंक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-mcx-outlook-2027-2145/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:53:35.811Z</news:publication_date>
-      <news:title>सोने की कीमतों में लगातार तीसरी हफ्ते गिरावट: क्या 2027 में और सस्ता होगा गोल्ड?</news:title>
     </news:news>
   </url>
 </urlset>
