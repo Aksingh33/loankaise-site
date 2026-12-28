@@ -1,5 +1,43 @@
 [
   {
+    "id": "lk-1798462635322-kl62",
+    "slug": "hdfc-bank-merchant-services-technical-glitch-3818",
+    "url": "/news/hdfc-bank-merchant-services-technical-glitch-3818/",
+    "title": "HDFC Bank मर्चेंट सर्विसेज में तकनीकी दिक्कत: क्या आपका UPI पेमेंट सुरक्षित है?",
+    "subtitle": "HDFC Bank के मर्चेंट ऐप और साउंडबॉक्स में आ रही समस्याओं का ग्राहकों और दुकानदारों पर क्या असर पड़ेगा, जानिए पूरी सच्चाई।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/hdfc-bank-merchant-services-technical-glitch-3818.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-28T12:57:15.322Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 3,
+    "sourceNames": [
+      "Financial Express Finance",
+      "Livemint Money",
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798462626926-s05k",
+    "slug": "park-medi-world-stock-analysis-equirus-securities-3617",
+    "url": "/news/park-medi-world-stock-analysis-equirus-securities-3617/",
+    "title": "Park Medi World के शेयरों पर ब्रोकरेज बुलिश: जानिए विस्तार योजना का क्या होगा असर",
+    "subtitle": "हॉस्पिटल चेन के विस्तार और बेहतर बिजनेस मॉडल को देखते हुए इक्विरस सिक्योरिटीज ने दिया 'लॉन्ग' रेटिंग का सुझाव।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/park-medi-world-stock-analysis-equirus-securities-3617.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-28T12:57:06.926Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Goodreturns Finance & Gold"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798462259368-ef2b",
     "slug": "yes-bank-acquisition-rumors-fundraising-update-7847",
     "url": "/news/yes-bank-acquisition-rumors-fundraising-update-7847/",
@@ -26981,42 +27019,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Financial Express Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796882122566-rljz",
-    "slug": "bfsi-sector-mutual-fund-investment-strategy-5767",
-    "url": "/news/bfsi-sector-mutual-fund-investment-strategy-5767/",
-    "title": "BFSI सेक्टर में निवेश का सही समय: क्या बैंकिंग फंड्स में अभी भी है कमाई का दम?",
-    "subtitle": "शेयर बाजार की तेजी के बीच बैंकिंग और फाइनेंशियल सर्विसेज फंड्स में निवेश की रणनीति को समझें।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/bfsi-sector-mutual-fund-investment-strategy-5767.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-10T05:55:22.553Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796881834538-zlnm",
-    "slug": "bank-forex-remittance-delay-consumer-court-0187",
-    "url": "/news/bank-forex-remittance-delay-consumer-court-0187/",
-    "title": "बैंक की तकनीकी चूक से ग्राहक को हुआ नुकसान, कंज्यूमर कोर्ट ने दिलाया हर्जाना",
-    "subtitle": "विदेशी मुद्रा भेजने में देरी के कारण बढ़े हुए रेट का खामियाजा भुगतने वाले बुजुर्ग को कोर्ट ने बड़ी राहत दी है।",
-    "category": "banking-rbi",
-    "categoryLabel": "बैंकिंग & RBI",
-    "featuredImage": "/uploads/news/bank-forex-remittance-delay-consumer-court-0187.webp",
-    "authorName": "राहुल शर्मा",
-    "publishedAt": "2026-12-10T05:50:34.538Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },
