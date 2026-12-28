@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stocks-to-watch-yes-bank-rvnl-ireda-7378/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:05:58.731Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज इन 5 स्टॉक्स पर रहेगी नज़र, यस बैंक और RVNL में बड़ी हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-outlook-new-year-1086/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:05:52.164Z</news:publication_date>
+      <news:title>सोने-चांदी में गिरावट: क्या नए साल से पहले निवेश करना सही है? जानें बड़े संकेत</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/axis-bank-cyber-security-incident-update-6966/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:02:14.727Z</news:publication_date>
       <news:title>एलन मस्क और स्पेसएक्स का 2.8 बिलियन डॉलर का गिफ्ट: क्या है ट्रंप अकाउंट्स का सच?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/saraswat-bank-digital-banking-technical-issue-3811/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:55:50.770Z</news:publication_date>
-      <news:title>Saraswat Bank के डिजिटल बैंकिंग में तकनीकी खराबी: ग्राहकों के लिए क्या है अपडेट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/vedanta-aluminium-share-buyback-record-date-0209/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:55:40.061Z</news:publication_date>
-      <news:title>Vedanta Aluminium Buyback: 425 रुपये के भाव पर शेयर बेचने का मौका, जानें रिकॉर्ड डेट और पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
