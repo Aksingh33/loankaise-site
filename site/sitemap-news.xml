@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/smart-banking-tips-avoid-digital-fraud-6692/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:51:38.685Z</news:publication_date>
+      <news:title>क्या एक बैंक खाते में सारा पैसा रखना है जोखिम? डिजिटल फ्रॉड से बचने का स्मार्ट तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sbi-data-breach-customer-safety-update-8658/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:51:11.540Z</news:publication_date>
+      <news:title>SBI डेटा ब्रीच का सच: क्या आपका अकाउंट सुरक्षित है? सरकार ने दिया बड़ा जवाब</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/personal-accident-insurance-vs-term-plan-6303/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T02:19:32.897Z</news:publication_date>
       <news:title>डॉलर के सामने यूरो की हालत पस्त, क्या साल के अंत तक और गिरेगा विदेशी मुद्रा बाजार?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stocks-to-watch-yes-bank-rvnl-ireda-7378/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:05:58.731Z</news:publication_date>
-      <news:title>शेयर बाज़ार में आज इन 5 स्टॉक्स पर रहेगी नज़र, यस बैंक और RVNL में बड़ी हलचल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-new-year-1086/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:05:52.164Z</news:publication_date>
-      <news:title>सोने-चांदी में गिरावट: क्या नए साल से पहले निवेश करना सही है? जानें बड़े संकेत</news:title>
     </news:news>
   </url>
 </urlset>
