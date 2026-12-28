@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/beyond-bank-finance-financial-alternatives-india-6513/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:04:48.352Z</news:publication_date>
+      <news:title>बैंक लोन से परे: क्या आपकी वित्तीय ज़रूरतें पूरा करने के लिए अब बैंकिंग सेक्टर ही एकमात्र विकल्प है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-nbfc-governance-cyber-risk-guidelines-8393/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:04:41.667Z</news:publication_date>
+      <news:title>NBFCs के लिए RBI की सख्त चेतावनी: क्या आपका पैसा सुरक्षित है? जानें नई गाइडलाइंस</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/epfo-digital-life-certificate-doorstep-service-2278/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T02:32:58.437Z</news:publication_date>
       <news:title>शेयर बाजार में सुस्ती के संकेत: गिफ्ट निफ्टी और एशियाई बाजारों में क्यों दिख रही है गिरावट?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-winning-streak-risk-7579/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:26:28.879Z</news:publication_date>
-      <news:title>भारतीय शेयर बाज़ार की 10 साल पुरानी जीत का सिलसिला क्या टूटने वाला है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-fall-fed-rate-hike-impact-6431/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:26:19.530Z</news:publication_date>
-      <news:title>सोने में भारी गिरावट: क्या फेडरल रिजर्व की सख्ती से और सस्ता होगा गोल्ड?</news:title>
     </news:news>
   </url>
 </urlset>
