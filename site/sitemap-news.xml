@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-expectations-tax-relief-jobs-0865/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:39:54.596Z</news:publication_date>
+      <news:title>Budget 2027: क्या मिडिल क्लास को मिलेगा टैक्स रिलीफ? नौकरियों पर सरकार का फोकस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nomura-auto-stocks-investment-analysis-5923/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:39:44.788Z</news:publication_date>
+      <news:title>ऑटो सेक्टर में निवेश का मौका: नोमुरा ने इन 6 स्टॉक्स पर जताया भरोसा, जानें क्यों</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-outlook-2027-analysis-3562/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:27:39.793Z</news:publication_date>
       <news:title>रियल एस्टेट का नया पावरहाउस: दिल्ली-NCR में गोदरेज प्रॉपर्टीज ने मुंबई को कैसे पछाड़ा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/retirement-bucket-strategy-vs-annual-rebalancing-2320/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:21:33.935Z</news:publication_date>
-      <news:title>रिटायरमेंट प्लानिंग के लिए &apos;बकेट स्ट्रैटेजी&apos; कितनी असरदार? क्या आपका पैसा खतरे में है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/epf-balance-showing-after-transfer-solution-4267/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:21:27.552Z</news:publication_date>
-      <news:title>पुराने EPF अकाउंट में बैलेंस क्यों दिख रहा है? ट्रांसफर के बाद भी पैसा न हटने की वजह और समाधान</news:title>
     </news:news>
   </url>
 </urlset>
