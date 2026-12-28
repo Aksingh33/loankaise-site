@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-deploys-ai-tools-for-supervision-0324/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:15:21.887Z</news:publication_date>
+      <news:title>RBI का बड़ा कदम: बैंकों और वित्तीय संस्थाओं की निगरानी के लिए अब आर्टिफिशियल इंटेलिजेंस का होगा इस्तेमाल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/itat-tax-relief-diwali-gold-gifts-company-4413/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:14:28.021Z</news:publication_date>
+      <news:title>दिवाली पर स्टाफ और डीलर्स को सोना बांटना पड़ा सही, ITAT ने दिए टैक्स छूट के आदेश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-mulehunter-ai-to-stop-bank-fraud-1492/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T16:54:50.160Z</news:publication_date>
       <news:title>सोने-चांदी की कीमतों में बड़ी गिरावट: 2026 के अंत में क्यों फिसले कीमती धातु?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/madras-high-court-ruling-insurance-pension-rights-4109/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:43:37.430Z</news:publication_date>
-      <news:title>क्या खराब परफॉरमेंस पर नौकरी से निकालना पेंशन रोकने का आधार है? मद्रास हाई कोर्ट का बड़ा फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/elon-musk-spacex-shares-child-accounts-5592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:21:47.049Z</news:publication_date>
-      <news:title>SpaceX का बड़ा ऐलान: एलन मस्क ने बच्चों के लिए घोषित किए कंपनी के शेयर्स</news:title>
     </news:news>
   </url>
 </urlset>
