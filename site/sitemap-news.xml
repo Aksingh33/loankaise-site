@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-income-tax-law-changes-4171/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:14:25.330Z</news:publication_date>
+      <news:title>Budget 2027: क्या टैक्स कानून में आए बड़े बदलाव से आम आदमी की जेब होगी भारी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/pm-vbry-second-instalment-epfo-rules-5904/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:14:17.910Z</news:publication_date>
+      <news:title>PM-VBRY की दूसरी किस्त पाने के लिए क्या करना होगा? EPFO के नए नियमों का समझें गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/budget-2027-capital-gains-tax-fpi-5354/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:16:15.711Z</news:publication_date>
       <news:title>Indian Oil Dividend: ₹3 प्रति शेयर डिविडेंड पाने का आज आखिरी मौका, जानें रिकॉर्ड डेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/salary-management-tips-saving-investing-1927/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:10:13.432Z</news:publication_date>
-      <news:title>सैलरी आते ही पैसे का सही बंटवारा कैसे करें? अपनाएं ये 50-30-20 का स्मार्ट फॉर्मूला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-correction-recovery-analysis-4932/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:10:07.679Z</news:publication_date>
-      <news:title>सोना-चांदी हुए सस्ते: रिकॉर्ड ऊंचाई से ₹2.5 लाख तक की गिरावट, क्या 2027 में होगी वापसी?</news:title>
     </news:news>
   </url>
 </urlset>
