@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/8th-pay-commission-home-loan-strategy-2592/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:38:44.060Z</news:publication_date>
+      <news:title>8वां वेतन आयोग और होम लोन: क्या केंद्रीय कर्मचारियों को प्रॉपर्टी खरीदने के लिए मई 2027 तक रुकना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-imposes-penalty-on-karnataka-cooperative-bank-3826/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:38:37.045Z</news:publication_date>
+      <news:title>RBI ने इस सहकारी बैंक पर ठोका कड़ा जुर्माना, ग्राहकों की जमाराशि और सुरक्षा पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/investment-mistakes-young-investors-avoid-7757/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T06:39:16.581Z</news:publication_date>
       <news:title>IPO में पैसा लगाएं या लिस्टिंग का इंतज़ार करें? मुनाफे की सही रणनीति</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pngs-reva-diamond-share-price-analysis-9664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:33:11.032Z</news:publication_date>
-      <news:title>PNGS Reva Diamond के शेयरों में बंपर उछाल: क्या IPO निवेशकों की चांदी हो गई?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/term-insurance-demand-spike-india-report-1875/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:33:04.698Z</news:publication_date>
-      <news:title>टर्म इंश्योरेंस की मांग में 1.5 गुना उछाल: 10 करोड़ से बड़े कवर लेने की होड़</news:title>
     </news:news>
   </url>
 </urlset>
