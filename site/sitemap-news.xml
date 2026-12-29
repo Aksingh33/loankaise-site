@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-stock-picks-for-2027-brokerage-analysis-7575/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:55:29.020Z</news:publication_date>
+      <news:title>2027 के लिए दिग्गज ब्रोकरेज हाउस ने चुनीं 15 बेहतरीन कंपनियां, इन स्टॉक्स में दिख रही बड़ी कमाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-fines-karnataka-cooperative-banks-regulatory-lapses-9261/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:55:22.118Z</news:publication_date>
+      <news:title>RBI का बड़ा एक्शन: कर्नाटक के 4 को-ऑपरेटिव बैंकों पर 65 लाख रुपये का जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/google-gemini-ai-source-code-leak-2411/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T08:41:35.394Z</news:publication_date>
       <news:title>शेयर बाज़ार की गिरावट में भी चमका यह फार्मा स्टॉक, निवेशकों को दिया बंपर रिटर्न</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-outlook-2027-6332/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:35:28.194Z</news:publication_date>
-      <news:title>2027 में शेयर बाजार की चाल: क्या भारत बनेगा ग्लोबल निवेशकों की पहली पसंद?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lumax-auto-technologies-share-price-target-6805/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:35:20.142Z</news:publication_date>
-      <news:title>Lumax Auto Technologies: 620% रिटर्न के बाद क्या अभी भी खरीदने का मौका है?</news:title>
     </news:news>
   </url>
 </urlset>
