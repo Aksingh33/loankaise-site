@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798562110346-9ck5",
+    "slug": "us-market-nvidia-stock-trend-analysis-8889",
+    "url": "/news/us-market-nvidia-stock-trend-analysis-8889/",
+    "title": "अमेरिकी बाज़ारों में अनिश्चितता: क्या Nvidia की रिकवरी से संभलेगा वॉल स्ट्रीट?",
+    "subtitle": "ट्रंप प्रशासन की नई चिप नीति और बढ़ती बॉन्ड यील्ड के बीच वैश्विक निवेशकों की बढ़ी चिंताएं।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/us-market-nvidia-stock-trend-analysis-8889.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-29T16:35:10.346Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798562102744-7hn8",
+    "slug": "irdai-allows-insurance-investment-unlisted-companies-0447",
+    "url": "/news/irdai-allows-insurance-investment-unlisted-companies-0447/",
+    "title": "बीमा कंपनियों के लिए निवेश के नए रास्ते खुले: अब अनलिस्टेड कंपनियों में लगा सकेंगी पैसा",
+    "subtitle": "IRDAI के नए नियमों से इंश्योरेंस सेक्टर में निवेश का दायरा बढ़ा, पॉलिसीधारकों के फंड पर दिखेगा असर।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/irdai-allows-insurance-investment-unlisted-companies-0447.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-29T16:35:02.744Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Business Standard Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798561687644-pean",
     "slug": "india-crypto-regulation-parliamentary-committee-update-5997",
     "url": "/news/india-crypto-regulation-parliamentary-committee-update-5997/",
@@ -26985,42 +27021,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796958064767-ntkv",
-    "slug": "us-bond-market-recession-warning-signal-0837",
-    "url": "/news/us-bond-market-recession-warning-signal-0837/",
-    "title": "US बॉन्ड मार्केट का डरावना संकेत: क्या दुनिया की सबसे बड़ी अर्थव्यवस्था मंदी की ओर?",
-    "subtitle": "अमेरिकी बॉन्ड यील्ड कर्व में आ रही गिरावट निवेशकों के लिए खतरे की घंटी है, जानिए इसका भारतीय बाज़ार पर क्या असर हो सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-bond-market-recession-warning-signal-0837.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T03:01:04.767Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796958046147-lpir",
-    "slug": "sgb-2019-20-series-i-redemption-price-update-0337",
-    "url": "/news/sgb-2019-20-series-i-redemption-price-update-0337/",
-    "title": "SGB 2019-20 Series I: गोल्ड बॉन्ड निवेशकों के लिए बड़ा मौका, 309% तक का बंपर रिटर्न",
-    "subtitle": "RBI ने सॉवरेन गोल्ड बॉन्ड की प्री-मैच्योर रिडेम्पशन कीमत तय कर दी है, जानिए निवेशकों को कितना फायदा होगा।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sgb-2019-20-series-i-redemption-price-update-0337.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T03:00:46.147Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Money"
     ],
     "isLegacyGuide": false
   },

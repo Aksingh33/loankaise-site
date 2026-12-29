@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-market-nvidia-stock-trend-analysis-8889/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:35:10.346Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ारों में अनिश्चितता: क्या Nvidia की रिकवरी से संभलेगा वॉल स्ट्रीट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/irdai-allows-insurance-investment-unlisted-companies-0447/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:35:02.744Z</news:publication_date>
+      <news:title>बीमा कंपनियों के लिए निवेश के नए रास्ते खुले: अब अनलिस्टेड कंपनियों में लगा सकेंगी पैसा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-crypto-regulation-parliamentary-committee-update-5997/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T08:06:15.004Z</news:publication_date>
       <news:title>3 साल की FD पर 7.4% तक का तगड़ा रिटर्न: 1 लाख रुपये जमा करने पर मैच्योरिटी पर मिलेंगे इतने पैसे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/education-loan-repayment-vs-sip-investment-1716/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:30:13.644Z</news:publication_date>
-      <news:title>एजुकेशन लोन चुकाएं या SIP शुरू करें? पहली सैलरी मिलते ही उलझने वाले युवाओं के लिए बेस्ट फॉर्मूला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-update-9911/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:29:52.598Z</news:publication_date>
-      <news:title>शेयर बाजार में बड़ी गिरावट: सेंसेक्स और निफ्टी क्यों लुढ़के, निवेशकों का क्या होगा?</news:title>
     </news:news>
   </url>
 </urlset>
