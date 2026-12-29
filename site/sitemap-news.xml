@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rupee-vs-dollar-exchange-rate-fall-5017/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:48:36.425Z</news:publication_date>
+      <news:title>रुपये में फिर बड़ी गिरावट: डॉलर के मुकाबले 93.63 पर फिसली भारतीय करेंसी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-policy-impact-indian-it-stocks-6856/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:48:31.349Z</news:publication_date>
+      <news:title>अमेरिकी नीतियों से भारतीय IT सेक्टर में हलचल: इंफोसिस-विप्रो पर दबाव, क्या करें निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/union-bank-india-infrastructure-bond-fundraise-5474/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T13:03:35.558Z</news:publication_date>
       <news:title>क्रिप्टो पर 30% टैक्स और 1% TDS का असर: क्या भारतीय निवेशक विदेशी प्लेटफॉर्म्स की ओर भाग रहे हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hdfc-bank-merchant-services-technical-glitch-3818/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:57:15.322Z</news:publication_date>
-      <news:title>HDFC Bank मर्चेंट सर्विसेज में तकनीकी दिक्कत: क्या आपका UPI पेमेंट सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/park-medi-world-stock-analysis-equirus-securities-3617/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:57:06.926Z</news:publication_date>
-      <news:title>Park Medi World के शेयरों पर ब्रोकरेज बुलिश: जानिए विस्तार योजना का क्या होगा असर</news:title>
     </news:news>
   </url>
 </urlset>
