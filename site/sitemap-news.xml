@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-crypto-regulation-parliamentary-committee-update-5997/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:28:07.644Z</news:publication_date>
+      <news:title>भारत में क्रिप्टो कानून पर बड़ा फैसला: क्या अभी निवेश करना सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nvidia-stock-crash-reasons-ai-market-9048/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:28:01.424Z</news:publication_date>
+      <news:title>Nvidia के शेयरों में क्यों आई 24% की बड़ी गिरावट? AI मार्केट के लिए खतरे की घंटी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/top-stock-picks-for-wednesday-trading-7487/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:29:52.598Z</news:publication_date>
       <news:title>शेयर बाजार में बड़ी गिरावट: सेंसेक्स और निफ्टी क्यों लुढ़के, निवेशकों का क्या होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bandhan-bank-cybersecurity-incident-december-1184/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:23:24.406Z</news:publication_date>
-      <news:title>बंधन बैंक की सुरक्षा में चूक, दिसंबर में साइबर हमले के बाद निवेशकों में बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/digital-loan-app-fraud-prevention-tips-6910/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:22:29.577Z</news:publication_date>
-      <news:title>ऑनलाइन लोन ऐप से हैं परेशान? ठगी से बचने के लिए तुरंत अपनाएं RBI का ये तरीका</news:title>
     </news:news>
   </url>
 </urlset>
