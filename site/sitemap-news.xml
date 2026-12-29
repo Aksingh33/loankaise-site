@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-budget-journey-1947-to-2027-6926/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:23:39.042Z</news:publication_date>
+      <news:title>आजादी का पहला बजट बनाम 2027: भारतीय अर्थव्यवस्था के सफर की एक अनकही दास्तान</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sunil-kumar-singh-new-cbdt-chairman-4266/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:23:07.278Z</news:publication_date>
+      <news:title>CBDT को मिला नया मुखिया: सुनील कुमार सिंह होंगे इनकम टैक्स विभाग के नए चेयरमैन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/iaf-rescue-operation-ladakh-avalanche-update-1855/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T11:23:49.592Z</news:publication_date>
       <news:title>IRCTC, RVNL और IRCON में डिविडेंड की मची है होड़, क्या इन रेलवे शेयरों में पैसा लगाना सही होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/upi-digital-spending-habit-experiment-4956/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:20:56.319Z</news:publication_date>
-      <news:title>UPI का इस्तेमाल 7 दिन के लिए बंद करें: आपकी बैंक स्टेटमेंट खोल देगी खर्चों का बड़ा राज</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/moderna-stock-performance-2026-analysis-7299/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:20:50.437Z</news:publication_date>
-      <news:title>Moderna का तूफानी रिटर्न: क्या AI शेयरों को पछाड़कर बना रहेगा साल 2026 का विनर?</news:title>
     </news:news>
   </url>
 </urlset>
