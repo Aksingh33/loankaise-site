@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-nbfc-branch-closure-rules-draft-4249/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:59:25.948Z</news:publication_date>
+      <news:title>NBFC ब्रांच बंद करने के नियमों में बड़े बदलाव की तैयारी, RBI ने मांगा सुझाव</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/tata-group-market-cap-loss-2026-analysis-5785/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:59:19.537Z</news:publication_date>
+      <news:title>टाटा ग्रुप के लिए 2026 रहा उतार-चढ़ाव भरा: 3 लाख करोड़ का नुकसान और TCS की चुनौती</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/ashok-leyland-tata-motors-52-week-low-8635/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:18:24.539Z</news:publication_date>
       <news:title>Mukul Agrawal के पोर्टफोलियो वाले इस शेयर में 15% उछाल की तैयारी, ब्रोकरेज ने दी &apos;Buy&apos; रेटिंग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-2027-market-outlook-investment-strategy-2064/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:12:23.298Z</news:publication_date>
-      <news:title>Nifty 2027 Forecast: क्या निफ्टी 29,000 के पार जाएगा? निवेश के लिए तैयार रहें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/blue-cloud-softech-praptham-tech-deal-impact-4142/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:12:16.406Z</news:publication_date>
-      <news:title>Blue Cloud Softech के शेयरों में 7% का उछाल: Praptham Tech डील से क्या बदलेगा?</news:title>
     </news:news>
   </url>
 </urlset>
