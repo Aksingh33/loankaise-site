@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/top-stock-picks-for-wednesday-trading-7487/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:21:29.342Z</news:publication_date>
+      <news:title>शेयर बाजार में कमाई का मौका: ये 4 दमदार स्टॉक्स दिला सकते हैं तगड़ा मुनाफा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-margin-call-price-drop-risk-1383/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:21:14.645Z</news:publication_date>
+      <news:title>गोल्ड लोन लेने वालों के लिए बड़ी चेतावनी: सोने की कीमतों में गिरावट से बढ़ सकता है आपकी ज्वेलरी की नीलामी का खतरा</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/budget-2027-income-tax-law-changes-4171/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:22:29.577Z</news:publication_date>
       <news:title>ऑनलाइन लोन ऐप से हैं परेशान? ठगी से बचने के लिए तुरंत अपनाएं RBI का ये तरीका</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/kirloskar-ferrous-share-price-analysis-2026-0054/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:16:21.639Z</news:publication_date>
-      <news:title>Kirloskar Ferrous में 11% की तूफानी तेजी: क्या यह है ट्रेंड रिवर्सल या सिर्फ एक मामूली रिलीफ रैली?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-oil-dividend-record-date-news-2434/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:16:15.711Z</news:publication_date>
-      <news:title>Indian Oil Dividend: ₹3 प्रति शेयर डिविडेंड पाने का आज आखिरी मौका, जानें रिकॉर्ड डेट</news:title>
     </news:news>
   </url>
 </urlset>
