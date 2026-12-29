@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/income-tax-deadline-december-itr-filing-3545/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:24:36.227Z</news:publication_date>
+      <news:title>31 दिसंबर की डेडलाइन: ITR और विदेशी संपत्ति के खुलासे में न करें देरी, वरना लगेगा भारी जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sheetal-cool-products-bonus-stock-split-5137/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:24:29.127Z</news:publication_date>
+      <news:title>Sheetal Cool Products का कमाल: बोनस और स्टॉक स्प्लिट के ऐलान के बाद शेयर में जोरदार तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/iifl-finance-blackstone-investment-analysis-6758/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T04:48:31.349Z</news:publication_date>
       <news:title>अमेरिकी नीतियों से भारतीय IT सेक्टर में हलचल: इंफोसिस-विप्रो पर दबाव, क्या करें निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-bank-india-infrastructure-bond-fundraise-5474/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T04:42:19.959Z</news:publication_date>
-      <news:title>Union Bank of India का बड़ा दांव: इंफ्रास्ट्रक्चर बॉन्ड से जुटाएगी 10,000 करोड़ रुपये</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/cyient-dlm-share-price-crash-analysis-8276/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T04:42:10.706Z</news:publication_date>
-      <news:title>Cyient DLM के शेयरों में 42% की सुनामी: क्या कंपनी का मुनाफा घटने से निवेशकों को डरना चाहिए?</news:title>
     </news:news>
   </url>
 </urlset>
