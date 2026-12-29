@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/iifl-finance-blackstone-investment-analysis-6758/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:48:08.118Z</news:publication_date>
+      <news:title>IIFL Finance में Blackstone का 5,000 करोड़ का बड़ा दांव, क्या निवेश करना सही है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/sif-investment-trends-equity-hybrid-analysis-0106/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:48:03.309Z</news:publication_date>
+      <news:title>Specialised Investment Funds (SIF) में निवेश का बदलता ट्रेंड: इक्विटी की ओर क्यों झुके निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/centre-denies-return-of-old-pension-scheme-9374/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T04:42:10.706Z</news:publication_date>
       <news:title>Cyient DLM के शेयरों में 42% की सुनामी: क्या कंपनी का मुनाफा घटने से निवेशकों को डरना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/xerox-share-price-rally-ai-security-concerns-5816/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T04:36:07.230Z</news:publication_date>
-      <news:title>Xerox Share Price: वॉल स्ट्रीट में गिरावट के बीच ज़ेरॉक्स के शेयरों में 220% की तूफानी तेजी, क्या है वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/real-estate-investment-growth-2026-trends-9369/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T04:36:01.501Z</news:publication_date>
-      <news:title>2026 में रियल एस्टेट बना निवेश का नया बादशाह: सोने और शेयर बाज़ार की सुस्ती के बीच कहां है कमाई का मौका?</news:title>
     </news:news>
   </url>
 </urlset>

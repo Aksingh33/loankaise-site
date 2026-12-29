@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798534088118-wj4m",
+    "slug": "iifl-finance-blackstone-investment-analysis-6758",
+    "url": "/news/iifl-finance-blackstone-investment-analysis-6758/",
+    "title": "IIFL Finance में Blackstone का 5,000 करोड़ का बड़ा दांव, क्या निवेश करना सही है?",
+    "subtitle": "दिग्गज निवेशक ब्लैकस्टोन के भरोसे के बावजूद IIFL Finance के शेयरों पर ब्रोकरेज हाउसों की राय क्यों बंटी हुई है?",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/iifl-finance-blackstone-investment-analysis-6758.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-29T08:48:08.118Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Financial Express Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798534083309-67rp",
+    "slug": "sif-investment-trends-equity-hybrid-analysis-0106",
+    "url": "/news/sif-investment-trends-equity-hybrid-analysis-0106/",
+    "title": "Specialised Investment Funds (SIF) में निवेश का बदलता ट्रेंड: इक्विटी की ओर क्यों झुके निवेशक?",
+    "subtitle": "साल 2026 में SIF निवेश के आंकड़ों में बड़ा बदलाव दिखा है, जानिए क्या अब इक्विटी-केंद्रित फंड हाइब्रिड स्कीमों को पछाड़ रहे हैं?",
+    "category": "mutual-funds",
+    "categoryLabel": "म्यूचुअल फंड & SIP",
+    "featuredImage": "/uploads/news/sif-investment-trends-equity-hybrid-analysis-0106.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-29T08:48:03.309Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798533701192-e4q4",
     "slug": "centre-denies-return-of-old-pension-scheme-9374",
     "url": "/news/centre-denies-return-of-old-pension-scheme-9374/",
@@ -26984,42 +27020,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796915854190-itjd",
-    "slug": "nvidia-stock-giant-warning-label-0284",
-    "url": "/news/nvidia-stock-giant-warning-label-0284/",
-    "title": "Nvidia Stock Warning: क्या एनवीडिया के शेयरों में आने वाली है बड़ी गिरावट?",
-    "subtitle": "चिपमेकर एनवीडिया ने अपने ही स्टॉक को लेकर एक बड़ा वॉर्निंग लेबल जारी किया है, जिससे निवेशकों की चिंता बढ़ गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/nvidia-stock-giant-warning-label-0284.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-10T15:17:34.190Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Yahoo Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796915824914-vw8m",
-    "slug": "tata-mutual-fund-nifty-energy-metal-index-funds-9328",
-    "url": "/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328/",
-    "title": "टाटा म्यूचुअल फंड ने लॉन्च किए दो नए इंडेक्स फंड, जानिए क्या है खास",
-    "subtitle": "टाटा म्यूचुअल फंड ने निवेशकों के लिए एनर्जी और मेटल सेक्टर में निवेश का नया मौका देते हुए दो नए इंडेक्स फंड पेश किए हैं।",
-    "category": "mutual-funds",
-    "categoryLabel": "म्यूचुअल फंड & SIP",
-    "featuredImage": "/uploads/news/tata-mutual-fund-nifty-energy-metal-index-funds-9328.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-10T15:17:04.912Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "CNBC-TV18 Personal Finance"
     ],
     "isLegacyGuide": false
   },
