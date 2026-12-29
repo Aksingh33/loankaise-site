@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/budget-2027-capital-gains-tax-fpi-5354/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:42:37.069Z</news:publication_date>
+      <news:title>बजट 2027 में विदेशी निवेशकों के लिए बदल सकते हैं कैपिटल गेन्स टैक्स नियम?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/income-tax-act-2026-compliance-changes-3378/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:11:16.324Z</news:publication_date>
+      <news:title>Income Tax Act 2026: नए टैक्स नियमों में क्या बदला, सैलरीड क्लास और बिज़नेस को क्या करना होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-government-bonds-yield-rise-impact-9139/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:10:07.679Z</news:publication_date>
       <news:title>सोना-चांदी हुए सस्ते: रिकॉर्ड ऊंचाई से ₹2.5 लाख तक की गिरावट, क्या 2027 में होगी वापसी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-forecast-2027-india-analysis-2299/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:04:03.985Z</news:publication_date>
-      <news:title>2027 में सोने की चाल: क्या ₹1.5 लाख तक पहुंचेगा गोल्ड? ग्लोबल बैंकों की बड़ी भविष्यवाणी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/agentic-ai-wealth-management-future-5802/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:03:58.588Z</news:publication_date>
-      <news:title>वेल्थ मैनेजमेंट में &apos;एजेंटिक AI&apos; का दौर: क्या अब इंसानी सलाहकारों की जरूरत खत्म हो जाएगी?</news:title>
     </news:news>
   </url>
 </urlset>
