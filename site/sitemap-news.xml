@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/cyient-dlm-share-price-fall-analysis-8048/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:27:39.363Z</news:publication_date>
+      <news:title>Cyient DLM के शेयरों में 35% की बड़ी गिरावट: क्या कंपनी के भविष्य पर मंडरा रहा है संकट?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/timken-india-share-price-target-analysis-7281/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:27:29.728Z</news:publication_date>
+      <news:title>Timken India Share: क्या ₹3,800 तक जाएगा टिमकेन का भाव? जानें एक्सपर्ट्स की राय</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/psu-banks-fdi-limit-hike-impact-8831/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T03:54:26.570Z</news:publication_date>
       <news:title>2027 तक महंगाई की मार: क्या आपका बजट तैयार है? इन 4 तरीकों से बचाएं अपनी बचत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-treasury-yields-rise-market-impact-4805/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T23:57:46.481Z</news:publication_date>
-      <news:title>अमेरिकी बॉन्ड मार्केट में हलचल: ट्रेजरी यील्ड में उछाल से क्या संकेत मिल रहे हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-market-impact-cuba-us-chip-ban-0905/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T23:57:39.169Z</news:publication_date>
-      <news:title>ग्लोबल मार्केट में खलबली: क्यूबा संकट और अमेरिका के चिप बैन से क्यों डरे निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
