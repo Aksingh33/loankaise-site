@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-2027-market-outlook-investment-strategy-2064/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:12:23.298Z</news:publication_date>
+      <news:title>Nifty 2027 Forecast: क्या निफ्टी 29,000 के पार जाएगा? निवेश के लिए तैयार रहें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/blue-cloud-softech-praptham-tech-deal-impact-4142/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:12:16.406Z</news:publication_date>
+      <news:title>Blue Cloud Softech के शेयरों में 7% का उछाल: Praptham Tech डील से क्या बदलेगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/vedanta-vs-nalco-stock-outlook-2027-8491/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T05:29:10.387Z</news:publication_date>
       <news:title>IREDA Share Price: 1 लाख करोड़ का लोन बुक पार, क्या IREDA के शेयरों में लौटेगी रौनक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/usa-rare-earth-stock-rally-china-trade-tensions-3241/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:23:04.779Z</news:publication_date>
-      <news:title>USA Rare Earth के शेयरों में 13% का उछाल: क्या चीन के साथ ट्रेड वॉर है असली वजह?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-bonds-pressure-us-yields-crude-oil-6802/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:22:39.407Z</news:publication_date>
-      <news:title>भारतीय सरकारी बॉन्ड्स पर दबाव: क्या अमेरिकी यील्ड और कच्चे तेल की बढ़ती कीमतें बिगाड़ेंगी गणित?</news:title>
     </news:news>
   </url>
 </urlset>
