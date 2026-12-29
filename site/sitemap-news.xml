@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-penalty-sree-harihareshwara-urban-cooperative-bank-1303/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:45:32.930Z</news:publication_date>
+      <news:title>RBI ने को-ऑपरेटिव बैंक पर लिया कड़ा एक्शन, नियमों के उल्लंघन पर लगा भारी जुर्माना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-imposes-penalty-shivaji-maharaj-cooperative-bank-5279/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:45:07.108Z</news:publication_date>
+      <news:title>RBI की बड़ी कार्रवाई: इस सहकारी बैंक पर लगा भारी जुर्माना, ग्राहकों पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/8th-pay-commission-home-loan-strategy-2592/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T06:45:26.689Z</news:publication_date>
       <news:title>Inox Wind में 6% की गिरावट: क्या मुनाफ़ा वसूली का मौका है या घबराहट में बिकवाली?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/one-pensioner-one-portal-central-government-scheme-4966/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:39:26.473Z</news:publication_date>
-      <news:title>One Pensioner, One Portal: अब पेंशनर्स को नहीं लगाने होंगे सरकारी दफ्तरों के चक्कर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ipo-investment-strategy-listing-day-gains-3737/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:39:16.581Z</news:publication_date>
-      <news:title>IPO में पैसा लगाएं या लिस्टिंग का इंतज़ार करें? मुनाफे की सही रणनीति</news:title>
     </news:news>
   </url>
 </urlset>
