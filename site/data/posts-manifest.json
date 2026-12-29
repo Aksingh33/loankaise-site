@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798569633956-ltf6",
+    "slug": "rbi-new-digital-fraud-rules-january-2249",
+    "url": "/news/rbi-new-digital-fraud-rules-january-2249/",
+    "title": "डिजिटल फ्रॉड का बड़ा खुलासा: 3 साल में 4 लाख से ज्यादा मामले, 1 जनवरी से बदलेंगे RBI के कड़े नियम",
+    "subtitle": "वित्त मंत्रालय के ताजा आंकड़ों के बाद भारतीय बैंकिंग सिस्टम में सुरक्षा घेरा और मजबूत करने की तैयारी।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-new-digital-fraud-rules-january-2249.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-29T18:40:33.956Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798569627805-csj0",
+    "slug": "ugro-capital-clip-revive-lapsed-insurance-policy-4037",
+    "url": "/news/ugro-capital-clip-revive-lapsed-insurance-policy-4037/",
+    "title": "UGRO Capital का CLIP प्लान: अब बंद पड़ी लाइफ इंश्योरेंस पॉलिसी को दोबारा करना होगा आसान",
+    "subtitle": "अगर प्रीमियम न भर पाने के कारण आपकी बीमा पॉलिसी लैप्स हो गई है, तो यह डिजिटल लोन सुविधा आपको फिर से कवर पाने में मदद करेगी।",
+    "category": "personal-finance",
+    "categoryLabel": "पर्सनल फाइनेंस",
+    "featuredImage": "/uploads/news/ugro-capital-clip-revive-lapsed-insurance-policy-4037.webp",
+    "authorName": "प्रिया वर्मा",
+    "publishedAt": "2026-12-29T18:40:27.805Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798569204225-u16j",
     "slug": "inactive-bank-accounts-unclaimed-money-india-2660",
     "url": "/news/inactive-bank-accounts-unclaimed-money-india-2660/",
@@ -26985,42 +27021,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "CNBC-TV18 Personal Finance"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796974820116-9x9t",
-    "slug": "highway-infrastructure-share-price-order-win-0800",
-    "url": "/news/highway-infrastructure-share-price-order-win-0800/",
-    "title": "Highway Infrastructure के शेयरों में तूफानी तेजी: 108 करोड़ के नए ऑर्डर ने भरा जोश",
-    "subtitle": "अहमदाबाद अथॉरिटी से मिले बड़े प्रोजेक्ट के बाद निवेशकों की नजरें इस मल्टीबैगर स्टॉक पर टिकी हैं।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/highway-infrastructure-share-price-order-win-0800.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T07:40:20.115Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796972797365-1bhi",
-    "slug": "bitcoin-price-slips-below-46000-ai-fears-3454",
-    "url": "/news/bitcoin-price-slips-below-46000-ai-fears-3454/",
-    "title": "क्रिप्टो बाजार में बड़ी गिरावट: बिटकॉइन फिसला 46,000 डॉलर के नीचे, AI और यूएस फेड का डर हावी",
-    "subtitle": "यूएस फेड के रेट हाइक और आर्टिफिशियल इंटेलिजेंस के बढ़ते जोखिमों के बीच बिटकॉइन की कीमतों में भारी कमजोरी दर्ज की गई है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/bitcoin-price-slips-below-46000-ai-fears-3454.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T07:06:37.365Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
     ],
     "isLegacyGuide": false
   },
