@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/salary-management-tips-saving-investing-1927/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:10:13.432Z</news:publication_date>
+      <news:title>सैलरी आते ही पैसे का सही बंटवारा कैसे करें? अपनाएं ये 50-30-20 का स्मार्ट फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-correction-recovery-analysis-4932/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:10:07.679Z</news:publication_date>
+      <news:title>सोना-चांदी हुए सस्ते: रिकॉर्ड ऊंचाई से ₹2.5 लाख तक की गिरावट, क्या 2027 में होगी वापसी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-forecast-2027-india-analysis-2299/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T18:53:48.596Z</news:publication_date>
       <news:title>अमेरिकी म्युनिसिपल बॉन्ड मार्केट में 1981 के बाद सबसे बड़ी गिरावट, निवेशकों की बढ़ी चिंता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/ltcg-tax-collection-growth-analysis-2191/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:48:31.637Z</news:publication_date>
-      <news:title>शेयर बाजार से सरकार की कमाई 10 गुना बढ़ी: LTCG टैक्स कलेक्शन में बड़ा उछाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fpi-inflow-india-market-update-1304/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:48:17.184Z</news:publication_date>
-      <news:title>FPIs का भारत पर भरोसा कायम: नवंबर से अब तक 1.81 लाख करोड़ का भारी निवेश</news:title>
     </news:news>
   </url>
 </urlset>
