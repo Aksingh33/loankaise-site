@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-50-market-outlook-support-levels-6819/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:59:58.444Z</news:publication_date>
+      <news:title>Nifty 50 Outlook: 25,000 के सपोर्ट लेवल पर टिकी है बाज़ार की नज़र, क्या करें निवेशक?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/missed-itr-deadline-consequences-ay-2026-27-8106/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:59:52.285Z</news:publication_date>
+      <news:title>ITR डेडलाइन मिस हुई? 31 दिसंबर तक रिटर्न भरने से पहले ये नुकसान जान लें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-crash-top-3-buy-stocks-0727/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T05:16:28.683Z</news:publication_date>
       <news:title>Ola Electric के शेयरों में 8% का उछाल, F&amp;O लिस्टिंग से निवेशकों को क्या फायदा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/private-banks-profitability-credit-risk-outlook-3207/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:10:24.524Z</news:publication_date>
-      <news:title>क्या प्राइवेट बैंकों की चमक बरकरार रहेगी? मुनाफे और क्रेडिट रिस्क पर बड़ी चुनौती</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-hike-investment-analysis-6609/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:10:19.169Z</news:publication_date>
-      <news:title>सोने की कीमतों में भारी उछाल: क्या अब निवेश करना सही है या रुकना बेहतर?</news:title>
     </news:news>
   </url>
 </urlset>
