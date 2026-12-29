@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-investing-tips-for-beginners-0448/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:47:12.220Z</news:publication_date>
+      <news:title>शेयर बाज़ार में नए हैं? टिप्स के चक्कर में न पड़ें, ऐसे पहचानें मुनाफे वाला बिज़नेस</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-loan-market-growth-india-3870/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:47:06.267Z</news:publication_date>
+      <news:title>गोल्ड लोन का बढ़ता क्रेज: बैंकों और NBFCs के पास 21 लाख करोड़ से ज्यादा का कर्ज</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-new-digital-fraud-rules-january-2249/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T14:04:22.090Z</news:publication_date>
       <news:title>Xerox और Kodak के शेयरों में 245% तक की तूफानी तेजी: क्या ये वाकई सुरक्षित निवेश हैं?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-analysis-3306/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:58:14.582Z</news:publication_date>
-      <news:title>भारतीय रुपये में लगातार 9वीं बार गिरावट: क्या डॉलर के मुकाबले और कमजोर होगा रुपया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/parliament-panel-crypto-investor-safety-recommendations-7076/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:57:49.466Z</news:publication_date>
-      <news:title>क्रिप्टो निवेशकों की सुरक्षा के लिए संसदीय समिति का बड़ा कदम, कानून में बदलाव की सिफारिश</news:title>
     </news:news>
   </url>
 </urlset>
