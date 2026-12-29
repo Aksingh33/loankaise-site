@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-silver-price-hike-market-update-2378/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:01:04.895Z</news:publication_date>
+      <news:title>सोने-चांदी की कीमतों में जोरदार उछाल: क्या अब खरीदारी का सही समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/white-marubozu-pattern-stocks-dr-reddys-3823/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:00:57.254Z</news:publication_date>
+      <news:title>शेयर बाजार में &apos;व्हाइट मारुबोजू&apos; का कमाल: इन 3 स्टॉक्स में दिख रही है जबरदस्त तेजी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/8th-pay-commission-salary-hike-updates-7782/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T15:14:28.021Z</news:publication_date>
       <news:title>दिवाली पर स्टाफ और डीलर्स को सोना बांटना पड़ा सही, ITAT ने दिए टैक्स छूट के आदेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-mulehunter-ai-to-stop-bank-fraud-1492/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:11:02.044Z</news:publication_date>
-      <news:title>फ्रॉड पर RBI का कड़ा प्रहार: अब &apos;MuleHunter AI&apos; से पकड़े जाएंगे फर्जी बैंक खाते</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/irctc-dividend-2026-record-date-announcement-2625/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:10:47.058Z</news:publication_date>
-      <news:title>IRCTC Dividend 2026: रेलवे शेयरधारकों के लिए बड़ी खुशखबरी, कंपनी ने दिया अब तक का सबसे बड़ा डिविडेंड</news:title>
     </news:news>
   </url>
 </urlset>
