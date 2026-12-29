@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/education-loan-repayment-vs-sip-investment-1716/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:30:13.644Z</news:publication_date>
+      <news:title>एजुकेशन लोन चुकाएं या SIP शुरू करें? पहली सैलरी मिलते ही उलझने वाले युवाओं के लिए बेस्ट फॉर्मूला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stock-market-crash-sensex-nifty-update-9911/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:29:52.598Z</news:publication_date>
+      <news:title>शेयर बाजार में बड़ी गिरावट: सेंसेक्स और निफ्टी क्यों लुढ़के, निवेशकों का क्या होगा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bandhan-bank-cybersecurity-incident-december-1184/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T19:54:19.447Z</news:publication_date>
       <news:title>स्पेशलाइज्ड इन्वेस्टमेंट फंड (SIF) क्या हैं? जानिए निवेश की शर्तें और नियम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/premier-explosives-defence-order-stock-analysis-6973/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:07:39.894Z</news:publication_date>
-      <news:title>Premier Explosives को मिला 375 करोड़ का बड़ा ऑर्डर, क्या फिर से रॉकेट बनेगा यह डिफेंस शेयर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/dr-vaishali-adiga-humanitarian-service-medal-gaza-9606/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:07:32.683Z</news:publication_date>
-      <news:title>गाजा में सेवा देने वाली डॉ. वैशाली अडिगा को Humanitarian मेडल, शेयर की मार्मिक कहानी</news:title>
     </news:news>
   </url>
 </urlset>
