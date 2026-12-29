@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/samsung-galaxy-s27-ultra-india-launch-price-6711/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:12:58.090Z</news:publication_date>
+      <news:title>Samsung Galaxy S27 Ultra की भारत में एंट्री: कीमत और फीचर्स ने बढ़ाई हलचल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-correction-analysis-9205/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:12:51.795Z</news:publication_date>
+      <news:title>शेयर बाजार में 11 साल बाद गिरावट का संकट: निफ्टी और सेंसेक्स में क्यों है मंदी?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jammu-srinagar-highway-food-safety-crackdown-0666/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:31:11.702Z</news:publication_date>
       <news:title>NBFCs में 30% तक की भारी गिरावट: क्या अब इन 9 शेयरों में निवेश का है सही मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/shriram-food-industry-ipo-subscription-status-5536/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:24:47.123Z</news:publication_date>
-      <news:title>Shriram Food Industry IPO: निवेशकों की पहली पसंद, जानिए दूसरे दिन का सब्सक्रिप्शन स्टेटस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-price-outlook-forecast-2027-7989/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:24:40.426Z</news:publication_date>
-      <news:title>सोने की कीमतों में फिर लौटेगी चमक? जानें 2027 तक क्या है गोल्ड का नया टारगेट</news:title>
     </news:news>
   </url>
 </urlset>
