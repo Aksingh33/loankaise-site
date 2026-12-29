@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/jammu-srinagar-highway-food-safety-crackdown-0666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:06:12.200Z</news:publication_date>
+      <news:title>जम्मू-श्रीनगर हाईवे पर खाना खाने से पहले हो जाएं सावधान, 3 बड़े ईटरी सील</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/credit-card-rewards-spending-trap-tips-3572/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:06:06.197Z</news:publication_date>
+      <news:title>क्रेडिट कार्ड रिवॉर्ड्स के जाल में फंसकर तो नहीं बढ़ा रहे खर्च? ऐसे करें बचत का सही गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-nbfc-branch-closure-rules-draft-4249/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:24:40.426Z</news:publication_date>
       <news:title>सोने की कीमतों में फिर लौटेगी चमक? जानें 2027 तक क्या है गोल्ड का नया टारगेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-outlook-fed-minutes-9373/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:18:30.753Z</news:publication_date>
-      <news:title>सोने-चांदी में आई तेजी के पीछे की असली वजह, क्या अब खरीदारी करना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/lt-foods-share-price-target-mukul-agrawal-2006/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:18:24.539Z</news:publication_date>
-      <news:title>Mukul Agrawal के पोर्टफोलियो वाले इस शेयर में 15% उछाल की तैयारी, ब्रोकरेज ने दी &apos;Buy&apos; रेटिंग</news:title>
     </news:news>
   </url>
 </urlset>
