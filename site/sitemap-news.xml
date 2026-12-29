@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/microfinance-sector-outlook-credit-costs-fy27-8052/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:54:09.395Z</news:publication_date>
+      <news:title>माइक्रोफाइनेंस सेक्टर के लिए क्या है गुड न्यूज़? FY27 तक सुधरेगा कर्ज का गणित</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/banks-cyber-attack-security-alert-india-0649/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:54:04.028Z</news:publication_date>
+      <news:title>सावधान! पिछले 3 महीनों में 12 बैंकों पर साइबर हमला, क्या आपका पैसा सुरक्षित है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/stock-market-investing-tips-for-beginners-0448/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T15:11:16.324Z</news:publication_date>
       <news:title>Income Tax Act 2026: नए टैक्स नियमों में क्या बदला, सैलरीड क्लास और बिज़नेस को क्या करना होगा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-government-bonds-yield-rise-impact-9139/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:04:30.337Z</news:publication_date>
-      <news:title>भारतीय सरकारी बॉन्ड्स में बड़ी गिरावट: क्या अमेरिकी ट्रेजरी यील्ड और कर्ज का बोझ बिगाड़ रहा है निवेश का गणित?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/xerox-kodak-stock-rally-analysis-0030/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:04:22.090Z</news:publication_date>
-      <news:title>Xerox और Kodak के शेयरों में 245% तक की तूफानी तेजी: क्या ये वाकई सुरक्षित निवेश हैं?</news:title>
     </news:news>
   </url>
 </urlset>
