@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/xerox-share-price-rally-ai-security-concerns-5816/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:36:07.230Z</news:publication_date>
+      <news:title>Xerox Share Price: वॉल स्ट्रीट में गिरावट के बीच ज़ेरॉक्स के शेयरों में 220% की तूफानी तेजी, क्या है वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/real-estate-investment-growth-2026-trends-9369/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:36:01.501Z</news:publication_date>
+      <news:title>2026 में रियल एस्टेट बना निवेश का नया बादशाह: सोने और शेयर बाज़ार की सुस्ती के बीच कहां है कमाई का मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-market-volatility-cuba-strike-impact-6847/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:50:53.074Z</news:publication_date>
       <news:title>GST नोटिस से परेशान टैक्सपेयर्स के लिए बड़ी राहत, सरकार ने अधिकारियों को दी सख्त हिदायत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-chip-stocks-crash-nvidia-intel-impact-2449/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:44:44.063Z</news:publication_date>
-      <news:title>US Chip Stocks में बड़ी गिरावट: Nvidia और Intel के निवेशकों के लिए क्या है संकेत?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/union-budget-2027-nps-tax-deduction-new-regime-5224/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:44:38.140Z</news:publication_date>
-      <news:title>Union Budget 2027: क्या नई टैक्स रिजीम में NPS पर मिलेगी टैक्स छूट? जानें सरकार का प्लान</news:title>
     </news:news>
   </url>
 </urlset>
