@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bandhan-bank-sbi-data-leak-safety-alert-7869/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:07:29.435Z</news:publication_date>
+      <news:title>बंधन बैंक और SBI के डेटा लीक से हड़कंप: क्या आपका बैंक अकाउंट है सुरक्षित?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/stocks-in-focus-december-30-market-update-1595/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:07:23.773Z</news:publication_date>
+      <news:title>शेयर बाज़ार में आज इन 5 स्टॉक्स पर रहेगी नज़र, क्या पोर्टफोलियो में करें बदलाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/sip-investment-strategy-for-21-year-old-9332/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:21:14.645Z</news:publication_date>
       <news:title>गोल्ड लोन लेने वालों के लिए बड़ी चेतावनी: सोने की कीमतों में गिरावट से बढ़ सकता है आपकी ज्वेलरी की नीलामी का खतरा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/budget-2027-income-tax-law-changes-4171/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:14:25.330Z</news:publication_date>
-      <news:title>Budget 2027: क्या टैक्स कानून में आए बड़े बदलाव से आम आदमी की जेब होगी भारी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/pm-vbry-second-instalment-epfo-rules-5904/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:14:17.910Z</news:publication_date>
-      <news:title>PM-VBRY की दूसरी किस्त पाने के लिए क्या करना होगा? EPFO के नए नियमों का समझें गणित</news:title>
     </news:news>
   </url>
 </urlset>
