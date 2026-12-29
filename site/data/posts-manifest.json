@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798562903805-i55e",
+    "slug": "google-gemini-ai-source-code-leak-2411",
+    "url": "/news/google-gemini-ai-source-code-leak-2411/",
+    "title": "Google Gemini Data Breach: क्या आपके AI डेटा पर मंडरा रहा है खतरा?",
+    "subtitle": "गूगल के दो बड़े एआई मॉडल्स का सोर्स कोड हुआ लीक, जानिए आपकी प्राइवेसी और सुरक्षा पर इसका क्या असर होगा।",
+    "category": "business",
+    "categoryLabel": "बिज़नेस & इकोनॉमी",
+    "featuredImage": "/uploads/news/google-gemini-ai-source-code-leak-2411.webp",
+    "authorName": "नेहा गुप्ता",
+    "publishedAt": "2026-12-29T16:48:23.805Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Yahoo Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798562898351-kpzc",
+    "slug": "maharashtra-bank-cyber-heist-security-alert-6559",
+    "url": "/news/maharashtra-bank-cyber-heist-security-alert-6559/",
+    "title": "500 करोड़ की बैंक लूट: साइबर सुरक्षा में लापरवाही और हैकर्स का खौफनाक जाल",
+    "subtitle": "महाराष्ट्र साइबर सेल के खुलासे ने बैंकों की सुरक्षा व्यवस्था पर खड़े किए गंभीर सवाल, जानिए कैसे आपकी मेहनत की कमाई खतरे में है।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/maharashtra-bank-cyber-heist-security-alert-6559.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-29T16:48:18.351Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "NDTV Profit"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798562512218-8r6d",
     "slug": "global-market-trends-2026-analysis-0837",
     "url": "/news/global-market-trends-2026-analysis-0837/",
@@ -26985,42 +27021,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796958940261-xvx7",
-    "slug": "tata-elxsi-stock-analysis-growth-outlook-6907",
-    "url": "/news/tata-elxsi-stock-analysis-growth-outlook-6907/",
-    "title": "Tata Elxsi के शेयरों में 23% की गिरावट: क्या अगले 5 साल में होगी वापसी या जोखिम बरकरार?",
-    "subtitle": "टाटा ग्रुप की इस दिग्गज कंपनी के सामने चुनौतियों और भविष्य के अवसरों का पूरा विश्लेषण, निवेशकों के लिए क्या है संकेत?",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/tata-elxsi-stock-analysis-growth-outlook-6907.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T03:15:40.261Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1796958930707-3w85",
-    "slug": "us-dollar-surge-global-market-impact-5469",
-    "url": "/news/us-dollar-surge-global-market-impact-5469/",
-    "title": "डॉलर की रिकॉर्ड मजबूती से क्यों सहम गए ग्लोबल मार्केट? निवेशकों के लिए क्या हैं संकेत",
-    "subtitle": "अमेरिकी डॉलर के 21 महीने के उच्चतम स्तर पर पहुंचने से दुनिया भर के शेयर बाजारों में हलचल है, जिसका सीधा असर आपकी निवेश रणनीति पर पड़ सकता है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/us-dollar-surge-global-market-impact-5469.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-11T03:15:30.707Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
