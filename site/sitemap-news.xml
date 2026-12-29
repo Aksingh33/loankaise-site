@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/psu-banks-fdi-limit-hike-impact-8831/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:06:20.149Z</news:publication_date>
+      <news:title>PSU Banks में FDI लिमिट बढ़ने की आहट: SBI और PNB समेत इन शेयरों में दिखेगी बड़ी तेजी?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/best-fd-interest-rates-3-year-tenure-2403/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:06:15.004Z</news:publication_date>
+      <news:title>3 साल की FD पर 7.4% तक का तगड़ा रिटर्न: 1 लाख रुपये जमा करने पर मैच्योरिटी पर मिलेंगे इतने पैसे</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/education-loan-repayment-vs-sip-investment-1716/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T23:57:39.169Z</news:publication_date>
       <news:title>ग्लोबल मार्केट में खलबली: क्यूबा संकट और अमेरिका के चिप बैन से क्यों डरे निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-bond-market-liquidity-crude-oil-risks-3664/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:54:24.869Z</news:publication_date>
-      <news:title>सरकारी बॉन्ड मार्केट में सुस्ती: क्या कच्चे तेल की कीमतों और लिक्विडिटी की कमी बिगाड़ रही है गणित?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/what-are-specialised-investment-funds-sif-guide-7123/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:54:19.447Z</news:publication_date>
-      <news:title>स्पेशलाइज्ड इन्वेस्टमेंट फंड (SIF) क्या हैं? जानिए निवेश की शर्तें और नियम</news:title>
     </news:news>
   </url>
 </urlset>
