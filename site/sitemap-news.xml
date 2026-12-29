@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/investment-mistakes-young-investors-avoid-7757/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:31:19.573Z</news:publication_date>
+      <news:title>पहली बार कर रहे हैं निवेश? इन 7 गलतियों से बचें, वरना डूब सकती है आपकी जमा-पूंजी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nbfc-stocks-correction-buying-opportunity-9279/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:31:11.702Z</news:publication_date>
+      <news:title>NBFCs में 30% तक की भारी गिरावट: क्या अब इन 9 शेयरों में निवेश का है सही मौका?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/shriram-food-industry-ipo-subscription-status-5536/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T06:33:04.698Z</news:publication_date>
       <news:title>टर्म इंश्योरेंस की मांग में 1.5 गुना उछाल: 10 करोड़ से बड़े कवर लेने की होड़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/divis-laboratories-share-price-rally-analysis-3761/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:26:56.442Z</news:publication_date>
-      <news:title>Divi&apos;s Laboratories का कमाल: 6 महीने में पैसा हुआ डबल, क्या अभी भी है निवेश का मौका?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/carlsberg-vs-united-breweries-stock-analysis-8667/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:26:43.365Z</news:publication_date>
-      <news:title>बीयर सेक्टर में Carlsberg बनाम United Breweries: आपके पोर्टफोलियो के लिए कौन सा शेयर बेहतर?</news:title>
     </news:news>
   </url>
 </urlset>
