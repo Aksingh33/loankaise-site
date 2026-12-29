@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-government-bonds-yield-rise-impact-9139/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:04:30.337Z</news:publication_date>
+      <news:title>भारतीय सरकारी बॉन्ड्स में बड़ी गिरावट: क्या अमेरिकी ट्रेजरी यील्ड और कर्ज का बोझ बिगाड़ रहा है निवेश का गणित?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/xerox-kodak-stock-rally-analysis-0030/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:04:22.090Z</news:publication_date>
+      <news:title>Xerox और Kodak के शेयरों में 245% तक की तूफानी तेजी: क्या ये वाकई सुरक्षित निवेश हैं?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-analysis-3306/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:03:58.588Z</news:publication_date>
       <news:title>वेल्थ मैनेजमेंट में &apos;एजेंटिक AI&apos; का दौर: क्या अब इंसानी सलाहकारों की जरूरत खत्म हो जाएगी?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/how-to-calculate-stock-valuation-guide-0502/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:57:51.830Z</news:publication_date>
-      <news:title>शेयर सस्ता है या महंगा? ऐसे पहचानें स्टॉक की असली वैल्यू और बचाएं अपना पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tax-saving-mistakes-financial-planning-tips-3393/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:57:46.440Z</news:publication_date>
-      <news:title>टैक्स बचाने के चक्कर में न करें ये बड़ी गलती, वरना डूब सकता है आपका निवेश</news:title>
     </news:news>
   </url>
 </urlset>
