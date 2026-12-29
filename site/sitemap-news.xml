@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/semiconductor-stocks-market-volatility-analysis-8657/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:05:50.315Z</news:publication_date>
+      <news:title>सेमीकंडक्टर शेयरों में डॉट-कॉम बबल जैसी हलचल: क्या निवेशकों के लिए अब संभलने का समय है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-dollar-record-high-fed-policy-impact-2087/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:05:44.917Z</news:publication_date>
+      <news:title>डॉलर की रिकॉर्ड मजबूती: 22 महीने के शिखर पर पहुंचा अमेरिकी करेंसी का भाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/yes-bank-vs-federal-bank-valuation-analysis-9086/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:35:02.744Z</news:publication_date>
       <news:title>बीमा कंपनियों के लिए निवेश के नए रास्ते खुले: अब अनलिस्टेड कंपनियों में लगा सकेंगी पैसा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-crypto-regulation-parliamentary-committee-update-5997/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:28:07.644Z</news:publication_date>
-      <news:title>भारत में क्रिप्टो कानून पर बड़ा फैसला: क्या अभी निवेश करना सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nvidia-stock-crash-reasons-ai-market-9048/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:28:01.424Z</news:publication_date>
-      <news:title>Nvidia के शेयरों में क्यों आई 24% की बड़ी गिरावट? AI मार्केट के लिए खतरे की घंटी</news:title>
     </news:news>
   </url>
 </urlset>
