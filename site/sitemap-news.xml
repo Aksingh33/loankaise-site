@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/union-bank-india-infrastructure-bond-fundraise-5474/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:42:19.959Z</news:publication_date>
+      <news:title>Union Bank of India का बड़ा दांव: इंफ्रास्ट्रक्चर बॉन्ड से जुटाएगी 10,000 करोड़ रुपये</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/cyient-dlm-share-price-crash-analysis-8276/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:42:10.706Z</news:publication_date>
+      <news:title>Cyient DLM के शेयरों में 42% की सुनामी: क्या कंपनी का मुनाफा घटने से निवेशकों को डरना चाहिए?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/xerox-share-price-rally-ai-security-concerns-5816/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:57:06.926Z</news:publication_date>
       <news:title>Park Medi World के शेयरों पर ब्रोकरेज बुलिश: जानिए विस्तार योजना का क्या होगा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/yes-bank-acquisition-rumors-fundraising-update-7847/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:50:59.368Z</news:publication_date>
-      <news:title>YES Bank के अधिग्रहण की खबरों पर बैंक का बड़ा बयान, 30 दिसंबर को फंड जुटाने पर होगी चर्चा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gst-officers-notice-compliance-rules-update-0423/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:50:53.074Z</news:publication_date>
-      <news:title>GST नोटिस से परेशान टैक्सपेयर्स के लिए बड़ी राहत, सरकार ने अधिकारियों को दी सख्त हिदायत</news:title>
     </news:news>
   </url>
 </urlset>
