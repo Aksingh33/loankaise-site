@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/usa-rare-earth-stock-rally-china-trade-tensions-3241/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:23:04.779Z</news:publication_date>
+      <news:title>USA Rare Earth के शेयरों में 13% का उछाल: क्या चीन के साथ ट्रेड वॉर है असली वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-bonds-pressure-us-yields-crude-oil-6802/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:22:39.407Z</news:publication_date>
+      <news:title>भारतीय सरकारी बॉन्ड्स पर दबाव: क्या अमेरिकी यील्ड और कच्चे तेल की बढ़ती कीमतें बिगाड़ेंगी गणित?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/nse-bse-angel-one-groww-stock-outlook-4335/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T17:43:40.336Z</news:publication_date>
       <news:title>बैंक ऑफ बड़ौदा को लगा बड़ा झटका, लॉकर लूट मामले में ग्राहकों को देना होगा लाखों का मुआवजा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/india-job-market-ai-it-hiring-trends-3376/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:37:05.262Z</news:publication_date>
-      <news:title>2026 में बदल गया भारतीय जॉब मार्केट: क्या IT में नौकरियों का दौर खत्म हो गया?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jio-payments-bank-cyber-fraud-analysis-5758/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:36:38.090Z</news:publication_date>
-      <news:title>Jio Payments Bank में 17 मिनट में 3.63 करोड़ की सेंध: क्या आपका पैसा सुरक्षित है?</news:title>
     </news:news>
   </url>
 </urlset>
