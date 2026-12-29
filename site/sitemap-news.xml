@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/indian-rupee-depreciation-impact-analysis-3306/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:58:14.582Z</news:publication_date>
+      <news:title>भारतीय रुपये में लगातार 9वीं बार गिरावट: क्या डॉलर के मुकाबले और कमजोर होगा रुपया?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/parliament-panel-crypto-investor-safety-recommendations-7076/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:57:49.466Z</news:publication_date>
+      <news:title>क्रिप्टो निवेशकों की सुरक्षा के लिए संसदीय समिति का बड़ा कदम, कानून में बदलाव की सिफारिश</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/rbi-14-day-variable-rate-repo-auction-3302/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T06:57:46.440Z</news:publication_date>
       <news:title>टैक्स बचाने के चक्कर में न करें ये बड़ी गलती, वरना डूब सकता है आपका निवेश</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/spacex-ai-stock-investment-outlook-2027-1230/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:51:42.847Z</news:publication_date>
-      <news:title>Nvidia को पछाड़कर 2027 में कौन सा AI स्टॉक बनेगा निवेशकों की पहली पसंद?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/alphabet-stock-ai-spending-investor-concerns-2322/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:51:37.205Z</news:publication_date>
-      <news:title>Alphabet के शेयरों में भारी गिरावट के पीछे क्या है असली वजह? निवेशकों की बढ़ी चिंता</news:title>
     </news:news>
   </url>
 </urlset>
