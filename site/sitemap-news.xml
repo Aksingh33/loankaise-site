@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/rbi-new-forex-disclosure-norms-rules-2338/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:09:13.840Z</news:publication_date>
+      <news:title>विदेशी मुद्रा लेनदेन में अब मिलेगी पूरी पारदर्शिता, RBI का नया नियम लागू</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-nbfc-branch-closure-norms-update-5948/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:09:08.073Z</news:publication_date>
+      <news:title>NBFC ग्राहकों के लिए राहत: ब्रांच बंद करने के नियमों में RBI ला रहा बड़े बदलाव</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bse-share-price-performance-2026-analysis-3375/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T09:24:29.127Z</news:publication_date>
       <news:title>Sheetal Cool Products का कमाल: बोनस और स्टॉक स्प्लिट के ऐलान के बाद शेयर में जोरदार तेजी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/iifl-finance-blackstone-investment-analysis-6758/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:48:08.118Z</news:publication_date>
-      <news:title>IIFL Finance में Blackstone का 5,000 करोड़ का बड़ा दांव, क्या निवेश करना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sif-investment-trends-equity-hybrid-analysis-0106/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:48:03.309Z</news:publication_date>
-      <news:title>Specialised Investment Funds (SIF) में निवेश का बदलता ट्रेंड: इक्विटी की ओर क्यों झुके निवेशक?</news:title>
     </news:news>
   </url>
 </urlset>
