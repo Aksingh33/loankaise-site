@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/holiday-planning-tips-travel-budget-2027-6350/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:26:47.818Z</news:publication_date>
+      <news:title>2027 में घूमने का है प्लान? बढ़ते एयरफेयर और होटल खर्च के बीच ऐसे बचाएं पैसे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/saudi-kingdom-holding-sells-global-stocks-9603/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:26:41.781Z</news:publication_date>
+      <news:title>किंगडम होल्डिंग ने बेचे 16,000 करोड़ के ग्लोबल शेयर: मेटा और उबर से क्यों निकाला पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/yes-bank-board-meeting-fundraising-plans-1188/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:45:07.108Z</news:publication_date>
       <news:title>RBI की बड़ी कार्रवाई: इस सहकारी बैंक पर लगा भारी जुर्माना, ग्राहकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/8th-pay-commission-home-loan-strategy-2592/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:38:44.060Z</news:publication_date>
-      <news:title>8वां वेतन आयोग और होम लोन: क्या केंद्रीय कर्मचारियों को प्रॉपर्टी खरीदने के लिए मई 2027 तक रुकना चाहिए?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-imposes-penalty-on-karnataka-cooperative-bank-3826/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:38:37.045Z</news:publication_date>
-      <news:title>RBI ने इस सहकारी बैंक पर ठोका कड़ा जुर्माना, ग्राहकों की जमाराशि और सुरक्षा पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
