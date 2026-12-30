@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gst-on-housing-society-maintenance-relief-2866/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:22:54.091Z</news:publication_date>
+      <news:title>मुंबई हाउसिंग सोसायटियों को बड़ी राहत: मेंटेनेंस पर GST को लेकर ट्रिब्यूनल का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/iifl-finance-tax-relief-investor-outlook-5488/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:22:47.212Z</news:publication_date>
+      <news:title>IIFL Finance को टैक्स मामले में मिली बड़ी राहत, क्या अब निवेशकों के लिए सुधरेगी स्थिति?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dmart-share-price-analysis-outlook-4324/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T18:54:04.028Z</news:publication_date>
       <news:title>सावधान! पिछले 3 महीनों में 12 बैंकों पर साइबर हमला, क्या आपका पैसा सुरक्षित है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/stock-market-investing-tips-for-beginners-0448/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:47:12.220Z</news:publication_date>
-      <news:title>शेयर बाज़ार में नए हैं? टिप्स के चक्कर में न पड़ें, ऐसे पहचानें मुनाफे वाला बिज़नेस</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-loan-market-growth-india-3870/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:47:06.267Z</news:publication_date>
-      <news:title>गोल्ड लोन का बढ़ता क्रेज: बैंकों और NBFCs के पास 21 लाख करोड़ से ज्यादा का कर्ज</news:title>
     </news:news>
   </url>
 </urlset>
