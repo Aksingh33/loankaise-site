@@ -1,5 +1,41 @@
 [
   {
+    "id": "lk-1798652307305-91b3",
+    "slug": "rbi-report-ai-cyber-attacks-banking-security-6115",
+    "url": "/news/rbi-report-ai-cyber-attacks-banking-security-6115/",
+    "title": "बैंकिंग सेक्टर पर AI साइबर हमलों का साया: RBI की रिपोर्ट में बड़े खतरे का खुलासा",
+    "subtitle": "देश के 70% बैंकों और NBFCs को आर्टिफिशियल इंटेलिजेंस के जरिए निशाना बनाया जा रहा है, जानिए कैसे सुरक्षित रखें अपना पैसा।",
+    "category": "banking-rbi",
+    "categoryLabel": "बैंकिंग & RBI",
+    "featuredImage": "/uploads/news/rbi-report-ai-cyber-attacks-banking-security-6115.webp",
+    "authorName": "राहुल शर्मा",
+    "publishedAt": "2026-12-30T17:38:27.305Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "CNBC-TV18 Personal Finance"
+    ],
+    "isLegacyGuide": false
+  },
+  {
+    "id": "lk-1798652301406-psjo",
+    "slug": "stock-market-outlook-2027-investment-strategy-9037",
+    "url": "/news/stock-market-outlook-2027-investment-strategy-9037/",
+    "title": "शेयर बाजार का 2027 आउटलुक: क्या इन 4 सेक्टर में दांव लगाने से बनेगा पैसा?",
+    "subtitle": "साल 2026 की सुस्ती के बाद 2027 में निवेश की सही रणनीति क्या होनी चाहिए, जानिए एक्सपर्ट्स की राय।",
+    "category": "markets",
+    "categoryLabel": "शेयर बाज़ार & गोल्ड",
+    "featuredImage": "/uploads/news/stock-market-outlook-2027-investment-strategy-9037.webp",
+    "authorName": "अमित मिश्रा",
+    "publishedAt": "2026-12-30T17:38:21.406Z",
+    "indexedInGoogle": true,
+    "sourcesCount": 1,
+    "sourceNames": [
+      "Livemint Markets"
+    ],
+    "isLegacyGuide": false
+  },
+  {
     "id": "lk-1798651902019-rbfc",
     "slug": "infosys-salary-hike-january-2027-update-0417",
     "url": "/news/infosys-salary-hike-january-2027-update-0417/",
@@ -26984,43 +27020,6 @@
     "sourcesCount": 1,
     "sourceNames": [
       "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1797050434131-v9sk",
-    "slug": "gold-price-rebound-fed-rate-hike-impact-7589",
-    "url": "/news/gold-price-rebound-fed-rate-hike-impact-7589/",
-    "title": "सोने की कीमतों में रिकवरी: क्या फेडरल रिजर्व के फैसलों के बाद अब खरीदारी का सही मौका है?",
-    "subtitle": "अमेरिकी डॉलर और बॉन्ड यील्ड में नरमी से सोने को मिला सहारा, लेकिन साप्ताहिक गिरावट का दौर जारी।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/gold-price-rebound-fed-rate-hike-impact-7589.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-12T04:40:34.129Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 2,
-    "sourceNames": [
-      "Economic Times Markets",
-      "Livemint Markets"
-    ],
-    "isLegacyGuide": false
-  },
-  {
-    "id": "lk-1797050420077-b4ky",
-    "slug": "sail-ofs-retail-investor-response-analysis-2095",
-    "url": "/news/sail-ofs-retail-investor-response-analysis-2095/",
-    "title": "SAIL OFS का सुस्त रिस्पॉन्स: रिटेल निवेशकों ने क्यों दिखाई दूरी, सरकारी दांव का क्या हुआ?",
-    "subtitle": "स्टील अथॉरिटी ऑफ इंडिया के OFS में खुदरा निवेशकों की सुस्ती के बावजूद सरकार ने ग्रीन शू विकल्प के जरिए हिस्सेदारी बेचने का फैसला किया है।",
-    "category": "markets",
-    "categoryLabel": "शेयर बाज़ार & गोल्ड",
-    "featuredImage": "/uploads/news/sail-ofs-retail-investor-response-analysis-2095.webp",
-    "authorName": "अमित मिश्रा",
-    "publishedAt": "2026-12-12T04:40:20.076Z",
-    "indexedInGoogle": true,
-    "sourcesCount": 1,
-    "sourceNames": [
-      "Economic Times Markets"
     ],
     "isLegacyGuide": false
   },
