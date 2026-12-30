@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/nifty-2027-outlook-brokerage-targets-0126/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:13:31.622Z</news:publication_date>
+      <news:title>Nifty 2027 Forecast: क्या निफ्टी 30,000 के करीब पहुंचेगा? ग्लोबल ब्रोकरेज की रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-30-1370/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:13:25.306Z</news:publication_date>
+      <news:title>शेयर बाजार का आज का मूड: क्या निफ्टी 50 में आएगी तेजी या फिर जारी रहेगा दबाव?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/india-pms-industry-aum-growth-november-7368/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T17:44:30.832Z</news:publication_date>
       <news:title>RBI का बड़ा फैसला: अब बुलियन एक्सचेंज पर स्पेशल क्लाइंट नहीं बन पाएंगे बैंक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/patel-engineering-share-price-target-analysis-1834/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:37:53.539Z</news:publication_date>
-      <news:title>Patel Engineering Share: ₹80 का लक्ष्य, क्या पोर्टफोलियो में शामिल करने का है सही समय?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/wipro-share-price-target-analysis-2024-9336/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:37:41.793Z</news:publication_date>
-      <news:title>Wipro Share Analysis: क्या ₹410 के टारगेट के साथ विप्रो के शेयरों में निवेश करना सही है?</news:title>
     </news:news>
   </url>
 </urlset>
