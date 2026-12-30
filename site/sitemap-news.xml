@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/crude-oil-prices-fall-us-stockpile-surge-5306/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:32:36.885Z</news:publication_date>
+      <news:title>कच्चे तेल की कीमतों में नरमी: क्या मिडिल ईस्ट तनाव का असर अब कम हो रहा है?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/samsung-shares-crash-ai-market-outlook-8374/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:32:31.227Z</news:publication_date>
+      <news:title>सैमसंग के शेयरों में 26 साल की सबसे बड़ी गिरावट: क्या AI का गुब्बारा फूट गया?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/credit-card-year-end-financial-checklist-3820/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T18:06:06.197Z</news:publication_date>
       <news:title>क्रेडिट कार्ड रिवॉर्ड्स के जाल में फंसकर तो नहीं बढ़ा रहे खर्च? ऐसे करें बचत का सही गणित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-nbfc-branch-closure-rules-draft-4249/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:59:25.948Z</news:publication_date>
-      <news:title>NBFC ब्रांच बंद करने के नियमों में बड़े बदलाव की तैयारी, RBI ने मांगा सुझाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/tata-group-market-cap-loss-2026-analysis-5785/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:59:19.537Z</news:publication_date>
-      <news:title>टाटा ग्रुप के लिए 2026 रहा उतार-चढ़ाव भरा: 3 लाख करोड़ का नुकसान और TCS की चुनौती</news:title>
     </news:news>
   </url>
 </urlset>
