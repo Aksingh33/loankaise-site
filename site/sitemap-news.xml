@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-markets-9418/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:22:21.012Z</news:publication_date>
+      <news:title>अमेरिकी डॉलर की 22 महीने की ऊंचाई पर उड़ान, भारतीय निवेशकों पर क्या होगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/bank-holiday-december-30-sbi-hdfc-status-0408/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:22:14.292Z</news:publication_date>
+      <news:title>30 दिसंबर को क्या बैंक खुले रहेंगे? SBI, HDFC और ICICI ग्राहकों के लिए अहम अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/navneet-education-stock-target-price-analysis-3641/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:48:18.351Z</news:publication_date>
       <news:title>500 करोड़ की बैंक लूट: साइबर सुरक्षा में लापरवाही और हैकर्स का खौफनाक जाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/global-market-trends-2026-analysis-0837/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:41:52.218Z</news:publication_date>
-      <news:title>2026 के 8 बड़े ग्लोबल ट्रेड: जिसने निवेशकों को बनाया मालामाल और किया कंगाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/fund-of-funds-investment-pros-cons-3666/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:41:45.845Z</news:publication_date>
-      <news:title>फंड ऑफ फंड्स (FoF) में निवेश करना क्या वाकई फायदे का सौदा है? समझें इसके नफा-नुकसान</news:title>
     </news:news>
   </url>
 </urlset>
