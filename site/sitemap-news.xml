@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/werwulf-movie-release-india-ban-0058/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:16:31.438Z</news:publication_date>
+      <news:title>रॉबर्ट एगर्स की हॉरर फिल्म &apos;Werwulf&apos; पर भारत में क्यों लगा बैन? जानें पूरी सच्चाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/up-assembly-election-sp-congress-seat-sharing-3358/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:16:17.825Z</news:publication_date>
+      <news:title>UP विधानसभा चुनाव: क्या सपा-कांग्रेस गठबंधन में 44 सीटों का पेंच फंस गया है?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/smart-financial-planning-balance-future-today-3353/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T23:38:14.900Z</news:publication_date>
       <news:title>Navneet Education Share: क्या ₹182 के टारगेट तक पहुंचेगा यह स्टॉक? जानें एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/jindal-drilling-share-price-target-analysis-6732/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T23:38:09.110Z</news:publication_date>
-      <news:title>Jindal Drilling Share: क्या 960 रुपये का टारगेट छू पाएगा यह स्टॉक? जानें एक्सपर्ट्स की राय</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/semiconductor-stocks-market-volatility-analysis-8657/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:05:50.315Z</news:publication_date>
-      <news:title>सेमीकंडक्टर शेयरों में डॉट-कॉम बबल जैसी हलचल: क्या निवेशकों के लिए अब संभलने का समय है?</news:title>
     </news:news>
   </url>
 </urlset>
