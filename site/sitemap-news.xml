@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/infosys-salary-hike-january-2027-update-0417/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:31:42.019Z</news:publication_date>
+      <news:title>Infosys Salary Hike: इन्फोसिस कर्मचारियों के लिए खुशखबरी, जनवरी में मिलेगी सैलरी बढ़ोतरी और एरियर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/elon-musk-spacex-tesla-anthropic-grok-ai-ban-5620/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:31:18.584Z</news:publication_date>
+      <news:title>Elon Musk की कंपनियों पर लगा AI चोरी का आरोप, Anthropic ने SpaceX और Tesla का एक्सेस किया ब्लॉक</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/bank-account-will-probate-rules-india-4877/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T02:28:50.707Z</news:publication_date>
       <news:title>सोने की कीमतों में सुस्ती: फेडरल रिजर्व के फैसलों का बाजार पर क्या असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/gold-silver-price-fall-fed-minutes-impact-0873/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:28:45.710Z</news:publication_date>
-      <news:title>सोने-चांदी में जारी है गिरावट: क्या फेड मिनट्स के बाद और सस्ता होगा गोल्ड?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-markets-9418/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:22:21.012Z</news:publication_date>
-      <news:title>अमेरिकी डॉलर की 22 महीने की ऊंचाई पर उड़ान, भारतीय निवेशकों पर क्या होगा असर?</news:title>
     </news:news>
   </url>
 </urlset>
