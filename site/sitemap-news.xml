@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/smart-financial-planning-balance-future-today-3353/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:42:55.826Z</news:publication_date>
+      <news:title>भविष्य की सुरक्षा और आज की खुशियों में कैसे बनाएं तालमेल? जानें फाइनेंशियल प्लानिंग का सही तरीका</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/financial-mistakes-to-fix-before-2027-9739/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:05:50.315Z</news:publication_date>
       <news:title>सेमीकंडक्टर शेयरों में डॉट-कॉम बबल जैसी हलचल: क्या निवेशकों के लिए अब संभलने का समय है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-dollar-record-high-fed-policy-impact-2087/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:05:44.917Z</news:publication_date>
-      <news:title>डॉलर की रिकॉर्ड मजबूती: 22 महीने के शिखर पर पहुंचा अमेरिकी करेंसी का भाव</news:title>
     </news:news>
   </url>
 </urlset>
