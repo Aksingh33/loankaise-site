@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/paytm-stock-analysis-bofa-report-q3-2822/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:48:24.260Z</news:publication_date>
+      <news:title>Paytm शेयर पर BofA का बड़ा अपडेट: टारगेट प्राइस घटाया, पर Q3 के लिए है ये उम्मीद</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-real-estate-pe-investment-2026-low-5169/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:48:17.693Z</news:publication_date>
+      <news:title>भारतीय रियल एस्टेट में प्राइवेट इक्विटी निवेश 12 साल के निचले स्तर पर, क्या है वजह?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/central-govt-da-revision-policy-update-8364/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T17:15:54.385Z</news:publication_date>
       <news:title>क्या AI पर टैक्स लगाकर आम लोगों को मिलेगी बेसिक इनकम? माइक्रोसॉफ्ट के चीफ की नई भविष्यवाणी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-new-forex-disclosure-norms-rules-2338/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:09:13.840Z</news:publication_date>
-      <news:title>विदेशी मुद्रा लेनदेन में अब मिलेगी पूरी पारदर्शिता, RBI का नया नियम लागू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/rbi-nbfc-branch-closure-norms-update-5948/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:09:08.073Z</news:publication_date>
-      <news:title>NBFC ग्राहकों के लिए राहत: ब्रांच बंद करने के नियमों में RBI ला रहा बड़े बदलाव</news:title>
     </news:news>
   </url>
 </urlset>
