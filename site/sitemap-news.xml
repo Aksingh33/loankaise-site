@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/bank-account-will-probate-rules-india-4877/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:23:46.577Z</news:publication_date>
+      <news:title>बैंक अकाउंट से पैसा निकालने के लिए क्या वसीयत का प्रोबेट अब ज़रूरी है? जानिए नियम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/indian-banking-sector-resilience-global-shocks-5697/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:23:39.673Z</news:publication_date>
+      <news:title>भारतीय बैंकों की मजबूती: ग्लोबल उथल-पुथल के बीच क्यों सुरक्षित है आपका पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/werwulf-movie-release-india-ban-0058/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T02:22:21.012Z</news:publication_date>
       <news:title>अमेरिकी डॉलर की 22 महीने की ऊंचाई पर उड़ान, भारतीय निवेशकों पर क्या होगा असर?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-holiday-december-30-sbi-hdfc-status-0408/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:22:14.292Z</news:publication_date>
-      <news:title>30 दिसंबर को क्या बैंक खुले रहेंगे? SBI, HDFC और ICICI ग्राहकों के लिए अहम अपडेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/navneet-education-stock-target-price-analysis-3641/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T23:38:14.900Z</news:publication_date>
-      <news:title>Navneet Education Share: क्या ₹182 के टारगेट तक पहुंचेगा यह स्टॉक? जानें एक्सपर्ट्स की राय</news:title>
     </news:news>
   </url>
 </urlset>
