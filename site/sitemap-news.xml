@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/central-govt-da-revision-policy-update-8364/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:42:00.050Z</news:publication_date>
+      <news:title>DA Hike: क्या केंद्र सरकार हर 3 महीने में बढ़ाएगी महंगाई भत्ता? वित्त मंत्रालय का बड़ा फैसला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-crypto-stocks-selloff-bitcoin-impact-0666/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:41:53.560Z</news:publication_date>
+      <news:title>क्रिप्टो शेयरों में क्यों मची खलबली? कॉइनबेस और बिटकॉइन की गिरावट का क्या है गणित</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/dixon-technologies-hkc-partnership-deal-update-6830/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T17:09:08.073Z</news:publication_date>
       <news:title>NBFC ग्राहकों के लिए राहत: ब्रांच बंद करने के नियमों में RBI ला रहा बड़े बदलाव</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bse-share-price-performance-2026-analysis-3375/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:02:24.442Z</news:publication_date>
-      <news:title>BSE के शेयरों में निवेश का कमाल: 2026 में सिर्फ 1 लाख रुपये कैसे बने 1.60 लाख?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/sebi-new-rules-online-bond-platforms-5439/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:02:17.814Z</news:publication_date>
-      <news:title>ऑनलाइन बॉन्ड प्लेटफॉर्म्स पर SEBI की सख्ती: अब &apos;गारंटीड रिटर्न&apos; के दावों पर लगेगा लगाम</news:title>
     </news:news>
   </url>
 </urlset>
