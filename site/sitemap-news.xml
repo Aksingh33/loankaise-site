@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/micron-shares-fall-chinese-competition-impact-5010/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:10:36.535Z</news:publication_date>
+      <news:title>माइक्रोन के शेयरों में लगातार सात दिनों से गिरावट, क्या चीनी कंपनियों का बढ़ रहा दबदबा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/us-fed-rate-hikes-market-impact-7499/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:10:30.805Z</news:publication_date>
+      <news:title>अमेरिकी बाज़ारों में क्यों छाई है घबराहट? फेड की नई दरों से बढ़ेगी निवेशकों की टेंशन</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/jio-payments-bank-cyber-incident-update-2873/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T18:40:27.805Z</news:publication_date>
       <news:title>UGRO Capital का CLIP प्लान: अब बंद पड़ी लाइफ इंश्योरेंस पॉलिसी को दोबारा करना होगा आसान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/inactive-bank-accounts-unclaimed-money-india-2660/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:33:24.225Z</news:publication_date>
-      <news:title>सावधान! आपके निष्क्रिय बैंक खातों में फंसा है 1.93 लाख करोड़ का फंड, ऐसे चेक करें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-inflation-outlook-2027-wall-street-analysis-6394/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:33:18.933Z</news:publication_date>
-      <news:title>2027 तक क्या वाकई काबू में आएगी महंगाई? अमेरिकी जनता और वॉल स्ट्रीट की राय में क्यों है बड़ा अंतर?</news:title>
     </news:news>
   </url>
 </urlset>
