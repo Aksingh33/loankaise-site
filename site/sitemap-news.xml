@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/india-pms-industry-aum-growth-november-7368/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:07:09.887Z</news:publication_date>
+      <news:title>PMS इंडस्ट्री ने नवंबर में भरी लंबी उड़ान: ₹45.50 लाख करोड़ तक पहुंचा AUM</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/india-ipo-market-outlook-2027-domestic-investors-9159/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:07:02.743Z</news:publication_date>
+      <news:title>IPO मार्केट का नया दौर: 2027 तक घरेलू निवेशकों के दम पर बढ़ेगा भारत का फंडरेजिंग बूम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/happy-new-year-2027-financial-planning-tips-0440/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T17:37:41.793Z</news:publication_date>
       <news:title>Wipro Share Analysis: क्या ₹410 के टारगेट के साथ विप्रो के शेयरों में निवेश करना सही है?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/parliamentary-panel-rbi-crypto-banking-access-1341/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:31:02.795Z</news:publication_date>
-      <news:title>क्रिप्टो कंपनियों को बैंकिंग सेवा देने पर संसदीय पैनल सख्त, RBI को दी यह सलाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/bank-kyc-update-without-branch-visit-1800/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:30:34.193Z</news:publication_date>
-      <news:title>बैंक KYC के लिए बार-बार चक्कर लगाने से मिलेगी मुक्ति, सरकार ने दी बड़ी राहत</news:title>
     </news:news>
   </url>
 </urlset>
