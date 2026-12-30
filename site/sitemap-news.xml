@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/gold-price-outlook-fed-minutes-impact-9168/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:28:50.707Z</news:publication_date>
+      <news:title>सोने की कीमतों में सुस्ती: फेडरल रिजर्व के फैसलों का बाजार पर क्या असर?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/gold-silver-price-fall-fed-minutes-impact-0873/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:28:45.710Z</news:publication_date>
+      <news:title>सोने-चांदी में जारी है गिरावट: क्या फेड मिनट्स के बाद और सस्ता होगा गोल्ड?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-dollar-surge-impact-indian-markets-9418/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:55:22.118Z</news:publication_date>
       <news:title>RBI का बड़ा एक्शन: कर्नाटक के 4 को-ऑपरेटिव बैंकों पर 65 लाख रुपये का जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/google-gemini-ai-source-code-leak-2411/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:48:23.805Z</news:publication_date>
-      <news:title>Google Gemini Data Breach: क्या आपके AI डेटा पर मंडरा रहा है खतरा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/maharashtra-bank-cyber-heist-security-alert-6559/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:48:18.351Z</news:publication_date>
-      <news:title>500 करोड़ की बैंक लूट: साइबर सुरक्षा में लापरवाही और हैकर्स का खौफनाक जाल</news:title>
     </news:news>
   </url>
 </urlset>
