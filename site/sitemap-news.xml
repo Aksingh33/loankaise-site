@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/stock-market-outlook-2027-investment-sectors-8126/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:49:50.022Z</news:publication_date>
+      <news:title>2027 में शेयर बाजार की चाल: किन सेक्टर्स में निवेश से बनेगा आपका पैसा?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/rbi-floating-rate-savings-bonds-interest-rate-8467/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:49:43.345Z</news:publication_date>
+      <news:title>RBI Floating Rate Savings Bonds: जनवरी-जून 2027 के लिए ब्याज दरों का ऐलान, निवेशकों को कितना फायदा?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/gold-price-hike-iran-us-conflict-rupee-impact-0413/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T03:19:40.719Z</news:publication_date>
       <news:title>AI शेयरों में भारी बिकवाली: क्या अमेरिका के नए प्रतिबंधों से घबराए निवेशक?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-2027-outlook-brokerage-targets-0126/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T03:13:31.622Z</news:publication_date>
-      <news:title>Nifty 2027 Forecast: क्या निफ्टी 30,000 के करीब पहुंचेगा? ग्लोबल ब्रोकरेज की रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/nifty-sensex-market-outlook-december-30-1370/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T03:13:25.306Z</news:publication_date>
-      <news:title>शेयर बाजार का आज का मूड: क्या निफ्टी 50 में आएगी तेजी या फिर जारी रहेगा दबाव?</news:title>
     </news:news>
   </url>
 </urlset>
