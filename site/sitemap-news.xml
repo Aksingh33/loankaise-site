@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/best-performing-small-cap-mutual-funds-analysis-5492/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:22:11.814Z</news:publication_date>
+      <news:title>Small Cap Mutual Funds: ये 7 फंड्स दे रहे हैं बेंचमार्क से बेहतर रिटर्न, क्या आपके पोर्टफोलियो में हैं शामिल?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/epfo-new-notification-administrative-charges-explained-9130/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:21:57.469Z</news:publication_date>
+      <news:title>EPFO का नया नोटिफिकेशन: क्या आपकी सैलरी और PF कंट्रीब्यूशन पर पड़ेगा असर?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/us-iran-conflict-impact-on-indian-stock-market-2015/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T06:58:10.553Z</news:publication_date>
       <news:title>1 जनवरी 2027 से बदल रहे हैं बैंकिंग और डिजिटल पेमेंट के नियम, ये 8 बदलाव आपकी जेब पर डालेंगे सीधा असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/indian-stock-market-outlook-2027-trends-9242/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:52:00.709Z</news:publication_date>
-      <news:title>शेयर बाजार में 2027 की नई रणनीति: निफ्टी के दिग्गज पीछे, फार्मा और AI का जलवा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/hypersoft-technologies-stock-split-lower-circuit-2572/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:51:55.087Z</news:publication_date>
-      <news:title>Hypersoft Technologies के निवेशकों को झटका: स्टॉक स्प्लिट की रिकॉर्ड डेट पर शेयर में 5% की गिरावट</news:title>
     </news:news>
   </url>
 </urlset>
