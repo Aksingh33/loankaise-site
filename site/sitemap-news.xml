@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/byd-becomes-brazil-fourth-largest-automaker-4134/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:28:28.348Z</news:publication_date>
+      <news:title>ब्राजील की सड़कों पर BYD का जलवा: चौथी सबसे बड़ी कार कंपनी बनकर रचा इतिहास</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/elon-musk-net-worth-spacex-ipo-2026-4491/</loc>
     <news:news>
       <news:publication>
@@ -538,17 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T03:07:02.743Z</news:publication_date>
       <news:title>IPO मार्केट का नया दौर: 2027 तक घरेलू निवेशकों के दम पर बढ़ेगा भारत का फंडरेजिंग बूम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/happy-new-year-2027-financial-planning-tips-0440/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T03:00:51.969Z</news:publication_date>
-      <news:title>Happy New Year 2027: नए साल की शुरुआत में इन 5 वित्तीय संकल्पों से बदलें अपनी आर्थिक स्थिति</news:title>
     </news:news>
   </url>
 </urlset>
