@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://loankaise.in/news/iran-strike-khamenei-vahidi-global-impact-1659/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:08:23.462Z</news:publication_date>
+      <news:title>ईरान में बड़ा हमला: सुप्रीम लीडर खामेनेई और IRGC चीफ वहीदी को लेकर क्या है सच?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://loankaise.in/news/up-government-pension-hike-dbt-update-3192/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LoanKaise.in</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:08:17.322Z</news:publication_date>
+      <news:title>UP पेंशन में बड़ी बढ़ोतरी: अब बुजुर्गों और महिलाओं को मिलेंगे हर महीने ₹1500</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://loankaise.in/news/middle-east-conflict-impact-indian-oil-stocks-5838/</loc>
     <news:news>
       <news:publication>
@@ -527,28 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T07:16:40.149Z</news:publication_date>
       <news:title>DMart के शेयरों में क्यों दिख रही है सुस्ती? क्या क्विक-कॉमर्स के दौर में फीका पड़ रहा है एवेन्यू सुपरमार्ट्स का चमकता मॉडल?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/micron-shares-fall-chinese-competition-impact-5010/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:10:36.535Z</news:publication_date>
-      <news:title>माइक्रोन के शेयरों में लगातार सात दिनों से गिरावट, क्या चीनी कंपनियों का बढ़ रहा दबदबा?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://loankaise.in/news/us-fed-rate-hikes-market-impact-7499/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LoanKaise.in</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:10:30.805Z</news:publication_date>
-      <news:title>अमेरिकी बाज़ारों में क्यों छाई है घबराहट? फेड की नई दरों से बढ़ेगी निवेशकों की टेंशन</news:title>
     </news:news>
   </url>
 </urlset>
